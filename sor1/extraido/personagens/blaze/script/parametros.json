@@ -1,0 +1,99 @@
+{
+ "personagem": 2,
+ "mapping": "0x5e90a",
+ "impulso_do_pulo_px": -9.5,
+ "som_do_passo": "B1",
+ "tabela_velocidade": "0x0379C",
+ "velocidades": [
+  {
+   "estado": "06",
+   "nome": "anda na horizontal",
+   "x": 3.25,
+   "y": 0.0
+  },
+  {
+   "estado": "08",
+   "nome": "anda na diagonal para cima",
+   "x": 3.25,
+   "y": -1.625
+  },
+  {
+   "estado": "0A",
+   "nome": "anda para cima",
+   "x": 0.0,
+   "y": -1.625
+  },
+  {
+   "estado": "0C",
+   "nome": "anda na diagonal para baixo",
+   "x": 3.25,
+   "y": 1.625
+  },
+  {
+   "estado": "0E",
+   "nome": "anda para baixo",
+   "x": 0.0,
+   "y": 1.625
+  },
+  {
+   "estado": "32",
+   "nome": "anda armado, horizontal",
+   "x": 3.25,
+   "y": 0.0
+  },
+  {
+   "estado": "34",
+   "nome": "anda armado, diagonal",
+   "x": 3.25,
+   "y": -1.625
+  },
+  {
+   "estado": "36",
+   "nome": "anda armado, cima",
+   "x": 0.0,
+   "y": -1.625
+  },
+  {
+   "estado": "38",
+   "nome": "anda armado, diagonal",
+   "x": 3.25,
+   "y": 1.625
+  },
+  {
+   "estado": "3A",
+   "nome": "anda armado, baixo",
+   "x": 0.0,
+   "y": 1.625
+  },
+  {
+   "estado": "56",
+   "nome": "morrendo",
+   "x": -4.0,
+   "y": 0.0
+  },
+  {
+   "estado": "5C",
+   "nome": "derrubado",
+   "x": -2.25,
+   "y": 0.0
+  },
+  {
+   "estado": "70",
+   "nome": "fim do suplex",
+   "x": -1.75,
+   "y": 0.0
+  },
+  {
+   "estado": "92",
+   "nome": "no ar depois do arremesso",
+   "x": 3.5,
+   "y": 0.0
+  },
+  {
+   "estado": "94",
+   "nome": "queda, ainda pode cair de pe",
+   "x": 5.0,
+   "y": 0.0
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+PARAMETROS: AXEL
+
+impulso do pulo   -7.5 px/quadro (0x03842)
+som do passo      AF (0x03610)
+tabela de velocidade  0x03670 (2 bytes por estado, em 1/16 de pixel)
+
+estado  X       Y       nome
+06      3       0       anda na horizontal
+08      2.25    -2      anda na diagonal para cima
+0A      0       -2.375  anda para cima
+0C      2.25    2       anda na diagonal para baixo
+0E      0       2.375   anda para baixo
+32      3       0       anda armado, horizontal
+34      2.25    -2      anda armado, diagonal
+36      0       -2.375  anda armado, cima
+38      2.25    2       anda armado, diagonal
+3A      0       2.375   anda armado, baixo
+56      -4      0       morrendo
+5C      -2.25   0       derrubado
+70      -1.75   0       fim do suplex
+92      3.5     0       no ar depois do arremesso
+94      5       0       queda, ainda pode cair de pe
+
+GOLPES (tabela 0x423C: animacao -> personagem -> quadro; so quadros com caixa de ataque)
+
+anim  quadro  tipo  dano  estados
+14    0       1      3    16 voadora, 42 voadora armado
+18    1       0      1    18 soco 1, 1A soco 2
+1C    1       0      1    1C golpe 3
+20    2       1      2    1E golpe final
+24    1       1      3    20 ataque para tras, 24 ataque para tras no ar, 4A ataque para tras armado, 4E ataque para tras armado no ar
+78    1       1      3    7C chute duplo enquanto preso

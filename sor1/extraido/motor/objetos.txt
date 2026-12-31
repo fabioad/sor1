@@ -16,8 +16,8 @@ ID  rotina   modulo                          nome
 0C  06256    04_jogador_hud_especial         Arma: pimenteiro
 0D  063F6    04_jogador_hud_especial         Fogo do ataque especial
 0E  0654E    04_jogador_hud_especial         Ataque especial, segundo efeito
-0F  05218    04_jogador_hud_especial         (nao identificado)
-10  056E6    04_jogador_hud_especial         (nao identificado)
+0F  05218    04_jogador_hud_especial         Jogador na tela de continue: CONTINUE, NEW GAME, nova escolha e GAME OVER
+10  056E6    04_jogador_hud_especial         Entrada das iniciais do ranking, desenhada no HUD
 11  06AF4    05_objetos_armas_itens_cenario  Cabine telefonica
 12  06E2A    05_objetos_armas_itens_cenario  Poca (respingo)
 13  06DDC    05_objetos_armas_itens_cenario  Peca de cenario da fase 2
@@ -31,7 +31,7 @@ ID  rotina   modulo                          nome
 1B  07370    05_objetos_armas_itens_cenario  Cone
 1C  07448    05_objetos_armas_itens_cenario  Cancela
 1D  0746A    05_objetos_armas_itens_cenario  Cavalete
-1E  061BE    04_jogador_hud_especial         (nao identificado)
+1E  061BE    04_jogador_hud_especial         Caco: cai com gravidade 0x8800 e some no chao (criado pela garrafa)
 1F  07CBC    05_objetos_armas_itens_cenario  Duto de ventilacao
 20  0D606    13_ia_galsia                    Galsia com faca
 21  0D99A    13_ia_galsia                    Galsia que agarra por tras
@@ -42,11 +42,11 @@ ID  rotina   modulo                          nome
 26  0F038    16_ia_nora_jack_trio            Nora
 27  0F27E    16_ia_nora_jack_trio            Jack
 28  0FC14    16_ia_nora_jack_trio            Machados e tochas de Jack (projetil/malabarismo)
-29  100B6    16_ia_nora_jack_trio            (nao identificado)
+29  100B6    16_ia_nora_jack_trio            Controle invisivel do ataque especial: poe os inimigos no estado 03
 2A  0F7D0    16_ia_nora_jack_trio            Haku-Oh em trio
 30  143D0    21_ia_abadede                   Abadede (corpo)
 31  15794    21_ia_abadede                   Abadede (pernas)
-32  0DD78    13_ia_galsia                    (nao identificado)
+32  0DD78    13_ia_galsia                    Mesma rotina do Galsia comum (22); nenhuma fase usa este ID
 33  12B5C    20_ia_mr_x                      Mr. X sentado
 34  12F14    20_ia_mr_x                      Mr. X: cadeira e braco
 35  1306A    20_ia_mr_x                      Mr. X em combate
@@ -54,18 +54,18 @@ ID  rotina   modulo                          nome
 37  14266    20_ia_mr_x                      Faisca e capsula da metralhadora
 38  12FB4    20_ia_mr_x                      Copo do Mr. X
 39  14318    20_ia_mr_x                      Controle do fim da dupla de Abadedes
-3E  0673C    05_objetos_armas_itens_cenario  (nao identificado)
+3E  0673C    05_objetos_armas_itens_cenario  PRESS START BUTTON piscando na demonstracao
 3F  068E2    05_objetos_armas_itens_cenario  Saco de dinheiro
 40  06904    05_objetos_armas_itens_cenario  Barra de ouro
 41  0791A    05_objetos_armas_itens_cenario  Caixote
 42  07A6C    05_objetos_armas_itens_cenario  Prensa hidraulica
-43  07C70    05_objetos_armas_itens_cenario  (nao identificado)
+43  07C70    05_objetos_armas_itens_cenario  Peca ligada a prensa hidraulica (42)
 44  07644    05_objetos_armas_itens_cenario  Estilhacos da fase 8
 45  07534    05_objetos_armas_itens_cenario  Mesa
-46  07662    05_objetos_armas_itens_cenario  (nao identificado)
+46  07662    05_objetos_armas_itens_cenario  Mesa quebrando: cria 16 estilhacos (44)
 47  06988    05_objetos_armas_itens_cenario  Carne
-48  067A4    05_objetos_armas_itens_cenario  (nao identificado)
-49  06862    05_objetos_armas_itens_cenario  (nao identificado)
+48  067A4    05_objetos_armas_itens_cenario  Seta GO (som CF)
+49  06862    05_objetos_armas_itens_cenario  Efeito de impacto
 4A  06894    05_objetos_armas_itens_cenario  Sombra
 4B  06926    05_objetos_armas_itens_cenario  Maca
 4C  06948    05_objetos_armas_itens_cenario  Vida extra
@@ -75,7 +75,7 @@ ID  rotina   modulo                          nome
 50  07D4A    05_objetos_armas_itens_cenario  Corrimao do elevador
 51  07D7A    05_objetos_armas_itens_cenario  Porta do elevador
 52  07DF0    05_objetos_armas_itens_cenario  Trilho do elevador
-53  07E20    05_objetos_armas_itens_cenario  (nao identificado)
+53  07E20    05_objetos_armas_itens_cenario  Elevador: temporizador invisivel de 8 quadros ($FA0D)
 54  101C8    17_paleta_fase_hud              Barra verde por onde um Galsia entra
 55  15E70    23_ia_souther                   Souther
 56  16CE4    25_ia_antonio                   Antonio
@@ -87,11 +87,11 @@ ID  rotina   modulo                          nome
 63  0D2A4    12_cenas_intro_staff            Cena: janelas dos predios piscando (cores em 0x3F53E)
 64  0CBE6    12_cenas_intro_staff            Cena: escreve as 28 linhas da historia
 65  0CCE8    12_cenas_intro_staff            Cena: rolagem vertical do texto da historia
-66  0D32C    12_cenas_intro_staff            (nao identificado)
-67  0D362    12_cenas_intro_staff            (nao identificado)
-68  0D39C    12_cenas_intro_staff            (nao identificado)
+66  0D32C    12_cenas_intro_staff            Cena: retrato 1 das fichas
+67  0D362    12_cenas_intro_staff            Cena: retrato 2 das fichas
+68  0D39C    12_cenas_intro_staff            Cena: retrato 3 das fichas
 69  0CD66    12_cenas_intro_staff            Cena: sequencia das fichas dos personagens (cria 66/67/68 e 6A)
-6A  0CA7C    12_cenas_intro_staff            (nao identificado)
+6A  0CA7C    12_cenas_intro_staff            Cena: escreve a ficha letra a letra (som A1)
 6B  0CFB8    12_cenas_intro_staff            Cena: retratos saem da tela (som B5)
 6C  0D150    12_cenas_intro_staff            Cena: monta a cena do titulo
 6D  0D08E    12_cenas_intro_staff            Cena: rolagem da cidade no titulo
@@ -102,32 +102,32 @@ ID  rotina   modulo                          nome
 72  0D444    12_cenas_intro_staff            Cena: clarao 2
 73  0D4B2    12_cenas_intro_staff            Cena: clarao 3
 74  0D0AC    12_cenas_intro_staff            Cena: desliza o cenario
-75  0C7D0    12_cenas_intro_staff            (nao identificado)
-76  0C846    12_cenas_intro_staff            (nao identificado)
-77  0C394    12_cenas_intro_staff            (nao identificado)
+75  0C7D0    12_cenas_intro_staff            Cena: letreiro STREETS deslizando
+76  0C846    12_cenas_intro_staff            Cena: letreiro OF deslizando
+77  0C394    12_cenas_intro_staff            Cena: logotipo ocidental, controle
 78  0C924    12_cenas_intro_staff            Cena: PRESS START BUTTON piscando (20 quadros aceso, 20 apagado)
-79  0C58C    12_cenas_intro_staff            (nao identificado)
+79  0C58C    12_cenas_intro_staff            Cena: ciclo de paleta (0x3F556)
 7A  0C97A    12_cenas_intro_staff            Cena: credito YUZO KOSHIRO
 7B  0C9D0    12_cenas_intro_staff            Cena: credito (c) 1991 SEGA
 7C  0CA26    12_cenas_intro_staff            Cena: credito MUSIC (c) 1991
-7D  0D548    12_cenas_intro_staff            (nao identificado)
+7D  0D548    12_cenas_intro_staff            Cena: clarao branco (som AB)
 7E  0C36E    12_cenas_intro_staff            Cena: escolhe o logotipo pela regiao: 77 ocidental ou 81 japones (bit 7 de $A10001)
-7F  0D5C8    12_cenas_intro_staff            (nao identificado)
-80  0C89C    12_cenas_intro_staff            (nao identificado)
-81  0C492    12_cenas_intro_staff            (nao identificado)
-82  0C114    12_cenas_intro_staff            (nao identificado)
+7F  0D5C8    12_cenas_intro_staff            Cena: fade
+80  0C89C    12_cenas_intro_staff            Cena: letreiro BARE
+81  0C492    12_cenas_intro_staff            Cena: logotipo japones, controle
+82  0C114    12_cenas_intro_staff            Cena: fade de paleta do dissolve
 83  0C17C    12_cenas_intro_staff            Cena: troca as imagens de fundo
 84  0BF76    12_cenas_intro_staff            Cena: escreve os creditos do STAFF
 85  0BEBA    12_cenas_intro_staff            Cena: dissolve: imagem aparece
 86  0BF00    12_cenas_intro_staff            Cena: dissolve: imagem some
 87  0BBEE    12_cenas_intro_staff            Cena: sprite movel 1
-88  0C8F2    12_cenas_intro_staff            (nao identificado)
+88  0C8F2    12_cenas_intro_staff            Cena: letreiro BARE (segunda parte)
 89  0BC5C    12_cenas_intro_staff            Cena: sprite movel 2
 8A  0BCA2    12_cenas_intro_staff            Cena: sprite movel 3
 8B  0BD10    12_cenas_intro_staff            Cena: paletas do entardecer (0x3F4FE)
 8C  0BB94    12_cenas_intro_staff            Cena: THE END
 8D  0BB18    12_cenas_intro_staff            Cena: rolagem do cenario final
-8E  0BB58    12_cenas_intro_staff            (nao identificado)
+8E  0BB58    12_cenas_intro_staff            Cena: sprites fixos (mapping 0x3A300)
 96  17262    25_ia_antonio                   Bumerangue de Antonio
 97  17858    26_ia_bongo                     Fogo do Bongo
 98  16C60    24_ia_chefes_comum_1            Brilho das garras do Souther

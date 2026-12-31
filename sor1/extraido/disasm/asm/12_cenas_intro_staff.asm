@@ -726,7 +726,7 @@ loc_0BC66:
   0BC66  lea.l    $bc6e(pc), a1
   0BC6A  jmp      estado_despacha_rel_A(pc)
 tab_0BC6E:
-  0BC6E  dc.w     sub_0BC72, $1BC2E
+  0BC6E  dc.w     sub_0BC72, sub_0BC2E
 
 sub_0BC72:
   0BC72  ori.b    #$a, $1(a0)
@@ -943,7 +943,7 @@ loc_0BF0A:
   0BF0A  lea.l    $bf12(pc), a1
   0BF0E  jmp      estado_despacha_rel_A(pc)
 tab_0BF12:
-  0BF12  dc.w     $1BED0, sub_0BF16
+  0BF12  dc.w     sub_0BED0, sub_0BF16
 
 sub_0BF16:
   0BF16  subq.w   #$1, $54(a0)
@@ -1695,7 +1695,7 @@ sub_0C846:
   0C846  lea.l    $c84e(pc), a1
   0C84A  jmp      estado_despacha_rel_A(pc)
 tab_0C84E:
-  0C84E  dc.w     sub_0C854, $1C822, $1C844
+  0C84E  dc.w     sub_0C854, sub_0C822, $1C844
 
 sub_0C854:
   0C854  ori.b    #$a, $1(a0)
@@ -1718,7 +1718,7 @@ sub_0C89C:
   0C89C  lea.l    $c8a4(pc), a1
   0C8A0  jmp      estado_despacha_rel_A(pc)
 tab_0C8A4:
-  0C8A4  dc.w     sub_0C8AA, $1C822, $1C844
+  0C8A4  dc.w     sub_0C8AA, sub_0C822, $1C844
 
 sub_0C8AA:
   0C8AA  ori.b    #$a, $1(a0)

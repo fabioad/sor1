@@ -125,9 +125,21 @@ tab_mapas_enigma:
   0A85A  dc.b     00 FF 00 00 00 07 22 8E 00 01 00 FF 80 00 00 06
   0A86A  dc.b     F5 1C 06 BF 00 FF 80 00 00 01 F5 96 20 01 00 FF
   0A87A  dc.b     80 00 00 06 F3 72 06 BF 00 FF F5 10 00 06 F3 B6
-  0A88A  dc.b     06 BF 00 FF 80 00 00 06 ED E8 06 BF 74 03 72 00
-  0A89A  dc.b     12 00 67 12 E5 49 48 E7 E0 00 22 7B 10 0E 4E BA
-  0A8AA  dc.b     D8 04 4C DF 00 07 E0 98 51 CA FF E4 4E 75
+  0A88A  dc.b     06 BF 00 FF 80 00 00 06 ED E8 06 BF
+  0A896  moveq    #$3, d2
+loc_0A898:
+  0A898  moveq    #$0, d1
+  0A89A  move.b   d0, d1
+  0A89C  beq.b    loc_0A8B0
+  0A89E  lsl.w    #$2, d1
+  0A8A0  movem.l  d0-d2, -(a7)
+  0A8A4  movea.l  $a8b4(pc, d1.w), a1
+  0A8A8  jsr      mapa_escreve_words(pc)
+  0A8AC  movem.l  (a7)+, d0-d2
+loc_0A8B0:
+  0A8B0  ror.l    #$8, d0
+  0A8B2  dbra     d2, loc_0A898
+  0A8B6  rts
 
 mapa_bytes_carrega:
   0A8B8  moveq    #$3, d2

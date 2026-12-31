@@ -1,0 +1,483 @@
+{
+ "nota": "tiles crus, copiados por DMA pela rotina 0x1A0B4 quando o quadro muda ($51 = 1). A copia tem tamanho fixo, por isso o fim de um bloco pode trazer tiles do seguinte.",
+ "faixa_rom": [
+  "0x4A5BE",
+  "0x5411D"
+ ],
+ "segmento1_cabeca_e_tronco": [
+  {
+   "indice_dma": 98,
+   "entrada_tabela": "0x1A3AC",
+   "rom": "0x4A5BE",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 99,
+   "entrada_tabela": "0x1A3B2",
+   "rom": "0x4A71E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 100,
+   "entrada_tabela": "0x1A3B8",
+   "rom": "0x4A87E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 101,
+   "entrada_tabela": "0x1A3BE",
+   "rom": "0x4A9DE",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 102,
+   "entrada_tabela": "0x1A3C4",
+   "rom": "0x4ABDE",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 103,
+   "entrada_tabela": "0x1A3CA",
+   "rom": "0x4AD3E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 104,
+   "entrada_tabela": "0x1A3D0",
+   "rom": "0x4B03E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 105,
+   "entrada_tabela": "0x1A3D6",
+   "rom": "0x4B33E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 106,
+   "entrada_tabela": "0x1A3DC",
+   "rom": "0x4B6FE",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 107,
+   "entrada_tabela": "0x1A3E2",
+   "rom": "0x4BA9E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 108,
+   "entrada_tabela": "0x1A3E8",
+   "rom": "0x4BE7E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 109,
+   "entrada_tabela": "0x1A3EE",
+   "rom": "0x4C23E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 110,
+   "entrada_tabela": "0x1A3F4",
+   "rom": "0x4C65E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 111,
+   "entrada_tabela": "0x1A3FA",
+   "rom": "0x4CA3E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 112,
+   "entrada_tabela": "0x1A400",
+   "rom": "0x4CD9E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 113,
+   "entrada_tabela": "0x1A406",
+   "rom": "0x4D19E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 114,
+   "entrada_tabela": "0x1A40C",
+   "rom": "0x4D55E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 115,
+   "entrada_tabela": "0x1A412",
+   "rom": "0x4D73E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 116,
+   "entrada_tabela": "0x1A418",
+   "rom": "0x4D8BE",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 117,
+   "entrada_tabela": "0x1A41E",
+   "rom": "0x4DA1E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 118,
+   "entrada_tabela": "0x1A424",
+   "rom": "0x4DB3E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 119,
+   "entrada_tabela": "0x1A42A",
+   "rom": "0x4DC5E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 120,
+   "entrada_tabela": "0x1A430",
+   "rom": "0x4E01E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 121,
+   "entrada_tabela": "0x1A436",
+   "rom": "0x4E11E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 122,
+   "entrada_tabela": "0x1A43C",
+   "rom": "0x4E4BE",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 123,
+   "entrada_tabela": "0x1A442",
+   "rom": "0x4E8BE",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 124,
+   "entrada_tabela": "0x1A448",
+   "rom": "0x4EB5E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 125,
+   "entrada_tabela": "0x1A44E",
+   "rom": "0x4ED9E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 126,
+   "entrada_tabela": "0x1A454",
+   "rom": "0x4EFBE",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 127,
+   "entrada_tabela": "0x1A45A",
+   "rom": "0x4F31E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 128,
+   "entrada_tabela": "0x1A460",
+   "rom": "0x4F59E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 129,
+   "entrada_tabela": "0x1A466",
+   "rom": "0x4F79E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 130,
+   "entrada_tabela": "0x1A46C",
+   "rom": "0x4FA9E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 131,
+   "entrada_tabela": "0x1A472",
+   "rom": "0x4FD3E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 132,
+   "entrada_tabela": "0x1A478",
+   "rom": "0x4FEBE",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 133,
+   "entrada_tabela": "0x1A47E",
+   "rom": "0x5003E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 134,
+   "entrada_tabela": "0x1A484",
+   "rom": "0x502DE",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 135,
+   "entrada_tabela": "0x1A48A",
+   "rom": "0x5053E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 136,
+   "entrada_tabela": "0x1A490",
+   "rom": "0x50A5E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 137,
+   "entrada_tabela": "0x1A496",
+   "rom": "0x50D3E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 138,
+   "entrada_tabela": "0x1A49C",
+   "rom": "0x5111E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 139,
+   "entrada_tabela": "0x1A4A2",
+   "rom": "0x514FE",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 140,
+   "entrada_tabela": "0x1A4A8",
+   "rom": "0x517DE",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 141,
+   "entrada_tabela": "0x1A4AE",
+   "rom": "0x51A3E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 142,
+   "entrada_tabela": "0x1A4B4",
+   "rom": "0x51C7E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 143,
+   "entrada_tabela": "0x1A4BA",
+   "rom": "0x51EBE",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 144,
+   "entrada_tabela": "0x1A4C0",
+   "rom": "0x5217E",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 145,
+   "entrada_tabela": "0x1A4C6",
+   "rom": "0x524BE",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 160,
+   "entrada_tabela": "0x1A520",
+   "rom": "0x4AEFE",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  },
+  {
+   "indice_dma": 164,
+   "entrada_tabela": "0x1A538",
+   "rom": "0x507BE",
+   "bytes": 1088,
+   "vram_1p": "0xB000",
+   "vram_2p": "0xB800"
+  }
+ ],
+ "segmento2_quadril_e_pernas": [
+  {
+   "indice_dma": 46,
+   "entrada_tabela": "0x1A652",
+   "rom": "0x52E5E",
+   "bytes": 1024,
+   "vram_1p": "0xB400",
+   "vram_2p": "0xBC00"
+  },
+  {
+   "indice_dma": 47,
+   "entrada_tabela": "0x1A658",
+   "rom": "0x5303E",
+   "bytes": 1024,
+   "vram_1p": "0xB400",
+   "vram_2p": "0xBC00"
+  },
+  {
+   "indice_dma": 48,
+   "entrada_tabela": "0x1A65E",
+   "rom": "0x5329E",
+   "bytes": 1024,
+   "vram_1p": "0xB400",
+   "vram_2p": "0xBC00"
+  },
+  {
+   "indice_dma": 49,
+   "entrada_tabela": "0x1A664",
+   "rom": "0x533DE",
+   "bytes": 1024,
+   "vram_1p": "0xB400",
+   "vram_2p": "0xBC00"
+  },
+  {
+   "indice_dma": 50,
+   "entrada_tabela": "0x1A66A",
+   "rom": "0x5377E",
+   "bytes": 1024,
+   "vram_1p": "0xB400",
+   "vram_2p": "0xBC00"
+  },
+  {
+   "indice_dma": 51,
+   "entrada_tabela": "0x1A670",
+   "rom": "0x53A1E",
+   "bytes": 1024,
+   "vram_1p": "0xB400",
+   "vram_2p": "0xBC00"
+  },
+  {
+   "indice_dma": 52,
+   "entrada_tabela": "0x1A676",
+   "rom": "0x53B1E",
+   "bytes": 1024,
+   "vram_1p": "0xB400",
+   "vram_2p": "0xBC00"
+  },
+  {
+   "indice_dma": 53,
+   "entrada_tabela": "0x1A67C",
+   "rom": "0x53D1E",
+   "bytes": 1024,
+   "vram_1p": "0xB400",
+   "vram_2p": "0xBC00"
+  },
+  {
+   "indice_dma": 54,
+   "entrada_tabela": "0x1A682",
+   "rom": "0x5363E",
+   "bytes": 1024,
+   "vram_1p": "0xB400",
+   "vram_2p": "0xBC00"
+  }
+ ]
+}

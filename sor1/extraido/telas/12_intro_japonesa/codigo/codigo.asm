@@ -855,7 +855,7 @@ sub_0C846:
   0C846  lea.l    $c84e(pc), a1
   0C84A  jmp      estado_despacha_rel_A(pc)
 tab_0C84E:
-  0C84E  dc.w     sub_0C854, $1C822, $1C844
+  0C84E  dc.w     sub_0C854, sub_0C822, $1C844
 
 ; ==== 0x0C854  ====
 

@@ -1,0 +1,18 @@
+INTERPRETADORES
+
+Recortes de disasm/asm, um arquivo por interpretador. A explicacao de cada formato esta nos .md da pasta motor.
+
+01_modos_de_tela.asm          Laco principal: le o modo em $FF00 e salta pela tabela 0x3BA
+02_cenas.asm                  Interpretador das tabelas de cena (introducao, titulo e staff)
+03_ondas_de_inimigos.asm      Interpretador das ondas: posiciona e cria os inimigos
+04_objetos.asm                Lista de objetos, despacho por estado e tabela de IDs
+05_animacao_e_sprites.asm     Avanco da animacao, tabela de duracoes, escolha da animacao, montagem dos sprites e DMA dos jogadores
+06_jogador.asm                Personagens selecionaveis: maquina de estados e tabela estado -> animacao. Os estados estao em personagens/codigo
+07_colisao.asm                Contato, caixas de ataque e corpo, colisao com o cenario
+08_fila_de_arte.asm           PLC: descomprime a arte aos poucos no VBlank
+09_descompressores.asm        Nemesis, Enigma e Kosinski
+10_mapas.asm                  Escrita de mapas de tela fixa
+11_som_68000.asm              Fila de sons e driver que le as sequencias. A parte do Z80 esta em disasm/asm/33_som_driver_z80.asm
+12_paletas_e_fades.asm        Fade de entrada e saida e ciclos de paleta
+13_texto_round_start.asm      Movimento do texto ROUND n START
+14_dialogo_mr_x.asm           Dialogo do Mr. X

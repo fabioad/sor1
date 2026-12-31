@@ -1191,12 +1191,24 @@ jog_no_ar_depois_do_arremesso:
 loc_02A9E:
   02A9E  rts      
 jog_queda_ainda_pode_cair_de_pe:
-  02AA0  dc.b     4E FA 0E 0C
+  02AA0  jmp      sub_038AE(pc)
 jog_queda_sem_controle:
-  02AA4  dc.b     4E BA 0A A8 70 02 0C 28 00 05 00 7D 67 00 04 36
-  02AB4  dc.b     08 A8 00 00 00 44 67 1E 4E BA 0A 0C 20 3C 00 03
-  02AC4  dc.b     80 00 08 28 00 01 00 09 67 02 44 80 21 40 00 1C
-  02AD4  dc.b     11 7C 00 01 00 45 4E 75
+  02AA4  jsr      sub_0354E(pc)
+  02AA8  moveq    #$2, d0
+  02AAA  cmpi.b   #$5, $7d(a0)
+  02AB0  beq.w    sub_02EE8
+  02AB4  bclr.b   #$0, $44(a0)
+  02ABA  beq.b    loc_02ADA
+  02ABC  jsr      sub_034CA(pc)
+  02AC0  move.l   #$38000, d0
+  02AC6  btst.b   #$1, $9(a0)
+  02ACC  beq.b    loc_02AD0
+  02ACE  neg.l    d0
+loc_02AD0:
+  02AD0  move.l   d0, $1c(a0)
+  02AD4  move.b   #$1, $45(a0)
+loc_02ADA:
+  02ADA  rts
 
 jog_cai_de_uma_beirada_ou_e_solto:
   02ADC  jmp      jog_gravidade(pc)

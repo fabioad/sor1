@@ -1,0 +1,53 @@
+{
+ "nome": "pausa_fase8_ocidental",
+ "rom": "0x10A1E",
+ "formato": "8 bytes por sprite, como na tabela do VDP: Y+128, tamanho, link, prioridade/paleta/tile, X+128",
+ "nota": "Variante da fase 8, em que a VRAM guarda as letras em outros tiles. Variante usada quando o bit 7 de $FF44 (copia de $A10001) esta ligado, console ocidental.",
+ "sprites": [
+  {
+   "rom": "0x10A1E",
+   "x": 120,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 3,
+   "tile": "0x8500"
+  },
+  {
+   "rom": "0x10A26",
+   "x": 136,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 4,
+   "tile": "0x84E8"
+  },
+  {
+   "rom": "0x10A2E",
+   "x": 152,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 5,
+   "tile": "0x87F8"
+  },
+  {
+   "rom": "0x10A36",
+   "x": 168,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 6,
+   "tile": "0x8508"
+  },
+  {
+   "rom": "0x10A3E",
+   "x": 184,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 7,
+   "tile": "0x84EC"
+  }
+ ]
+}

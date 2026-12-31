@@ -902,9 +902,16 @@ loc_04FC2:
   04FD4  dc.b     00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
   04FE4  dc.b     00 00 00 00 00 00 00 00 00 00 10 10 10 10 10 10
   04FF4  dc.b     01 01 01 01 01 01 01 01 01 12 10 01 02 02 02 01
-  05004  dc.b     01 12 12 00 12 12 12 12 01 01 01 00 4E BA 2E AC
-  05014  dc.b     66 14 1D 7C 00 49 00 00 10 28 00 01 02 00 00 10
-  05024  dc.b     81 2E 00 01 7E 00 4E 75
+  05004  dc.b     01 12 12 00 12 12 12 12 01 01 01 00
+  05010  jsr      sub_07EBE(pc)
+  05014  bne.b    loc_0502A
+  05016  move.b   #$49, $0(a6)
+  0501C  move.b   $1(a0), d0
+  05020  andi.b   #$10, d0
+  05024  or.b     d0, $1(a6)
+  05028  moveq    #$0, d7
+loc_0502A:
+  0502A  rts
 
 sub_0502C:
   0502C  tst.b    $fa73.w
@@ -2422,8 +2429,12 @@ loc_063C2:
   063C2  rts      
   063C4  dc.b     00 18 FF F4 FF F0 FF F4 00 00 FF EC FF E8 FF F0
   063D4  dc.b     00 10 FF F4 FF F8 FF F0 00 08 FF E8 FF F0 FF F4
-  063E4  dc.b     0C 28 00 04 00 0A 66 08 4E BA 31 FA 4E FA 4D 8C
-  063F4  dc.b     4E 75
+  063E4  cmpi.b   #$4, $a(a0)
+  063EA  bne.b    loc_063F4
+  063EC  jsr      sub_095E8(pc)
+  063F0  jmp      sub_0B17E(pc)
+loc_063F4:
+  063F4  rts
 
 sub_063F6:
   063F6  move.w   camera_x.w, d0

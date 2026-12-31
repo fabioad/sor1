@@ -491,27 +491,159 @@ objeto_para:
 tab_objetos:
   0B236  rts      
 tab_0B238:
-  0B238  dc.w     sub_0CE7A, $165A0, $165A0, loc_14062
-  0B240  dc.w     sub_10BB2, sub_0CB0A, sub_0CC48
-  0B246  dc.b     5C 1E 61 14 61 F6 62 26 62 56 63 F6 65 4E 52 18
-  0B256  dc.b     56 E6 6A F4 6E 2A 6D DC 6D 40 76 0C 72 14 6F 7C
-  0B266  dc.b     70 C4 6C 84 77 B6 73 70 74 48 74 6A 61 BE 7C BC
-  0B276  dc.b     D6 06 D9 9A DD 78 E3 26 E4 D2 E8 F0 F0 38 F2 7E
-  0B286  dc.b     FC 14 B3 C0 F7 D0 B3 6A B3 6A B3 6A B3 6A B3 6A
-  0B296  dc.b     B3 6C B3 72 DD 78 B3 7E B3 84 B3 78 B3 8A B3 90
-  0B2A6  dc.b     B3 96 B3 9C B3 6A B3 6A B3 6A B3 6A 67 3C 68 E2
-  0B2B6  dc.b     69 04 79 1A 7A 6C 7C 70 76 44 75 34 76 62 69 88
-  0B2C6  dc.b     67 A4 68 62 68 94 69 26 69 48 6E 9E 71 DC 69 68
-  0B2D6  dc.b     7D 4A 7D 7A 7D F0 7E 20 B3 BA B3 A2 B3 A8 B3 AE
-  0B2E6  dc.b     B3 B4 B3 6A B3 6A B3 6A B3 6A B3 6A B3 6A B3 6A
-  0B2F6  dc.b     CD 22 D1 12 D2 10 D2 A4 CB E6 CC E8 D3 2C D3 62
-  0B306  dc.b     D3 9C CD 66 CA 7C CF B8 D1 50 D0 8E C6 E0 C7 56
-  0B316  dc.b     C6 18 D3 D6 D4 44 D4 B2 D0 AC C7 D0 C8 46 C3 94
-  0B326  dc.b     C9 24 C5 8C C9 7A C9 D0 CA 26 D5 48 C3 6E D5 C8
-  0B336  dc.b     C8 9C C4 92 C1 14 C1 7C BF 76 BE BA BF 00 BB EE
-  0B346  dc.b     C8 F2 BC 5C BC A2 BD 10 BB 94 BB 18 BB 58 B3 6A
-  0B356  dc.b     B3 6A B3 6A B3 6A B3 6A B3 6A B3 6A 72 62 78 58
-  0B366  dc.b     6C 60 6C 24
+  0B238  dc.w     jogador_executa    ; ID 01
+  0B23A  dc.w     sub_0B36A    ; ID 02
+  0B23C  dc.w     sub_0B36A    ; ID 03
+  0B23E  dc.w     sub_08E2C    ; ID 04
+  0B240  dc.w     sub_0597C    ; ID 05
+  0B242  dc.w     sub_018D4    ; ID 06
+  0B244  dc.w     sub_01A12    ; ID 07
+  0B246  dc.w     sub_05C1E    ; ID 08
+  0B248  dc.w     sub_06114    ; ID 09
+  0B24A  dc.w     sub_061F6    ; ID 0A
+  0B24C  dc.w     sub_06226    ; ID 0B
+  0B24E  dc.w     sub_06256    ; ID 0C
+  0B250  dc.w     sub_063F6    ; ID 0D
+  0B252  dc.w     sub_0654E    ; ID 0E
+  0B254  dc.w     sub_05218    ; ID 0F
+  0B256  dc.w     sub_056E6    ; ID 10
+  0B258  dc.w     sub_06AF4    ; ID 11
+  0B25A  dc.w     sub_06E2A    ; ID 12
+  0B25C  dc.w     sub_06DDC    ; ID 13
+  0B25E  dc.w     sub_06D40    ; ID 14
+  0B260  dc.w     sub_0760C    ; ID 15
+  0B262  dc.w     sub_07214    ; ID 16
+  0B264  dc.w     sub_06F7C    ; ID 17
+  0B266  dc.w     sub_070C4    ; ID 18
+  0B268  dc.w     sub_06C84    ; ID 19
+  0B26A  dc.w     sub_077B6    ; ID 1A
+  0B26C  dc.w     sub_07370    ; ID 1B
+  0B26E  dc.w     sub_07448    ; ID 1C
+  0B270  dc.w     sub_0746A    ; ID 1D
+  0B272  dc.w     sub_061BE    ; ID 1E
+  0B274  dc.w     sub_07CBC    ; ID 1F
+  0B276  dc.w     obj_20_galsia_com_faca    ; ID 20
+  0B278  dc.w     obj_21_galsia_que_agarra_por_tras    ; ID 21
+  0B27A  dc.w     obj_22_galsia_comum    ; ID 22
+  0B27C  dc.w     obj_23_galsia_com_cano_ou_bastao    ; ID 23
+  0B27E  dc.w     obj_24_signal    ; ID 24
+  0B280  dc.w     obj_25_haku_oh    ; ID 25
+  0B282  dc.w     obj_26_nora    ; ID 26
+  0B284  dc.w     obj_27_jack    ; ID 27
+  0B286  dc.w     obj_28_machados_e_tochas_de_jack_projetil_malabarismo    ; ID 28
+  0B288  dc.w     sub_0B3C0    ; ID 29
+  0B28A  dc.w     obj_2a_haku_oh_em_trio    ; ID 2A
+  0B28C  dc.w     sub_0B36A    ; ID 2B
+  0B28E  dc.w     sub_0B36A    ; ID 2C
+  0B290  dc.w     sub_0B36A    ; ID 2D
+  0B292  dc.w     sub_0B36A    ; ID 2E
+  0B294  dc.w     sub_0B36A    ; ID 2F
+  0B296  dc.w     sub_0B36C    ; ID 30
+  0B298  dc.w     sub_0B372    ; ID 31
+  0B29A  dc.w     obj_22_galsia_comum    ; ID 32
+  0B29C  dc.w     sub_0B37E    ; ID 33
+  0B29E  dc.w     sub_0B384    ; ID 34
+  0B2A0  dc.w     sub_0B378    ; ID 35
+  0B2A2  dc.w     sub_0B38A    ; ID 36
+  0B2A4  dc.w     sub_0B390    ; ID 37
+  0B2A6  dc.w     sub_0B396    ; ID 38
+  0B2A8  dc.w     sub_0B39C    ; ID 39
+  0B2AA  dc.w     sub_0B36A    ; ID 3A
+  0B2AC  dc.w     sub_0B36A    ; ID 3B
+  0B2AE  dc.w     sub_0B36A    ; ID 3C
+  0B2B0  dc.w     sub_0B36A    ; ID 3D
+  0B2B2  dc.w     sub_0673C    ; ID 3E
+  0B2B4  dc.w     sub_068E2    ; ID 3F
+  0B2B6  dc.w     sub_06904    ; ID 40
+  0B2B8  dc.w     sub_0791A    ; ID 41
+  0B2BA  dc.w     sub_07A6C    ; ID 42
+  0B2BC  dc.w     sub_07C70    ; ID 43
+  0B2BE  dc.w     sub_07644    ; ID 44
+  0B2C0  dc.w     sub_07534    ; ID 45
+  0B2C2  dc.w     sub_07662    ; ID 46
+  0B2C4  dc.w     sub_06988    ; ID 47
+  0B2C6  dc.w     sub_067A4    ; ID 48
+  0B2C8  dc.w     sub_06862    ; ID 49
+  0B2CA  dc.w     sub_06894    ; ID 4A
+  0B2CC  dc.w     sub_06926    ; ID 4B
+  0B2CE  dc.w     sub_06948    ; ID 4C
+  0B2D0  dc.w     sub_06E9E    ; ID 4D
+  0B2D2  dc.w     sub_071DC    ; ID 4E
+  0B2D4  dc.w     sub_06968    ; ID 4F
+  0B2D6  dc.w     sub_07D4A    ; ID 50
+  0B2D8  dc.w     sub_07D7A    ; ID 51
+  0B2DA  dc.w     sub_07DF0    ; ID 52
+  0B2DC  dc.w     sub_07E20    ; ID 53
+  0B2DE  dc.w     sub_0B3BA    ; ID 54
+  0B2E0  dc.w     obj_55_souther    ; ID 55
+  0B2E2  dc.w     obj_56_antonio    ; ID 56
+  0B2E4  dc.w     obj_57_bongo    ; ID 57
+  0B2E6  dc.w     obj_58_onihime_e_yasha    ; ID 58
+  0B2E8  dc.w     sub_0B36A    ; ID 59
+  0B2EA  dc.w     sub_0B36A    ; ID 5A
+  0B2EC  dc.w     sub_0B36A    ; ID 5B
+  0B2EE  dc.w     sub_0B36A    ; ID 5C
+  0B2F0  dc.w     sub_0B36A    ; ID 5D
+  0B2F2  dc.w     sub_0B36A    ; ID 5E
+  0B2F4  dc.w     sub_0B36A    ; ID 5F
+  0B2F6  dc.w     sub_0CD22    ; ID 60
+  0B2F8  dc.w     sub_0D112    ; ID 61
+  0B2FA  dc.w     sub_0D210    ; ID 62
+  0B2FC  dc.w     sub_0D2A4    ; ID 63
+  0B2FE  dc.w     sub_0CBE6    ; ID 64
+  0B300  dc.w     sub_0CCE8    ; ID 65
+  0B302  dc.w     sub_0D32C    ; ID 66
+  0B304  dc.w     sub_0D362    ; ID 67
+  0B306  dc.w     sub_0D39C    ; ID 68
+  0B308  dc.w     sub_0CD66    ; ID 69
+  0B30A  dc.w     sub_0CA7C    ; ID 6A
+  0B30C  dc.w     sub_0CFB8    ; ID 6B
+  0B30E  dc.w     sub_0D150    ; ID 6C
+  0B310  dc.w     sub_0D08E    ; ID 6D
+  0B312  dc.w     sub_0C6E0    ; ID 6E
+  0B314  dc.w     sub_0C756    ; ID 6F
+  0B316  dc.w     sub_0C618    ; ID 70
+  0B318  dc.w     sub_0D3D6    ; ID 71
+  0B31A  dc.w     sub_0D444    ; ID 72
+  0B31C  dc.w     sub_0D4B2    ; ID 73
+  0B31E  dc.w     sub_0D0AC    ; ID 74
+  0B320  dc.w     sub_0C7D0    ; ID 75
+  0B322  dc.w     sub_0C846    ; ID 76
+  0B324  dc.w     sub_0C394    ; ID 77
+  0B326  dc.w     sub_0C924    ; ID 78
+  0B328  dc.w     sub_0C58C    ; ID 79
+  0B32A  dc.w     sub_0C97A    ; ID 7A
+  0B32C  dc.w     sub_0C9D0    ; ID 7B
+  0B32E  dc.w     sub_0CA26    ; ID 7C
+  0B330  dc.w     sub_0D548    ; ID 7D
+  0B332  dc.w     sub_0C36E    ; ID 7E
+  0B334  dc.w     sub_0D5C8    ; ID 7F
+  0B336  dc.w     sub_0C89C    ; ID 80
+  0B338  dc.w     sub_0C492    ; ID 81
+  0B33A  dc.w     sub_0C114    ; ID 82
+  0B33C  dc.w     sub_0C17C    ; ID 83
+  0B33E  dc.w     sub_0BF76    ; ID 84
+  0B340  dc.w     sub_0BEBA    ; ID 85
+  0B342  dc.w     sub_0BF00    ; ID 86
+  0B344  dc.w     sub_0BBEE    ; ID 87
+  0B346  dc.w     sub_0C8F2    ; ID 88
+  0B348  dc.w     sub_0BC5C    ; ID 89
+  0B34A  dc.w     sub_0BCA2    ; ID 8A
+  0B34C  dc.w     sub_0BD10    ; ID 8B
+  0B34E  dc.w     sub_0BB94    ; ID 8C
+  0B350  dc.w     sub_0BB18    ; ID 8D
+  0B352  dc.w     sub_0BB58    ; ID 8E
+  0B354  dc.w     sub_0B36A    ; ID 8F
+  0B356  dc.w     $1B36A    ; ID 90
+  0B358  dc.w     $1B36A    ; ID 91
+  0B35A  dc.w     $1B36A    ; ID 92
+  0B35C  dc.w     $1B36A    ; ID 93
+  0B35E  dc.w     $1B36A    ; ID 94
+  0B360  dc.w     $1B36A    ; ID 95
+  0B362  dc.w     obj_96_bumerangue_de_antonio    ; ID 96
+  0B364  dc.w     sub_17858    ; ID 97
+  0B366  dc.w     sub_16C60    ; ID 98
+  0B368  dc.w     sub_16C24    ; ID 99
 
 sub_0B36A:
   0B36A  rts      

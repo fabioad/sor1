@@ -1,0 +1,80 @@
+{
+ "nome": "time_over_fase8_ocidental",
+ "rom": "0x10AAE",
+ "formato": "8 bytes por sprite, como na tabela do VDP: Y+128, tamanho, link, prioridade/paleta/tile, X+128",
+ "nota": "Variante da fase 8, em que a VRAM guarda as letras em outros tiles. Variante usada quando o bit 7 de $FF44 (copia de $A10001) esta ligado, console ocidental.",
+ "sprites": [
+  {
+   "rom": "0x10AAE",
+   "x": 96,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 3,
+   "tile": "0x87F4"
+  },
+  {
+   "rom": "0x10AB6",
+   "x": 112,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 4,
+   "tile": "0x84F4"
+  },
+  {
+   "rom": "0x10ABE",
+   "x": 128,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 5,
+   "tile": "0x84F8"
+  },
+  {
+   "rom": "0x10AC6",
+   "x": 144,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 6,
+   "tile": "0x84EC"
+  },
+  {
+   "rom": "0x10ACE",
+   "x": 168,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 7,
+   "tile": "0x84FC"
+  },
+  {
+   "rom": "0x10AD6",
+   "x": 184,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 8,
+   "tile": "0x87FC"
+  },
+  {
+   "rom": "0x10ADE",
+   "x": 200,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 9,
+   "tile": "0x84EC"
+  },
+  {
+   "rom": "0x10AE6",
+   "x": 216,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 10,
+   "tile": "0x8504"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+ANIMACAO DA TELA OPTIONS
+
+Nao ha sprites nem objetos nesta tela. A linha escolhida e destacada pela cor do texto no plano: cada passo da maquina
+(tabela 0x10C4, passos 10h a 26h, ver script/script.txt) reescreve a linha com outra paleta.
+A entrada e a saida sao fades (0x105CC e 0x10576). A troca de linha e a rotina 0x14F2.

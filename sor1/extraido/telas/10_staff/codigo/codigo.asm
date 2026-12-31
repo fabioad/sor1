@@ -187,7 +187,7 @@ loc_0BC66:
   0BC66  lea.l    $bc6e(pc), a1
   0BC6A  jmp      estado_despacha_rel_A(pc)
 tab_0BC6E:
-  0BC6E  dc.w     sub_0BC72, $1BC2E
+  0BC6E  dc.w     sub_0BC72, sub_0BC2E
 
 ; ==== 0x0BC72  ====
 
@@ -448,7 +448,7 @@ loc_0BF0A:
   0BF0A  lea.l    $bf12(pc), a1
   0BF0E  jmp      estado_despacha_rel_A(pc)
 tab_0BF12:
-  0BF12  dc.w     $1BED0, sub_0BF16
+  0BF12  dc.w     sub_0BED0, sub_0BF16
 
 ; ==== 0x0BF16  ====
 

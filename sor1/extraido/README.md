@@ -11,7 +11,7 @@ SHA-1: `731cdf182fe647e4977477ba4dd2e2b46b9b878a`
 |---|---|
 | `telas/` | uma pasta por tela: `tiles`, `mapas`, `paletas`, `quadros`, `animacoes`, `script`, `codigo` |
 | `fases/` | as 8 fases: tiles, planos montados, paletas, abertura e ondas |
-| `personagens/` | Axel, Adam e Blaze: quadros, GIFs, tiles; `codigo/` tem os estados e comandos |
+| `personagens/` | Axel, Adam e Blaze: quadros, GIFs, `tiles/` (blocos de DMA) e `script/` (animações, velocidades e golpes); `codigo/` tem os estados e comandos |
 | `inimigos/` | inimigos comuns e chefes: quadros, GIFs, tiles e paletas |
 | `objetos/` | armas, itens, cenário e HUD |
 | `ia/inimigos/` | máquina de estados de cada inimigo: `estados.txt`, `.json` e `.asm` |
@@ -19,7 +19,7 @@ SHA-1: `731cdf182fe647e4977477ba4dd2e2b46b9b878a`
 | `ia/parametros.txt` | vida, dano e pontos |
 | `sfx/` | 48 efeitos e 12 vozes; comece por `INDICE.txt` |
 | `musicas/` | 16 músicas em MIDI e os instrumentos originais |
-| `motor/` | explicação dos interpretadores, lista de objetos e leitores em Python |
+| `motor/` | explicação dos interpretadores, `interpretadores/` (código de cada um, separado), `dados/` (caixas de colisão), lista de objetos e leitores em Python |
 | `disasm/` | código completo por módulo: `asm/` (68000 e Z80), `c/` (Ghidra), `simbolos.txt` |
 
 ## Telas
@@ -38,6 +38,7 @@ SHA-1: `731cdf182fe647e4977477ba4dd2e2b46b9b878a`
 | 10_staff | final bom e créditos | `cenas.txt` |
 | 11_opcoes | opções e SOUND TEST | `script.txt`, `sound_test.txt` |
 | 12_intro_japonesa | introdução em console japonês | `cenas.txt`, `historia_jp.txt` |
+| 13_jogo | PAUSE e TIME OVER, desenhados durante a fase | as fases estão em `fases/` |
 
 ## Roteiro sugerido de leitura
 
@@ -65,6 +66,7 @@ SHA-1: `731cdf182fe647e4977477ba4dd2e2b46b9b878a`
 - Os nomes de rotinas, estados e variáveis foram dados nesta análise; a ROM não traz os originais. As descrições da IA vêm da leitura do assembly e, para os estados que apareceram, da observação no emulador ("quadros vistos").
 - Timbres e percussão dos MIDIs são aproximações General MIDI. O som FM original está descrito em `musicas/instrumentos`.
 - 2195 das 2306 rotinas têm versão em C; nas que o Ghidra não conseguiu converter há um aviso "falhou" no lugar, e cerca de 90 das convertidas trazem trechos marcados `halt_baddata`. O C é apoio à leitura e não compila; a referência é o `.asm`.
-- Alguns objetos em `motor/objetos.txt` ainda estão como "(nao identificado)"; o código deles está no módulo indicado.
+- Arquivos terminados em `_cinza.png` mostram em tons de cinza tiles que a tela usa com a paleta ainda preta. `*_paleta_da_fase1.png` usa as cores da fase que vem em seguida.
+- As telas SEGA, ranking, menu, opções e round clear não usam objetos animados; `animacoes/` explica o que se move em cada uma.
 - Não achei chamada para a voz D1, que também não aparece no SOUND TEST.
 - O jogo pertence à Sega. O material serve para estudo; cuidado ao redistribuir as imagens, músicas e o código.

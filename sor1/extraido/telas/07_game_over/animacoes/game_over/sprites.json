@@ -1,0 +1,80 @@
+{
+ "nome": "game_over",
+ "rom": "0x10BB8",
+ "formato": "8 bytes por sprite, como na tabela do VDP: Y+128, tamanho, link, prioridade/paleta/tile, X+128",
+ "nota": "Desenhado por 0x10B70 enquanto $FA4C <> 0. Nao se move.",
+ "sprites": [
+  {
+   "rom": "0x10BB8",
+   "x": 96,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 3,
+   "tile": "0x86A2"
+  },
+  {
+   "rom": "0x10BC0",
+   "x": 112,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 4,
+   "tile": "0x869A"
+  },
+  {
+   "rom": "0x10BC8",
+   "x": 128,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 5,
+   "tile": "0x86AA"
+  },
+  {
+   "rom": "0x10BD0",
+   "x": 144,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 6,
+   "tile": "0x869E"
+  },
+  {
+   "rom": "0x10BD8",
+   "x": 168,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 7,
+   "tile": "0x86AE"
+  },
+  {
+   "rom": "0x10BE0",
+   "x": 184,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 8,
+   "tile": "0x87FC"
+  },
+  {
+   "rom": "0x10BE8",
+   "x": 200,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 9,
+   "tile": "0x869E"
+  },
+  {
+   "rom": "0x10BF0",
+   "x": 216,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 10,
+   "tile": "0x86B6"
+  }
+ ]
+}

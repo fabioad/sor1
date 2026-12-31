@@ -1,0 +1,98 @@
+{
+ "nome": "game_over_fase8_japones",
+ "rom": "0x10C38",
+ "formato": "8 bytes por sprite, como na tabela do VDP: Y+128, tamanho, link, prioridade/paleta/tile, X+128",
+ "nota": "Variante da fase 8, em que a VRAM guarda as letras em outros tiles. A imagem foi montada com a VRAM de um console ocidental.",
+ "sprites": [
+  {
+   "rom": "0x10C38",
+   "x": 96,
+   "y": 88,
+   "larg": 1,
+   "alt": 1,
+   "link": 3,
+   "tile": "0x87F1"
+  },
+  {
+   "rom": "0x10C40",
+   "x": 96,
+   "y": 96,
+   "larg": 1,
+   "alt": 1,
+   "link": 4,
+   "tile": "0x86A3"
+  },
+  {
+   "rom": "0x10C48",
+   "x": 104,
+   "y": 88,
+   "larg": 1,
+   "alt": 2,
+   "link": 5,
+   "tile": "0x86A4"
+  },
+  {
+   "rom": "0x10C50",
+   "x": 112,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 6,
+   "tile": "0x8578"
+  },
+  {
+   "rom": "0x10C58",
+   "x": 128,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 7,
+   "tile": "0x86AA"
+  },
+  {
+   "rom": "0x10C60",
+   "x": 144,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 8,
+   "tile": "0x857C"
+  },
+  {
+   "rom": "0x10C68",
+   "x": 168,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 9,
+   "tile": "0x86AE"
+  },
+  {
+   "rom": "0x10C70",
+   "x": 184,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 10,
+   "tile": "0x87FC"
+  },
+  {
+   "rom": "0x10C78",
+   "x": 200,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 11,
+   "tile": "0x857C"
+  },
+  {
+   "rom": "0x10C80",
+   "x": 216,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 12,
+   "tile": "0x86B6"
+  }
+ ]
+}

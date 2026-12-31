@@ -698,8 +698,15 @@ loc_109D0:
   109D0  jmp      texto_sprites_grandes(pc)
 loc_109D4:
   109D4  rts      
-  109D6  dc.b     00 08 00 14 00 06 61 0C 41 F8 B8 00 7E B0 4E F9
-  109E6  dc.b     00 00 4E 6C 41 F8 B8 80 7E B0 4E F9 00 00 4E 6C
+  109D6  dc.b     00 08 00 14 00 06
+  109DC  bsr.b    loc_109EA
+  109DE  lea.l    $b800.w, a0
+  109E2  moveq    #$b0, d7
+  109E4  jmp      energia_soma.l
+loc_109EA:
+  109EA  lea.l    $b880.w, a0
+  109EE  moveq    #$b0, d7
+  109F0  jmp      energia_soma.l
   109F6  dc.b     00 D8 05 03 86 B2 00 F8 00 D8 05 04 86 9A 01 08
   10A06  dc.b     00 D8 05 05 87 F8 01 18 00 D8 05 06 86 BA 01 28
   10A16  dc.b     00 D8 05 07 86 9E 01 38 00 D8 05 03 85 00 00 F8

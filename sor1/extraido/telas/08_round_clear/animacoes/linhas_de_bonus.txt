@@ -1,0 +1,17 @@
+ANIMACAO DO ROUND CLEAR
+
+Nao usa sprites. A cada passo da maquina 0x18350 uma linha inteira e escrita no plano, com 32 quadros de espera
+entre elas (passos 0x18476 e 0x18482, $FB4E = 0x20):
+  0x183F0  "ROUND n CLEAR" em letras 2x2 (codigos em 0x18468, tiles em 0x6EE4E)
+  0x18532  escreve a linha com a paleta 1 (normal)
+  0x1852C  escreve a mesma linha com a paleta 2 (destaque) antes de comecar a contagem
+  0x1850C  escreve o valor em BCD, 6 algarismos
+Durante a contagem o valor diminui e a pontuacao aumenta, com o som BC.
+
+Textos na ROM (codigo 1 = A ... 26 = Z, 1B = algarismo 0):
+0x18564  VRAM C610  "CLEAR BONUS  000000 PTS"
+0x18580  VRAM C710  " TIME BONUS  000000 PTS"
+0x1859C  VRAM C810  "LEVEL BONUS  000000 PTS"
+0x185B8  VRAM C990  "   PLAYERS LEFT BONUS  "
+0x185D4  VRAM CA90  "        ?UP  000000 PTS"
+0x185F0  VRAM CB90  "        ?UP  000000 PTS"

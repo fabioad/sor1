@@ -1,0 +1,321 @@
+SCRIPT DE ANIMACAO: ADAM  (personagem 1 no campo $50; mapping em 0x53efe)
+
+Interpretador: 0x39E8 (avanca) e 0x3A14 (le a duracao). Ver motor/interpretadores.
+dur = quadros de video; dma = indices das tabelas 0x1A160 e 0x1A53E (pasta tiles); ataque e corpo = caixas (motor/dados/caixas_de_colisao.txt).
+golpe = byte da tabela 0x423C: tipo de reacao (4 bits altos) e dano (4 bits baixos). E = quadro espelhado.
+
+animacao 00  codigo de duracao 1   estados: 00 entra na fase, 01 entra na fase, 02 parado, 50 fim da vida, 51 fim da vida
+   0: quadro 54212   dur 100  dma  98, 46  ataque   0  corpo 145
+
+animacao 02  codigo de duracao 1   estados: 03 parado
+   0: quadro 54212 E dur 100  dma  98, 46  ataque   0  corpo 146
+
+animacao 04  codigo de duracao 30   estados: 04 parado (variante)
+   0: quadro 54248   dur   2  dma  99, 46  ataque   0  corpo 145
+   1: quadro 54263   dur   3  dma 100, 46  ataque   0  corpo 145
+   2: quadro 54212   dur   3  dma  98, 46  ataque   0  corpo 145
+   3: quadro 54248   dur   3  dma  99, 46  ataque   0  corpo 145
+   4: quadro 54263   dur   2  dma 100, 46  ataque   0  corpo 145
+   5: quadro 54212   dur   8  dma  98, 46  ataque   0  corpo 145
+   6: quadro 54248   dur   2  dma  99, 46  ataque   0  corpo 145
+   7: quadro 54263   dur   3  dma 100, 46  ataque   0  corpo 145
+   8: quadro 54212   dur   2  dma  98, 46  ataque   0  corpo 145
+   9: quadro 54248   dur   2  dma  99, 46  ataque   0  corpo 145
+   10: quadro 54263   dur   2  dma 100, 46  ataque   0  corpo 145
+   11: quadro 54263   dur   3  dma 100, 46  ataque   0  corpo 145
+
+animacao 06  codigo de duracao 30   estados: 05 parado (variante)
+   0: quadro 54248 E dur   2  dma  99, 46  ataque   0  corpo 146
+   1: quadro 54263 E dur   3  dma 100, 46  ataque   0  corpo 146
+   2: quadro 54212 E dur   3  dma  98, 46  ataque   0  corpo 146
+   3: quadro 54248 E dur   3  dma  99, 46  ataque   0  corpo 146
+   4: quadro 54263 E dur   2  dma 100, 46  ataque   0  corpo 146
+   5: quadro 54212 E dur   8  dma  98, 46  ataque   0  corpo 146
+   6: quadro 54248 E dur   2  dma  99, 46  ataque   0  corpo 146
+   7: quadro 54263 E dur   3  dma 100, 46  ataque   0  corpo 146
+   8: quadro 54212 E dur   2  dma  98, 46  ataque   0  corpo 146
+   9: quadro 54248 E dur   2  dma  99, 46  ataque   0  corpo 146
+   10: quadro 54263 E dur   2  dma 100, 46  ataque   0  corpo 146
+   11: quadro 54263 E dur   3  dma 100, 46  ataque   0  corpo 146
+
+animacao 08  codigo de duracao 3   estados: 06 anda na horizontal, 08 anda na diagonal para cima, 0A anda para cima, 0C anda na diagonal para baixo, 0E anda para baixo
+   0: quadro 542a3   dur   6  dma 102, 48  ataque 207  corpo 147
+   1: quadro 5427e   dur   6  dma 101, 47  ataque 207  corpo 147
+   2: quadro 542e8   dur   6  dma 160, 54  ataque 207  corpo 147
+   3: quadro 542be   dur   6  dma 103, 49  ataque 207  corpo 147
+
+animacao 0A  codigo de duracao 3   estados: 07 anda na horizontal, 09 anda na diagonal para cima, 0B anda para cima, 0D anda na diagonal para baixo, 0F anda para baixo
+   0: quadro 542a3 E dur   6  dma 102, 48  ataque 208  corpo 148
+   1: quadro 5427e E dur   6  dma 101, 47  ataque 208  corpo 148
+   2: quadro 542e8 E dur   6  dma 160, 54  ataque 208  corpo 148
+   3: quadro 542be E dur   6  dma 103, 49  ataque 208  corpo 148
+
+animacao 0C  codigo de duracao 4   estados: 10 agacha para pular, 14 aterrissa, 22 ataque para tras, impulso, 3C agacha para pular armado, 40 aterrissa armado, 4C ataque para tras armado, impulso
+   0: quadro 54303   dur   5  dma 104,  0  ataque   0  corpo 163
+
+animacao 0E  codigo de duracao 4   estados: 11 agacha para pular, 15 aterrissa, 23 ataque para tras, impulso, 3D agacha para pular armado, 41 aterrissa armado, 4D ataque para tras armado, impulso
+   0: quadro 54303 E dur   5  dma 104,  0  ataque   0  corpo 164
+
+animacao 10  codigo de duracao 0   estados: 12 pulo, 3E pulo armado, 52 cai de uma beirada ou e solto
+   0: quadro 5431e   dur 100  dma 105,  0  ataque   0  corpo 165
+
+animacao 12  codigo de duracao 0   estados: 13 pulo, 3F pulo armado, 53 cai de uma beirada ou e solto
+   0: quadro 5431e E dur 100  dma 105,  0  ataque   0  corpo 166
+
+animacao 14  codigo de duracao 0   estados: 16 voadora, 42 voadora armado
+   0: quadro 54343   dur 100  dma 106,  0  ataque 221  corpo 167  golpe tipo 1 dano 3
+
+animacao 16  codigo de duracao 0   estados: 17 voadora, 43 voadora armado
+   0: quadro 54343 E dur 100  dma 106,  0  ataque 222  corpo 168  golpe tipo 1 dano 3
+
+animacao 18  codigo de duracao 5   estados: 18 soco 1, 1A soco 2
+   0: quadro 5422d   dur   1  dma  98, 46  ataque   0  corpo 145
+   1: quadro 5437c   dur   5  dma 107,  0  ataque 209  corpo 149  golpe tipo 0 dano 1
+   2: quadro 5422d   dur   1  dma  98, 46  ataque   0  corpo 145
+   3: quadro 5422d   dur   2  dma  98, 46  ataque   0  corpo 145
+
+animacao 1A  codigo de duracao 5   estados: 19 soco 1, 1B soco 2
+   0: quadro 5422d E dur   1  dma  98, 46  ataque   0  corpo 146
+   1: quadro 5437c E dur   5  dma 107,  0  ataque 210  corpo 150  golpe tipo 0 dano 1
+   2: quadro 5422d E dur   1  dma  98, 46  ataque   0  corpo 146
+   3: quadro 5422d E dur   2  dma  98, 46  ataque   0  corpo 146
+
+animacao 1C  codigo de duracao 31   estados: 1C golpe 3
+   0: quadro 5422d   dur   1  dma  98, 46  ataque   0  corpo 145
+   1: quadro 5439c   dur   2  dma 108,  0  ataque   0  corpo 151
+   2: quadro 543bc   dur   2  dma 109,  0  ataque 211  corpo 153  golpe tipo 0 dano 1
+   3: quadro 543e1   dur   6  dma 110,  0  ataque 225  corpo 155  golpe tipo 0 dano 1
+   4: quadro 543bc   dur   2  dma 109,  0  ataque 211  corpo 153  golpe tipo 0 dano 1
+   5: quadro 5439c   dur   2  dma 108,  0  ataque   0  corpo 151
+   6: quadro 5439c   dur   2  dma 108,  0  ataque   0  corpo 151
+
+animacao 1E  codigo de duracao 31   estados: 1D golpe 3
+   0: quadro 5422d E dur   1  dma  98, 46  ataque   0  corpo 146
+   1: quadro 5439c E dur   2  dma 108,  0  ataque   0  corpo 152
+   2: quadro 543bc E dur   2  dma 109,  0  ataque 212  corpo 154  golpe tipo 0 dano 1
+   3: quadro 543e1 E dur   6  dma 110,  0  ataque 226  corpo 156  golpe tipo 0 dano 1
+   4: quadro 543bc E dur   2  dma 109,  0  ataque 212  corpo 154  golpe tipo 0 dano 1
+   5: quadro 5439c E dur   2  dma 108,  0  ataque   0  corpo 152
+   6: quadro 5439c E dur   2  dma 108,  0  ataque   0  corpo 152
+
+animacao 20  codigo de duracao 32   estados: 1E golpe final
+   0: quadro 5439c   dur   1  dma 108,  0  ataque   0  corpo 151
+   1: quadro 54406   dur   3  dma 111,  0  ataque   0  corpo 157
+   2: quadro 54421   dur   8  dma 112,  0  ataque 213  corpo 159  golpe tipo 1 dano 2
+   3: quadro 54406   dur   3  dma 111,  0  ataque   0  corpo 157
+   4: quadro 54406   dur   2  dma 111,  0  ataque   0  corpo 157
+
+animacao 22  codigo de duracao 32   estados: 1F golpe final
+   0: quadro 5439c E dur   1  dma 108,  0  ataque   0  corpo 152
+   1: quadro 54406 E dur   3  dma 111,  0  ataque   0  corpo 158
+   2: quadro 54421 E dur   8  dma 112,  0  ataque 214  corpo 160  golpe tipo 1 dano 2
+   3: quadro 54406 E dur   3  dma 111,  0  ataque   0  corpo 158
+   4: quadro 54406 E dur   2  dma 111,  0  ataque   0  corpo 158
+
+animacao 24  codigo de duracao 33   estados: 20 ataque para tras, 24 ataque para tras no ar, 4A ataque para tras armado, 4E ataque para tras armado no ar
+   0: quadro 54455   dur   5  dma 113,  0  ataque   0  corpo 169
+   1: quadro 5447a   dur   8  dma 106,  0  ataque 223  corpo 171  golpe tipo 1 dano 3
+   2: quadro 5447a   dur   2  dma 106,  0  ataque 223  corpo 171  golpe tipo 1 dano 3
+
+animacao 26  codigo de duracao 33   estados: 21 ataque para tras, 25 ataque para tras no ar, 4B ataque para tras armado, 4F ataque para tras armado no ar
+   0: quadro 54455 E dur   5  dma 113,  0  ataque   0  corpo 170
+   1: quadro 5447a E dur   8  dma 106,  0  ataque 224  corpo 172  golpe tipo 1 dano 3
+   2: quadro 5447a E dur   2  dma 106,  0  ataque 224  corpo 172  golpe tipo 1 dano 3
+
+animacao 28  codigo de duracao 0   estados: 30 parado armado
+   0: quadro 544b3   dur 100  dma 114, 46  ataque   0  corpo 145
+
+animacao 2A  codigo de duracao 0   estados: 31 parado armado
+   0: quadro 544b3 E dur 100  dma 114, 46  ataque   0  corpo 146
+
+animacao 2C  codigo de duracao 0   estados: -
+   0: quadro 544ce   dur 100  dma 115, 46  ataque   0  corpo 145
+
+animacao 2E  codigo de duracao 0   estados: -
+   0: quadro 544ce E dur 100  dma 115, 46  ataque   0  corpo 146
+
+animacao 30  codigo de duracao 3   estados: 32 anda armado, horizontal, 34 anda armado, diagonal, 36 anda armado, cima, 38 anda armado, diagonal, 3A anda armado, baixo
+   0: quadro 54504   dur   6  dma 116, 48  ataque 207  corpo 147
+   1: quadro 544e4   dur   6  dma 116, 47  ataque 207  corpo 147
+   2: quadro 5453f   dur   6  dma 116, 54  ataque 207  corpo 147
+   3: quadro 5451f   dur   6  dma 116, 49  ataque 207  corpo 147
+
+animacao 32  codigo de duracao 3   estados: 33 anda armado, horizontal, 35 anda armado, diagonal, 37 anda armado, cima, 39 anda armado, diagonal, 3B anda armado, baixo
+   0: quadro 54504 E dur   6  dma 116, 48  ataque 208  corpo 148
+   1: quadro 544e4 E dur   6  dma 116, 47  ataque 208  corpo 148
+   2: quadro 5453f E dur   6  dma 116, 54  ataque 208  corpo 148
+   3: quadro 5451f E dur   6  dma 116, 49  ataque 208  corpo 148
+
+animacao 34  codigo de duracao 3   estados: -
+   0: quadro 54575   dur   6  dma 117, 48  ataque 207  corpo 147
+   1: quadro 5455a   dur   6  dma 117, 47  ataque 207  corpo 147
+   2: quadro 545a6   dur   6  dma 117, 54  ataque 207  corpo 147
+   3: quadro 5458b   dur   6  dma 117, 49  ataque 207  corpo 147
+
+animacao 36  codigo de duracao 3   estados: -
+   0: quadro 54575 E dur   6  dma 117, 48  ataque 208  corpo 148
+   1: quadro 5455a E dur   6  dma 117, 47  ataque 208  corpo 148
+   2: quadro 545a6 E dur   6  dma 117, 54  ataque 208  corpo 148
+   3: quadro 5458b E dur   6  dma 117, 49  ataque 208  corpo 148
+
+animacao 38  codigo de duracao 9   estados: 44 arremessa a arma ou estocada
+   0: quadro 545bc   dur   3  dma 118, 50  ataque   0  corpo 203
+   1: quadro 545dc   dur   5  dma 119, 51  ataque   0  corpo 205
+   2: quadro 545dc   dur   2  dma 119, 51  ataque   0  corpo 205
+
+animacao 3A  codigo de duracao 9   estados: 45 arremessa a arma ou estocada
+   0: quadro 545bc E dur   3  dma 118, 50  ataque   0  corpo 204
+   1: quadro 545dc E dur   5  dma 119, 51  ataque   0  corpo 206
+   2: quadro 545dc E dur   2  dma 119, 51  ataque   0  corpo 206
+
+animacao 3C  codigo de duracao 9   estados: 46 golpe de perto com a arma
+   0: quadro 54615   dur   3  dma 120, 50  ataque   0  corpo 201
+   1: quadro 545dc   dur   5  dma 119, 51  ataque   0  corpo 205
+   2: quadro 545dc   dur   2  dma 119, 51  ataque   0  corpo 205
+
+animacao 3E  codigo de duracao 9   estados: 47 golpe de perto com a arma
+   0: quadro 54615 E dur   3  dma 120, 50  ataque   0  corpo 202
+   1: quadro 545dc E dur   5  dma 119, 51  ataque   0  corpo 206
+   2: quadro 545dc E dur   2  dma 119, 51  ataque   0  corpo 206
+
+animacao 40  codigo de duracao 10   estados: 48 golpe com cano ou bastao
+   0: quadro 5463a   dur   3  dma 121,  0  ataque   0  corpo 173
+   1: quadro 5465a   dur   3  dma 122,  0  ataque   0  corpo 175
+   2: quadro 5468e   dur   9  dma 123, 52  ataque   0  corpo 177
+   3: quadro 5468e   dur   2  dma 123, 52  ataque   0  corpo 177
+
+animacao 42  codigo de duracao 10   estados: 49 golpe com cano ou bastao
+   0: quadro 5463a E dur   3  dma 121,  0  ataque   0  corpo 174
+   1: quadro 5465a E dur   3  dma 122,  0  ataque   0  corpo 176
+   2: quadro 5468e E dur   9  dma 123, 52  ataque   0  corpo 178
+   3: quadro 5468e E dur   2  dma 123, 52  ataque   0  corpo 178
+
+animacao 44  codigo de duracao 11   estados: 28 pega item ou arma
+   0: quadro 546bd   dur   7  dma 124,  0  ataque   0  corpo   0
+
+animacao 46  codigo de duracao 11   estados: 29 pega item ou arma
+   0: quadro 546bd E dur   7  dma 124,  0  ataque   0  corpo   0
+
+animacao 48  codigo de duracao 12   estados: 74 volta a guarda
+   0: quadro 546ce   dur   6  dma 125,  0  ataque   0  corpo   0
+   1: quadro 546bd   dur   6  dma 124,  0  ataque   0  corpo   0
+   2: quadro 546bd   dur   4  dma 124,  0  ataque   0  corpo   0
+
+animacao 4A  codigo de duracao 12   estados: 75 volta a guarda
+   0: quadro 546ce E dur   6  dma 125,  0  ataque   0  corpo   0
+   1: quadro 546bd E dur   6  dma 124,  0  ataque   0  corpo   0
+   2: quadro 546bd E dur   4  dma 124,  0  ataque   0  corpo   0
+
+animacao 4C  codigo de duracao 13   estados: 5A atingido, 8A preso, solta em seguida
+   0: quadro 546e9   dur   1  dma 126,  0  ataque   0  corpo   0
+   1: quadro 54704   dur   1  dma 126,  0  ataque   0  corpo   0
+
+animacao 4E  codigo de duracao 13   estados: 5B atingido, 8B preso, solta em seguida
+   0: quadro 546e9 E dur   1  dma 126,  0  ataque   0  corpo   0
+   1: quadro 54704 E dur   1  dma 126,  0  ataque   0  corpo   0
+
+animacao 50  codigo de duracao 0   estados: 56 morrendo, 5C derrubado
+   0: quadro 5471f   dur 100  dma 127,  0  ataque   0  corpo   0
+
+animacao 52  codigo de duracao 0   estados: 57 morrendo, 5D derrubado
+   0: quadro 5471f E dur 100  dma 127,  0  ataque   0  corpo   0
+
+animacao 54  codigo de duracao 14   estados: 54 caido no chao, 8C queda sem controle
+   0: quadro 5475f   dur   6  dma 128,  0  ataque   0  corpo   0
+
+animacao 56  codigo de duracao 14   estados: 55 caido no chao, 8D queda sem controle
+   0: quadro 5475f E dur   6  dma 128,  0  ataque   0  corpo   0
+
+animacao 58  codigo de duracao 15   estados: 62 arremesso para tras, 64 arremesso para tras (Blaze), 7E arremessa quem o segura
+   0: quadro 54770   dur   5  dma 129,  0  ataque   0  corpo   0
+   1: quadro 54781   dur  15  dma 130,  0  ataque   0  corpo   0
+   2: quadro 54781   dur   4  dma 130,  0  ataque   0  corpo   0
+
+animacao 5A  codigo de duracao 15   estados: 63 arremesso para tras, 65 arremesso para tras (Blaze), 7F arremessa quem o segura
+   0: quadro 54770 E dur   5  dma 129,  0  ataque   0  corpo   0
+   1: quadro 54781 E dur  15  dma 130,  0  ataque   0  corpo   0
+   2: quadro 54781 E dur   4  dma 130,  0  ataque   0  corpo   0
+
+animacao 5C  codigo de duracao 0   estados: 60 segura o inimigo pela frente
+   0: quadro 54797   dur 100  dma 131, 53  ataque   0  corpo 181
+
+animacao 5E  codigo de duracao 0   estados: 61 segura o inimigo pela frente
+   0: quadro 54797 E dur 100  dma 131, 53  ataque   0  corpo 182
+
+animacao 60  codigo de duracao 0   estados: 66 segura o inimigo por tras
+   0: quadro 547b2   dur 100  dma 132, 53  ataque   0  corpo 179
+
+animacao 62  codigo de duracao 0   estados: 67 segura o inimigo por tras
+   0: quadro 547b2 E dur 100  dma 132, 53  ataque   0  corpo 180
+
+animacao 64  codigo de duracao 16   estados: 68 suplex, 70 fim do suplex, 72 arremessado por um inimigo
+   0: quadro 547cd   dur   6  dma 133,  0  ataque   0  corpo   0
+   1: quadro 547e8   dur   4  dma 134,  0  ataque   0  corpo   0
+   2: quadro 54808   dur   4  dma 135,  0  ataque   0  corpo   0
+   3: quadro 5482d   dur  18  dma 164,  0  ataque   0  corpo   0
+   4: quadro 5482d   dur   8  dma 164,  0  ataque   0  corpo   0
+
+animacao 66  codigo de duracao 16   estados: 69 suplex, 71 fim do suplex, 73 arremessado por um inimigo
+   0: quadro 547cd E dur   6  dma 133,  0  ataque   0  corpo   0
+   1: quadro 547e8 E dur   4  dma 134,  0  ataque   0  corpo   0
+   2: quadro 54808 E dur   4  dma 135,  0  ataque   0  corpo   0
+   3: quadro 5482d E dur  18  dma 164,  0  ataque   0  corpo   0
+   4: quadro 5482d E dur   8  dma 164,  0  ataque   0  corpo   0
+
+animacao 68  codigo de duracao 17   estados: 6A golpe no agarrao 1, 6C golpe no agarrao 2
+   0: quadro 5484d   dur   8  dma 136,  0  ataque   0  corpo 183
+
+animacao 6A  codigo de duracao 17   estados: 6B golpe no agarrao 1, 6D golpe no agarrao 2
+   0: quadro 5484d E dur   8  dma 136,  0  ataque   0  corpo 184
+
+animacao 6C  codigo de duracao 18   estados: 6E golpe final do agarrao
+   0: quadro 5486d   dur   6  dma 137,  0  ataque   0  corpo 185
+   1: quadro 5489c   dur   8  dma 138,  0  ataque   0  corpo 187
+   2: quadro 5489c   dur   2  dma 138,  0  ataque   0  corpo 187
+
+animacao 6E  codigo de duracao 18   estados: 6F golpe final do agarrao
+   0: quadro 5486d E dur   6  dma 137,  0  ataque   0  corpo 186
+   1: quadro 5489c E dur   8  dma 138,  0  ataque   0  corpo 188
+   2: quadro 5489c E dur   2  dma 138,  0  ataque   0  corpo 188
+
+animacao 70  codigo de duracao 35   estados: 78 preso pela frente
+   0: quadro 548c1   dur  30  dma 139,  0  ataque   0  corpo 161
+
+animacao 72  codigo de duracao 35   estados: 79 preso pela frente
+   0: quadro 548c1 E dur  30  dma 139,  0  ataque   0  corpo 162
+
+animacao 74  codigo de duracao 35   estados: 7A preso por tras, 84 erguido por chefe
+   0: quadro 5490b   dur  30  dma 140,  0  ataque   0  corpo 191
+
+animacao 76  codigo de duracao 35   estados: 7B preso por tras, 85 erguido por chefe
+   0: quadro 5490b E dur  30  dma 140,  0  ataque   0  corpo 192
+
+animacao 78  codigo de duracao 19   estados: 7C chute duplo enquanto preso
+   0: quadro 54926   dur   4  dma 141,  0  ataque   0  corpo 193
+   1: quadro 54941   dur   6  dma 142,  0  ataque 219  corpo 195  golpe tipo 1 dano 3
+   2: quadro 54926   dur   2  dma 141,  0  ataque   0  corpo 193
+   3: quadro 54926   dur   4  dma 141,  0  ataque   0  corpo 193
+
+animacao 7A  codigo de duracao 19   estados: 7D chute duplo enquanto preso
+   0: quadro 54926 E dur   4  dma 141,  0  ataque   0  corpo 194
+   1: quadro 54941 E dur   6  dma 142,  0  ataque 220  corpo 196  golpe tipo 1 dano 3
+   2: quadro 54926 E dur   2  dma 141,  0  ataque   0  corpo 194
+   3: quadro 54926 E dur   4  dma 141,  0  ataque   0  corpo 194
+
+animacao 7C  codigo de duracao 20   estados: 76 salto por cima do inimigo, 80 salto por cima, a partir das costas
+   0: quadro 54961 E dur   3  dma 143,  0  ataque   0  corpo   0
+   1: quadro 54981 E dur   3  dma 144,  0  ataque   0  corpo   0
+   2: quadro 549a1 E dur   3  dma 145,  0  ataque   0  corpo   0
+   3: quadro 549a1   dur   3  dma 145,  0  ataque   0  corpo   0
+   4: quadro 54981   dur   3  dma 144,  0  ataque   0  corpo   0
+   5: quadro 54961   dur   3  dma 143,  0  ataque   0  corpo   0
+   6: quadro 54961   dur   6  dma 143,  0  ataque   0  corpo   0
+
+animacao 7E  codigo de duracao 20   estados: 77 salto por cima do inimigo, 81 salto por cima, a partir das costas
+   0: quadro 54961   dur   3  dma 143,  0  ataque   0  corpo   0
+   1: quadro 54981   dur   3  dma 144,  0  ataque   0  corpo   0
+   2: quadro 549a1   dur   3  dma 145,  0  ataque   0  corpo   0
+   3: quadro 549a1 E dur   3  dma 145,  0  ataque   0  corpo   0
+   4: quadro 54981 E dur   3  dma 144,  0  ataque   0  corpo   0
+   5: quadro 54961 E dur   3  dma 143,  0  ataque   0  corpo   0
+   6: quadro 54961 E dur   6  dma 143,  0  ataque   0  corpo   0

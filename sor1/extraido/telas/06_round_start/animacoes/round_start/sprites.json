@@ -1,0 +1,107 @@
+{
+ "nome": "round_start",
+ "rom": "0x1079A",
+ "formato": "8 bytes por sprite, como na tabela do VDP: Y+128, tamanho, link, prioridade/paleta/tile, X+128",
+ "nota": "Posicao inicial, fora da tela. O movimento e feito por 0x11A50 direto na lista de sprites $DA10. Aqui aparece o numero 1; a fase troca o tile do numero.",
+ "sprites": [
+  {
+   "rom": "0x1079A",
+   "x": -80,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 3,
+   "tile": "0x86B6"
+  },
+  {
+   "rom": "0x107A2",
+   "x": -64,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 4,
+   "tile": "0x86AE"
+  },
+  {
+   "rom": "0x107AA",
+   "x": -48,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 5,
+   "tile": "0x87F8"
+  },
+  {
+   "rom": "0x107B2",
+   "x": -32,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 6,
+   "tile": "0x8696"
+  },
+  {
+   "rom": "0x107BA",
+   "x": -16,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 7,
+   "tile": "0x8692"
+  },
+  {
+   "rom": "0x107C2",
+   "x": 156,
+   "y": -52,
+   "larg": 1,
+   "alt": 2,
+   "link": 8,
+   "tile": "0x86FE"
+  },
+  {
+   "rom": "0x107CA",
+   "x": 320,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 9,
+   "tile": "0x86BA"
+  },
+  {
+   "rom": "0x107D2",
+   "x": 336,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 10,
+   "tile": "0x87F4"
+  },
+  {
+   "rom": "0x107DA",
+   "x": 352,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 11,
+   "tile": "0x869A"
+  },
+  {
+   "rom": "0x107E2",
+   "x": 368,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 12,
+   "tile": "0x86B6"
+  },
+  {
+   "rom": "0x107EA",
+   "x": 384,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 13,
+   "tile": "0x87F4"
+  }
+ ]
+}

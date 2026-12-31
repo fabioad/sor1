@@ -1,0 +1,15 @@
+MOVIMENTO DE "ROUND n START"  (rotina 0x11A50, passo em $FB48, tabela 0x11A5C)
+
+O laco da tela (0x1077C) so salta para esta maquina de passos. Ela mexe direto na lista de sprites em $DA10,
+sem usar o interpretador de objetos: 5 letras de ROUND, 1 numero e 5 letras de START.
+
+passo rotina   acao
+ 00   0x11A68  fade de entrada (0x105CE)
+ 02   0x11A76  ROUND anda +4 px, START anda -4 px e o numero desce 4 px por quadro.
+               Para quando a ultima letra chega a X = 0x178 (35 quadros); toca a musica da fase e marca $FB4A = 0x60
+ 04   0x11AB8  espera $FB4A quadros (96)
+ 06   0x11AC4  o caminho de volta, a 6 px por quadro (24 quadros); marca $FB4A = 0x30
+ 08   0x11AB8  espera 48 quadros
+ 0A   0x11B04  $FF00 = 14h: comeca o jogo, com fade de entrada
+
+As posicoes de cada quadro estao em animacoes/round_start/movimento.json e movimento.gif.

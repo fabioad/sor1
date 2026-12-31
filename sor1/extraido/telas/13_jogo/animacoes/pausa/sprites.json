@@ -1,0 +1,53 @@
+{
+ "nome": "pausa",
+ "rom": "0x109F6",
+ "formato": "8 bytes por sprite, como na tabela do VDP: Y+128, tamanho, link, prioridade/paleta/tile, X+128",
+ "nota": "Desenhado em 0x10950 no primeiro quadro da pausa.",
+ "sprites": [
+  {
+   "rom": "0x109F6",
+   "x": 120,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 3,
+   "tile": "0x86B2"
+  },
+  {
+   "rom": "0x109FE",
+   "x": 136,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 4,
+   "tile": "0x869A"
+  },
+  {
+   "rom": "0x10A06",
+   "x": 152,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 5,
+   "tile": "0x87F8"
+  },
+  {
+   "rom": "0x10A0E",
+   "x": 168,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 6,
+   "tile": "0x86BA"
+  },
+  {
+   "rom": "0x10A16",
+   "x": 184,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 7,
+   "tile": "0x869E"
+  }
+ ]
+}

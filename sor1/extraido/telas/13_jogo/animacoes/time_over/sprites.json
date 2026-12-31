@@ -1,0 +1,80 @@
+{
+ "nome": "time_over",
+ "rom": "0x10A6E",
+ "formato": "8 bytes por sprite, como na tabela do VDP: Y+128, tamanho, link, prioridade/paleta/tile, X+128",
+ "nota": "Desenhado em 0x109B0 quando o tempo acaba; $FA4A conta 255 quadros.",
+ "sprites": [
+  {
+   "rom": "0x10A6E",
+   "x": 96,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 3,
+   "tile": "0x87F4"
+  },
+  {
+   "rom": "0x10A76",
+   "x": 112,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 4,
+   "tile": "0x86A6"
+  },
+  {
+   "rom": "0x10A7E",
+   "x": 128,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 5,
+   "tile": "0x86AA"
+  },
+  {
+   "rom": "0x10A86",
+   "x": 144,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 6,
+   "tile": "0x869E"
+  },
+  {
+   "rom": "0x10A8E",
+   "x": 168,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 7,
+   "tile": "0x86AE"
+  },
+  {
+   "rom": "0x10A96",
+   "x": 184,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 8,
+   "tile": "0x87FC"
+  },
+  {
+   "rom": "0x10A9E",
+   "x": 200,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 9,
+   "tile": "0x869E"
+  },
+  {
+   "rom": "0x10AA6",
+   "x": 216,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 10,
+   "tile": "0x86B6"
+  }
+ ]
+}

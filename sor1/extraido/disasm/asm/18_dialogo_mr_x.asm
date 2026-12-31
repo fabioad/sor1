@@ -711,5 +711,10 @@ sub_125E6:
   125F0  clr.l    -$e(a1)
 loc_125F4:
   125F4  rts      
-  125F6  dc.b     00 04 00 0E 70 02 4E B9 00 00 A5 F4 4E 75 70 08
-  12606  dc.b     4E B9 00 00 A5 F4 4E 75
+  125F6  dc.b     00 04 00 0E
+  125FA  moveq    #$2, d0
+  125FC  jsr      mapa_cru_carrega.l
+  12602  rts
+  12604  moveq    #$8, d0
+  12606  jsr      mapa_cru_carrega.l
+  1260C  rts

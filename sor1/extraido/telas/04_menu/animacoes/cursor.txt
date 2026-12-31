@@ -1,0 +1,14 @@
+ANIMACAO DO MENU
+
+Cursor (0x1564 a 0x1620). O jogador 1 vira um objeto simples em $B800 e a rotina escreve a lista de sprites a mao:
+  $0C/$0D  duracao e contador: 0x10 = 16 quadros por imagem
+  $0A      imagem: 0 = seta (word de tile 0027h), 1 = tile vazio (0000h). O resultado e a seta piscando
+  $40      linha escolhida; a altura vem da tabela 0x162C: Y = 88, 104 e 120 na tela
+  $42      linha anterior
+  X fixo em 112
+Cima e baixo mudam a linha com o som B9 e dao a volta nas pontas.
+
+Regra do segundo controle ($FA09): sem o controle 2 ligado, a linha 2 PLAYERS e pulada
+usando a tabela 0x1630, indexada pela linha anterior. 0x1546 troca $FA09 e o texto quando o controle e ligado ou retirado.
+
+O resto e fade de paleta (0x105CC na entrada e 0x10576 na saida).

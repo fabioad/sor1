@@ -1,0 +1,53 @@
+{
+ "nome": "pausa_fase8_japones",
+ "rom": "0x10A46",
+ "formato": "8 bytes por sprite, como na tabela do VDP: Y+128, tamanho, link, prioridade/paleta/tile, X+128",
+ "nota": "Variante da fase 8, em que a VRAM guarda as letras em outros tiles. A imagem foi montada com a VRAM de um console ocidental.",
+ "sprites": [
+  {
+   "rom": "0x10A46",
+   "x": 120,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 3,
+   "tile": "0x86B2"
+  },
+  {
+   "rom": "0x10A4E",
+   "x": 136,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 4,
+   "tile": "0x8578"
+  },
+  {
+   "rom": "0x10A56",
+   "x": 152,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 5,
+   "tile": "0x87F8"
+  },
+  {
+   "rom": "0x10A5E",
+   "x": 168,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 6,
+   "tile": "0x86BA"
+  },
+  {
+   "rom": "0x10A66",
+   "x": 184,
+   "y": 88,
+   "larg": 2,
+   "alt": 2,
+   "link": 7,
+   "tile": "0x857C"
+  }
+ ]
+}
