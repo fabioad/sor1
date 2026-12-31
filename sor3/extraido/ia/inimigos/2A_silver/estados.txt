@@ -1,0 +1,131 @@
+Silver (tipo 2A) - maquina de estados
+Rotina: 0x2E6F4 (ponteiro em 0x22EE6); tabela de estados: 0x2E706, 19 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Mesmo codigo de: Bronz, Gold.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DECIDE E MIRA  (0x2E904)
+    Bronz, Silver e Gold: homens de terno com pistola. Procuram a linha (Y) do jogador e atiram (16).
+    quadros vistos: 7938; duracao mediana 88 quadros; animacoes: 02 00 54
+    vai para: 16 (116x), 04 (42x), 18 (27x), 0A (13x), 20 (7x), 06 (7x)
+    codigo: 16 18 20
+    tempos (quadros): $d0=2
+
+04  ATINGIDO  (0x24208)
+    Levou golpe: toca o dano (10 ou 12), anda para tras e desconta a energia. Golpe que derruba leva a 0A ou 06; se foi agarrado, 0C; senao volta para 02. Rotina comum.
+    quadros vistos: 989; duracao mediana 31 quadros; animacoes: 12
+    vai para: 0A (27x), 06 (23x), 02 (17x)
+    codigo: 02 0C
+
+06  MORRENDO  (0x24096)
+    Ultimo golpe: voa para tras (14) com gravidade e bate no chao com o som 346, duas vezes (o segundo quique sobe 1,75). Depois vai para 08. Rotina comum.
+    quadros vistos: 944; duracao mediana 63 quadros; animacoes: 14 16
+    vai para: 08 (36x)
+    codigo: 08
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75
+    tempos (quadros): $68=60, $68=100
+
+08  MORTO PISCANDO  (0x2402A)
+    Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 1447; animacoes: 16
+    codigo: apaga o objeto
+
+0A  DERRUBADO  (0x24264)
+    Voa, quica, fica deitado e levanta (18). Se a energia acabou vai para 06. Rotina comum.
+    quadros vistos: 3447; duracao mediana 191 quadros; animacoes: 16 18 14
+    vai para: 02 (42x), 20 (1x), 18 (1x), 16 (1x)
+    codigo: 06 1E 20 02 3C
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75, $48 -6, $48 +1.5, $4c -3.5, $48 -0.5
+    tempos (quadros): $5c=60, $5c=30
+
+0C  AGARRADO  (0x2EC48)
+    Preso de frente: solta-se com a coronhada (20).
+    quadros vistos: 2; duracao mediana 6 quadros; animacoes: 0C
+    vai para: 10 (1x)
+    codigo: 20
+
+0E  AGARRADO POR TRAS  (0x2ECBE)
+    Preso pelas costas.
+    codigo: 1E
+    tempos (quadros): $5c=20
+
+10  ARREMESSADO A  (0x2496A)
+    Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.
+    quadros vistos: 13; duracao mediana 35 quadros; animacoes: 2E
+    vai para: 0A (1x)
+    codigo: 0A
+
+12  ARREMESSADO B  (0x24C28)
+    Segunda forma do arremesso (para tras). Rotina comum.
+    codigo: 0A
+
+14  ENTRADA  (0x2E76C)
+    Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.
+    quadros vistos: 7; duracao mediana 2 quadros; animacoes: 00
+    vai para: 26 (7x)
+    codigo: 02 26
+    tempos (quadros): $30=8
+
+16  ATIRA  (0x2EF0E)
+    Mira (52) e dispara: o tiro e o objeto 12A. A arma recarrega entre os tiros.
+    quadros vistos: 3830; duracao mediana 82 quadros; animacoes: 52
+    vai para: 02 (107x), 04 (4x), 06 (3x), 0A (2x)
+    codigo: 02
+    cria objetos: 12A
+
+18  CORONHADA  (0x2EC0E)
+    Bate com a pistola (44).
+    quadros vistos: 332; duracao mediana 33 quadros; animacoes: 44
+    vai para: 04 (18x), 06 (4x), 02 (4x), 0C (1x), 0A (1x)
+    codigo: 02
+
+1A  AGARRA  (0x2EE76)
+    Segura o jogador (08) e arremessa (24).
+    quadros vistos: 1; duracao mediana 3 quadros; animacoes: 08
+    vai para: 24 (1x)
+    codigo: 24 02
+
+1C  AGARRA B  (0x2EE76)
+    Mesma rotina de 1A.
+    codigo: 24 02
+
+1E  REVIDA AGARRADO  (0x2ED3A)
+    Golpe em quem segura por tras.
+    codigo: 02 0C
+    tempos (quadros): $d0=14
+
+20  GOLPE AJOELHADO  (0x2ED3A)
+    Ajoelha e bate ou da choque (48).
+    quadros vistos: 85; duracao mediana 31 quadros; animacoes: 48
+    vai para: 04 (3x), 02 (2x), 24 (1x), 1A (1x), 0A (1x)
+    codigo: 02 0C
+    tempos (quadros): $d0=14
+
+22  NADA  (0x2EC0C)
+    Rotina vazia: volta sem fazer nada.
+
+24  ARREMESSA  (0x2EEBE)
+    Joga o jogador (4C).
+    quadros vistos: 66; duracao mediana 82 quadros; animacoes: 4C
+    vai para: 02 (2x)
+    codigo: 02
+    tempos (quadros): $5c=30
+
+26  ESPERA O JOGADOR  (0x23FE6)
+    Parado, sem poder ser atingido, ate um jogador chegar a 96 px ou ate levar a camera; ai passa a 02. Rotina comum.
+    quadros vistos: 1289; duracao mediana 70 quadros; animacoes: 54 00
+    vai para: 02 (13x)
+    codigo: 02
+    tempos (quadros): $d0=20
+
+Taticas do estado 02 ($CE) vistas, em % do tempo: 2: 79%, 14: 21%
+
+Parametros por nivel de IA: 0x2E824, 32 bytes por nivel, niveis 0 a 6 (ver ../../parametros.txt).
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    44.4: caixa 03 ( -65, 65, -64, 30)  dano 2
+    46.3: caixa 01 (  12, 40, -64, 30)  dano 4 bit6
+    48.3: caixa 02 ( -44, 44, -56, 24)  dano 4

@@ -1,0 +1,41 @@
+efeito 355  sem uso encontrado
+dados 0x1C6CF2  canal FM3  duracao da sequencia 54 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C6CF4  F0 00                  instrumento 0
+  1C6CF6  F7 64 F3 00 00         canal3_especial 100 243 0 0
+  1C6CFB  F1 13                  volume 19
+  1C6CFD  F4 00 01 01 E0 FC C8   vibrato 0 1 1 -800 200
+  1C6D04  F1 11                  volume 17
+  1C6D06  F5 09 00               repete_inicio
+  1C6D09  01 3B                  nota B3 por 1 quadros
+  1C6D0B  81                     pausa de 1 quadros
+  1C6D0C  FB 01                  volume_relativo 1
+  1C6D0E  F6 01 02 08 00         repete_fim 2 vezes
+  1C6D13  F1 0E                  volume 14
+  1C6D15  F5 15 00               repete_inicio
+  1C6D18  F5 09 00               repete_inicio
+  1C6D1B  01 6B                  nota B6 por 1 quadros
+  1C6D1D  FD                     ligadura
+  1C6D1E  FB 01                  volume_relativo 1
+  1C6D20  F6 01 04 08 00         repete_fim 4 vezes
+  1C6D25  01 6B                  nota B6 por 1 quadros
+  1C6D27  FB FC                  volume_relativo -4
+  1C6D29  F6 01 03 14 00         repete_fim 3 vezes
+  1C6D2E  F5 15 00               repete_inicio
+  1C6D31  F5 09 00               repete_inicio
+  1C6D34  01 6B                  nota B6 por 1 quadros
+  1C6D36  FD                     ligadura
+  1C6D37  FB 01                  volume_relativo 1
+  1C6D39  F6 01 04 08 00         repete_fim 4 vezes
+  1C6D3E  01 6B                  nota B6 por 1 quadros
+  1C6D40  FB FA                  volume_relativo -6
+  1C6D42  F6 01 07 14 00         repete_fim 7 vezes
+  1C6D47  00                     fim
+
+instrumento 0  (0x1C6D48)  algoritmo 3  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  4  4  7 15  33  3  12  6  1
+  2   31  5  4  7  0  34  0   9  6  1
+  3   31  4  4  7  1   7  0   0  6  1
+  4   31  1  2 12 10   0  3   1  6  1

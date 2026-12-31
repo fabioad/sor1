@@ -1,0 +1,3842 @@
+musica 100  sem uso 00
+cabecalho 0x1AAAE4   instrumentos 0x1AC76B
+
+===== FM1  inicio 0x1AAB18  volta 0x1AAB29  8576 quadros  315 notas
+  1AAB18  FA 26 C6               registro 26 = C6
+  1AAB1B  FF F3 04               reverberacao 243 4
+  1AAB1E  F1 0C                  volume 12
+  1AAB20  F8 04 14               panorama_automatico 4 20
+  1AAB23  FC 04 00 03            lfo_do_chip 4 0 3
+  1AAB27  F0 00                  instrumento 0
+         -------- a musica volta para ca
+  1AAB29  F1 0D                  volume 13
+  1AAB2B  F3 02                  quantizacao 2
+  1AAB2D  40 40                  nota C4 por 64 quadros
+  1AAB2F  40 34                  nota E3 por 64 quadros
+  1AAB31  F3 06                  quantizacao 6
+  1AAB33  40 37                  nota G3 por 64 quadros
+  1AAB35  FD                     ligadura
+  1AAB36  20 40                  nota C4 por 32 quadros
+  1AAB38  F3 02                  quantizacao 2
+  1AAB3A  40 3B                  nota B3 por 64 quadros
+  1AAB3C  FD                     ligadura
+  1AAB3D  20 30                  nota C3 por 32 quadros
+  1AAB3F  40 3B                  nota B3 por 64 quadros
+  1AAB41  20 3B                  nota B3 por 32 quadros
+  1AAB43  F1 0B                  volume 11
+  1AAB45  F3 02                  quantizacao 2
+  1AAB47  20 3B                  nota B3 por 32 quadros
+  1AAB49  20 30                  nota C3 por 32 quadros
+  1AAB4B  FD                     ligadura
+  1AAB4C  20 34                  nota E3 por 32 quadros
+  1AAB4E  F1 0D                  volume 13
+  1AAB50  18 3B                  nota B3 por 24 quadros
+  1AAB52  20 37                  nota G3 por 32 quadros
+  1AAB54  F3 06                  quantizacao 6
+  1AAB56  08 37                  nota G3 por 8 quadros
+  1AAB58  F3 02                  quantizacao 2
+  1AAB5A  20 3B                  nota B3 por 32 quadros
+  1AAB5C  10 40                  nota C4 por 16 quadros
+  1AAB5E  FD                     ligadura
+  1AAB5F  F1 0D                  volume 13
+  1AAB61  F3 07                  quantizacao 7
+  1AAB63  10 57                  nota G5 por 16 quadros
+  1AAB65  FD                     ligadura
+  1AAB66  F3 02                  quantizacao 2
+  1AAB68  20 5B                  nota B5 por 32 quadros
+  1AAB6A  18 5B                  nota B5 por 24 quadros
+  1AAB6C  08 54                  nota E5 por 8 quadros
+  1AAB6E  20 50                  nota C5 por 32 quadros
+  1AAB70  20 5B                  nota B5 por 32 quadros
+  1AAB72  FD                     ligadura
+  1AAB73  F3 06                  quantizacao 6
+  1AAB75  08 60                  nota C6 por 8 quadros
+  1AAB77  F3 04                  quantizacao 4
+  1AAB79  08 60                  nota C6 por 8 quadros
+  1AAB7B  F1 0D                  volume 13
+  1AAB7D  F3 06                  quantizacao 6
+  1AAB7F  08 38                  nota G#3 por 8 quadros
+  1AAB81  F3 02                  quantizacao 2
+  1AAB83  08 28                  nota G#2 por 8 quadros
+  1AAB85  F3 06                  quantizacao 6
+  1AAB87  F1 07                  volume 7
+  1AAB89  20 38                  nota G#3 por 32 quadros
+  1AAB8B  F3 02                  quantizacao 2
+  1AAB8D  F1 0D                  volume 13
+  1AAB8F  40 37                  nota G3 por 64 quadros
+  1AAB91  30 37                  nota G3 por 48 quadros
+  1AAB93  F1 08                  volume 8
+  1AAB95  30 33                  nota D#3 por 48 quadros
+  1AAB97  FD                     ligadura
+  1AAB98  F1 0C                  volume 12
+  1AAB9A  20 30                  nota C3 por 32 quadros
+  1AAB9C  F1 0D                  volume 13
+  1AAB9E  08 37                  nota G3 por 8 quadros
+  1AABA0  FD                     ligadura
+  1AABA1  F1 0D                  volume 13
+  1AABA3  F3 02                  quantizacao 2
+  1AABA5  20 37                  nota G3 por 32 quadros
+  1AABA7  FD                     ligadura
+  1AABA8  08 30                  nota C3 por 8 quadros
+  1AABAA  F3 03                  quantizacao 3
+  1AABAC  08 37                  nota G3 por 8 quadros
+  1AABAE  F3 02                  quantizacao 2
+  1AABB0  F1 08                  volume 8
+  1AABB2  40 38                  nota G#3 por 64 quadros
+  1AABB4  F1 0D                  volume 13
+  1AABB6  10 38                  nota G#3 por 16 quadros
+  1AABB8  F3 06                  quantizacao 6
+  1AABBA  20 33                  nota D#3 por 32 quadros
+  1AABBC  FD                     ligadura
+  1AABBD  F3 02                  quantizacao 2
+  1AABBF  18 28                  nota G#2 por 24 quadros
+  1AABC1  F3 06                  quantizacao 6
+  1AABC3  F1 09                  volume 9
+  1AABC5  08 37                  nota G3 por 8 quadros
+  1AABC7  F1 0D                  volume 13
+  1AABC9  F3 06                  quantizacao 6
+  1AABCB  20 36                  nota F#3 por 32 quadros
+  1AABCD  FD                     ligadura
+  1AABCE  F3 0F                  quantizacao 15
+  1AABD0  40 3B                  nota B3 por 64 quadros
+  1AABD2  F3 02                  quantizacao 2
+  1AABD4  08 3B                  nota B3 por 8 quadros
+  1AABD6  F3 1F                  quantizacao 31
+  1AABD8  F1 0B                  volume 11
+  1AABDA  20 2B                  nota B2 por 32 quadros
+  1AABDC  F3 02                  quantizacao 2
+  1AABDE  F1 08                  volume 8
+  1AABE0  10 3A                  nota A#3 por 16 quadros
+  1AABE2  FD                     ligadura
+  1AABE3  F3 05                  quantizacao 5
+  1AABE5  F1 0D                  volume 13
+  1AABE7  08 33                  nota D#3 por 8 quadros
+  1AABE9  F3 0C                  quantizacao 12
+  1AABEB  F1 0C                  volume 12
+  1AABED  30 3A                  nota A#3 por 48 quadros
+  1AABEF  F3 11                  quantizacao 17
+  1AABF1  F1 0B                  volume 11
+  1AABF3  30 3A                  nota A#3 por 48 quadros
+  1AABF5  F1 0D                  volume 13
+  1AABF7  F3 10                  quantizacao 16
+  1AABF9  20 36                  nota F#3 por 32 quadros
+  1AABFB  FD                     ligadura
+  1AABFC  F3 04                  quantizacao 4
+  1AABFE  08 3B                  nota B3 por 8 quadros
+  1AAC00  F3 02                  quantizacao 2
+  1AAC02  08 33                  nota D#3 por 8 quadros
+  1AAC04  10 2B                  nota B2 por 16 quadros
+  1AAC06  F3 03                  quantizacao 3
+  1AAC08  F1 09                  volume 9
+  1AAC0A  08 3B                  nota B3 por 8 quadros
+  1AAC0C  F3 11                  quantizacao 17
+  1AAC0E  F1 0D                  volume 13
+  1AAC10  18 3A                  nota A#3 por 24 quadros
+  1AAC12  FD                     ligadura
+  1AAC13  F3 00                  quantizacao 0
+  1AAC15  08 3A                  nota A#3 por 8 quadros
+  1AAC17  F3 05                  quantizacao 5
+  1AAC19  08 3A                  nota A#3 por 8 quadros
+  1AAC1B  F1 09                  volume 9
+  1AAC1D  F3 10                  quantizacao 16
+  1AAC1F  40 40                  nota C4 por 64 quadros
+  1AAC21  F3 04                  quantizacao 4
+  1AAC23  F1 0D                  volume 13
+  1AAC25  08 3B                  nota B3 por 8 quadros
+  1AAC27  F3 02                  quantizacao 2
+  1AAC29  08 34                  nota E3 por 8 quadros
+  1AAC2B  18 30                  nota C3 por 24 quadros
+  1AAC2D  F3 0E                  quantizacao 14
+  1AAC2F  F1 0A                  volume 10
+  1AAC31  10 37                  nota G3 por 16 quadros
+  1AAC33  FD                     ligadura
+  1AAC34  F3 08                  quantizacao 8
+  1AAC36  F1 0D                  volume 13
+  1AAC38  20 3B                  nota B3 por 32 quadros
+  1AAC3A  FD                     ligadura
+  1AAC3B  F3 06                  quantizacao 6
+  1AAC3D  20 40                  nota C4 por 32 quadros
+  1AAC3F  F3 00                  quantizacao 0
+  1AAC41  18 3B                  nota B3 por 24 quadros
+  1AAC43  F1 07                  volume 7
+  1AAC45  F3 07                  quantizacao 7
+  1AAC47  08 37                  nota G3 por 8 quadros
+  1AAC49  F3 06                  quantizacao 6
+  1AAC4B  F1 0D                  volume 13
+  1AAC4D  20 38                  nota G#3 por 32 quadros
+  1AAC4F  F3 02                  quantizacao 2
+  1AAC51  08 38                  nota G#3 por 8 quadros
+  1AAC53  F3 0A                  quantizacao 10
+  1AAC55  10 28                  nota G#2 por 16 quadros
+  1AAC57  F3 02                  quantizacao 2
+  1AAC59  F1 09                  volume 9
+  1AAC5B  08 30                  nota C3 por 8 quadros
+  1AAC5D  F1 0D                  volume 13
+  1AAC5F  20 37                  nota G3 por 32 quadros
+  1AAC61  20 37                  nota G3 por 32 quadros
+  1AAC63  FD                     ligadura
+  1AAC64  F3 06                  quantizacao 6
+  1AAC66  08 33                  nota D#3 por 8 quadros
+  1AAC68  FD                     ligadura
+  1AAC69  F1 0D                  volume 13
+  1AAC6B  F3 02                  quantizacao 2
+  1AAC6D  20 30                  nota C3 por 32 quadros
+  1AAC6F  F3 01                  quantizacao 1
+  1AAC71  F1 08                  volume 8
+  1AAC73  08 38                  nota G#3 por 8 quadros
+  1AAC75  F3 02                  quantizacao 2
+  1AAC77  F1 0D                  volume 13
+  1AAC79  08 37                  nota G3 por 8 quadros
+  1AAC7B  F3 14                  quantizacao 20
+  1AAC7D  20 33                  nota D#3 por 32 quadros
+  1AAC7F  FD                     ligadura
+  1AAC80  F3 18                  quantizacao 24
+  1AAC82  F1 0E                  volume 14
+  1AAC84  30 38                  nota G#3 por 48 quadros
+  1AAC86  F3 05                  quantizacao 5
+  1AAC88  F1 0C                  volume 12
+  1AAC8A  20 37                  nota G3 por 32 quadros
+  1AAC8C  F3 0E                  quantizacao 14
+  1AAC8E  F1 07                  volume 7
+  1AAC90  20 37                  nota G3 por 32 quadros
+  1AAC92  FD                     ligadura
+  1AAC93  F3 03                  quantizacao 3
+  1AAC95  F1 0E                  volume 14
+  1AAC97  08 28                  nota G#2 por 8 quadros
+  1AAC99  F1 0D                  volume 13
+  1AAC9B  F3 02                  quantizacao 2
+  1AAC9D  40 45                  nota F4 por 64 quadros
+  1AAC9F  40 39                  nota A3 por 64 quadros
+  1AACA1  F3 06                  quantizacao 6
+  1AACA3  40 40                  nota C4 por 64 quadros
+  1AACA5  FD                     ligadura
+  1AACA6  20 45                  nota F4 por 32 quadros
+  1AACA8  F3 02                  quantizacao 2
+  1AACAA  40 44                  nota E4 por 64 quadros
+  1AACAC  FD                     ligadura
+  1AACAD  20 35                  nota F3 por 32 quadros
+  1AACAF  40 44                  nota E4 por 64 quadros
+  1AACB1  20 44                  nota E4 por 32 quadros
+  1AACB3  F1 0B                  volume 11
+  1AACB5  F3 02                  quantizacao 2
+  1AACB7  20 44                  nota E4 por 32 quadros
+  1AACB9  20 35                  nota F3 por 32 quadros
+  1AACBB  FD                     ligadura
+  1AACBC  20 39                  nota A3 por 32 quadros
+  1AACBE  F1 0D                  volume 13
+  1AACC0  18 44                  nota E4 por 24 quadros
+  1AACC2  20 40                  nota C4 por 32 quadros
+  1AACC4  F3 06                  quantizacao 6
+  1AACC6  08 40                  nota C4 por 8 quadros
+  1AACC8  F3 02                  quantizacao 2
+  1AACCA  20 44                  nota E4 por 32 quadros
+  1AACCC  10 45                  nota F4 por 16 quadros
+  1AACCE  FD                     ligadura
+  1AACCF  F1 0D                  volume 13
+  1AACD1  F3 07                  quantizacao 7
+  1AACD3  10 40                  nota C4 por 16 quadros
+  1AACD5  FD                     ligadura
+  1AACD6  F3 02                  quantizacao 2
+  1AACD8  20 44                  nota E4 por 32 quadros
+  1AACDA  18 44                  nota E4 por 24 quadros
+  1AACDC  08 39                  nota A3 por 8 quadros
+  1AACDE  20 35                  nota F3 por 32 quadros
+  1AACE0  20 44                  nota E4 por 32 quadros
+  1AACE2  FD                     ligadura
+  1AACE3  F3 06                  quantizacao 6
+  1AACE5  08 45                  nota F4 por 8 quadros
+  1AACE7  F3 04                  quantizacao 4
+  1AACE9  08 45                  nota F4 por 8 quadros
+  1AACEB  F1 0D                  volume 13
+  1AACED  F3 06                  quantizacao 6
+  1AACEF  08 35                  nota F3 por 8 quadros
+  1AACF1  F3 02                  quantizacao 2
+  1AACF3  08 25                  nota F2 por 8 quadros
+  1AACF5  F3 06                  quantizacao 6
+  1AACF7  F1 07                  volume 7
+  1AACF9  20 35                  nota F3 por 32 quadros
+  1AACFB  F3 02                  quantizacao 2
+  1AACFD  F1 0D                  volume 13
+  1AACFF  40 34                  nota E3 por 64 quadros
+  1AAD01  30 34                  nota E3 por 48 quadros
+  1AAD03  F1 08                  volume 8
+  1AAD05  30 30                  nota C3 por 48 quadros
+  1AAD07  FD                     ligadura
+  1AAD08  F1 0C                  volume 12
+  1AAD0A  20 29                  nota A2 por 32 quadros
+  1AAD0C  F1 0D                  volume 13
+  1AAD0E  08 34                  nota E3 por 8 quadros
+  1AAD10  FD                     ligadura
+  1AAD11  F1 0D                  volume 13
+  1AAD13  F3 02                  quantizacao 2
+  1AAD15  20 5B                  nota B5 por 32 quadros
+  1AAD17  FD                     ligadura
+  1AAD18  08 54                  nota E5 por 8 quadros
+  1AAD1A  F3 03                  quantizacao 3
+  1AAD1C  08 5B                  nota B5 por 8 quadros
+  1AAD1E  F3 02                  quantizacao 2
+  1AAD20  F1 08                  volume 8
+  1AAD22  40 60                  nota C6 por 64 quadros
+  1AAD24  F1 0D                  volume 13
+  1AAD26  10 60                  nota C6 por 16 quadros
+  1AAD28  F3 06                  quantizacao 6
+  1AAD2A  20 57                  nota G5 por 32 quadros
+  1AAD2C  FD                     ligadura
+  1AAD2D  F3 02                  quantizacao 2
+  1AAD2F  18 50                  nota C5 por 24 quadros
+  1AAD31  F3 06                  quantizacao 6
+  1AAD33  F1 09                  volume 9
+  1AAD35  08 5B                  nota B5 por 8 quadros
+  1AAD37  F1 0D                  volume 13
+  1AAD39  F3 06                  quantizacao 6
+  1AAD3B  20 57                  nota G5 por 32 quadros
+  1AAD3D  FD                     ligadura
+  1AAD3E  F3 0F                  quantizacao 15
+  1AAD40  40 60                  nota C6 por 64 quadros
+  1AAD42  F3 02                  quantizacao 2
+  1AAD44  08 60                  nota C6 por 8 quadros
+  1AAD46  F3 1F                  quantizacao 31
+  1AAD48  F1 0B                  volume 11
+  1AAD4A  20 50                  nota C5 por 32 quadros
+  1AAD4C  F3 02                  quantizacao 2
+  1AAD4E  F1 08                  volume 8
+  1AAD50  10 5B                  nota B5 por 16 quadros
+  1AAD52  FD                     ligadura
+  1AAD53  F3 05                  quantizacao 5
+  1AAD55  F1 0D                  volume 13
+  1AAD57  08 54                  nota E5 por 8 quadros
+  1AAD59  F3 0C                  quantizacao 12
+  1AAD5B  F1 0C                  volume 12
+  1AAD5D  30 5B                  nota B5 por 48 quadros
+  1AAD5F  F3 11                  quantizacao 17
+  1AAD61  F1 0B                  volume 11
+  1AAD63  30 5B                  nota B5 por 48 quadros
+  1AAD65  F1 0D                  volume 13
+  1AAD67  F3 10                  quantizacao 16
+  1AAD69  20 37                  nota G3 por 32 quadros
+  1AAD6B  FD                     ligadura
+  1AAD6C  F3 04                  quantizacao 4
+  1AAD6E  08 40                  nota C4 por 8 quadros
+  1AAD70  F3 02                  quantizacao 2
+  1AAD72  08 34                  nota E3 por 8 quadros
+  1AAD74  10 30                  nota C3 por 16 quadros
+  1AAD76  F3 03                  quantizacao 3
+  1AAD78  F1 09                  volume 9
+  1AAD7A  08 40                  nota C4 por 8 quadros
+  1AAD7C  F3 11                  quantizacao 17
+  1AAD7E  F1 0D                  volume 13
+  1AAD80  18 3B                  nota B3 por 24 quadros
+  1AAD82  FD                     ligadura
+  1AAD83  F3 00                  quantizacao 0
+  1AAD85  08 3B                  nota B3 por 8 quadros
+  1AAD87  F3 05                  quantizacao 5
+  1AAD89  08 3B                  nota B3 por 8 quadros
+  1AAD8B  F1 09                  volume 9
+  1AAD8D  F3 10                  quantizacao 16
+  1AAD8F  40 40                  nota C4 por 64 quadros
+  1AAD91  F3 04                  quantizacao 4
+  1AAD93  F1 0D                  volume 13
+  1AAD95  08 3B                  nota B3 por 8 quadros
+  1AAD97  F3 02                  quantizacao 2
+  1AAD99  08 34                  nota E3 por 8 quadros
+  1AAD9B  18 30                  nota C3 por 24 quadros
+  1AAD9D  F3 0E                  quantizacao 14
+  1AAD9F  F1 0A                  volume 10
+  1AADA1  10 37                  nota G3 por 16 quadros
+  1AADA3  FD                     ligadura
+  1AADA4  F3 08                  quantizacao 8
+  1AADA6  F1 0D                  volume 13
+  1AADA8  20 3B                  nota B3 por 32 quadros
+  1AADAA  FD                     ligadura
+  1AADAB  F3 06                  quantizacao 6
+  1AADAD  20 40                  nota C4 por 32 quadros
+  1AADAF  F3 00                  quantizacao 0
+  1AADB1  18 3B                  nota B3 por 24 quadros
+  1AADB3  F1 07                  volume 7
+  1AADB5  F3 07                  quantizacao 7
+  1AADB7  08 5B                  nota B5 por 8 quadros
+  1AADB9  F3 06                  quantizacao 6
+  1AADBB  F1 0D                  volume 13
+  1AADBD  20 60                  nota C6 por 32 quadros
+  1AADBF  F3 02                  quantizacao 2
+  1AADC1  08 60                  nota C6 por 8 quadros
+  1AADC3  F3 0A                  quantizacao 10
+  1AADC5  10 50                  nota C5 por 16 quadros
+  1AADC7  F3 02                  quantizacao 2
+  1AADC9  F1 09                  volume 9
+  1AADCB  08 54                  nota E5 por 8 quadros
+  1AADCD  F1 0D                  volume 13
+  1AADCF  20 5B                  nota B5 por 32 quadros
+  1AADD1  20 5B                  nota B5 por 32 quadros
+  1AADD3  FD                     ligadura
+  1AADD4  F3 06                  quantizacao 6
+  1AADD6  08 57                  nota G5 por 8 quadros
+  1AADD8  FD                     ligadura
+  1AADD9  F1 0D                  volume 13
+  1AADDB  F3 02                  quantizacao 2
+  1AADDD  20 54                  nota E5 por 32 quadros
+  1AADDF  F3 01                  quantizacao 1
+  1AADE1  F1 08                  volume 8
+  1AADE3  08 60                  nota C6 por 8 quadros
+  1AADE5  F3 02                  quantizacao 2
+  1AADE7  F1 0D                  volume 13
+  1AADE9  08 5B                  nota B5 por 8 quadros
+  1AADEB  F3 14                  quantizacao 20
+  1AADED  20 57                  nota G5 por 32 quadros
+  1AADEF  FD                     ligadura
+  1AADF0  F3 18                  quantizacao 24
+  1AADF2  F1 0E                  volume 14
+  1AADF4  30 60                  nota C6 por 48 quadros
+  1AADF6  F3 05                  quantizacao 5
+  1AADF8  F1 0C                  volume 12
+  1AADFA  20 5B                  nota B5 por 32 quadros
+  1AADFC  F3 0E                  quantizacao 14
+  1AADFE  F1 07                  volume 7
+  1AAE00  20 5B                  nota B5 por 32 quadros
+  1AAE02  FD                     ligadura
+  1AAE03  F3 03                  quantizacao 3
+  1AAE05  F1 0E                  volume 14
+  1AAE07  08 50                  nota C5 por 8 quadros
+  1AAE09  F1 0D                  volume 13
+  1AAE0B  F3 02                  quantizacao 2
+  1AAE0D  40 50                  nota C5 por 64 quadros
+  1AAE0F  40 44                  nota E4 por 64 quadros
+  1AAE11  F3 06                  quantizacao 6
+  1AAE13  40 47                  nota G4 por 64 quadros
+  1AAE15  FD                     ligadura
+  1AAE16  20 50                  nota C5 por 32 quadros
+  1AAE18  F3 02                  quantizacao 2
+  1AAE1A  40 4B                  nota B4 por 64 quadros
+  1AAE1C  FD                     ligadura
+  1AAE1D  20 40                  nota C4 por 32 quadros
+  1AAE1F  40 4B                  nota B4 por 64 quadros
+  1AAE21  20 4B                  nota B4 por 32 quadros
+  1AAE23  F1 0B                  volume 11
+  1AAE25  F3 02                  quantizacao 2
+  1AAE27  20 4B                  nota B4 por 32 quadros
+  1AAE29  20 40                  nota C4 por 32 quadros
+  1AAE2B  FD                     ligadura
+  1AAE2C  20 44                  nota E4 por 32 quadros
+  1AAE2E  F1 0D                  volume 13
+  1AAE30  18 4B                  nota B4 por 24 quadros
+  1AAE32  20 47                  nota G4 por 32 quadros
+  1AAE34  F3 06                  quantizacao 6
+  1AAE36  08 47                  nota G4 por 8 quadros
+  1AAE38  F3 02                  quantizacao 2
+  1AAE3A  20 4B                  nota B4 por 32 quadros
+  1AAE3C  10 50                  nota C5 por 16 quadros
+  1AAE3E  FD                     ligadura
+  1AAE3F  F1 0D                  volume 13
+  1AAE41  F3 07                  quantizacao 7
+  1AAE43  10 42                  nota D4 por 16 quadros
+  1AAE45  FD                     ligadura
+  1AAE46  F3 02                  quantizacao 2
+  1AAE48  20 46                  nota F#4 por 32 quadros
+  1AAE4A  18 46                  nota F#4 por 24 quadros
+  1AAE4C  08 3B                  nota B3 por 8 quadros
+  1AAE4E  20 37                  nota G3 por 32 quadros
+  1AAE50  20 46                  nota F#4 por 32 quadros
+  1AAE52  FD                     ligadura
+  1AAE53  F3 06                  quantizacao 6
+  1AAE55  08 47                  nota G4 por 8 quadros
+  1AAE57  F3 04                  quantizacao 4
+  1AAE59  08 47                  nota G4 por 8 quadros
+  1AAE5B  F1 0D                  volume 13
+  1AAE5D  F3 06                  quantizacao 6
+  1AAE5F  08 44                  nota E4 por 8 quadros
+  1AAE61  F3 02                  quantizacao 2
+  1AAE63  08 34                  nota E3 por 8 quadros
+  1AAE65  F3 06                  quantizacao 6
+  1AAE67  F1 07                  volume 7
+  1AAE69  20 44                  nota E4 por 32 quadros
+  1AAE6B  F3 02                  quantizacao 2
+  1AAE6D  F1 0D                  volume 13
+  1AAE6F  40 43                  nota D#4 por 64 quadros
+  1AAE71  30 43                  nota D#4 por 48 quadros
+  1AAE73  F1 08                  volume 8
+  1AAE75  30 3B                  nota B3 por 48 quadros
+  1AAE77  FD                     ligadura
+  1AAE78  F1 0C                  volume 12
+  1AAE7A  20 38                  nota G#3 por 32 quadros
+  1AAE7C  F1 0D                  volume 13
+  1AAE7E  08 43                  nota D#4 por 8 quadros
+  1AAE80  FD                     ligadura
+  1AAE81  F1 0D                  volume 13
+  1AAE83  F3 02                  quantizacao 2
+  1AAE85  20 46                  nota F#4 por 32 quadros
+  1AAE87  FD                     ligadura
+  1AAE88  08 3B                  nota B3 por 8 quadros
+  1AAE8A  F3 03                  quantizacao 3
+  1AAE8C  08 46                  nota F#4 por 8 quadros
+  1AAE8E  F3 02                  quantizacao 2
+  1AAE90  F1 08                  volume 8
+  1AAE92  40 47                  nota G4 por 64 quadros
+  1AAE94  F1 0D                  volume 13
+  1AAE96  10 47                  nota G4 por 16 quadros
+  1AAE98  F3 06                  quantizacao 6
+  1AAE9A  20 42                  nota D4 por 32 quadros
+  1AAE9C  FD                     ligadura
+  1AAE9D  F3 02                  quantizacao 2
+  1AAE9F  18 37                  nota G3 por 24 quadros
+  1AAEA1  F3 06                  quantizacao 6
+  1AAEA3  F1 09                  volume 9
+  1AAEA5  08 46                  nota F#4 por 8 quadros
+  1AAEA7  F1 0D                  volume 13
+  1AAEA9  F3 06                  quantizacao 6
+  1AAEAB  20 3B                  nota B3 por 32 quadros
+  1AAEAD  FD                     ligadura
+  1AAEAE  F3 0F                  quantizacao 15
+  1AAEB0  40 44                  nota E4 por 64 quadros
+  1AAEB2  F3 02                  quantizacao 2
+  1AAEB4  08 44                  nota E4 por 8 quadros
+  1AAEB6  F3 1F                  quantizacao 31
+  1AAEB8  F1 0B                  volume 11
+  1AAEBA  20 34                  nota E3 por 32 quadros
+  1AAEBC  F3 02                  quantizacao 2
+  1AAEBE  F1 08                  volume 8
+  1AAEC0  10 43                  nota D#4 por 16 quadros
+  1AAEC2  FD                     ligadura
+  1AAEC3  F3 05                  quantizacao 5
+  1AAEC5  F1 0D                  volume 13
+  1AAEC7  08 38                  nota G#3 por 8 quadros
+  1AAEC9  F3 0C                  quantizacao 12
+  1AAECB  F1 0C                  volume 12
+  1AAECD  30 43                  nota D#4 por 48 quadros
+  1AAECF  F3 11                  quantizacao 17
+  1AAED1  F1 0B                  volume 11
+  1AAED3  30 43                  nota D#4 por 48 quadros
+  1AAED5  F1 0D                  volume 13
+  1AAED7  F3 10                  quantizacao 16
+  1AAED9  20 3B                  nota B3 por 32 quadros
+  1AAEDB  FD                     ligadura
+  1AAEDC  F3 04                  quantizacao 4
+  1AAEDE  08 44                  nota E4 por 8 quadros
+  1AAEE0  F3 02                  quantizacao 2
+  1AAEE2  08 38                  nota G#3 por 8 quadros
+  1AAEE4  10 34                  nota E3 por 16 quadros
+  1AAEE6  F3 03                  quantizacao 3
+  1AAEE8  F1 09                  volume 9
+  1AAEEA  08 44                  nota E4 por 8 quadros
+  1AAEEC  F3 11                  quantizacao 17
+  1AAEEE  F1 0D                  volume 13
+  1AAEF0  18 43                  nota D#4 por 24 quadros
+  1AAEF2  FD                     ligadura
+  1AAEF3  F3 00                  quantizacao 0
+  1AAEF5  08 43                  nota D#4 por 8 quadros
+  1AAEF7  F3 05                  quantizacao 5
+  1AAEF9  08 43                  nota D#4 por 8 quadros
+  1AAEFB  F1 09                  volume 9
+  1AAEFD  F3 10                  quantizacao 16
+  1AAEFF  40 50                  nota C5 por 64 quadros
+  1AAF01  F3 04                  quantizacao 4
+  1AAF03  F1 0D                  volume 13
+  1AAF05  08 4B                  nota B4 por 8 quadros
+  1AAF07  F3 02                  quantizacao 2
+  1AAF09  08 44                  nota E4 por 8 quadros
+  1AAF0B  18 40                  nota C4 por 24 quadros
+  1AAF0D  F3 0E                  quantizacao 14
+  1AAF0F  F1 0A                  volume 10
+  1AAF11  10 47                  nota G4 por 16 quadros
+  1AAF13  FD                     ligadura
+  1AAF14  F3 08                  quantizacao 8
+  1AAF16  F1 0D                  volume 13
+  1AAF18  20 4B                  nota B4 por 32 quadros
+  1AAF1A  FD                     ligadura
+  1AAF1B  F3 06                  quantizacao 6
+  1AAF1D  20 50                  nota C5 por 32 quadros
+  1AAF1F  F3 00                  quantizacao 0
+  1AAF21  18 4B                  nota B4 por 24 quadros
+  1AAF23  F1 07                  volume 7
+  1AAF25  F3 07                  quantizacao 7
+  1AAF27  08 44                  nota E4 por 8 quadros
+  1AAF29  F3 06                  quantizacao 6
+  1AAF2B  F1 0D                  volume 13
+  1AAF2D  20 45                  nota F4 por 32 quadros
+  1AAF2F  F3 02                  quantizacao 2
+  1AAF31  08 45                  nota F4 por 8 quadros
+  1AAF33  F3 0A                  quantizacao 10
+  1AAF35  10 35                  nota F3 por 16 quadros
+  1AAF37  F3 02                  quantizacao 2
+  1AAF39  F1 09                  volume 9
+  1AAF3B  08 39                  nota A3 por 8 quadros
+  1AAF3D  F1 0D                  volume 13
+  1AAF3F  20 44                  nota E4 por 32 quadros
+  1AAF41  20 44                  nota E4 por 32 quadros
+  1AAF43  FD                     ligadura
+  1AAF44  F3 06                  quantizacao 6
+  1AAF46  08 40                  nota C4 por 8 quadros
+  1AAF48  FD                     ligadura
+  1AAF49  F1 0D                  volume 13
+  1AAF4B  F3 02                  quantizacao 2
+  1AAF4D  20 38                  nota G#3 por 32 quadros
+  1AAF4F  F3 01                  quantizacao 1
+  1AAF51  F1 08                  volume 8
+  1AAF53  08 44                  nota E4 por 8 quadros
+  1AAF55  F3 02                  quantizacao 2
+  1AAF57  F1 0D                  volume 13
+  1AAF59  08 43                  nota D#4 por 8 quadros
+  1AAF5B  F3 14                  quantizacao 20
+  1AAF5D  20 3B                  nota B3 por 32 quadros
+  1AAF5F  FD                     ligadura
+  1AAF60  F3 18                  quantizacao 24
+  1AAF62  F1 0E                  volume 14
+  1AAF64  30 44                  nota E4 por 48 quadros
+  1AAF66  F3 05                  quantizacao 5
+  1AAF68  F1 0C                  volume 12
+  1AAF6A  20 43                  nota D#4 por 32 quadros
+  1AAF6C  F3 0E                  quantizacao 14
+  1AAF6E  F1 07                  volume 7
+  1AAF70  20 43                  nota D#4 por 32 quadros
+  1AAF72  FD                     ligadura
+  1AAF73  F3 03                  quantizacao 3
+  1AAF75  F1 0E                  volume 14
+  1AAF77  08 34                  nota E3 por 8 quadros
+  1AAF79  F1 0D                  volume 13
+  1AAF7B  F3 02                  quantizacao 2
+  1AAF7D  40 44                  nota E4 por 64 quadros
+  1AAF7F  40 38                  nota G#3 por 64 quadros
+  1AAF81  F3 06                  quantizacao 6
+  1AAF83  40 3B                  nota B3 por 64 quadros
+  1AAF85  FD                     ligadura
+  1AAF86  20 44                  nota E4 por 32 quadros
+  1AAF88  F3 02                  quantizacao 2
+  1AAF8A  40 43                  nota D#4 por 64 quadros
+  1AAF8C  FD                     ligadura
+  1AAF8D  20 34                  nota E3 por 32 quadros
+  1AAF8F  40 43                  nota D#4 por 64 quadros
+  1AAF91  20 43                  nota D#4 por 32 quadros
+  1AAF93  F1 0B                  volume 11
+  1AAF95  F3 02                  quantizacao 2
+  1AAF97  20 40                  nota C4 por 32 quadros
+  1AAF99  20 31                  nota C#3 por 32 quadros
+  1AAF9B  FD                     ligadura
+  1AAF9C  20 35                  nota F3 por 32 quadros
+  1AAF9E  F1 0D                  volume 13
+  1AAFA0  18 40                  nota C4 por 24 quadros
+  1AAFA2  20 38                  nota G#3 por 32 quadros
+  1AAFA4  F3 06                  quantizacao 6
+  1AAFA6  08 38                  nota G#3 por 8 quadros
+  1AAFA8  F3 02                  quantizacao 2
+  1AAFAA  20 40                  nota C4 por 32 quadros
+  1AAFAC  10 41                  nota C#4 por 16 quadros
+  1AAFAE  FD                     ligadura
+  1AAFAF  F1 0D                  volume 13
+  1AAFB1  F3 07                  quantizacao 7
+  1AAFB3  10 42                  nota D4 por 16 quadros
+  1AAFB5  FD                     ligadura
+  1AAFB6  F3 02                  quantizacao 2
+  1AAFB8  20 46                  nota F#4 por 32 quadros
+  1AAFBA  18 46                  nota F#4 por 24 quadros
+  1AAFBC  08 3B                  nota B3 por 8 quadros
+  1AAFBE  20 37                  nota G3 por 32 quadros
+  1AAFC0  20 46                  nota F#4 por 32 quadros
+  1AAFC2  FD                     ligadura
+  1AAFC3  F3 06                  quantizacao 6
+  1AAFC5  08 47                  nota G4 por 8 quadros
+  1AAFC7  F3 04                  quantizacao 4
+  1AAFC9  08 47                  nota G4 por 8 quadros
+  1AAFCB  F1 0D                  volume 13
+  1AAFCD  F3 06                  quantizacao 6
+  1AAFCF  08 47                  nota G4 por 8 quadros
+  1AAFD1  F3 02                  quantizacao 2
+  1AAFD3  08 37                  nota G3 por 8 quadros
+  1AAFD5  F3 06                  quantizacao 6
+  1AAFD7  F1 07                  volume 7
+  1AAFD9  20 47                  nota G4 por 32 quadros
+  1AAFDB  F3 02                  quantizacao 2
+  1AAFDD  F1 0D                  volume 13
+  1AAFDF  40 46                  nota F#4 por 64 quadros
+  1AAFE1  30 46                  nota F#4 por 48 quadros
+  1AAFE3  F1 08                  volume 8
+  1AAFE5  30 42                  nota D4 por 48 quadros
+  1AAFE7  FD                     ligadura
+  1AAFE8  F1 0C                  volume 12
+  1AAFEA  20 3B                  nota B3 por 32 quadros
+  1AAFEC  F1 0D                  volume 13
+  1AAFEE  08 46                  nota F#4 por 8 quadros
+  1AAFF0  FD                     ligadura
+  1AAFF1  F1 0D                  volume 13
+  1AAFF3  F3 02                  quantizacao 2
+  1AAFF5  20 44                  nota E4 por 32 quadros
+  1AAFF7  FD                     ligadura
+  1AAFF8  08 39                  nota A3 por 8 quadros
+  1AAFFA  F3 03                  quantizacao 3
+  1AAFFC  08 44                  nota E4 por 8 quadros
+  1AAFFE  F3 02                  quantizacao 2
+  1AB000  F1 08                  volume 8
+  1AB002  40 45                  nota F4 por 64 quadros
+  1AB004  F1 0D                  volume 13
+  1AB006  10 45                  nota F4 por 16 quadros
+  1AB008  F3 06                  quantizacao 6
+  1AB00A  20 40                  nota C4 por 32 quadros
+  1AB00C  FD                     ligadura
+  1AB00D  F3 02                  quantizacao 2
+  1AB00F  18 35                  nota F3 por 24 quadros
+  1AB011  F3 06                  quantizacao 6
+  1AB013  F1 09                  volume 9
+  1AB015  08 44                  nota E4 por 8 quadros
+  1AB017  F1 0D                  volume 13
+  1AB019  F3 06                  quantizacao 6
+  1AB01B  20 42                  nota D4 por 32 quadros
+  1AB01D  FD                     ligadura
+  1AB01E  F3 0F                  quantizacao 15
+  1AB020  40 47                  nota G4 por 64 quadros
+  1AB022  F3 02                  quantizacao 2
+  1AB024  08 47                  nota G4 por 8 quadros
+  1AB026  F3 1F                  quantizacao 31
+  1AB028  F1 0B                  volume 11
+  1AB02A  20 37                  nota G3 por 32 quadros
+  1AB02C  F3 02                  quantizacao 2
+  1AB02E  F1 08                  volume 8
+  1AB030  10 46                  nota F#4 por 16 quadros
+  1AB032  FD                     ligadura
+  1AB033  F3 05                  quantizacao 5
+  1AB035  F1 0D                  volume 13
+  1AB037  08 3B                  nota B3 por 8 quadros
+  1AB039  F3 0C                  quantizacao 12
+  1AB03B  F1 0C                  volume 12
+  1AB03D  30 46                  nota F#4 por 48 quadros
+  1AB03F  F3 11                  quantizacao 17
+  1AB041  F1 0B                  volume 11
+  1AB043  30 46                  nota F#4 por 48 quadros
+  1AB045  F1 0D                  volume 13
+  1AB047  F3 10                  quantizacao 16
+  1AB049  20 38                  nota G#3 por 32 quadros
+  1AB04B  FD                     ligadura
+  1AB04C  F3 04                  quantizacao 4
+  1AB04E  08 41                  nota C#4 por 8 quadros
+  1AB050  F3 02                  quantizacao 2
+  1AB052  08 35                  nota F3 por 8 quadros
+  1AB054  10 31                  nota C#3 por 16 quadros
+  1AB056  F3 03                  quantizacao 3
+  1AB058  F1 09                  volume 9
+  1AB05A  08 41                  nota C#4 por 8 quadros
+  1AB05C  F3 11                  quantizacao 17
+  1AB05E  F1 0D                  volume 13
+  1AB060  18 40                  nota C4 por 24 quadros
+  1AB062  FD                     ligadura
+  1AB063  F3 00                  quantizacao 0
+  1AB065  08 40                  nota C4 por 8 quadros
+  1AB067  F3 05                  quantizacao 5
+  1AB069  08 40                  nota C4 por 8 quadros
+  1AB06B  F1 09                  volume 9
+  1AB06D  F3 10                  quantizacao 16
+  1AB06F  40 47                  nota G4 por 64 quadros
+  1AB071  F3 04                  quantizacao 4
+  1AB073  F1 0D                  volume 13
+  1AB075  08 46                  nota F#4 por 8 quadros
+  1AB077  F3 02                  quantizacao 2
+  1AB079  08 3B                  nota B3 por 8 quadros
+  1AB07B  18 37                  nota G3 por 24 quadros
+  1AB07D  F3 0E                  quantizacao 14
+  1AB07F  F1 0A                  volume 10
+  1AB081  10 42                  nota D4 por 16 quadros
+  1AB083  FD                     ligadura
+  1AB084  F3 08                  quantizacao 8
+  1AB086  F1 0D                  volume 13
+  1AB088  20 46                  nota F#4 por 32 quadros
+  1AB08A  FD                     ligadura
+  1AB08B  F3 06                  quantizacao 6
+  1AB08D  20 47                  nota G4 por 32 quadros
+  1AB08F  F3 00                  quantizacao 0
+  1AB091  18 46                  nota F#4 por 24 quadros
+  1AB093  F1 07                  volume 7
+  1AB095  F3 07                  quantizacao 7
+  1AB097  08 46                  nota F#4 por 8 quadros
+  1AB099  F3 06                  quantizacao 6
+  1AB09B  F1 0D                  volume 13
+  1AB09D  20 47                  nota G4 por 32 quadros
+  1AB09F  F3 02                  quantizacao 2
+  1AB0A1  08 47                  nota G4 por 8 quadros
+  1AB0A3  F3 0A                  quantizacao 10
+  1AB0A5  10 37                  nota G3 por 16 quadros
+  1AB0A7  F3 02                  quantizacao 2
+  1AB0A9  F1 09                  volume 9
+  1AB0AB  08 3B                  nota B3 por 8 quadros
+  1AB0AD  F1 0D                  volume 13
+  1AB0AF  20 46                  nota F#4 por 32 quadros
+  1AB0B1  20 46                  nota F#4 por 32 quadros
+  1AB0B3  FD                     ligadura
+  1AB0B4  F3 06                  quantizacao 6
+  1AB0B6  08 42                  nota D4 por 8 quadros
+  1AB0B8  FD                     ligadura
+  1AB0B9  F1 0D                  volume 13
+  1AB0BB  F3 02                  quantizacao 2
+  1AB0BD  20 34                  nota E3 por 32 quadros
+  1AB0BF  F3 01                  quantizacao 1
+  1AB0C1  F1 08                  volume 8
+  1AB0C3  08 40                  nota C4 por 8 quadros
+  1AB0C5  F3 02                  quantizacao 2
+  1AB0C7  F1 0D                  volume 13
+  1AB0C9  08 3B                  nota B3 por 8 quadros
+  1AB0CB  F3 14                  quantizacao 20
+  1AB0CD  20 37                  nota G3 por 32 quadros
+  1AB0CF  FD                     ligadura
+  1AB0D0  F3 18                  quantizacao 24
+  1AB0D2  F1 0E                  volume 14
+  1AB0D4  30 40                  nota C4 por 48 quadros
+  1AB0D6  F3 05                  quantizacao 5
+  1AB0D8  F1 0C                  volume 12
+  1AB0DA  20 3B                  nota B3 por 32 quadros
+  1AB0DC  F3 0E                  quantizacao 14
+  1AB0DE  F1 07                  volume 7
+  1AB0E0  20 3B                  nota B3 por 32 quadros
+  1AB0E2  FD                     ligadura
+  1AB0E3  F3 03                  quantizacao 3
+  1AB0E5  F1 0E                  volume 14
+  1AB0E7  08 30                  nota C3 por 8 quadros
+  1AB0E9  00                     fim
+
+===== FM2  inicio 0x1AB0EA  volta 0x1AB0F8  8576 quadros  310 notas
+  1AB0EA  FF F3 04               reverberacao 243 4
+  1AB0ED  F1 0C                  volume 12
+  1AB0EF  F8 04 0A               panorama_automatico 4 10
+  1AB0F2  FC 03 00 02            lfo_do_chip 3 0 2
+  1AB0F6  F0 00                  instrumento 0
+         -------- a musica volta para ca
+  1AB0F8  F1 0D                  volume 13
+  1AB0FA  F3 04                  quantizacao 4
+  1AB0FC  40 3B                  nota B3 por 64 quadros
+  1AB0FE  FD                     ligadura
+  1AB0FF  F3 02                  quantizacao 2
+  1AB101  20 40                  nota C4 por 32 quadros
+  1AB103  40 40                  nota C4 por 64 quadros
+  1AB105  40 37                  nota G3 por 64 quadros
+  1AB107  FD                     ligadura
+  1AB108  40 30                  nota C3 por 64 quadros
+  1AB10A  40 3B                  nota B3 por 64 quadros
+  1AB10C  20 3B                  nota B3 por 32 quadros
+  1AB10E  20 34                  nota E3 por 32 quadros
+  1AB110  F1 0E                  volume 14
+  1AB112  F3 02                  quantizacao 2
+  1AB114  20 3B                  nota B3 por 32 quadros
+  1AB116  F1 0D                  volume 13
+  1AB118  20 40                  nota C4 por 32 quadros
+  1AB11A  FD                     ligadura
+  1AB11B  20 37                  nota G3 por 32 quadros
+  1AB11D  10 34                  nota E3 por 16 quadros
+  1AB11F  18 30                  nota C3 por 24 quadros
+  1AB121  FD                     ligadura
+  1AB122  20 37                  nota G3 por 32 quadros
+  1AB124  F1 0B                  volume 11
+  1AB126  20 3B                  nota B3 por 32 quadros
+  1AB128  08 3B                  nota B3 por 8 quadros
+  1AB12A  F1 0D                  volume 13
+  1AB12C  F3 06                  quantizacao 6
+  1AB12E  08 42                  nota D4 por 8 quadros
+  1AB130  FD                     ligadura
+  1AB131  F3 02                  quantizacao 2
+  1AB133  08 46                  nota F#4 por 8 quadros
+  1AB135  FD                     ligadura
+  1AB136  F3 06                  quantizacao 6
+  1AB138  18 3B                  nota B3 por 24 quadros
+  1AB13A  08 47                  nota G4 por 8 quadros
+  1AB13C  F3 07                  quantizacao 7
+  1AB13E  20 37                  nota G3 por 32 quadros
+  1AB140  F3 02                  quantizacao 2
+  1AB142  20 46                  nota F#4 por 32 quadros
+  1AB144  20 47                  nota G4 por 32 quadros
+  1AB146  10 46                  nota F#4 por 16 quadros
+  1AB148  F1 0D                  volume 13
+  1AB14A  F3 02                  quantizacao 2
+  1AB14C  40 43                  nota D#4 por 64 quadros
+  1AB14E  FD                     ligadura
+  1AB14F  30 43                  nota D#4 por 48 quadros
+  1AB151  F3 06                  quantizacao 6
+  1AB153  F1 07                  volume 7
+  1AB155  08 34                  nota E3 por 8 quadros
+  1AB157  F3 02                  quantizacao 2
+  1AB159  F1 08                  volume 8
+  1AB15B  30 43                  nota D#4 por 48 quadros
+  1AB15D  F3 06                  quantizacao 6
+  1AB15F  F1 0D                  volume 13
+  1AB161  08 38                  nota G#3 por 8 quadros
+  1AB163  F1 0C                  volume 12
+  1AB165  20 44                  nota E4 por 32 quadros
+  1AB167  F3 02                  quantizacao 2
+  1AB169  F1 0D                  volume 13
+  1AB16B  08 44                  nota E4 por 8 quadros
+  1AB16D  20 3B                  nota B3 por 32 quadros
+  1AB16F  FD                     ligadura
+  1AB170  F1 0D                  volume 13
+  1AB172  F3 06                  quantizacao 6
+  1AB174  18 3B                  nota B3 por 24 quadros
+  1AB176  F3 03                  quantizacao 3
+  1AB178  08 40                  nota C4 por 8 quadros
+  1AB17A  F3 06                  quantizacao 6
+  1AB17C  10 3B                  nota B3 por 16 quadros
+  1AB17E  F3 02                  quantizacao 2
+  1AB180  08 30                  nota C3 por 8 quadros
+  1AB182  20 3B                  nota B3 por 32 quadros
+  1AB184  FD                     ligadura
+  1AB185  20 34                  nota E3 por 32 quadros
+  1AB187  40 40                  nota C4 por 64 quadros
+  1AB189  08 37                  nota G3 por 8 quadros
+  1AB18B  FD                     ligadura
+  1AB18C  F1 0B                  volume 11
+  1AB18E  F3 11                  quantizacao 17
+  1AB190  40 30                  nota C3 por 64 quadros
+  1AB192  F1 0C                  volume 12
+  1AB194  30 34                  nota E3 por 48 quadros
+  1AB196  F3 02                  quantizacao 2
+  1AB198  F1 08                  volume 8
+  1AB19A  08 3B                  nota B3 por 8 quadros
+  1AB19C  FD                     ligadura
+  1AB19D  F1 0D                  volume 13
+  1AB19F  30 3B                  nota B3 por 48 quadros
+  1AB1A1  08 3B                  nota B3 por 8 quadros
+  1AB1A3  20 40                  nota C4 por 32 quadros
+  1AB1A5  F3 1F                  quantizacao 31
+  1AB1A7  F1 0B                  volume 11
+  1AB1A9  10 37                  nota G3 por 16 quadros
+  1AB1AB  FD                     ligadura
+  1AB1AC  F3 06                  quantizacao 6
+  1AB1AE  F1 0D                  volume 13
+  1AB1B0  20 40                  nota C4 por 32 quadros
+  1AB1B2  F1 0C                  volume 12
+  1AB1B4  F3 02                  quantizacao 2
+  1AB1B6  08 42                  nota D4 por 8 quadros
+  1AB1B8  FD                     ligadura
+  1AB1B9  F3 00                  quantizacao 0
+  1AB1BB  08 46                  nota F#4 por 8 quadros
+  1AB1BD  F3 05                  quantizacao 5
+  1AB1BF  F1 0D                  volume 13
+  1AB1C1  08 47                  nota G4 por 8 quadros
+  1AB1C3  F3 11                  quantizacao 17
+  1AB1C5  18 47                  nota G4 por 24 quadros
+  1AB1C7  F3 10                  quantizacao 16
+  1AB1C9  20 37                  nota G3 por 32 quadros
+  1AB1CB  F3 04                  quantizacao 4
+  1AB1CD  F1 0E                  volume 14
+  1AB1CF  10 46                  nota F#4 por 16 quadros
+  1AB1D1  F3 02                  quantizacao 2
+  1AB1D3  F1 0D                  volume 13
+  1AB1D5  08 3B                  nota B3 por 8 quadros
+  1AB1D7  F3 03                  quantizacao 3
+  1AB1D9  08 46                  nota F#4 por 8 quadros
+  1AB1DB  FD                     ligadura
+  1AB1DC  F1 0D                  volume 13
+  1AB1DE  F3 06                  quantizacao 6
+  1AB1E0  40 37                  nota G3 por 64 quadros
+  1AB1E2  F3 00                  quantizacao 0
+  1AB1E4  10 47                  nota G4 por 16 quadros
+  1AB1E6  F3 04                  quantizacao 4
+  1AB1E8  20 46                  nota F#4 por 32 quadros
+  1AB1EA  F3 02                  quantizacao 2
+  1AB1EC  20 46                  nota F#4 por 32 quadros
+  1AB1EE  F3 04                  quantizacao 4
+  1AB1F0  08 46                  nota F#4 por 8 quadros
+  1AB1F2  FD                     ligadura
+  1AB1F3  F3 06                  quantizacao 6
+  1AB1F5  18 3B                  nota B3 por 24 quadros
+  1AB1F7  F3 10                  quantizacao 16
+  1AB1F9  F1 09                  volume 9
+  1AB1FB  18 42                  nota D4 por 24 quadros
+  1AB1FD  FD                     ligadura
+  1AB1FE  F3 06                  quantizacao 6
+  1AB200  F1 0A                  volume 10
+  1AB202  08 47                  nota G4 por 8 quadros
+  1AB204  F1 0D                  volume 13
+  1AB206  F3 06                  quantizacao 6
+  1AB208  08 54                  nota E5 por 8 quadros
+  1AB20A  F3 02                  quantizacao 2
+  1AB20C  F1 09                  volume 9
+  1AB20E  20 53                  nota D#5 por 32 quadros
+  1AB210  FD                     ligadura
+  1AB211  F3 0A                  quantizacao 10
+  1AB213  F1 0D                  volume 13
+  1AB215  10 48                  nota G#4 por 16 quadros
+  1AB217  F3 02                  quantizacao 2
+  1AB219  08 4B                  nota B4 por 8 quadros
+  1AB21B  FD                     ligadura
+  1AB21C  F3 07                  quantizacao 7
+  1AB21E  F1 07                  volume 7
+  1AB220  08 44                  nota E4 por 8 quadros
+  1AB222  F3 06                  quantizacao 6
+  1AB224  08 54                  nota E5 por 8 quadros
+  1AB226  F3 02                  quantizacao 2
+  1AB228  F1 0D                  volume 13
+  1AB22A  20 53                  nota D#5 por 32 quadros
+  1AB22C  20 53                  nota D#5 por 32 quadros
+  1AB22E  F1 0C                  volume 12
+  1AB230  F3 02                  quantizacao 2
+  1AB232  20 50                  nota C5 por 32 quadros
+  1AB234  30 40                  nota C4 por 48 quadros
+  1AB236  08 47                  nota G4 por 8 quadros
+  1AB238  FD                     ligadura
+  1AB239  F1 0D                  volume 13
+  1AB23B  20 50                  nota C5 por 32 quadros
+  1AB23D  F1 0C                  volume 12
+  1AB23F  08 4B                  nota B4 por 8 quadros
+  1AB241  F3 04                  quantizacao 4
+  1AB243  08 44                  nota E4 por 8 quadros
+  1AB245  F1 0D                  volume 13
+  1AB247  20 4B                  nota B4 por 32 quadros
+  1AB249  F1 07                  volume 7
+  1AB24B  20 4B                  nota B4 por 32 quadros
+  1AB24D  FD                     ligadura
+  1AB24E  F1 0D                  volume 13
+  1AB250  F3 04                  quantizacao 4
+  1AB252  40 4B                  nota B4 por 64 quadros
+  1AB254  FD                     ligadura
+  1AB255  F3 02                  quantizacao 2
+  1AB257  20 50                  nota C5 por 32 quadros
+  1AB259  40 50                  nota C5 por 64 quadros
+  1AB25B  40 47                  nota G4 por 64 quadros
+  1AB25D  FD                     ligadura
+  1AB25E  40 40                  nota C4 por 64 quadros
+  1AB260  40 4B                  nota B4 por 64 quadros
+  1AB262  20 4B                  nota B4 por 32 quadros
+  1AB264  20 44                  nota E4 por 32 quadros
+  1AB266  F1 0E                  volume 14
+  1AB268  F3 02                  quantizacao 2
+  1AB26A  20 46                  nota F#4 por 32 quadros
+  1AB26C  F1 0D                  volume 13
+  1AB26E  20 47                  nota G4 por 32 quadros
+  1AB270  FD                     ligadura
+  1AB271  20 42                  nota D4 por 32 quadros
+  1AB273  10 3B                  nota B3 por 16 quadros
+  1AB275  18 37                  nota G3 por 24 quadros
+  1AB277  FD                     ligadura
+  1AB278  20 42                  nota D4 por 32 quadros
+  1AB27A  F1 0B                  volume 11
+  1AB27C  20 46                  nota F#4 por 32 quadros
+  1AB27E  08 46                  nota F#4 por 8 quadros
+  1AB280  F1 0D                  volume 13
+  1AB282  F3 06                  quantizacao 6
+  1AB284  08 38                  nota G#3 por 8 quadros
+  1AB286  FD                     ligadura
+  1AB287  F3 02                  quantizacao 2
+  1AB289  08 40                  nota C4 por 8 quadros
+  1AB28B  FD                     ligadura
+  1AB28C  F3 06                  quantizacao 6
+  1AB28E  18 35                  nota F3 por 24 quadros
+  1AB290  08 41                  nota C#4 por 8 quadros
+  1AB292  F3 07                  quantizacao 7
+  1AB294  20 31                  nota C#3 por 32 quadros
+  1AB296  F3 02                  quantizacao 2
+  1AB298  20 40                  nota C4 por 32 quadros
+  1AB29A  20 41                  nota C#4 por 32 quadros
+  1AB29C  10 40                  nota C4 por 16 quadros
+  1AB29E  F1 0D                  volume 13
+  1AB2A0  F3 02                  quantizacao 2
+  1AB2A2  40 5B                  nota B5 por 64 quadros
+  1AB2A4  FD                     ligadura
+  1AB2A5  30 5B                  nota B5 por 48 quadros
+  1AB2A7  F3 06                  quantizacao 6
+  1AB2A9  F1 07                  volume 7
+  1AB2AB  08 50                  nota C5 por 8 quadros
+  1AB2AD  F3 02                  quantizacao 2
+  1AB2AF  F1 08                  volume 8
+  1AB2B1  30 5B                  nota B5 por 48 quadros
+  1AB2B3  F3 06                  quantizacao 6
+  1AB2B5  F1 0D                  volume 13
+  1AB2B7  08 54                  nota E5 por 8 quadros
+  1AB2B9  F1 0C                  volume 12
+  1AB2BB  20 60                  nota C6 por 32 quadros
+  1AB2BD  F3 02                  quantizacao 2
+  1AB2BF  F1 0D                  volume 13
+  1AB2C1  08 60                  nota C6 por 8 quadros
+  1AB2C3  20 57                  nota G5 por 32 quadros
+  1AB2C5  FD                     ligadura
+  1AB2C6  F1 0D                  volume 13
+  1AB2C8  F3 06                  quantizacao 6
+  1AB2CA  18 5B                  nota B5 por 24 quadros
+  1AB2CC  F3 03                  quantizacao 3
+  1AB2CE  08 60                  nota C6 por 8 quadros
+  1AB2D0  F3 06                  quantizacao 6
+  1AB2D2  10 5B                  nota B5 por 16 quadros
+  1AB2D4  F3 02                  quantizacao 2
+  1AB2D6  08 50                  nota C5 por 8 quadros
+  1AB2D8  20 5B                  nota B5 por 32 quadros
+  1AB2DA  FD                     ligadura
+  1AB2DB  20 54                  nota E5 por 32 quadros
+  1AB2DD  40 60                  nota C6 por 64 quadros
+  1AB2DF  08 57                  nota G5 por 8 quadros
+  1AB2E1  FD                     ligadura
+  1AB2E2  F1 0B                  volume 11
+  1AB2E4  F3 11                  quantizacao 17
+  1AB2E6  40 37                  nota G3 por 64 quadros
+  1AB2E8  F1 0C                  volume 12
+  1AB2EA  30 3B                  nota B3 por 48 quadros
+  1AB2EC  F3 02                  quantizacao 2
+  1AB2EE  F1 08                  volume 8
+  1AB2F0  08 46                  nota F#4 por 8 quadros
+  1AB2F2  FD                     ligadura
+  1AB2F3  F1 0D                  volume 13
+  1AB2F5  30 46                  nota F#4 por 48 quadros
+  1AB2F7  08 46                  nota F#4 por 8 quadros
+  1AB2F9  20 47                  nota G4 por 32 quadros
+  1AB2FB  F3 1F                  quantizacao 31
+  1AB2FD  F1 0B                  volume 11
+  1AB2FF  10 42                  nota D4 por 16 quadros
+  1AB301  FD                     ligadura
+  1AB302  F3 06                  quantizacao 6
+  1AB304  F1 0D                  volume 13
+  1AB306  20 47                  nota G4 por 32 quadros
+  1AB308  F1 0C                  volume 12
+  1AB30A  F3 02                  quantizacao 2
+  1AB30C  08 42                  nota D4 por 8 quadros
+  1AB30E  FD                     ligadura
+  1AB30F  F3 00                  quantizacao 0
+  1AB311  08 46                  nota F#4 por 8 quadros
+  1AB313  F3 05                  quantizacao 5
+  1AB315  F1 0D                  volume 13
+  1AB317  08 47                  nota G4 por 8 quadros
+  1AB319  F3 11                  quantizacao 17
+  1AB31B  18 47                  nota G4 por 24 quadros
+  1AB31D  F3 10                  quantizacao 16
+  1AB31F  20 37                  nota G3 por 32 quadros
+  1AB321  F3 04                  quantizacao 4
+  1AB323  F1 0E                  volume 14
+  1AB325  10 46                  nota F#4 por 16 quadros
+  1AB327  F3 02                  quantizacao 2
+  1AB329  F1 0D                  volume 13
+  1AB32B  08 3B                  nota B3 por 8 quadros
+  1AB32D  F3 03                  quantizacao 3
+  1AB32F  08 46                  nota F#4 por 8 quadros
+  1AB331  FD                     ligadura
+  1AB332  F1 0D                  volume 13
+  1AB334  F3 06                  quantizacao 6
+  1AB336  40 37                  nota G3 por 64 quadros
+  1AB338  F3 00                  quantizacao 0
+  1AB33A  10 47                  nota G4 por 16 quadros
+  1AB33C  F3 04                  quantizacao 4
+  1AB33E  20 46                  nota F#4 por 32 quadros
+  1AB340  F3 02                  quantizacao 2
+  1AB342  20 46                  nota F#4 por 32 quadros
+  1AB344  F3 04                  quantizacao 4
+  1AB346  08 46                  nota F#4 por 8 quadros
+  1AB348  FD                     ligadura
+  1AB349  F3 06                  quantizacao 6
+  1AB34B  18 3B                  nota B3 por 24 quadros
+  1AB34D  F3 10                  quantizacao 16
+  1AB34F  F1 09                  volume 9
+  1AB351  18 42                  nota D4 por 24 quadros
+  1AB353  FD                     ligadura
+  1AB354  F3 06                  quantizacao 6
+  1AB356  F1 0A                  volume 10
+  1AB358  08 47                  nota G4 por 8 quadros
+  1AB35A  F1 0D                  volume 13
+  1AB35C  F3 06                  quantizacao 6
+  1AB35E  08 50                  nota C5 por 8 quadros
+  1AB360  F3 02                  quantizacao 2
+  1AB362  F1 09                  volume 9
+  1AB364  20 4B                  nota B4 por 32 quadros
+  1AB366  FD                     ligadura
+  1AB367  F3 0A                  quantizacao 10
+  1AB369  F1 0D                  volume 13
+  1AB36B  10 44                  nota E4 por 16 quadros
+  1AB36D  F3 02                  quantizacao 2
+  1AB36F  08 47                  nota G4 por 8 quadros
+  1AB371  FD                     ligadura
+  1AB372  F3 07                  quantizacao 7
+  1AB374  F1 07                  volume 7
+  1AB376  08 40                  nota C4 por 8 quadros
+  1AB378  F3 06                  quantizacao 6
+  1AB37A  08 50                  nota C5 por 8 quadros
+  1AB37C  F3 02                  quantizacao 2
+  1AB37E  F1 0D                  volume 13
+  1AB380  20 4B                  nota B4 por 32 quadros
+  1AB382  20 4B                  nota B4 por 32 quadros
+  1AB384  F1 0C                  volume 12
+  1AB386  F3 02                  quantizacao 2
+  1AB388  20 50                  nota C5 por 32 quadros
+  1AB38A  30 40                  nota C4 por 48 quadros
+  1AB38C  08 47                  nota G4 por 8 quadros
+  1AB38E  FD                     ligadura
+  1AB38F  F1 0D                  volume 13
+  1AB391  20 50                  nota C5 por 32 quadros
+  1AB393  F1 0C                  volume 12
+  1AB395  08 4B                  nota B4 por 8 quadros
+  1AB397  F3 04                  quantizacao 4
+  1AB399  08 44                  nota E4 por 8 quadros
+  1AB39B  F1 0D                  volume 13
+  1AB39D  20 4B                  nota B4 por 32 quadros
+  1AB39F  F1 07                  volume 7
+  1AB3A1  20 4B                  nota B4 por 32 quadros
+  1AB3A3  FD                     ligadura
+  1AB3A4  F1 0D                  volume 13
+  1AB3A6  F3 04                  quantizacao 4
+  1AB3A8  40 43                  nota D#4 por 64 quadros
+  1AB3AA  FD                     ligadura
+  1AB3AB  F3 02                  quantizacao 2
+  1AB3AD  20 44                  nota E4 por 32 quadros
+  1AB3AF  40 44                  nota E4 por 64 quadros
+  1AB3B1  40 3B                  nota B3 por 64 quadros
+  1AB3B3  FD                     ligadura
+  1AB3B4  40 34                  nota E3 por 64 quadros
+  1AB3B6  40 43                  nota D#4 por 64 quadros
+  1AB3B8  20 43                  nota D#4 por 32 quadros
+  1AB3BA  20 38                  nota G#3 por 32 quadros
+  1AB3BC  F1 0E                  volume 14
+  1AB3BE  F3 02                  quantizacao 2
+  1AB3C0  20 43                  nota D#4 por 32 quadros
+  1AB3C2  F1 0D                  volume 13
+  1AB3C4  20 44                  nota E4 por 32 quadros
+  1AB3C6  FD                     ligadura
+  1AB3C7  20 3B                  nota B3 por 32 quadros
+  1AB3C9  10 38                  nota G#3 por 16 quadros
+  1AB3CB  18 34                  nota E3 por 24 quadros
+  1AB3CD  FD                     ligadura
+  1AB3CE  20 3B                  nota B3 por 32 quadros
+  1AB3D0  F1 0B                  volume 11
+  1AB3D2  20 43                  nota D#4 por 32 quadros
+  1AB3D4  08 43                  nota D#4 por 8 quadros
+  1AB3D6  F1 0D                  volume 13
+  1AB3D8  F3 06                  quantizacao 6
+  1AB3DA  08 37                  nota G3 por 8 quadros
+  1AB3DC  FD                     ligadura
+  1AB3DD  F3 02                  quantizacao 2
+  1AB3DF  08 3B                  nota B3 por 8 quadros
+  1AB3E1  FD                     ligadura
+  1AB3E2  F3 06                  quantizacao 6
+  1AB3E4  18 34                  nota E3 por 24 quadros
+  1AB3E6  08 40                  nota C4 por 8 quadros
+  1AB3E8  F3 07                  quantizacao 7
+  1AB3EA  20 30                  nota C3 por 32 quadros
+  1AB3EC  F3 02                  quantizacao 2
+  1AB3EE  20 3B                  nota B3 por 32 quadros
+  1AB3F0  20 40                  nota C4 por 32 quadros
+  1AB3F2  10 3B                  nota B3 por 16 quadros
+  1AB3F4  F1 0D                  volume 13
+  1AB3F6  F3 02                  quantizacao 2
+  1AB3F8  40 3B                  nota B3 por 64 quadros
+  1AB3FA  FD                     ligadura
+  1AB3FB  30 3B                  nota B3 por 48 quadros
+  1AB3FD  F3 06                  quantizacao 6
+  1AB3FF  F1 07                  volume 7
+  1AB401  08 30                  nota C3 por 8 quadros
+  1AB403  F3 02                  quantizacao 2
+  1AB405  F1 08                  volume 8
+  1AB407  30 3B                  nota B3 por 48 quadros
+  1AB409  F3 06                  quantizacao 6
+  1AB40B  F1 0D                  volume 13
+  1AB40D  08 34                  nota E3 por 8 quadros
+  1AB40F  F1 0C                  volume 12
+  1AB411  20 40                  nota C4 por 32 quadros
+  1AB413  F3 02                  quantizacao 2
+  1AB415  F1 0D                  volume 13
+  1AB417  08 40                  nota C4 por 8 quadros
+  1AB419  20 37                  nota G3 por 32 quadros
+  1AB41B  FD                     ligadura
+  1AB41C  F1 0D                  volume 13
+  1AB41E  F3 06                  quantizacao 6
+  1AB420  18 46                  nota F#4 por 24 quadros
+  1AB422  F3 03                  quantizacao 3
+  1AB424  08 47                  nota G4 por 8 quadros
+  1AB426  F3 06                  quantizacao 6
+  1AB428  10 46                  nota F#4 por 16 quadros
+  1AB42A  F3 02                  quantizacao 2
+  1AB42C  08 37                  nota G3 por 8 quadros
+  1AB42E  20 46                  nota F#4 por 32 quadros
+  1AB430  FD                     ligadura
+  1AB431  20 3B                  nota B3 por 32 quadros
+  1AB433  40 47                  nota G4 por 64 quadros
+  1AB435  08 42                  nota D4 por 8 quadros
+  1AB437  FD                     ligadura
+  1AB438  F1 0B                  volume 11
+  1AB43A  F3 11                  quantizacao 17
+  1AB43C  40 37                  nota G3 por 64 quadros
+  1AB43E  F1 0C                  volume 12
+  1AB440  30 3B                  nota B3 por 48 quadros
+  1AB442  F3 02                  quantizacao 2
+  1AB444  F1 08                  volume 8
+  1AB446  08 46                  nota F#4 por 8 quadros
+  1AB448  FD                     ligadura
+  1AB449  F1 0D                  volume 13
+  1AB44B  30 46                  nota F#4 por 48 quadros
+  1AB44D  08 46                  nota F#4 por 8 quadros
+  1AB44F  20 47                  nota G4 por 32 quadros
+  1AB451  F3 1F                  quantizacao 31
+  1AB453  F1 0B                  volume 11
+  1AB455  10 42                  nota D4 por 16 quadros
+  1AB457  FD                     ligadura
+  1AB458  F3 06                  quantizacao 6
+  1AB45A  F1 0D                  volume 13
+  1AB45C  20 47                  nota G4 por 32 quadros
+  1AB45E  F1 0C                  volume 12
+  1AB460  F3 02                  quantizacao 2
+  1AB462  08 42                  nota D4 por 8 quadros
+  1AB464  FD                     ligadura
+  1AB465  F3 00                  quantizacao 0
+  1AB467  08 46                  nota F#4 por 8 quadros
+  1AB469  F3 05                  quantizacao 5
+  1AB46B  F1 0D                  volume 13
+  1AB46D  08 47                  nota G4 por 8 quadros
+  1AB46F  F3 11                  quantizacao 17
+  1AB471  18 47                  nota G4 por 24 quadros
+  1AB473  F3 10                  quantizacao 16
+  1AB475  20 37                  nota G3 por 32 quadros
+  1AB477  F3 04                  quantizacao 4
+  1AB479  F1 0E                  volume 14
+  1AB47B  10 46                  nota F#4 por 16 quadros
+  1AB47D  F3 02                  quantizacao 2
+  1AB47F  F1 0D                  volume 13
+  1AB481  08 3B                  nota B3 por 8 quadros
+  1AB483  F3 03                  quantizacao 3
+  1AB485  08 46                  nota F#4 por 8 quadros
+  1AB487  FD                     ligadura
+  1AB488  F1 0D                  volume 13
+  1AB48A  F3 06                  quantizacao 6
+  1AB48C  40 31                  nota C#3 por 64 quadros
+  1AB48E  F3 00                  quantizacao 0
+  1AB490  10 41                  nota C#4 por 16 quadros
+  1AB492  F3 04                  quantizacao 4
+  1AB494  20 40                  nota C4 por 32 quadros
+  1AB496  F3 02                  quantizacao 2
+  1AB498  20 40                  nota C4 por 32 quadros
+  1AB49A  F3 04                  quantizacao 4
+  1AB49C  08 40                  nota C4 por 8 quadros
+  1AB49E  FD                     ligadura
+  1AB49F  F3 06                  quantizacao 6
+  1AB4A1  18 35                  nota F3 por 24 quadros
+  1AB4A3  F3 10                  quantizacao 16
+  1AB4A5  F1 09                  volume 9
+  1AB4A7  18 38                  nota G#3 por 24 quadros
+  1AB4A9  FD                     ligadura
+  1AB4AA  F3 06                  quantizacao 6
+  1AB4AC  F1 0A                  volume 10
+  1AB4AE  08 41                  nota C#4 por 8 quadros
+  1AB4B0  F1 0D                  volume 13
+  1AB4B2  F3 06                  quantizacao 6
+  1AB4B4  08 41                  nota C#4 por 8 quadros
+  1AB4B6  F3 02                  quantizacao 2
+  1AB4B8  F1 09                  volume 9
+  1AB4BA  20 40                  nota C4 por 32 quadros
+  1AB4BC  FD                     ligadura
+  1AB4BD  F3 0A                  quantizacao 10
+  1AB4BF  F1 0D                  volume 13
+  1AB4C1  10 35                  nota F3 por 16 quadros
+  1AB4C3  F3 02                  quantizacao 2
+  1AB4C5  08 38                  nota G#3 por 8 quadros
+  1AB4C7  FD                     ligadura
+  1AB4C8  F3 07                  quantizacao 7
+  1AB4CA  F1 07                  volume 7
+  1AB4CC  08 31                  nota C#3 por 8 quadros
+  1AB4CE  F3 06                  quantizacao 6
+  1AB4D0  08 41                  nota C#4 por 8 quadros
+  1AB4D2  F3 02                  quantizacao 2
+  1AB4D4  F1 0D                  volume 13
+  1AB4D6  20 40                  nota C4 por 32 quadros
+  1AB4D8  20 40                  nota C4 por 32 quadros
+  1AB4DA  F1 0C                  volume 12
+  1AB4DC  F3 02                  quantizacao 2
+  1AB4DE  20 41                  nota C#4 por 32 quadros
+  1AB4E0  30 31                  nota C#3 por 48 quadros
+  1AB4E2  08 38                  nota G#3 por 8 quadros
+  1AB4E4  FD                     ligadura
+  1AB4E5  F1 0D                  volume 13
+  1AB4E7  20 41                  nota C#4 por 32 quadros
+  1AB4E9  F1 0C                  volume 12
+  1AB4EB  08 40                  nota C4 por 8 quadros
+  1AB4ED  F3 04                  quantizacao 4
+  1AB4EF  08 35                  nota F3 por 8 quadros
+  1AB4F1  F1 0D                  volume 13
+  1AB4F3  20 40                  nota C4 por 32 quadros
+  1AB4F5  F1 07                  volume 7
+  1AB4F7  20 40                  nota C4 por 32 quadros
+  1AB4F9  FD                     ligadura
+  1AB4FA  F1 0D                  volume 13
+  1AB4FC  F3 04                  quantizacao 4
+  1AB4FE  40 4B                  nota B4 por 64 quadros
+  1AB500  FD                     ligadura
+  1AB501  F3 02                  quantizacao 2
+  1AB503  20 50                  nota C5 por 32 quadros
+  1AB505  40 50                  nota C5 por 64 quadros
+  1AB507  40 47                  nota G4 por 64 quadros
+  1AB509  FD                     ligadura
+  1AB50A  40 40                  nota C4 por 64 quadros
+  1AB50C  40 4B                  nota B4 por 64 quadros
+  1AB50E  20 4B                  nota B4 por 32 quadros
+  1AB510  20 44                  nota E4 por 32 quadros
+  1AB512  F1 0E                  volume 14
+  1AB514  F3 02                  quantizacao 2
+  1AB516  20 46                  nota F#4 por 32 quadros
+  1AB518  F1 0D                  volume 13
+  1AB51A  20 47                  nota G4 por 32 quadros
+  1AB51C  FD                     ligadura
+  1AB51D  20 42                  nota D4 por 32 quadros
+  1AB51F  10 3B                  nota B3 por 16 quadros
+  1AB521  18 37                  nota G3 por 24 quadros
+  1AB523  FD                     ligadura
+  1AB524  20 42                  nota D4 por 32 quadros
+  1AB526  F1 0B                  volume 11
+  1AB528  20 46                  nota F#4 por 32 quadros
+  1AB52A  08 46                  nota F#4 por 8 quadros
+  1AB52C  F1 0D                  volume 13
+  1AB52E  F3 06                  quantizacao 6
+  1AB530  08 42                  nota D4 por 8 quadros
+  1AB532  FD                     ligadura
+  1AB533  F3 02                  quantizacao 2
+  1AB535  08 46                  nota F#4 por 8 quadros
+  1AB537  FD                     ligadura
+  1AB538  F3 06                  quantizacao 6
+  1AB53A  18 3B                  nota B3 por 24 quadros
+  1AB53C  08 47                  nota G4 por 8 quadros
+  1AB53E  F3 07                  quantizacao 7
+  1AB540  20 37                  nota G3 por 32 quadros
+  1AB542  F3 02                  quantizacao 2
+  1AB544  20 46                  nota F#4 por 32 quadros
+  1AB546  20 47                  nota G4 por 32 quadros
+  1AB548  10 46                  nota F#4 por 16 quadros
+  1AB54A  F1 0D                  volume 13
+  1AB54C  F3 02                  quantizacao 2
+  1AB54E  40 43                  nota D#4 por 64 quadros
+  1AB550  FD                     ligadura
+  1AB551  30 43                  nota D#4 por 48 quadros
+  1AB553  F3 06                  quantizacao 6
+  1AB555  F1 07                  volume 7
+  1AB557  08 34                  nota E3 por 8 quadros
+  1AB559  F3 02                  quantizacao 2
+  1AB55B  F1 08                  volume 8
+  1AB55D  30 43                  nota D#4 por 48 quadros
+  1AB55F  F3 06                  quantizacao 6
+  1AB561  F1 0D                  volume 13
+  1AB563  08 38                  nota G#3 por 8 quadros
+  1AB565  F1 0C                  volume 12
+  1AB567  20 44                  nota E4 por 32 quadros
+  1AB569  F3 02                  quantizacao 2
+  1AB56B  F1 0D                  volume 13
+  1AB56D  08 44                  nota E4 por 8 quadros
+  1AB56F  20 3B                  nota B3 por 32 quadros
+  1AB571  FD                     ligadura
+  1AB572  F1 0D                  volume 13
+  1AB574  F3 06                  quantizacao 6
+  1AB576  18 43                  nota D#4 por 24 quadros
+  1AB578  F3 03                  quantizacao 3
+  1AB57A  08 44                  nota E4 por 8 quadros
+  1AB57C  F3 06                  quantizacao 6
+  1AB57E  10 43                  nota D#4 por 16 quadros
+  1AB580  F3 02                  quantizacao 2
+  1AB582  08 34                  nota E3 por 8 quadros
+  1AB584  20 43                  nota D#4 por 32 quadros
+  1AB586  FD                     ligadura
+  1AB587  20 38                  nota G#3 por 32 quadros
+  1AB589  40 44                  nota E4 por 64 quadros
+  1AB58B  08 3B                  nota B3 por 8 quadros
+  1AB58D  FD                     ligadura
+  1AB58E  F1 0B                  volume 11
+  1AB590  F3 11                  quantizacao 17
+  1AB592  40 34                  nota E3 por 64 quadros
+  1AB594  F1 0C                  volume 12
+  1AB596  30 38                  nota G#3 por 48 quadros
+  1AB598  F3 02                  quantizacao 2
+  1AB59A  F1 08                  volume 8
+  1AB59C  08 43                  nota D#4 por 8 quadros
+  1AB59E  FD                     ligadura
+  1AB59F  F1 0D                  volume 13
+  1AB5A1  30 43                  nota D#4 por 48 quadros
+  1AB5A3  08 43                  nota D#4 por 8 quadros
+  1AB5A5  20 44                  nota E4 por 32 quadros
+  1AB5A7  F3 1F                  quantizacao 31
+  1AB5A9  F1 0B                  volume 11
+  1AB5AB  10 3B                  nota B3 por 16 quadros
+  1AB5AD  FD                     ligadura
+  1AB5AE  F3 06                  quantizacao 6
+  1AB5B0  F1 0D                  volume 13
+  1AB5B2  20 44                  nota E4 por 32 quadros
+  1AB5B4  F1 0C                  volume 12
+  1AB5B6  F3 02                  quantizacao 2
+  1AB5B8  08 3B                  nota B3 por 8 quadros
+  1AB5BA  FD                     ligadura
+  1AB5BB  F3 00                  quantizacao 0
+  1AB5BD  08 43                  nota D#4 por 8 quadros
+  1AB5BF  F3 05                  quantizacao 5
+  1AB5C1  F1 0D                  volume 13
+  1AB5C3  08 44                  nota E4 por 8 quadros
+  1AB5C5  F3 11                  quantizacao 17
+  1AB5C7  18 44                  nota E4 por 24 quadros
+  1AB5C9  F3 10                  quantizacao 16
+  1AB5CB  20 34                  nota E3 por 32 quadros
+  1AB5CD  F3 04                  quantizacao 4
+  1AB5CF  F1 0E                  volume 14
+  1AB5D1  10 43                  nota D#4 por 16 quadros
+  1AB5D3  F3 02                  quantizacao 2
+  1AB5D5  F1 0D                  volume 13
+  1AB5D7  08 38                  nota G#3 por 8 quadros
+  1AB5D9  F3 03                  quantizacao 3
+  1AB5DB  08 43                  nota D#4 por 8 quadros
+  1AB5DD  FD                     ligadura
+  1AB5DE  F1 0D                  volume 13
+  1AB5E0  F3 06                  quantizacao 6
+  1AB5E2  40 34                  nota E3 por 64 quadros
+  1AB5E4  F3 00                  quantizacao 0
+  1AB5E6  10 44                  nota E4 por 16 quadros
+  1AB5E8  F3 04                  quantizacao 4
+  1AB5EA  20 43                  nota D#4 por 32 quadros
+  1AB5EC  F3 02                  quantizacao 2
+  1AB5EE  20 43                  nota D#4 por 32 quadros
+  1AB5F0  F3 04                  quantizacao 4
+  1AB5F2  08 43                  nota D#4 por 8 quadros
+  1AB5F4  FD                     ligadura
+  1AB5F5  F3 06                  quantizacao 6
+  1AB5F7  18 38                  nota G#3 por 24 quadros
+  1AB5F9  F3 10                  quantizacao 16
+  1AB5FB  F1 09                  volume 9
+  1AB5FD  18 3B                  nota B3 por 24 quadros
+  1AB5FF  FD                     ligadura
+  1AB600  F3 06                  quantizacao 6
+  1AB602  F1 0A                  volume 10
+  1AB604  08 44                  nota E4 por 8 quadros
+  1AB606  F1 0D                  volume 13
+  1AB608  F3 06                  quantizacao 6
+  1AB60A  08 44                  nota E4 por 8 quadros
+  1AB60C  F3 02                  quantizacao 2
+  1AB60E  F1 09                  volume 9
+  1AB610  20 43                  nota D#4 por 32 quadros
+  1AB612  FD                     ligadura
+  1AB613  F3 0A                  quantizacao 10
+  1AB615  F1 0D                  volume 13
+  1AB617  10 38                  nota G#3 por 16 quadros
+  1AB619  F3 02                  quantizacao 2
+  1AB61B  08 3B                  nota B3 por 8 quadros
+  1AB61D  FD                     ligadura
+  1AB61E  F3 07                  quantizacao 7
+  1AB620  F1 07                  volume 7
+  1AB622  08 34                  nota E3 por 8 quadros
+  1AB624  F3 06                  quantizacao 6
+  1AB626  08 44                  nota E4 por 8 quadros
+  1AB628  F3 02                  quantizacao 2
+  1AB62A  F1 0D                  volume 13
+  1AB62C  20 43                  nota D#4 por 32 quadros
+  1AB62E  20 43                  nota D#4 por 32 quadros
+  1AB630  F1 0C                  volume 12
+  1AB632  F3 02                  quantizacao 2
+  1AB634  20 47                  nota G4 por 32 quadros
+  1AB636  30 37                  nota G3 por 48 quadros
+  1AB638  08 42                  nota D4 por 8 quadros
+  1AB63A  FD                     ligadura
+  1AB63B  F1 0D                  volume 13
+  1AB63D  20 47                  nota G4 por 32 quadros
+  1AB63F  F1 0C                  volume 12
+  1AB641  08 46                  nota F#4 por 8 quadros
+  1AB643  F3 04                  quantizacao 4
+  1AB645  08 3B                  nota B3 por 8 quadros
+  1AB647  F1 0D                  volume 13
+  1AB649  20 46                  nota F#4 por 32 quadros
+  1AB64B  F1 07                  volume 7
+  1AB64D  20 46                  nota F#4 por 32 quadros
+  1AB64F  FD                     ligadura
+  1AB650  00                     fim
+
+===== FM3  inicio 0x1AB651  volta 0x1AB664  8600 quadros  315 notas
+  1AB651  F2 06 00 00            desafinacao 6 0
+  1AB655  FF F3 04               reverberacao 243 4
+  1AB658  98                     pausa de 24 quadros
+  1AB659  F1 08                  volume 8
+  1AB65B  F8 04 02               panorama_automatico 4 2
+  1AB65E  FC 04 00 02            lfo_do_chip 4 0 2
+  1AB662  F0 00                  instrumento 0
+         -------- a musica volta para ca
+  1AB664  F1 09                  volume 9
+  1AB666  F3 02                  quantizacao 2
+  1AB668  40 40                  nota C4 por 64 quadros
+  1AB66A  40 34                  nota E3 por 64 quadros
+  1AB66C  F3 06                  quantizacao 6
+  1AB66E  40 37                  nota G3 por 64 quadros
+  1AB670  FD                     ligadura
+  1AB671  20 40                  nota C4 por 32 quadros
+  1AB673  F3 02                  quantizacao 2
+  1AB675  40 3B                  nota B3 por 64 quadros
+  1AB677  FD                     ligadura
+  1AB678  20 30                  nota C3 por 32 quadros
+  1AB67A  40 3B                  nota B3 por 64 quadros
+  1AB67C  20 3B                  nota B3 por 32 quadros
+  1AB67E  F1 07                  volume 7
+  1AB680  F3 02                  quantizacao 2
+  1AB682  20 3B                  nota B3 por 32 quadros
+  1AB684  20 30                  nota C3 por 32 quadros
+  1AB686  FD                     ligadura
+  1AB687  20 34                  nota E3 por 32 quadros
+  1AB689  F1 09                  volume 9
+  1AB68B  18 3B                  nota B3 por 24 quadros
+  1AB68D  20 37                  nota G3 por 32 quadros
+  1AB68F  F3 06                  quantizacao 6
+  1AB691  08 37                  nota G3 por 8 quadros
+  1AB693  F3 02                  quantizacao 2
+  1AB695  20 3B                  nota B3 por 32 quadros
+  1AB697  10 40                  nota C4 por 16 quadros
+  1AB699  FD                     ligadura
+  1AB69A  F1 09                  volume 9
+  1AB69C  F3 07                  quantizacao 7
+  1AB69E  10 57                  nota G5 por 16 quadros
+  1AB6A0  FD                     ligadura
+  1AB6A1  F3 02                  quantizacao 2
+  1AB6A3  20 5B                  nota B5 por 32 quadros
+  1AB6A5  18 5B                  nota B5 por 24 quadros
+  1AB6A7  08 54                  nota E5 por 8 quadros
+  1AB6A9  20 50                  nota C5 por 32 quadros
+  1AB6AB  20 5B                  nota B5 por 32 quadros
+  1AB6AD  FD                     ligadura
+  1AB6AE  F3 06                  quantizacao 6
+  1AB6B0  08 60                  nota C6 por 8 quadros
+  1AB6B2  F3 04                  quantizacao 4
+  1AB6B4  08 60                  nota C6 por 8 quadros
+  1AB6B6  F1 09                  volume 9
+  1AB6B8  F3 06                  quantizacao 6
+  1AB6BA  08 38                  nota G#3 por 8 quadros
+  1AB6BC  F3 02                  quantizacao 2
+  1AB6BE  08 28                  nota G#2 por 8 quadros
+  1AB6C0  F3 06                  quantizacao 6
+  1AB6C2  F1 03                  volume 3
+  1AB6C4  20 38                  nota G#3 por 32 quadros
+  1AB6C6  F3 02                  quantizacao 2
+  1AB6C8  F1 09                  volume 9
+  1AB6CA  40 37                  nota G3 por 64 quadros
+  1AB6CC  30 37                  nota G3 por 48 quadros
+  1AB6CE  F1 04                  volume 4
+  1AB6D0  30 33                  nota D#3 por 48 quadros
+  1AB6D2  FD                     ligadura
+  1AB6D3  F1 08                  volume 8
+  1AB6D5  20 30                  nota C3 por 32 quadros
+  1AB6D7  F1 09                  volume 9
+  1AB6D9  08 37                  nota G3 por 8 quadros
+  1AB6DB  FD                     ligadura
+  1AB6DC  F1 09                  volume 9
+  1AB6DE  F3 02                  quantizacao 2
+  1AB6E0  20 37                  nota G3 por 32 quadros
+  1AB6E2  FD                     ligadura
+  1AB6E3  08 30                  nota C3 por 8 quadros
+  1AB6E5  F3 03                  quantizacao 3
+  1AB6E7  08 37                  nota G3 por 8 quadros
+  1AB6E9  F3 02                  quantizacao 2
+  1AB6EB  F1 04                  volume 4
+  1AB6ED  40 38                  nota G#3 por 64 quadros
+  1AB6EF  F1 09                  volume 9
+  1AB6F1  10 38                  nota G#3 por 16 quadros
+  1AB6F3  F3 06                  quantizacao 6
+  1AB6F5  20 33                  nota D#3 por 32 quadros
+  1AB6F7  FD                     ligadura
+  1AB6F8  F3 02                  quantizacao 2
+  1AB6FA  18 28                  nota G#2 por 24 quadros
+  1AB6FC  F3 06                  quantizacao 6
+  1AB6FE  F1 05                  volume 5
+  1AB700  08 37                  nota G3 por 8 quadros
+  1AB702  F1 09                  volume 9
+  1AB704  F3 06                  quantizacao 6
+  1AB706  20 36                  nota F#3 por 32 quadros
+  1AB708  FD                     ligadura
+  1AB709  F3 0F                  quantizacao 15
+  1AB70B  40 3B                  nota B3 por 64 quadros
+  1AB70D  F3 02                  quantizacao 2
+  1AB70F  08 3B                  nota B3 por 8 quadros
+  1AB711  F3 1F                  quantizacao 31
+  1AB713  F1 07                  volume 7
+  1AB715  20 2B                  nota B2 por 32 quadros
+  1AB717  F3 02                  quantizacao 2
+  1AB719  F1 04                  volume 4
+  1AB71B  10 3A                  nota A#3 por 16 quadros
+  1AB71D  FD                     ligadura
+  1AB71E  F3 05                  quantizacao 5
+  1AB720  F1 09                  volume 9
+  1AB722  08 33                  nota D#3 por 8 quadros
+  1AB724  F3 0C                  quantizacao 12
+  1AB726  F1 08                  volume 8
+  1AB728  30 3A                  nota A#3 por 48 quadros
+  1AB72A  F3 11                  quantizacao 17
+  1AB72C  F1 07                  volume 7
+  1AB72E  30 3A                  nota A#3 por 48 quadros
+  1AB730  F1 09                  volume 9
+  1AB732  F3 10                  quantizacao 16
+  1AB734  20 36                  nota F#3 por 32 quadros
+  1AB736  FD                     ligadura
+  1AB737  F3 04                  quantizacao 4
+  1AB739  08 3B                  nota B3 por 8 quadros
+  1AB73B  F3 02                  quantizacao 2
+  1AB73D  08 33                  nota D#3 por 8 quadros
+  1AB73F  10 2B                  nota B2 por 16 quadros
+  1AB741  F3 03                  quantizacao 3
+  1AB743  F1 05                  volume 5
+  1AB745  08 3B                  nota B3 por 8 quadros
+  1AB747  F3 11                  quantizacao 17
+  1AB749  F1 09                  volume 9
+  1AB74B  18 3A                  nota A#3 por 24 quadros
+  1AB74D  FD                     ligadura
+  1AB74E  F3 00                  quantizacao 0
+  1AB750  08 3A                  nota A#3 por 8 quadros
+  1AB752  F3 05                  quantizacao 5
+  1AB754  08 3A                  nota A#3 por 8 quadros
+  1AB756  F1 05                  volume 5
+  1AB758  F3 10                  quantizacao 16
+  1AB75A  40 40                  nota C4 por 64 quadros
+  1AB75C  F3 04                  quantizacao 4
+  1AB75E  F1 09                  volume 9
+  1AB760  08 3B                  nota B3 por 8 quadros
+  1AB762  F3 02                  quantizacao 2
+  1AB764  08 34                  nota E3 por 8 quadros
+  1AB766  18 30                  nota C3 por 24 quadros
+  1AB768  F3 0E                  quantizacao 14
+  1AB76A  F1 06                  volume 6
+  1AB76C  10 37                  nota G3 por 16 quadros
+  1AB76E  FD                     ligadura
+  1AB76F  F3 08                  quantizacao 8
+  1AB771  F1 09                  volume 9
+  1AB773  20 3B                  nota B3 por 32 quadros
+  1AB775  FD                     ligadura
+  1AB776  F3 06                  quantizacao 6
+  1AB778  20 40                  nota C4 por 32 quadros
+  1AB77A  F3 00                  quantizacao 0
+  1AB77C  18 3B                  nota B3 por 24 quadros
+  1AB77E  F1 03                  volume 3
+  1AB780  F3 07                  quantizacao 7
+  1AB782  08 37                  nota G3 por 8 quadros
+  1AB784  F3 06                  quantizacao 6
+  1AB786  F1 09                  volume 9
+  1AB788  20 38                  nota G#3 por 32 quadros
+  1AB78A  F3 02                  quantizacao 2
+  1AB78C  08 38                  nota G#3 por 8 quadros
+  1AB78E  F3 0A                  quantizacao 10
+  1AB790  10 28                  nota G#2 por 16 quadros
+  1AB792  F3 02                  quantizacao 2
+  1AB794  F1 05                  volume 5
+  1AB796  08 30                  nota C3 por 8 quadros
+  1AB798  F1 09                  volume 9
+  1AB79A  20 37                  nota G3 por 32 quadros
+  1AB79C  20 37                  nota G3 por 32 quadros
+  1AB79E  FD                     ligadura
+  1AB79F  F3 06                  quantizacao 6
+  1AB7A1  08 33                  nota D#3 por 8 quadros
+  1AB7A3  FD                     ligadura
+  1AB7A4  F1 09                  volume 9
+  1AB7A6  F3 02                  quantizacao 2
+  1AB7A8  20 30                  nota C3 por 32 quadros
+  1AB7AA  F3 01                  quantizacao 1
+  1AB7AC  F1 04                  volume 4
+  1AB7AE  08 38                  nota G#3 por 8 quadros
+  1AB7B0  F3 02                  quantizacao 2
+  1AB7B2  F1 09                  volume 9
+  1AB7B4  08 37                  nota G3 por 8 quadros
+  1AB7B6  F3 14                  quantizacao 20
+  1AB7B8  20 33                  nota D#3 por 32 quadros
+  1AB7BA  FD                     ligadura
+  1AB7BB  F3 18                  quantizacao 24
+  1AB7BD  F1 0A                  volume 10
+  1AB7BF  30 38                  nota G#3 por 48 quadros
+  1AB7C1  F3 05                  quantizacao 5
+  1AB7C3  F1 08                  volume 8
+  1AB7C5  20 37                  nota G3 por 32 quadros
+  1AB7C7  F3 0E                  quantizacao 14
+  1AB7C9  F1 03                  volume 3
+  1AB7CB  20 37                  nota G3 por 32 quadros
+  1AB7CD  FD                     ligadura
+  1AB7CE  F3 03                  quantizacao 3
+  1AB7D0  F1 0A                  volume 10
+  1AB7D2  08 28                  nota G#2 por 8 quadros
+  1AB7D4  F1 09                  volume 9
+  1AB7D6  F3 02                  quantizacao 2
+  1AB7D8  40 45                  nota F4 por 64 quadros
+  1AB7DA  40 39                  nota A3 por 64 quadros
+  1AB7DC  F3 06                  quantizacao 6
+  1AB7DE  40 40                  nota C4 por 64 quadros
+  1AB7E0  FD                     ligadura
+  1AB7E1  20 45                  nota F4 por 32 quadros
+  1AB7E3  F3 02                  quantizacao 2
+  1AB7E5  40 44                  nota E4 por 64 quadros
+  1AB7E7  FD                     ligadura
+  1AB7E8  20 35                  nota F3 por 32 quadros
+  1AB7EA  40 44                  nota E4 por 64 quadros
+  1AB7EC  20 44                  nota E4 por 32 quadros
+  1AB7EE  F1 07                  volume 7
+  1AB7F0  F3 02                  quantizacao 2
+  1AB7F2  20 44                  nota E4 por 32 quadros
+  1AB7F4  20 35                  nota F3 por 32 quadros
+  1AB7F6  FD                     ligadura
+  1AB7F7  20 39                  nota A3 por 32 quadros
+  1AB7F9  F1 09                  volume 9
+  1AB7FB  18 44                  nota E4 por 24 quadros
+  1AB7FD  20 40                  nota C4 por 32 quadros
+  1AB7FF  F3 06                  quantizacao 6
+  1AB801  08 40                  nota C4 por 8 quadros
+  1AB803  F3 02                  quantizacao 2
+  1AB805  20 44                  nota E4 por 32 quadros
+  1AB807  10 45                  nota F4 por 16 quadros
+  1AB809  FD                     ligadura
+  1AB80A  F1 09                  volume 9
+  1AB80C  F3 07                  quantizacao 7
+  1AB80E  10 40                  nota C4 por 16 quadros
+  1AB810  FD                     ligadura
+  1AB811  F3 02                  quantizacao 2
+  1AB813  20 44                  nota E4 por 32 quadros
+  1AB815  18 44                  nota E4 por 24 quadros
+  1AB817  08 39                  nota A3 por 8 quadros
+  1AB819  20 35                  nota F3 por 32 quadros
+  1AB81B  20 44                  nota E4 por 32 quadros
+  1AB81D  FD                     ligadura
+  1AB81E  F3 06                  quantizacao 6
+  1AB820  08 45                  nota F4 por 8 quadros
+  1AB822  F3 04                  quantizacao 4
+  1AB824  08 45                  nota F4 por 8 quadros
+  1AB826  F1 09                  volume 9
+  1AB828  F3 06                  quantizacao 6
+  1AB82A  08 35                  nota F3 por 8 quadros
+  1AB82C  F3 02                  quantizacao 2
+  1AB82E  08 25                  nota F2 por 8 quadros
+  1AB830  F3 06                  quantizacao 6
+  1AB832  F1 03                  volume 3
+  1AB834  20 35                  nota F3 por 32 quadros
+  1AB836  F3 02                  quantizacao 2
+  1AB838  F1 09                  volume 9
+  1AB83A  40 34                  nota E3 por 64 quadros
+  1AB83C  30 34                  nota E3 por 48 quadros
+  1AB83E  F1 04                  volume 4
+  1AB840  30 30                  nota C3 por 48 quadros
+  1AB842  FD                     ligadura
+  1AB843  F1 08                  volume 8
+  1AB845  20 29                  nota A2 por 32 quadros
+  1AB847  F1 09                  volume 9
+  1AB849  08 34                  nota E3 por 8 quadros
+  1AB84B  FD                     ligadura
+  1AB84C  F1 09                  volume 9
+  1AB84E  F3 02                  quantizacao 2
+  1AB850  20 5B                  nota B5 por 32 quadros
+  1AB852  FD                     ligadura
+  1AB853  08 54                  nota E5 por 8 quadros
+  1AB855  F3 03                  quantizacao 3
+  1AB857  08 5B                  nota B5 por 8 quadros
+  1AB859  F3 02                  quantizacao 2
+  1AB85B  F1 04                  volume 4
+  1AB85D  40 60                  nota C6 por 64 quadros
+  1AB85F  F1 09                  volume 9
+  1AB861  10 60                  nota C6 por 16 quadros
+  1AB863  F3 06                  quantizacao 6
+  1AB865  20 57                  nota G5 por 32 quadros
+  1AB867  FD                     ligadura
+  1AB868  F3 02                  quantizacao 2
+  1AB86A  18 50                  nota C5 por 24 quadros
+  1AB86C  F3 06                  quantizacao 6
+  1AB86E  F1 05                  volume 5
+  1AB870  08 5B                  nota B5 por 8 quadros
+  1AB872  F1 09                  volume 9
+  1AB874  F3 06                  quantizacao 6
+  1AB876  20 57                  nota G5 por 32 quadros
+  1AB878  FD                     ligadura
+  1AB879  F3 0F                  quantizacao 15
+  1AB87B  40 60                  nota C6 por 64 quadros
+  1AB87D  F3 02                  quantizacao 2
+  1AB87F  08 60                  nota C6 por 8 quadros
+  1AB881  F3 1F                  quantizacao 31
+  1AB883  F1 07                  volume 7
+  1AB885  20 50                  nota C5 por 32 quadros
+  1AB887  F3 02                  quantizacao 2
+  1AB889  F1 04                  volume 4
+  1AB88B  10 5B                  nota B5 por 16 quadros
+  1AB88D  FD                     ligadura
+  1AB88E  F3 05                  quantizacao 5
+  1AB890  F1 09                  volume 9
+  1AB892  08 54                  nota E5 por 8 quadros
+  1AB894  F3 0C                  quantizacao 12
+  1AB896  F1 08                  volume 8
+  1AB898  30 5B                  nota B5 por 48 quadros
+  1AB89A  F3 11                  quantizacao 17
+  1AB89C  F1 07                  volume 7
+  1AB89E  30 5B                  nota B5 por 48 quadros
+  1AB8A0  F1 09                  volume 9
+  1AB8A2  F3 10                  quantizacao 16
+  1AB8A4  20 37                  nota G3 por 32 quadros
+  1AB8A6  FD                     ligadura
+  1AB8A7  F3 04                  quantizacao 4
+  1AB8A9  08 40                  nota C4 por 8 quadros
+  1AB8AB  F3 02                  quantizacao 2
+  1AB8AD  08 34                  nota E3 por 8 quadros
+  1AB8AF  10 30                  nota C3 por 16 quadros
+  1AB8B1  F3 03                  quantizacao 3
+  1AB8B3  F1 05                  volume 5
+  1AB8B5  08 40                  nota C4 por 8 quadros
+  1AB8B7  F3 11                  quantizacao 17
+  1AB8B9  F1 09                  volume 9
+  1AB8BB  18 3B                  nota B3 por 24 quadros
+  1AB8BD  FD                     ligadura
+  1AB8BE  F3 00                  quantizacao 0
+  1AB8C0  08 3B                  nota B3 por 8 quadros
+  1AB8C2  F3 05                  quantizacao 5
+  1AB8C4  08 3B                  nota B3 por 8 quadros
+  1AB8C6  F1 05                  volume 5
+  1AB8C8  F3 10                  quantizacao 16
+  1AB8CA  40 40                  nota C4 por 64 quadros
+  1AB8CC  F3 04                  quantizacao 4
+  1AB8CE  F1 09                  volume 9
+  1AB8D0  08 3B                  nota B3 por 8 quadros
+  1AB8D2  F3 02                  quantizacao 2
+  1AB8D4  08 34                  nota E3 por 8 quadros
+  1AB8D6  18 30                  nota C3 por 24 quadros
+  1AB8D8  F3 0E                  quantizacao 14
+  1AB8DA  F1 06                  volume 6
+  1AB8DC  10 37                  nota G3 por 16 quadros
+  1AB8DE  FD                     ligadura
+  1AB8DF  F3 08                  quantizacao 8
+  1AB8E1  F1 09                  volume 9
+  1AB8E3  20 3B                  nota B3 por 32 quadros
+  1AB8E5  FD                     ligadura
+  1AB8E6  F3 06                  quantizacao 6
+  1AB8E8  20 40                  nota C4 por 32 quadros
+  1AB8EA  F3 00                  quantizacao 0
+  1AB8EC  18 3B                  nota B3 por 24 quadros
+  1AB8EE  F1 03                  volume 3
+  1AB8F0  F3 07                  quantizacao 7
+  1AB8F2  08 5B                  nota B5 por 8 quadros
+  1AB8F4  F3 06                  quantizacao 6
+  1AB8F6  F1 09                  volume 9
+  1AB8F8  20 60                  nota C6 por 32 quadros
+  1AB8FA  F3 02                  quantizacao 2
+  1AB8FC  08 60                  nota C6 por 8 quadros
+  1AB8FE  F3 0A                  quantizacao 10
+  1AB900  10 50                  nota C5 por 16 quadros
+  1AB902  F3 02                  quantizacao 2
+  1AB904  F1 05                  volume 5
+  1AB906  08 54                  nota E5 por 8 quadros
+  1AB908  F1 09                  volume 9
+  1AB90A  20 5B                  nota B5 por 32 quadros
+  1AB90C  20 5B                  nota B5 por 32 quadros
+  1AB90E  FD                     ligadura
+  1AB90F  F3 06                  quantizacao 6
+  1AB911  08 57                  nota G5 por 8 quadros
+  1AB913  FD                     ligadura
+  1AB914  F1 09                  volume 9
+  1AB916  F3 02                  quantizacao 2
+  1AB918  20 54                  nota E5 por 32 quadros
+  1AB91A  F3 01                  quantizacao 1
+  1AB91C  F1 04                  volume 4
+  1AB91E  08 60                  nota C6 por 8 quadros
+  1AB920  F3 02                  quantizacao 2
+  1AB922  F1 09                  volume 9
+  1AB924  08 5B                  nota B5 por 8 quadros
+  1AB926  F3 14                  quantizacao 20
+  1AB928  20 57                  nota G5 por 32 quadros
+  1AB92A  FD                     ligadura
+  1AB92B  F3 18                  quantizacao 24
+  1AB92D  F1 0A                  volume 10
+  1AB92F  30 60                  nota C6 por 48 quadros
+  1AB931  F3 05                  quantizacao 5
+  1AB933  F1 08                  volume 8
+  1AB935  20 5B                  nota B5 por 32 quadros
+  1AB937  F3 0E                  quantizacao 14
+  1AB939  F1 03                  volume 3
+  1AB93B  20 5B                  nota B5 por 32 quadros
+  1AB93D  FD                     ligadura
+  1AB93E  F3 03                  quantizacao 3
+  1AB940  F1 0A                  volume 10
+  1AB942  08 50                  nota C5 por 8 quadros
+  1AB944  F1 09                  volume 9
+  1AB946  F3 02                  quantizacao 2
+  1AB948  40 50                  nota C5 por 64 quadros
+  1AB94A  40 44                  nota E4 por 64 quadros
+  1AB94C  F3 06                  quantizacao 6
+  1AB94E  40 47                  nota G4 por 64 quadros
+  1AB950  FD                     ligadura
+  1AB951  20 50                  nota C5 por 32 quadros
+  1AB953  F3 02                  quantizacao 2
+  1AB955  40 4B                  nota B4 por 64 quadros
+  1AB957  FD                     ligadura
+  1AB958  20 40                  nota C4 por 32 quadros
+  1AB95A  40 4B                  nota B4 por 64 quadros
+  1AB95C  20 4B                  nota B4 por 32 quadros
+  1AB95E  F1 07                  volume 7
+  1AB960  F3 02                  quantizacao 2
+  1AB962  20 4B                  nota B4 por 32 quadros
+  1AB964  20 40                  nota C4 por 32 quadros
+  1AB966  FD                     ligadura
+  1AB967  20 44                  nota E4 por 32 quadros
+  1AB969  F1 09                  volume 9
+  1AB96B  18 4B                  nota B4 por 24 quadros
+  1AB96D  20 47                  nota G4 por 32 quadros
+  1AB96F  F3 06                  quantizacao 6
+  1AB971  08 47                  nota G4 por 8 quadros
+  1AB973  F3 02                  quantizacao 2
+  1AB975  20 4B                  nota B4 por 32 quadros
+  1AB977  10 50                  nota C5 por 16 quadros
+  1AB979  FD                     ligadura
+  1AB97A  F1 09                  volume 9
+  1AB97C  F3 07                  quantizacao 7
+  1AB97E  10 42                  nota D4 por 16 quadros
+  1AB980  FD                     ligadura
+  1AB981  F3 02                  quantizacao 2
+  1AB983  20 46                  nota F#4 por 32 quadros
+  1AB985  18 46                  nota F#4 por 24 quadros
+  1AB987  08 3B                  nota B3 por 8 quadros
+  1AB989  20 37                  nota G3 por 32 quadros
+  1AB98B  20 46                  nota F#4 por 32 quadros
+  1AB98D  FD                     ligadura
+  1AB98E  F3 06                  quantizacao 6
+  1AB990  08 47                  nota G4 por 8 quadros
+  1AB992  F3 04                  quantizacao 4
+  1AB994  08 47                  nota G4 por 8 quadros
+  1AB996  F1 09                  volume 9
+  1AB998  F3 06                  quantizacao 6
+  1AB99A  08 44                  nota E4 por 8 quadros
+  1AB99C  F3 02                  quantizacao 2
+  1AB99E  08 34                  nota E3 por 8 quadros
+  1AB9A0  F3 06                  quantizacao 6
+  1AB9A2  F1 03                  volume 3
+  1AB9A4  20 44                  nota E4 por 32 quadros
+  1AB9A6  F3 02                  quantizacao 2
+  1AB9A8  F1 09                  volume 9
+  1AB9AA  40 43                  nota D#4 por 64 quadros
+  1AB9AC  30 43                  nota D#4 por 48 quadros
+  1AB9AE  F1 04                  volume 4
+  1AB9B0  30 3B                  nota B3 por 48 quadros
+  1AB9B2  FD                     ligadura
+  1AB9B3  F1 08                  volume 8
+  1AB9B5  20 38                  nota G#3 por 32 quadros
+  1AB9B7  F1 09                  volume 9
+  1AB9B9  08 43                  nota D#4 por 8 quadros
+  1AB9BB  FD                     ligadura
+  1AB9BC  F1 09                  volume 9
+  1AB9BE  F3 02                  quantizacao 2
+  1AB9C0  20 46                  nota F#4 por 32 quadros
+  1AB9C2  FD                     ligadura
+  1AB9C3  08 3B                  nota B3 por 8 quadros
+  1AB9C5  F3 03                  quantizacao 3
+  1AB9C7  08 46                  nota F#4 por 8 quadros
+  1AB9C9  F3 02                  quantizacao 2
+  1AB9CB  F1 04                  volume 4
+  1AB9CD  40 47                  nota G4 por 64 quadros
+  1AB9CF  F1 09                  volume 9
+  1AB9D1  10 47                  nota G4 por 16 quadros
+  1AB9D3  F3 06                  quantizacao 6
+  1AB9D5  20 42                  nota D4 por 32 quadros
+  1AB9D7  FD                     ligadura
+  1AB9D8  F3 02                  quantizacao 2
+  1AB9DA  18 37                  nota G3 por 24 quadros
+  1AB9DC  F3 06                  quantizacao 6
+  1AB9DE  F1 05                  volume 5
+  1AB9E0  08 46                  nota F#4 por 8 quadros
+  1AB9E2  F1 09                  volume 9
+  1AB9E4  F3 06                  quantizacao 6
+  1AB9E6  20 3B                  nota B3 por 32 quadros
+  1AB9E8  FD                     ligadura
+  1AB9E9  F3 0F                  quantizacao 15
+  1AB9EB  40 44                  nota E4 por 64 quadros
+  1AB9ED  F3 02                  quantizacao 2
+  1AB9EF  08 44                  nota E4 por 8 quadros
+  1AB9F1  F3 1F                  quantizacao 31
+  1AB9F3  F1 07                  volume 7
+  1AB9F5  20 34                  nota E3 por 32 quadros
+  1AB9F7  F3 02                  quantizacao 2
+  1AB9F9  F1 04                  volume 4
+  1AB9FB  10 43                  nota D#4 por 16 quadros
+  1AB9FD  FD                     ligadura
+  1AB9FE  F3 05                  quantizacao 5
+  1ABA00  F1 09                  volume 9
+  1ABA02  08 38                  nota G#3 por 8 quadros
+  1ABA04  F3 0C                  quantizacao 12
+  1ABA06  F1 08                  volume 8
+  1ABA08  30 43                  nota D#4 por 48 quadros
+  1ABA0A  F3 11                  quantizacao 17
+  1ABA0C  F1 07                  volume 7
+  1ABA0E  30 43                  nota D#4 por 48 quadros
+  1ABA10  F1 09                  volume 9
+  1ABA12  F3 10                  quantizacao 16
+  1ABA14  20 3B                  nota B3 por 32 quadros
+  1ABA16  FD                     ligadura
+  1ABA17  F3 04                  quantizacao 4
+  1ABA19  08 44                  nota E4 por 8 quadros
+  1ABA1B  F3 02                  quantizacao 2
+  1ABA1D  08 38                  nota G#3 por 8 quadros
+  1ABA1F  10 34                  nota E3 por 16 quadros
+  1ABA21  F3 03                  quantizacao 3
+  1ABA23  F1 05                  volume 5
+  1ABA25  08 44                  nota E4 por 8 quadros
+  1ABA27  F3 11                  quantizacao 17
+  1ABA29  F1 09                  volume 9
+  1ABA2B  18 43                  nota D#4 por 24 quadros
+  1ABA2D  FD                     ligadura
+  1ABA2E  F3 00                  quantizacao 0
+  1ABA30  08 43                  nota D#4 por 8 quadros
+  1ABA32  F3 05                  quantizacao 5
+  1ABA34  08 43                  nota D#4 por 8 quadros
+  1ABA36  F1 05                  volume 5
+  1ABA38  F3 10                  quantizacao 16
+  1ABA3A  40 50                  nota C5 por 64 quadros
+  1ABA3C  F3 04                  quantizacao 4
+  1ABA3E  F1 09                  volume 9
+  1ABA40  08 4B                  nota B4 por 8 quadros
+  1ABA42  F3 02                  quantizacao 2
+  1ABA44  08 44                  nota E4 por 8 quadros
+  1ABA46  18 40                  nota C4 por 24 quadros
+  1ABA48  F3 0E                  quantizacao 14
+  1ABA4A  F1 06                  volume 6
+  1ABA4C  10 47                  nota G4 por 16 quadros
+  1ABA4E  FD                     ligadura
+  1ABA4F  F3 08                  quantizacao 8
+  1ABA51  F1 09                  volume 9
+  1ABA53  20 4B                  nota B4 por 32 quadros
+  1ABA55  FD                     ligadura
+  1ABA56  F3 06                  quantizacao 6
+  1ABA58  20 50                  nota C5 por 32 quadros
+  1ABA5A  F3 00                  quantizacao 0
+  1ABA5C  18 4B                  nota B4 por 24 quadros
+  1ABA5E  F1 03                  volume 3
+  1ABA60  F3 07                  quantizacao 7
+  1ABA62  08 44                  nota E4 por 8 quadros
+  1ABA64  F3 06                  quantizacao 6
+  1ABA66  F1 09                  volume 9
+  1ABA68  20 45                  nota F4 por 32 quadros
+  1ABA6A  F3 02                  quantizacao 2
+  1ABA6C  08 45                  nota F4 por 8 quadros
+  1ABA6E  F3 0A                  quantizacao 10
+  1ABA70  10 35                  nota F3 por 16 quadros
+  1ABA72  F3 02                  quantizacao 2
+  1ABA74  F1 05                  volume 5
+  1ABA76  08 39                  nota A3 por 8 quadros
+  1ABA78  F1 09                  volume 9
+  1ABA7A  20 44                  nota E4 por 32 quadros
+  1ABA7C  20 44                  nota E4 por 32 quadros
+  1ABA7E  FD                     ligadura
+  1ABA7F  F3 06                  quantizacao 6
+  1ABA81  08 40                  nota C4 por 8 quadros
+  1ABA83  FD                     ligadura
+  1ABA84  F1 09                  volume 9
+  1ABA86  F3 02                  quantizacao 2
+  1ABA88  20 38                  nota G#3 por 32 quadros
+  1ABA8A  F3 01                  quantizacao 1
+  1ABA8C  F1 04                  volume 4
+  1ABA8E  08 44                  nota E4 por 8 quadros
+  1ABA90  F3 02                  quantizacao 2
+  1ABA92  F1 09                  volume 9
+  1ABA94  08 43                  nota D#4 por 8 quadros
+  1ABA96  F3 14                  quantizacao 20
+  1ABA98  20 3B                  nota B3 por 32 quadros
+  1ABA9A  FD                     ligadura
+  1ABA9B  F3 18                  quantizacao 24
+  1ABA9D  F1 0A                  volume 10
+  1ABA9F  30 44                  nota E4 por 48 quadros
+  1ABAA1  F3 05                  quantizacao 5
+  1ABAA3  F1 08                  volume 8
+  1ABAA5  20 43                  nota D#4 por 32 quadros
+  1ABAA7  F3 0E                  quantizacao 14
+  1ABAA9  F1 03                  volume 3
+  1ABAAB  20 43                  nota D#4 por 32 quadros
+  1ABAAD  FD                     ligadura
+  1ABAAE  F3 03                  quantizacao 3
+  1ABAB0  F1 0A                  volume 10
+  1ABAB2  08 34                  nota E3 por 8 quadros
+  1ABAB4  F1 09                  volume 9
+  1ABAB6  F3 02                  quantizacao 2
+  1ABAB8  40 44                  nota E4 por 64 quadros
+  1ABABA  40 38                  nota G#3 por 64 quadros
+  1ABABC  F3 06                  quantizacao 6
+  1ABABE  40 3B                  nota B3 por 64 quadros
+  1ABAC0  FD                     ligadura
+  1ABAC1  20 44                  nota E4 por 32 quadros
+  1ABAC3  F3 02                  quantizacao 2
+  1ABAC5  40 43                  nota D#4 por 64 quadros
+  1ABAC7  FD                     ligadura
+  1ABAC8  20 34                  nota E3 por 32 quadros
+  1ABACA  40 43                  nota D#4 por 64 quadros
+  1ABACC  20 43                  nota D#4 por 32 quadros
+  1ABACE  F1 07                  volume 7
+  1ABAD0  F3 02                  quantizacao 2
+  1ABAD2  20 40                  nota C4 por 32 quadros
+  1ABAD4  20 31                  nota C#3 por 32 quadros
+  1ABAD6  FD                     ligadura
+  1ABAD7  20 35                  nota F3 por 32 quadros
+  1ABAD9  F1 09                  volume 9
+  1ABADB  18 40                  nota C4 por 24 quadros
+  1ABADD  20 38                  nota G#3 por 32 quadros
+  1ABADF  F3 06                  quantizacao 6
+  1ABAE1  08 38                  nota G#3 por 8 quadros
+  1ABAE3  F3 02                  quantizacao 2
+  1ABAE5  20 40                  nota C4 por 32 quadros
+  1ABAE7  10 41                  nota C#4 por 16 quadros
+  1ABAE9  FD                     ligadura
+  1ABAEA  F1 09                  volume 9
+  1ABAEC  F3 07                  quantizacao 7
+  1ABAEE  10 42                  nota D4 por 16 quadros
+  1ABAF0  FD                     ligadura
+  1ABAF1  F3 02                  quantizacao 2
+  1ABAF3  20 46                  nota F#4 por 32 quadros
+  1ABAF5  18 46                  nota F#4 por 24 quadros
+  1ABAF7  08 3B                  nota B3 por 8 quadros
+  1ABAF9  20 37                  nota G3 por 32 quadros
+  1ABAFB  20 46                  nota F#4 por 32 quadros
+  1ABAFD  FD                     ligadura
+  1ABAFE  F3 06                  quantizacao 6
+  1ABB00  08 47                  nota G4 por 8 quadros
+  1ABB02  F3 04                  quantizacao 4
+  1ABB04  08 47                  nota G4 por 8 quadros
+  1ABB06  F1 09                  volume 9
+  1ABB08  F3 06                  quantizacao 6
+  1ABB0A  08 47                  nota G4 por 8 quadros
+  1ABB0C  F3 02                  quantizacao 2
+  1ABB0E  08 37                  nota G3 por 8 quadros
+  1ABB10  F3 06                  quantizacao 6
+  1ABB12  F1 03                  volume 3
+  1ABB14  20 47                  nota G4 por 32 quadros
+  1ABB16  F3 02                  quantizacao 2
+  1ABB18  F1 09                  volume 9
+  1ABB1A  40 46                  nota F#4 por 64 quadros
+  1ABB1C  30 46                  nota F#4 por 48 quadros
+  1ABB1E  F1 04                  volume 4
+  1ABB20  30 42                  nota D4 por 48 quadros
+  1ABB22  FD                     ligadura
+  1ABB23  F1 08                  volume 8
+  1ABB25  20 3B                  nota B3 por 32 quadros
+  1ABB27  F1 09                  volume 9
+  1ABB29  08 46                  nota F#4 por 8 quadros
+  1ABB2B  FD                     ligadura
+  1ABB2C  F1 09                  volume 9
+  1ABB2E  F3 02                  quantizacao 2
+  1ABB30  20 44                  nota E4 por 32 quadros
+  1ABB32  FD                     ligadura
+  1ABB33  08 39                  nota A3 por 8 quadros
+  1ABB35  F3 03                  quantizacao 3
+  1ABB37  08 44                  nota E4 por 8 quadros
+  1ABB39  F3 02                  quantizacao 2
+  1ABB3B  F1 04                  volume 4
+  1ABB3D  40 45                  nota F4 por 64 quadros
+  1ABB3F  F1 09                  volume 9
+  1ABB41  10 45                  nota F4 por 16 quadros
+  1ABB43  F3 06                  quantizacao 6
+  1ABB45  20 40                  nota C4 por 32 quadros
+  1ABB47  FD                     ligadura
+  1ABB48  F3 02                  quantizacao 2
+  1ABB4A  18 35                  nota F3 por 24 quadros
+  1ABB4C  F3 06                  quantizacao 6
+  1ABB4E  F1 05                  volume 5
+  1ABB50  08 44                  nota E4 por 8 quadros
+  1ABB52  F1 09                  volume 9
+  1ABB54  F3 06                  quantizacao 6
+  1ABB56  20 42                  nota D4 por 32 quadros
+  1ABB58  FD                     ligadura
+  1ABB59  F3 0F                  quantizacao 15
+  1ABB5B  40 47                  nota G4 por 64 quadros
+  1ABB5D  F3 02                  quantizacao 2
+  1ABB5F  08 47                  nota G4 por 8 quadros
+  1ABB61  F3 1F                  quantizacao 31
+  1ABB63  F1 07                  volume 7
+  1ABB65  20 37                  nota G3 por 32 quadros
+  1ABB67  F3 02                  quantizacao 2
+  1ABB69  F1 04                  volume 4
+  1ABB6B  10 46                  nota F#4 por 16 quadros
+  1ABB6D  FD                     ligadura
+  1ABB6E  F3 05                  quantizacao 5
+  1ABB70  F1 09                  volume 9
+  1ABB72  08 3B                  nota B3 por 8 quadros
+  1ABB74  F3 0C                  quantizacao 12
+  1ABB76  F1 08                  volume 8
+  1ABB78  30 46                  nota F#4 por 48 quadros
+  1ABB7A  F3 11                  quantizacao 17
+  1ABB7C  F1 07                  volume 7
+  1ABB7E  30 46                  nota F#4 por 48 quadros
+  1ABB80  F1 09                  volume 9
+  1ABB82  F3 10                  quantizacao 16
+  1ABB84  20 38                  nota G#3 por 32 quadros
+  1ABB86  FD                     ligadura
+  1ABB87  F3 04                  quantizacao 4
+  1ABB89  08 41                  nota C#4 por 8 quadros
+  1ABB8B  F3 02                  quantizacao 2
+  1ABB8D  08 35                  nota F3 por 8 quadros
+  1ABB8F  10 31                  nota C#3 por 16 quadros
+  1ABB91  F3 03                  quantizacao 3
+  1ABB93  F1 05                  volume 5
+  1ABB95  08 41                  nota C#4 por 8 quadros
+  1ABB97  F3 11                  quantizacao 17
+  1ABB99  F1 09                  volume 9
+  1ABB9B  18 40                  nota C4 por 24 quadros
+  1ABB9D  FD                     ligadura
+  1ABB9E  F3 00                  quantizacao 0
+  1ABBA0  08 40                  nota C4 por 8 quadros
+  1ABBA2  F3 05                  quantizacao 5
+  1ABBA4  08 40                  nota C4 por 8 quadros
+  1ABBA6  F1 05                  volume 5
+  1ABBA8  F3 10                  quantizacao 16
+  1ABBAA  40 47                  nota G4 por 64 quadros
+  1ABBAC  F3 04                  quantizacao 4
+  1ABBAE  F1 09                  volume 9
+  1ABBB0  08 46                  nota F#4 por 8 quadros
+  1ABBB2  F3 02                  quantizacao 2
+  1ABBB4  08 3B                  nota B3 por 8 quadros
+  1ABBB6  18 37                  nota G3 por 24 quadros
+  1ABBB8  F3 0E                  quantizacao 14
+  1ABBBA  F1 06                  volume 6
+  1ABBBC  10 42                  nota D4 por 16 quadros
+  1ABBBE  FD                     ligadura
+  1ABBBF  F3 08                  quantizacao 8
+  1ABBC1  F1 09                  volume 9
+  1ABBC3  20 46                  nota F#4 por 32 quadros
+  1ABBC5  FD                     ligadura
+  1ABBC6  F3 06                  quantizacao 6
+  1ABBC8  20 47                  nota G4 por 32 quadros
+  1ABBCA  F3 00                  quantizacao 0
+  1ABBCC  18 46                  nota F#4 por 24 quadros
+  1ABBCE  F1 03                  volume 3
+  1ABBD0  F3 07                  quantizacao 7
+  1ABBD2  08 46                  nota F#4 por 8 quadros
+  1ABBD4  F3 06                  quantizacao 6
+  1ABBD6  F1 09                  volume 9
+  1ABBD8  20 47                  nota G4 por 32 quadros
+  1ABBDA  F3 02                  quantizacao 2
+  1ABBDC  08 47                  nota G4 por 8 quadros
+  1ABBDE  F3 0A                  quantizacao 10
+  1ABBE0  10 37                  nota G3 por 16 quadros
+  1ABBE2  F3 02                  quantizacao 2
+  1ABBE4  F1 05                  volume 5
+  1ABBE6  08 3B                  nota B3 por 8 quadros
+  1ABBE8  F1 09                  volume 9
+  1ABBEA  20 46                  nota F#4 por 32 quadros
+  1ABBEC  20 46                  nota F#4 por 32 quadros
+  1ABBEE  FD                     ligadura
+  1ABBEF  F3 06                  quantizacao 6
+  1ABBF1  08 42                  nota D4 por 8 quadros
+  1ABBF3  FD                     ligadura
+  1ABBF4  F1 09                  volume 9
+  1ABBF6  F3 02                  quantizacao 2
+  1ABBF8  20 34                  nota E3 por 32 quadros
+  1ABBFA  F3 01                  quantizacao 1
+  1ABBFC  F1 04                  volume 4
+  1ABBFE  08 40                  nota C4 por 8 quadros
+  1ABC00  F3 02                  quantizacao 2
+  1ABC02  F1 09                  volume 9
+  1ABC04  08 3B                  nota B3 por 8 quadros
+  1ABC06  F3 14                  quantizacao 20
+  1ABC08  20 37                  nota G3 por 32 quadros
+  1ABC0A  FD                     ligadura
+  1ABC0B  F3 18                  quantizacao 24
+  1ABC0D  F1 0A                  volume 10
+  1ABC0F  30 40                  nota C4 por 48 quadros
+  1ABC11  F3 05                  quantizacao 5
+  1ABC13  F1 08                  volume 8
+  1ABC15  20 3B                  nota B3 por 32 quadros
+  1ABC17  F3 0E                  quantizacao 14
+  1ABC19  F1 03                  volume 3
+  1ABC1B  20 3B                  nota B3 por 32 quadros
+  1ABC1D  FD                     ligadura
+  1ABC1E  F3 03                  quantizacao 3
+  1ABC20  F1 0A                  volume 10
+  1ABC22  08 30                  nota C3 por 8 quadros
+  1ABC24  00                     fim
+
+===== PSG1  inicio 0x1ABC25  volta nenhuma  0 quadros  0 notas
+  1ABC25  00                     fim
+
+===== PSG2  inicio 0x1ABC26  volta nenhuma  0 quadros  0 notas
+  1ABC26  00                     fim
+
+===== PSG3  inicio 0x1ABC27  volta nenhuma  0 quadros  0 notas
+  1ABC27  00                     fim
+
+===== FM4  inicio 0x1ABC29  volta 0x1ABC3C  8578 quadros  309 notas
+  1ABC29  F2 04 00 00            desafinacao 4 0
+  1ABC2D  82                     pausa de 2 quadros
+  1ABC2E  FF F3 04               reverberacao 243 4
+  1ABC31  F1 0D                  volume 13
+  1ABC33  F8 04 32               panorama_automatico 4 50
+  1ABC36  FC 06 00 02            lfo_do_chip 6 0 2
+  1ABC3A  F0 00                  instrumento 0
+         -------- a musica volta para ca
+  1ABC3C  F1 0E                  volume 14
+  1ABC3E  F3 04                  quantizacao 4
+  1ABC40  40 2B                  nota B2 por 64 quadros
+  1ABC42  FD                     ligadura
+  1ABC43  F3 02                  quantizacao 2
+  1ABC45  20 30                  nota C3 por 32 quadros
+  1ABC47  40 30                  nota C3 por 64 quadros
+  1ABC49  40 27                  nota G2 por 64 quadros
+  1ABC4B  FD                     ligadura
+  1ABC4C  40 20                  nota C2 por 64 quadros
+  1ABC4E  40 2B                  nota B2 por 64 quadros
+  1ABC50  20 2B                  nota B2 por 32 quadros
+  1ABC52  20 24                  nota E2 por 32 quadros
+  1ABC54  F1 0F                  volume 15
+  1ABC56  F3 02                  quantizacao 2
+  1ABC58  20 2B                  nota B2 por 32 quadros
+  1ABC5A  F1 0E                  volume 14
+  1ABC5C  20 30                  nota C3 por 32 quadros
+  1ABC5E  FD                     ligadura
+  1ABC5F  20 27                  nota G2 por 32 quadros
+  1ABC61  10 24                  nota E2 por 16 quadros
+  1ABC63  18 20                  nota C2 por 24 quadros
+  1ABC65  FD                     ligadura
+  1ABC66  20 27                  nota G2 por 32 quadros
+  1ABC68  F1 0C                  volume 12
+  1ABC6A  20 2B                  nota B2 por 32 quadros
+  1ABC6C  08 2B                  nota B2 por 8 quadros
+  1ABC6E  F1 0D                  volume 13
+  1ABC70  F3 02                  quantizacao 2
+  1ABC72  20 37                  nota G3 por 32 quadros
+  1ABC74  30 27                  nota G2 por 48 quadros
+  1ABC76  08 32                  nota D3 por 8 quadros
+  1ABC78  FD                     ligadura
+  1ABC79  F1 0E                  volume 14
+  1ABC7B  20 37                  nota G3 por 32 quadros
+  1ABC7D  F1 0D                  volume 13
+  1ABC7F  08 36                  nota F#3 por 8 quadros
+  1ABC81  F3 04                  quantizacao 4
+  1ABC83  08 2B                  nota B2 por 8 quadros
+  1ABC85  F1 0E                  volume 14
+  1ABC87  20 36                  nota F#3 por 32 quadros
+  1ABC89  F1 08                  volume 8
+  1ABC8B  20 36                  nota F#3 por 32 quadros
+  1ABC8D  FD                     ligadura
+  1ABC8E  F1 0E                  volume 14
+  1ABC90  F3 02                  quantizacao 2
+  1ABC92  40 33                  nota D#3 por 64 quadros
+  1ABC94  FD                     ligadura
+  1ABC95  30 33                  nota D#3 por 48 quadros
+  1ABC97  F3 06                  quantizacao 6
+  1ABC99  F1 08                  volume 8
+  1ABC9B  08 24                  nota E2 por 8 quadros
+  1ABC9D  F3 02                  quantizacao 2
+  1ABC9F  F1 09                  volume 9
+  1ABCA1  30 33                  nota D#3 por 48 quadros
+  1ABCA3  F3 06                  quantizacao 6
+  1ABCA5  F1 0E                  volume 14
+  1ABCA7  08 28                  nota G#2 por 8 quadros
+  1ABCA9  F1 0D                  volume 13
+  1ABCAB  20 34                  nota E3 por 32 quadros
+  1ABCAD  F3 02                  quantizacao 2
+  1ABCAF  F1 0E                  volume 14
+  1ABCB1  08 34                  nota E3 por 8 quadros
+  1ABCB3  20 2B                  nota B2 por 32 quadros
+  1ABCB5  FD                     ligadura
+  1ABCB6  F1 0E                  volume 14
+  1ABCB8  F3 06                  quantizacao 6
+  1ABCBA  18 2B                  nota B2 por 24 quadros
+  1ABCBC  F3 03                  quantizacao 3
+  1ABCBE  08 30                  nota C3 por 8 quadros
+  1ABCC0  F3 06                  quantizacao 6
+  1ABCC2  10 2B                  nota B2 por 16 quadros
+  1ABCC4  F3 02                  quantizacao 2
+  1ABCC6  08 20                  nota C2 por 8 quadros
+  1ABCC8  20 2B                  nota B2 por 32 quadros
+  1ABCCA  FD                     ligadura
+  1ABCCB  20 24                  nota E2 por 32 quadros
+  1ABCCD  40 30                  nota C3 por 64 quadros
+  1ABCCF  08 27                  nota G2 por 8 quadros
+  1ABCD1  FD                     ligadura
+  1ABCD2  F1 0D                  volume 13
+  1ABCD4  F3 02                  quantizacao 2
+  1ABCD6  08 27                  nota G2 por 8 quadros
+  1ABCD8  FD                     ligadura
+  1ABCD9  F3 00                  quantizacao 0
+  1ABCDB  08 2B                  nota B2 por 8 quadros
+  1ABCDD  F3 05                  quantizacao 5
+  1ABCDF  F1 0E                  volume 14
+  1ABCE1  08 30                  nota C3 por 8 quadros
+  1ABCE3  F3 11                  quantizacao 17
+  1ABCE5  18 30                  nota C3 por 24 quadros
+  1ABCE7  F3 10                  quantizacao 16
+  1ABCE9  20 20                  nota C2 por 32 quadros
+  1ABCEB  F3 04                  quantizacao 4
+  1ABCED  F1 0F                  volume 15
+  1ABCEF  10 2B                  nota B2 por 16 quadros
+  1ABCF1  F3 02                  quantizacao 2
+  1ABCF3  F1 0E                  volume 14
+  1ABCF5  08 24                  nota E2 por 8 quadros
+  1ABCF7  F3 03                  quantizacao 3
+  1ABCF9  08 2B                  nota B2 por 8 quadros
+  1ABCFB  FD                     ligadura
+  1ABCFC  F1 0D                  volume 13
+  1ABCFE  F3 02                  quantizacao 2
+  1ABD00  08 32                  nota D3 por 8 quadros
+  1ABD02  FD                     ligadura
+  1ABD03  F3 00                  quantizacao 0
+  1ABD05  08 36                  nota F#3 por 8 quadros
+  1ABD07  F3 05                  quantizacao 5
+  1ABD09  F1 0E                  volume 14
+  1ABD0B  08 37                  nota G3 por 8 quadros
+  1ABD0D  F3 11                  quantizacao 17
+  1ABD0F  18 37                  nota G3 por 24 quadros
+  1ABD11  F3 10                  quantizacao 16
+  1ABD13  20 27                  nota G2 por 32 quadros
+  1ABD15  F3 04                  quantizacao 4
+  1ABD17  F1 0F                  volume 15
+  1ABD19  10 36                  nota F#3 por 16 quadros
+  1ABD1B  F3 02                  quantizacao 2
+  1ABD1D  F1 0E                  volume 14
+  1ABD1F  08 2B                  nota B2 por 8 quadros
+  1ABD21  F3 03                  quantizacao 3
+  1ABD23  08 36                  nota F#3 por 8 quadros
+  1ABD25  FD                     ligadura
+  1ABD26  F1 0E                  volume 14
+  1ABD28  F3 06                  quantizacao 6
+  1ABD2A  40 27                  nota G2 por 64 quadros
+  1ABD2C  F3 00                  quantizacao 0
+  1ABD2E  10 37                  nota G3 por 16 quadros
+  1ABD30  F3 04                  quantizacao 4
+  1ABD32  20 36                  nota F#3 por 32 quadros
+  1ABD34  F3 02                  quantizacao 2
+  1ABD36  20 36                  nota F#3 por 32 quadros
+  1ABD38  F3 04                  quantizacao 4
+  1ABD3A  08 36                  nota F#3 por 8 quadros
+  1ABD3C  FD                     ligadura
+  1ABD3D  F3 06                  quantizacao 6
+  1ABD3F  18 2B                  nota B2 por 24 quadros
+  1ABD41  F3 10                  quantizacao 16
+  1ABD43  F1 0A                  volume 10
+  1ABD45  18 32                  nota D3 por 24 quadros
+  1ABD47  FD                     ligadura
+  1ABD48  F3 06                  quantizacao 6
+  1ABD4A  F1 0B                  volume 11
+  1ABD4C  08 37                  nota G3 por 8 quadros
+  1ABD4E  F1 0E                  volume 14
+  1ABD50  F3 06                  quantizacao 6
+  1ABD52  18 43                  nota D#4 por 24 quadros
+  1ABD54  F3 03                  quantizacao 3
+  1ABD56  08 44                  nota E4 por 8 quadros
+  1ABD58  F3 06                  quantizacao 6
+  1ABD5A  10 43                  nota D#4 por 16 quadros
+  1ABD5C  F3 02                  quantizacao 2
+  1ABD5E  08 34                  nota E3 por 8 quadros
+  1ABD60  20 43                  nota D#4 por 32 quadros
+  1ABD62  FD                     ligadura
+  1ABD63  20 38                  nota G#3 por 32 quadros
+  1ABD65  40 44                  nota E4 por 64 quadros
+  1ABD67  08 3B                  nota B3 por 8 quadros
+  1ABD69  FD                     ligadura
+  1ABD6A  F1 0D                  volume 13
+  1ABD6C  F3 02                  quantizacao 2
+  1ABD6E  20 40                  nota C4 por 32 quadros
+  1ABD70  30 30                  nota C3 por 48 quadros
+  1ABD72  08 37                  nota G3 por 8 quadros
+  1ABD74  FD                     ligadura
+  1ABD75  F1 0E                  volume 14
+  1ABD77  20 40                  nota C4 por 32 quadros
+  1ABD79  F1 0D                  volume 13
+  1ABD7B  08 3B                  nota B3 por 8 quadros
+  1ABD7D  F3 04                  quantizacao 4
+  1ABD7F  08 34                  nota E3 por 8 quadros
+  1ABD81  F1 0E                  volume 14
+  1ABD83  20 3B                  nota B3 por 32 quadros
+  1ABD85  F1 08                  volume 8
+  1ABD87  20 3B                  nota B3 por 32 quadros
+  1ABD89  FD                     ligadura
+  1ABD8A  F1 0E                  volume 14
+  1ABD8C  F3 04                  quantizacao 4
+  1ABD8E  40 3B                  nota B3 por 64 quadros
+  1ABD90  FD                     ligadura
+  1ABD91  F3 02                  quantizacao 2
+  1ABD93  20 40                  nota C4 por 32 quadros
+  1ABD95  40 40                  nota C4 por 64 quadros
+  1ABD97  40 37                  nota G3 por 64 quadros
+  1ABD99  FD                     ligadura
+  1ABD9A  40 30                  nota C3 por 64 quadros
+  1ABD9C  40 3B                  nota B3 por 64 quadros
+  1ABD9E  20 3B                  nota B3 por 32 quadros
+  1ABDA0  20 34                  nota E3 por 32 quadros
+  1ABDA2  F1 0E                  volume 14
+  1ABDA4  F3 06                  quantizacao 6
+  1ABDA6  08 32                  nota D3 por 8 quadros
+  1ABDA8  FD                     ligadura
+  1ABDA9  F3 02                  quantizacao 2
+  1ABDAB  08 36                  nota F#3 por 8 quadros
+  1ABDAD  FD                     ligadura
+  1ABDAE  F3 06                  quantizacao 6
+  1ABDB0  18 2B                  nota B2 por 24 quadros
+  1ABDB2  08 37                  nota G3 por 8 quadros
+  1ABDB4  F3 07                  quantizacao 7
+  1ABDB6  20 27                  nota G2 por 32 quadros
+  1ABDB8  F3 02                  quantizacao 2
+  1ABDBA  20 36                  nota F#3 por 32 quadros
+  1ABDBC  20 37                  nota G3 por 32 quadros
+  1ABDBE  10 36                  nota F#3 por 16 quadros
+  1ABDC0  F1 0E                  volume 14
+  1ABDC2  F3 06                  quantizacao 6
+  1ABDC4  08 28                  nota G#2 por 8 quadros
+  1ABDC6  FD                     ligadura
+  1ABDC7  F3 02                  quantizacao 2
+  1ABDC9  08 30                  nota C3 por 8 quadros
+  1ABDCB  FD                     ligadura
+  1ABDCC  F3 06                  quantizacao 6
+  1ABDCE  18 25                  nota F2 por 24 quadros
+  1ABDD0  08 31                  nota C#3 por 8 quadros
+  1ABDD2  F3 07                  quantizacao 7
+  1ABDD4  20 21                  nota C#2 por 32 quadros
+  1ABDD6  F3 02                  quantizacao 2
+  1ABDD8  20 30                  nota C3 por 32 quadros
+  1ABDDA  20 31                  nota C#3 por 32 quadros
+  1ABDDC  10 30                  nota C3 por 16 quadros
+  1ABDDE  F1 0E                  volume 14
+  1ABDE0  F3 06                  quantizacao 6
+  1ABDE2  40 40                  nota C4 por 64 quadros
+  1ABDE4  F3 00                  quantizacao 0
+  1ABDE6  10 50                  nota C5 por 16 quadros
+  1ABDE8  F3 04                  quantizacao 4
+  1ABDEA  20 4B                  nota B4 por 32 quadros
+  1ABDEC  F3 02                  quantizacao 2
+  1ABDEE  20 4B                  nota B4 por 32 quadros
+  1ABDF0  F3 04                  quantizacao 4
+  1ABDF2  08 4B                  nota B4 por 8 quadros
+  1ABDF4  FD                     ligadura
+  1ABDF5  F3 06                  quantizacao 6
+  1ABDF7  18 44                  nota E4 por 24 quadros
+  1ABDF9  F3 10                  quantizacao 16
+  1ABDFB  F1 0A                  volume 10
+  1ABDFD  18 47                  nota G4 por 24 quadros
+  1ABDFF  FD                     ligadura
+  1ABE00  F3 06                  quantizacao 6
+  1ABE02  F1 0B                  volume 11
+  1ABE04  08 50                  nota C5 por 8 quadros
+  1ABE06  F1 0E                  volume 14
+  1ABE08  F3 06                  quantizacao 6
+  1ABE0A  08 50                  nota C5 por 8 quadros
+  1ABE0C  F3 02                  quantizacao 2
+  1ABE0E  F1 0A                  volume 10
+  1ABE10  20 4B                  nota B4 por 32 quadros
+  1ABE12  FD                     ligadura
+  1ABE13  F3 0A                  quantizacao 10
+  1ABE15  F1 0E                  volume 14
+  1ABE17  10 44                  nota E4 por 16 quadros
+  1ABE19  F3 02                  quantizacao 2
+  1ABE1B  08 47                  nota G4 por 8 quadros
+  1ABE1D  FD                     ligadura
+  1ABE1E  F3 07                  quantizacao 7
+  1ABE20  F1 08                  volume 8
+  1ABE22  08 40                  nota C4 por 8 quadros
+  1ABE24  F3 06                  quantizacao 6
+  1ABE26  08 50                  nota C5 por 8 quadros
+  1ABE28  F3 02                  quantizacao 2
+  1ABE2A  F1 0E                  volume 14
+  1ABE2C  20 4B                  nota B4 por 32 quadros
+  1ABE2E  20 4B                  nota B4 por 32 quadros
+  1ABE30  F1 0C                  volume 12
+  1ABE32  F3 11                  quantizacao 17
+  1ABE34  40 27                  nota G2 por 64 quadros
+  1ABE36  F1 0D                  volume 13
+  1ABE38  30 2B                  nota B2 por 48 quadros
+  1ABE3A  F3 02                  quantizacao 2
+  1ABE3C  F1 09                  volume 9
+  1ABE3E  08 36                  nota F#3 por 8 quadros
+  1ABE40  FD                     ligadura
+  1ABE41  F1 0E                  volume 14
+  1ABE43  30 36                  nota F#3 por 48 quadros
+  1ABE45  08 36                  nota F#3 por 8 quadros
+  1ABE47  20 37                  nota G3 por 32 quadros
+  1ABE49  F3 1F                  quantizacao 31
+  1ABE4B  F1 0C                  volume 12
+  1ABE4D  10 32                  nota D3 por 16 quadros
+  1ABE4F  FD                     ligadura
+  1ABE50  F3 06                  quantizacao 6
+  1ABE52  F1 0E                  volume 14
+  1ABE54  20 37                  nota G3 por 32 quadros
+  1ABE56  F1 0F                  volume 15
+  1ABE58  F3 02                  quantizacao 2
+  1ABE5A  20 36                  nota F#3 por 32 quadros
+  1ABE5C  F1 0E                  volume 14
+  1ABE5E  20 37                  nota G3 por 32 quadros
+  1ABE60  FD                     ligadura
+  1ABE61  20 32                  nota D3 por 32 quadros
+  1ABE63  10 2B                  nota B2 por 16 quadros
+  1ABE65  18 27                  nota G2 por 24 quadros
+  1ABE67  FD                     ligadura
+  1ABE68  20 32                  nota D3 por 32 quadros
+  1ABE6A  F1 0C                  volume 12
+  1ABE6C  20 36                  nota F#3 por 32 quadros
+  1ABE6E  08 36                  nota F#3 por 8 quadros
+  1ABE70  F1 0E                  volume 14
+  1ABE72  F3 06                  quantizacao 6
+  1ABE74  08 37                  nota G3 por 8 quadros
+  1ABE76  F3 02                  quantizacao 2
+  1ABE78  F1 0A                  volume 10
+  1ABE7A  20 36                  nota F#3 por 32 quadros
+  1ABE7C  FD                     ligadura
+  1ABE7D  F3 0A                  quantizacao 10
+  1ABE7F  F1 0E                  volume 14
+  1ABE81  10 2B                  nota B2 por 16 quadros
+  1ABE83  F3 02                  quantizacao 2
+  1ABE85  08 32                  nota D3 por 8 quadros
+  1ABE87  FD                     ligadura
+  1ABE88  F3 07                  quantizacao 7
+  1ABE8A  F1 08                  volume 8
+  1ABE8C  08 27                  nota G2 por 8 quadros
+  1ABE8E  F3 06                  quantizacao 6
+  1ABE90  08 37                  nota G3 por 8 quadros
+  1ABE92  F3 02                  quantizacao 2
+  1ABE94  F1 0E                  volume 14
+  1ABE96  20 36                  nota F#3 por 32 quadros
+  1ABE98  20 36                  nota F#3 por 32 quadros
+  1ABE9A  F1 0C                  volume 12
+  1ABE9C  F3 11                  quantizacao 17
+  1ABE9E  40 30                  nota C3 por 64 quadros
+  1ABEA0  F1 0D                  volume 13
+  1ABEA2  30 34                  nota E3 por 48 quadros
+  1ABEA4  F3 02                  quantizacao 2
+  1ABEA6  F1 09                  volume 9
+  1ABEA8  08 3B                  nota B3 por 8 quadros
+  1ABEAA  FD                     ligadura
+  1ABEAB  F1 0E                  volume 14
+  1ABEAD  30 3B                  nota B3 por 48 quadros
+  1ABEAF  08 3B                  nota B3 por 8 quadros
+  1ABEB1  20 40                  nota C4 por 32 quadros
+  1ABEB3  F3 1F                  quantizacao 31
+  1ABEB5  F1 0C                  volume 12
+  1ABEB7  10 37                  nota G3 por 16 quadros
+  1ABEB9  FD                     ligadura
+  1ABEBA  F3 06                  quantizacao 6
+  1ABEBC  F1 0E                  volume 14
+  1ABEBE  20 40                  nota C4 por 32 quadros
+  1ABEC0  F1 0E                  volume 14
+  1ABEC2  F3 02                  quantizacao 2
+  1ABEC4  40 3B                  nota B3 por 64 quadros
+  1ABEC6  FD                     ligadura
+  1ABEC7  30 3B                  nota B3 por 48 quadros
+  1ABEC9  F3 06                  quantizacao 6
+  1ABECB  F1 08                  volume 8
+  1ABECD  08 30                  nota C3 por 8 quadros
+  1ABECF  F3 02                  quantizacao 2
+  1ABED1  F1 09                  volume 9
+  1ABED3  30 3B                  nota B3 por 48 quadros
+  1ABED5  F3 06                  quantizacao 6
+  1ABED7  F1 0E                  volume 14
+  1ABED9  08 34                  nota E3 por 8 quadros
+  1ABEDB  F1 0D                  volume 13
+  1ABEDD  20 40                  nota C4 por 32 quadros
+  1ABEDF  F3 02                  quantizacao 2
+  1ABEE1  F1 0E                  volume 14
+  1ABEE3  08 40                  nota C4 por 8 quadros
+  1ABEE5  20 37                  nota G3 por 32 quadros
+  1ABEE7  FD                     ligadura
+  1ABEE8  F1 0E                  volume 14
+  1ABEEA  F3 02                  quantizacao 2
+  1ABEEC  20 44                  nota E4 por 32 quadros
+  1ABEEE  F3 01                  quantizacao 1
+  1ABEF0  F1 09                  volume 9
+  1ABEF2  08 50                  nota C5 por 8 quadros
+  1ABEF4  F3 02                  quantizacao 2
+  1ABEF6  F1 0E                  volume 14
+  1ABEF8  08 4B                  nota B4 por 8 quadros
+  1ABEFA  F3 14                  quantizacao 20
+  1ABEFC  20 47                  nota G4 por 32 quadros
+  1ABEFE  FD                     ligadura
+  1ABEFF  F3 18                  quantizacao 24
+  1ABF01  F1 0F                  volume 15
+  1ABF03  30 50                  nota C5 por 48 quadros
+  1ABF05  F3 05                  quantizacao 5
+  1ABF07  F1 0D                  volume 13
+  1ABF09  20 4B                  nota B4 por 32 quadros
+  1ABF0B  F3 0E                  quantizacao 14
+  1ABF0D  F1 08                  volume 8
+  1ABF0F  20 4B                  nota B4 por 32 quadros
+  1ABF11  FD                     ligadura
+  1ABF12  F3 03                  quantizacao 3
+  1ABF14  F1 0F                  volume 15
+  1ABF16  08 40                  nota C4 por 8 quadros
+  1ABF18  F1 08                  volume 8
+  1ABF1A  F3 07                  quantizacao 7
+  1ABF1C  08 4B                  nota B4 por 8 quadros
+  1ABF1E  F3 06                  quantizacao 6
+  1ABF20  F1 0E                  volume 14
+  1ABF22  20 50                  nota C5 por 32 quadros
+  1ABF24  F3 02                  quantizacao 2
+  1ABF26  08 50                  nota C5 por 8 quadros
+  1ABF28  F3 0A                  quantizacao 10
+  1ABF2A  10 40                  nota C4 por 16 quadros
+  1ABF2C  F3 02                  quantizacao 2
+  1ABF2E  F1 0A                  volume 10
+  1ABF30  08 44                  nota E4 por 8 quadros
+  1ABF32  F1 0E                  volume 14
+  1ABF34  20 4B                  nota B4 por 32 quadros
+  1ABF36  20 4B                  nota B4 por 32 quadros
+  1ABF38  FD                     ligadura
+  1ABF39  F3 06                  quantizacao 6
+  1ABF3B  08 47                  nota G4 por 8 quadros
+  1ABF3D  FD                     ligadura
+  1ABF3E  F1 0A                  volume 10
+  1ABF40  F3 10                  quantizacao 16
+  1ABF42  40 30                  nota C3 por 64 quadros
+  1ABF44  F3 04                  quantizacao 4
+  1ABF46  F1 0E                  volume 14
+  1ABF48  08 2B                  nota B2 por 8 quadros
+  1ABF4A  F3 02                  quantizacao 2
+  1ABF4C  08 24                  nota E2 por 8 quadros
+  1ABF4E  18 20                  nota C2 por 24 quadros
+  1ABF50  F3 0E                  quantizacao 14
+  1ABF52  F1 0B                  volume 11
+  1ABF54  10 27                  nota G2 por 16 quadros
+  1ABF56  FD                     ligadura
+  1ABF57  F3 08                  quantizacao 8
+  1ABF59  F1 0E                  volume 14
+  1ABF5B  20 2B                  nota B2 por 32 quadros
+  1ABF5D  FD                     ligadura
+  1ABF5E  F3 06                  quantizacao 6
+  1ABF60  20 30                  nota C3 por 32 quadros
+  1ABF62  F3 00                  quantizacao 0
+  1ABF64  18 2B                  nota B2 por 24 quadros
+  1ABF66  F1 0E                  volume 14
+  1ABF68  F3 10                  quantizacao 16
+  1ABF6A  20 27                  nota G2 por 32 quadros
+  1ABF6C  FD                     ligadura
+  1ABF6D  F3 04                  quantizacao 4
+  1ABF6F  08 30                  nota C3 por 8 quadros
+  1ABF71  F3 02                  quantizacao 2
+  1ABF73  08 24                  nota E2 por 8 quadros
+  1ABF75  10 20                  nota C2 por 16 quadros
+  1ABF77  F3 03                  quantizacao 3
+  1ABF79  F1 0A                  volume 10
+  1ABF7B  08 30                  nota C3 por 8 quadros
+  1ABF7D  F3 11                  quantizacao 17
+  1ABF7F  F1 0E                  volume 14
+  1ABF81  18 2B                  nota B2 por 24 quadros
+  1ABF83  FD                     ligadura
+  1ABF84  F3 00                  quantizacao 0
+  1ABF86  08 2B                  nota B2 por 8 quadros
+  1ABF88  F3 05                  quantizacao 5
+  1ABF8A  08 2B                  nota B2 por 8 quadros
+  1ABF8C  F1 0E                  volume 14
+  1ABF8E  F3 06                  quantizacao 6
+  1ABF90  20 47                  nota G4 por 32 quadros
+  1ABF92  FD                     ligadura
+  1ABF93  F3 0F                  quantizacao 15
+  1ABF95  40 50                  nota C5 por 64 quadros
+  1ABF97  F3 02                  quantizacao 2
+  1ABF99  08 50                  nota C5 por 8 quadros
+  1ABF9B  F3 1F                  quantizacao 31
+  1ABF9D  F1 0C                  volume 12
+  1ABF9F  20 40                  nota C4 por 32 quadros
+  1ABFA1  F3 02                  quantizacao 2
+  1ABFA3  F1 09                  volume 9
+  1ABFA5  10 4B                  nota B4 por 16 quadros
+  1ABFA7  FD                     ligadura
+  1ABFA8  F3 05                  quantizacao 5
+  1ABFAA  F1 0E                  volume 14
+  1ABFAC  08 44                  nota E4 por 8 quadros
+  1ABFAE  F3 0C                  quantizacao 12
+  1ABFB0  F1 0D                  volume 13
+  1ABFB2  30 4B                  nota B4 por 48 quadros
+  1ABFB4  F3 11                  quantizacao 17
+  1ABFB6  F1 0C                  volume 12
+  1ABFB8  30 4B                  nota B4 por 48 quadros
+  1ABFBA  F1 0E                  volume 14
+  1ABFBC  F3 02                  quantizacao 2
+  1ABFBE  20 4B                  nota B4 por 32 quadros
+  1ABFC0  FD                     ligadura
+  1ABFC1  08 44                  nota E4 por 8 quadros
+  1ABFC3  F3 03                  quantizacao 3
+  1ABFC5  08 4B                  nota B4 por 8 quadros
+  1ABFC7  F3 02                  quantizacao 2
+  1ABFC9  F1 09                  volume 9
+  1ABFCB  40 50                  nota C5 por 64 quadros
+  1ABFCD  F1 0E                  volume 14
+  1ABFCF  10 50                  nota C5 por 16 quadros
+  1ABFD1  F3 06                  quantizacao 6
+  1ABFD3  20 47                  nota G4 por 32 quadros
+  1ABFD5  FD                     ligadura
+  1ABFD6  F3 02                  quantizacao 2
+  1ABFD8  18 40                  nota C4 por 24 quadros
+  1ABFDA  F3 06                  quantizacao 6
+  1ABFDC  F1 0A                  volume 10
+  1ABFDE  08 4B                  nota B4 por 8 quadros
+  1ABFE0  F1 0E                  volume 14
+  1ABFE2  F3 06                  quantizacao 6
+  1ABFE4  08 28                  nota G#2 por 8 quadros
+  1ABFE6  F3 02                  quantizacao 2
+  1ABFE8  08 18                  nota G#1 por 8 quadros
+  1ABFEA  F3 06                  quantizacao 6
+  1ABFEC  F1 08                  volume 8
+  1ABFEE  20 28                  nota G#2 por 32 quadros
+  1ABFF0  F3 02                  quantizacao 2
+  1ABFF2  F1 0E                  volume 14
+  1ABFF4  40 27                  nota G2 por 64 quadros
+  1ABFF6  30 27                  nota G2 por 48 quadros
+  1ABFF8  F1 09                  volume 9
+  1ABFFA  30 23                  nota D#2 por 48 quadros
+  1ABFFC  FD                     ligadura
+  1ABFFD  F1 0D                  volume 13
+  1ABFFF  20 20                  nota C2 por 32 quadros
+  1AC001  F1 0E                  volume 14
+  1AC003  08 27                  nota G2 por 8 quadros
+  1AC005  FD                     ligadura
+  1AC006  F1 0E                  volume 14
+  1AC008  F3 07                  quantizacao 7
+  1AC00A  10 30                  nota C3 por 16 quadros
+  1AC00C  FD                     ligadura
+  1AC00D  F3 02                  quantizacao 2
+  1AC00F  20 34                  nota E3 por 32 quadros
+  1AC011  18 34                  nota E3 por 24 quadros
+  1AC013  08 29                  nota A2 por 8 quadros
+  1AC015  20 25                  nota F2 por 32 quadros
+  1AC017  20 34                  nota E3 por 32 quadros
+  1AC019  FD                     ligadura
+  1AC01A  F3 06                  quantizacao 6
+  1AC01C  08 35                  nota F3 por 8 quadros
+  1AC01E  F3 04                  quantizacao 4
+  1AC020  08 35                  nota F3 por 8 quadros
+  1AC022  F1 0C                  volume 12
+  1AC024  F3 02                  quantizacao 2
+  1AC026  20 34                  nota E3 por 32 quadros
+  1AC028  20 25                  nota F2 por 32 quadros
+  1AC02A  FD                     ligadura
+  1AC02B  20 29                  nota A2 por 32 quadros
+  1AC02D  F1 0E                  volume 14
+  1AC02F  18 34                  nota E3 por 24 quadros
+  1AC031  20 30                  nota C3 por 32 quadros
+  1AC033  F3 06                  quantizacao 6
+  1AC035  08 30                  nota C3 por 8 quadros
+  1AC037  F3 02                  quantizacao 2
+  1AC039  20 34                  nota E3 por 32 quadros
+  1AC03B  10 35                  nota F3 por 16 quadros
+  1AC03D  FD                     ligadura
+  1AC03E  F1 0E                  volume 14
+  1AC040  F3 02                  quantizacao 2
+  1AC042  40 35                  nota F3 por 64 quadros
+  1AC044  40 29                  nota A2 por 64 quadros
+  1AC046  F3 06                  quantizacao 6
+  1AC048  40 30                  nota C3 por 64 quadros
+  1AC04A  FD                     ligadura
+  1AC04B  20 35                  nota F3 por 32 quadros
+  1AC04D  F3 02                  quantizacao 2
+  1AC04F  40 34                  nota E3 por 64 quadros
+  1AC051  FD                     ligadura
+  1AC052  20 25                  nota F2 por 32 quadros
+  1AC054  40 34                  nota E3 por 64 quadros
+  1AC056  20 34                  nota E3 por 32 quadros
+  1AC058  F1 0E                  volume 14
+  1AC05A  F3 02                  quantizacao 2
+  1AC05C  20 20                  nota C2 por 32 quadros
+  1AC05E  F3 01                  quantizacao 1
+  1AC060  F1 09                  volume 9
+  1AC062  08 28                  nota G#2 por 8 quadros
+  1AC064  F3 02                  quantizacao 2
+  1AC066  F1 0E                  volume 14
+  1AC068  08 27                  nota G2 por 8 quadros
+  1AC06A  F3 14                  quantizacao 20
+  1AC06C  20 23                  nota D#2 por 32 quadros
+  1AC06E  FD                     ligadura
+  1AC06F  F3 18                  quantizacao 24
+  1AC071  F1 0F                  volume 15
+  1AC073  30 28                  nota G#2 por 48 quadros
+  1AC075  F3 05                  quantizacao 5
+  1AC077  F1 0D                  volume 13
+  1AC079  20 27                  nota G2 por 32 quadros
+  1AC07B  F3 0E                  quantizacao 14
+  1AC07D  F1 08                  volume 8
+  1AC07F  20 27                  nota G2 por 32 quadros
+  1AC081  FD                     ligadura
+  1AC082  F3 03                  quantizacao 3
+  1AC084  F1 0F                  volume 15
+  1AC086  08 18                  nota G#1 por 8 quadros
+  1AC088  F1 08                  volume 8
+  1AC08A  F3 07                  quantizacao 7
+  1AC08C  08 27                  nota G2 por 8 quadros
+  1AC08E  F3 06                  quantizacao 6
+  1AC090  F1 0E                  volume 14
+  1AC092  20 28                  nota G#2 por 32 quadros
+  1AC094  F3 02                  quantizacao 2
+  1AC096  08 28                  nota G#2 por 8 quadros
+  1AC098  F3 0A                  quantizacao 10
+  1AC09A  10 18                  nota G#1 por 16 quadros
+  1AC09C  F3 02                  quantizacao 2
+  1AC09E  F1 0A                  volume 10
+  1AC0A0  08 20                  nota C2 por 8 quadros
+  1AC0A2  F1 0E                  volume 14
+  1AC0A4  20 27                  nota G2 por 32 quadros
+  1AC0A6  20 27                  nota G2 por 32 quadros
+  1AC0A8  FD                     ligadura
+  1AC0A9  F3 06                  quantizacao 6
+  1AC0AB  08 23                  nota D#2 por 8 quadros
+  1AC0AD  FD                     ligadura
+  1AC0AE  F1 0A                  volume 10
+  1AC0B0  F3 10                  quantizacao 16
+  1AC0B2  40 30                  nota C3 por 64 quadros
+  1AC0B4  F3 04                  quantizacao 4
+  1AC0B6  F1 0E                  volume 14
+  1AC0B8  08 2B                  nota B2 por 8 quadros
+  1AC0BA  F3 02                  quantizacao 2
+  1AC0BC  08 24                  nota E2 por 8 quadros
+  1AC0BE  18 20                  nota C2 por 24 quadros
+  1AC0C0  F3 0E                  quantizacao 14
+  1AC0C2  F1 0B                  volume 11
+  1AC0C4  10 27                  nota G2 por 16 quadros
+  1AC0C6  FD                     ligadura
+  1AC0C7  F3 08                  quantizacao 8
+  1AC0C9  F1 0E                  volume 14
+  1AC0CB  20 2B                  nota B2 por 32 quadros
+  1AC0CD  FD                     ligadura
+  1AC0CE  F3 06                  quantizacao 6
+  1AC0D0  20 30                  nota C3 por 32 quadros
+  1AC0D2  F3 00                  quantizacao 0
+  1AC0D4  18 2B                  nota B2 por 24 quadros
+  1AC0D6  F1 0E                  volume 14
+  1AC0D8  F3 10                  quantizacao 16
+  1AC0DA  20 26                  nota F#2 por 32 quadros
+  1AC0DC  FD                     ligadura
+  1AC0DD  F3 04                  quantizacao 4
+  1AC0DF  08 2B                  nota B2 por 8 quadros
+  1AC0E1  F3 02                  quantizacao 2
+  1AC0E3  08 23                  nota D#2 por 8 quadros
+  1AC0E5  10 1B                  nota B1 por 16 quadros
+  1AC0E7  F3 03                  quantizacao 3
+  1AC0E9  F1 0A                  volume 10
+  1AC0EB  08 2B                  nota B2 por 8 quadros
+  1AC0ED  F3 11                  quantizacao 17
+  1AC0EF  F1 0E                  volume 14
+  1AC0F1  18 2A                  nota A#2 por 24 quadros
+  1AC0F3  FD                     ligadura
+  1AC0F4  F3 00                  quantizacao 0
+  1AC0F6  08 2A                  nota A#2 por 8 quadros
+  1AC0F8  F3 05                  quantizacao 5
+  1AC0FA  08 2A                  nota A#2 por 8 quadros
+  1AC0FC  F1 0E                  volume 14
+  1AC0FE  F3 06                  quantizacao 6
+  1AC100  20 26                  nota F#2 por 32 quadros
+  1AC102  FD                     ligadura
+  1AC103  F3 0F                  quantizacao 15
+  1AC105  40 2B                  nota B2 por 64 quadros
+  1AC107  F3 02                  quantizacao 2
+  1AC109  08 2B                  nota B2 por 8 quadros
+  1AC10B  F3 1F                  quantizacao 31
+  1AC10D  F1 0C                  volume 12
+  1AC10F  20 1B                  nota B1 por 32 quadros
+  1AC111  F3 02                  quantizacao 2
+  1AC113  F1 09                  volume 9
+  1AC115  10 2A                  nota A#2 por 16 quadros
+  1AC117  FD                     ligadura
+  1AC118  F3 05                  quantizacao 5
+  1AC11A  F1 0E                  volume 14
+  1AC11C  08 23                  nota D#2 por 8 quadros
+  1AC11E  F3 0C                  quantizacao 12
+  1AC120  F1 0D                  volume 13
+  1AC122  30 2A                  nota A#2 por 48 quadros
+  1AC124  F3 11                  quantizacao 17
+  1AC126  F1 0C                  volume 12
+  1AC128  30 2A                  nota A#2 por 48 quadros
+  1AC12A  F1 0E                  volume 14
+  1AC12C  F3 02                  quantizacao 2
+  1AC12E  20 24                  nota E2 por 32 quadros
+  1AC130  FD                     ligadura
+  1AC131  08 19                  nota A1 por 8 quadros
+  1AC133  F3 03                  quantizacao 3
+  1AC135  08 24                  nota E2 por 8 quadros
+  1AC137  F3 02                  quantizacao 2
+  1AC139  F1 09                  volume 9
+  1AC13B  40 25                  nota F2 por 64 quadros
+  1AC13D  F1 0E                  volume 14
+  1AC13F  10 25                  nota F2 por 16 quadros
+  1AC141  F3 06                  quantizacao 6
+  1AC143  20 20                  nota C2 por 32 quadros
+  1AC145  FD                     ligadura
+  1AC146  F3 02                  quantizacao 2
+  1AC148  18 15                  nota F1 por 24 quadros
+  1AC14A  F3 06                  quantizacao 6
+  1AC14C  F1 0A                  volume 10
+  1AC14E  08 24                  nota E2 por 8 quadros
+  1AC150  F1 0E                  volume 14
+  1AC152  F3 06                  quantizacao 6
+  1AC154  08 28                  nota G#2 por 8 quadros
+  1AC156  F3 02                  quantizacao 2
+  1AC158  08 18                  nota G#1 por 8 quadros
+  1AC15A  F3 06                  quantizacao 6
+  1AC15C  F1 08                  volume 8
+  1AC15E  20 28                  nota G#2 por 32 quadros
+  1AC160  F3 02                  quantizacao 2
+  1AC162  F1 0E                  volume 14
+  1AC164  40 27                  nota G2 por 64 quadros
+  1AC166  30 27                  nota G2 por 48 quadros
+  1AC168  F1 09                  volume 9
+  1AC16A  30 23                  nota D#2 por 48 quadros
+  1AC16C  FD                     ligadura
+  1AC16D  F1 0D                  volume 13
+  1AC16F  20 20                  nota C2 por 32 quadros
+  1AC171  F1 0E                  volume 14
+  1AC173  08 27                  nota G2 por 8 quadros
+  1AC175  FD                     ligadura
+  1AC176  F1 0E                  volume 14
+  1AC178  F3 07                  quantizacao 7
+  1AC17A  10 47                  nota G4 por 16 quadros
+  1AC17C  FD                     ligadura
+  1AC17D  F3 02                  quantizacao 2
+  1AC17F  20 4B                  nota B4 por 32 quadros
+  1AC181  18 4B                  nota B4 por 24 quadros
+  1AC183  08 44                  nota E4 por 8 quadros
+  1AC185  20 40                  nota C4 por 32 quadros
+  1AC187  20 4B                  nota B4 por 32 quadros
+  1AC189  FD                     ligadura
+  1AC18A  F3 06                  quantizacao 6
+  1AC18C  08 50                  nota C5 por 8 quadros
+  1AC18E  F3 04                  quantizacao 4
+  1AC190  08 50                  nota C5 por 8 quadros
+  1AC192  F1 0C                  volume 12
+  1AC194  F3 02                  quantizacao 2
+  1AC196  20 2B                  nota B2 por 32 quadros
+  1AC198  20 20                  nota C2 por 32 quadros
+  1AC19A  FD                     ligadura
+  1AC19B  20 24                  nota E2 por 32 quadros
+  1AC19D  F1 0E                  volume 14
+  1AC19F  18 2B                  nota B2 por 24 quadros
+  1AC1A1  20 27                  nota G2 por 32 quadros
+  1AC1A3  F3 06                  quantizacao 6
+  1AC1A5  08 27                  nota G2 por 8 quadros
+  1AC1A7  F3 02                  quantizacao 2
+  1AC1A9  20 2B                  nota B2 por 32 quadros
+  1AC1AB  10 30                  nota C3 por 16 quadros
+  1AC1AD  FD                     ligadura
+  1AC1AE  F1 0E                  volume 14
+  1AC1B0  F3 02                  quantizacao 2
+  1AC1B2  40 30                  nota C3 por 64 quadros
+  1AC1B4  40 24                  nota E2 por 64 quadros
+  1AC1B6  F3 06                  quantizacao 6
+  1AC1B8  40 27                  nota G2 por 64 quadros
+  1AC1BA  FD                     ligadura
+  1AC1BB  20 30                  nota C3 por 32 quadros
+  1AC1BD  F3 02                  quantizacao 2
+  1AC1BF  40 2B                  nota B2 por 64 quadros
+  1AC1C1  FD                     ligadura
+  1AC1C2  20 20                  nota C2 por 32 quadros
+  1AC1C4  40 2B                  nota B2 por 64 quadros
+  1AC1C6  20 2B                  nota B2 por 32 quadros
+  1AC1C8  00                     fim
+
+===== FM5  inicio 0x1AC1C9  volta 0x1AC1DC  8577 quadros  311 notas
+  1AC1C9  F2 04 00 00            desafinacao 4 0
+  1AC1CD  81                     pausa de 1 quadros
+  1AC1CE  FF F3 04               reverberacao 243 4
+  1AC1D1  F8 05 04               panorama_automatico 5 4
+  1AC1D4  F1 0C                  volume 12
+  1AC1D6  FC 05 00 03            lfo_do_chip 5 0 3
+  1AC1DA  F0 00                  instrumento 0
+         -------- a musica volta para ca
+  1AC1DC  F1 0D                  volume 13
+  1AC1DE  F3 02                  quantizacao 2
+  1AC1E0  40 44                  nota E4 por 64 quadros
+  1AC1E2  40 38                  nota G#3 por 64 quadros
+  1AC1E4  F3 06                  quantizacao 6
+  1AC1E6  40 3B                  nota B3 por 64 quadros
+  1AC1E8  FD                     ligadura
+  1AC1E9  20 44                  nota E4 por 32 quadros
+  1AC1EB  F3 02                  quantizacao 2
+  1AC1ED  40 43                  nota D#4 por 64 quadros
+  1AC1EF  FD                     ligadura
+  1AC1F0  20 34                  nota E3 por 32 quadros
+  1AC1F2  40 43                  nota D#4 por 64 quadros
+  1AC1F4  20 43                  nota D#4 por 32 quadros
+  1AC1F6  F1 0B                  volume 11
+  1AC1F8  F3 02                  quantizacao 2
+  1AC1FA  20 3B                  nota B3 por 32 quadros
+  1AC1FC  20 30                  nota C3 por 32 quadros
+  1AC1FE  FD                     ligadura
+  1AC1FF  20 34                  nota E3 por 32 quadros
+  1AC201  F1 0D                  volume 13
+  1AC203  18 3B                  nota B3 por 24 quadros
+  1AC205  20 37                  nota G3 por 32 quadros
+  1AC207  F3 06                  quantizacao 6
+  1AC209  08 37                  nota G3 por 8 quadros
+  1AC20B  F3 02                  quantizacao 2
+  1AC20D  20 3B                  nota B3 por 32 quadros
+  1AC20F  10 40                  nota C4 por 16 quadros
+  1AC211  FD                     ligadura
+  1AC212  F1 0D                  volume 13
+  1AC214  F3 07                  quantizacao 7
+  1AC216  10 5B                  nota B5 por 16 quadros
+  1AC218  FD                     ligadura
+  1AC219  F3 02                  quantizacao 2
+  1AC21B  20 63                  nota D#6 por 32 quadros
+  1AC21D  18 63                  nota D#6 por 24 quadros
+  1AC21F  08 58                  nota G#5 por 8 quadros
+  1AC221  20 54                  nota E5 por 32 quadros
+  1AC223  20 63                  nota D#6 por 32 quadros
+  1AC225  FD                     ligadura
+  1AC226  F3 06                  quantizacao 6
+  1AC228  08 64                  nota E6 por 8 quadros
+  1AC22A  F3 04                  quantizacao 4
+  1AC22C  08 64                  nota E6 por 8 quadros
+  1AC22E  F1 0D                  volume 13
+  1AC230  F3 06                  quantizacao 6
+  1AC232  08 40                  nota C4 por 8 quadros
+  1AC234  F3 02                  quantizacao 2
+  1AC236  08 30                  nota C3 por 8 quadros
+  1AC238  F3 06                  quantizacao 6
+  1AC23A  F1 07                  volume 7
+  1AC23C  20 40                  nota C4 por 32 quadros
+  1AC23E  F3 02                  quantizacao 2
+  1AC240  F1 0D                  volume 13
+  1AC242  40 3B                  nota B3 por 64 quadros
+  1AC244  30 3B                  nota B3 por 48 quadros
+  1AC246  F1 08                  volume 8
+  1AC248  30 37                  nota G3 por 48 quadros
+  1AC24A  FD                     ligadura
+  1AC24B  F1 0C                  volume 12
+  1AC24D  20 34                  nota E3 por 32 quadros
+  1AC24F  F1 0D                  volume 13
+  1AC251  08 3B                  nota B3 por 8 quadros
+  1AC253  FD                     ligadura
+  1AC254  F1 0D                  volume 13
+  1AC256  F3 02                  quantizacao 2
+  1AC258  20 63                  nota D#6 por 32 quadros
+  1AC25A  FD                     ligadura
+  1AC25B  08 58                  nota G#5 por 8 quadros
+  1AC25D  F3 03                  quantizacao 3
+  1AC25F  08 63                  nota D#6 por 8 quadros
+  1AC261  F3 02                  quantizacao 2
+  1AC263  F1 08                  volume 8
+  1AC265  40 64                  nota E6 por 64 quadros
+  1AC267  F1 0D                  volume 13
+  1AC269  10 64                  nota E6 por 16 quadros
+  1AC26B  F3 06                  quantizacao 6
+  1AC26D  20 5B                  nota B5 por 32 quadros
+  1AC26F  FD                     ligadura
+  1AC270  F3 02                  quantizacao 2
+  1AC272  18 54                  nota E5 por 24 quadros
+  1AC274  F3 06                  quantizacao 6
+  1AC276  F1 09                  volume 9
+  1AC278  08 63                  nota D#6 por 8 quadros
+  1AC27A  F1 0D                  volume 13
+  1AC27C  F3 06                  quantizacao 6
+  1AC27E  20 3A                  nota A#3 por 32 quadros
+  1AC280  FD                     ligadura
+  1AC281  F3 0F                  quantizacao 15
+  1AC283  40 43                  nota D#4 por 64 quadros
+  1AC285  F3 02                  quantizacao 2
+  1AC287  08 43                  nota D#4 por 8 quadros
+  1AC289  F3 1F                  quantizacao 31
+  1AC28B  F1 0B                  volume 11
+  1AC28D  20 33                  nota D#3 por 32 quadros
+  1AC28F  F3 02                  quantizacao 2
+  1AC291  F1 08                  volume 8
+  1AC293  10 42                  nota D4 por 16 quadros
+  1AC295  FD                     ligadura
+  1AC296  F3 05                  quantizacao 5
+  1AC298  F1 0D                  volume 13
+  1AC29A  08 37                  nota G3 por 8 quadros
+  1AC29C  F3 0C                  quantizacao 12
+  1AC29E  F1 0C                  volume 12
+  1AC2A0  30 42                  nota D4 por 48 quadros
+  1AC2A2  F3 11                  quantizacao 17
+  1AC2A4  F1 0B                  volume 11
+  1AC2A6  30 42                  nota D4 por 48 quadros
+  1AC2A8  F1 0D                  volume 13
+  1AC2AA  F3 10                  quantizacao 16
+  1AC2AC  20 3A                  nota A#3 por 32 quadros
+  1AC2AE  FD                     ligadura
+  1AC2AF  F3 04                  quantizacao 4
+  1AC2B1  08 43                  nota D#4 por 8 quadros
+  1AC2B3  F3 02                  quantizacao 2
+  1AC2B5  08 37                  nota G3 por 8 quadros
+  1AC2B7  10 33                  nota D#3 por 16 quadros
+  1AC2B9  F3 03                  quantizacao 3
+  1AC2BB  F1 09                  volume 9
+  1AC2BD  08 43                  nota D#4 por 8 quadros
+  1AC2BF  F3 11                  quantizacao 17
+  1AC2C1  F1 0D                  volume 13
+  1AC2C3  18 42                  nota D4 por 24 quadros
+  1AC2C5  FD                     ligadura
+  1AC2C6  F3 00                  quantizacao 0
+  1AC2C8  08 42                  nota D4 por 8 quadros
+  1AC2CA  F3 05                  quantizacao 5
+  1AC2CC  08 42                  nota D4 por 8 quadros
+  1AC2CE  F1 09                  volume 9
+  1AC2D0  F3 10                  quantizacao 16
+  1AC2D2  40 44                  nota E4 por 64 quadros
+  1AC2D4  F3 04                  quantizacao 4
+  1AC2D6  F1 0D                  volume 13
+  1AC2D8  08 43                  nota D#4 por 8 quadros
+  1AC2DA  F3 02                  quantizacao 2
+  1AC2DC  08 38                  nota G#3 por 8 quadros
+  1AC2DE  18 34                  nota E3 por 24 quadros
+  1AC2E0  F3 0E                  quantizacao 14
+  1AC2E2  F1 0A                  volume 10
+  1AC2E4  10 3B                  nota B3 por 16 quadros
+  1AC2E6  FD                     ligadura
+  1AC2E7  F3 08                  quantizacao 8
+  1AC2E9  F1 0D                  volume 13
+  1AC2EB  20 43                  nota D#4 por 32 quadros
+  1AC2ED  FD                     ligadura
+  1AC2EE  F3 06                  quantizacao 6
+  1AC2F0  20 44                  nota E4 por 32 quadros
+  1AC2F2  F3 00                  quantizacao 0
+  1AC2F4  18 43                  nota D#4 por 24 quadros
+  1AC2F6  F1 07                  volume 7
+  1AC2F8  F3 07                  quantizacao 7
+  1AC2FA  08 3B                  nota B3 por 8 quadros
+  1AC2FC  F3 06                  quantizacao 6
+  1AC2FE  F1 0D                  volume 13
+  1AC300  20 40                  nota C4 por 32 quadros
+  1AC302  F3 02                  quantizacao 2
+  1AC304  08 40                  nota C4 por 8 quadros
+  1AC306  F3 0A                  quantizacao 10
+  1AC308  10 30                  nota C3 por 16 quadros
+  1AC30A  F3 02                  quantizacao 2
+  1AC30C  F1 09                  volume 9
+  1AC30E  08 34                  nota E3 por 8 quadros
+  1AC310  F1 0D                  volume 13
+  1AC312  20 3B                  nota B3 por 32 quadros
+  1AC314  20 3B                  nota B3 por 32 quadros
+  1AC316  FD                     ligadura
+  1AC317  F3 06                  quantizacao 6
+  1AC319  08 37                  nota G3 por 8 quadros
+  1AC31B  FD                     ligadura
+  1AC31C  F1 0D                  volume 13
+  1AC31E  F3 02                  quantizacao 2
+  1AC320  20 58                  nota G#5 por 32 quadros
+  1AC322  F3 01                  quantizacao 1
+  1AC324  F1 08                  volume 8
+  1AC326  08 64                  nota E6 por 8 quadros
+  1AC328  F3 02                  quantizacao 2
+  1AC32A  F1 0D                  volume 13
+  1AC32C  08 63                  nota D#6 por 8 quadros
+  1AC32E  F3 14                  quantizacao 20
+  1AC330  20 5B                  nota B5 por 32 quadros
+  1AC332  FD                     ligadura
+  1AC333  F3 18                  quantizacao 24
+  1AC335  F1 0E                  volume 14
+  1AC337  30 64                  nota E6 por 48 quadros
+  1AC339  F3 05                  quantizacao 5
+  1AC33B  F1 0C                  volume 12
+  1AC33D  20 63                  nota D#6 por 32 quadros
+  1AC33F  F3 0E                  quantizacao 14
+  1AC341  F1 07                  volume 7
+  1AC343  20 63                  nota D#6 por 32 quadros
+  1AC345  FD                     ligadura
+  1AC346  F3 03                  quantizacao 3
+  1AC348  F1 0E                  volume 14
+  1AC34A  08 54                  nota E5 por 8 quadros
+  1AC34C  F1 0D                  volume 13
+  1AC34E  F3 02                  quantizacao 2
+  1AC350  40 49                  nota A4 por 64 quadros
+  1AC352  40 41                  nota C#4 por 64 quadros
+  1AC354  F3 06                  quantizacao 6
+  1AC356  40 44                  nota E4 por 64 quadros
+  1AC358  FD                     ligadura
+  1AC359  20 49                  nota A4 por 32 quadros
+  1AC35B  F3 02                  quantizacao 2
+  1AC35D  40 48                  nota G#4 por 64 quadros
+  1AC35F  FD                     ligadura
+  1AC360  20 39                  nota A3 por 32 quadros
+  1AC362  40 48                  nota G#4 por 64 quadros
+  1AC364  20 48                  nota G#4 por 32 quadros
+  1AC366  F1 0B                  volume 11
+  1AC368  F3 02                  quantizacao 2
+  1AC36A  20 48                  nota G#4 por 32 quadros
+  1AC36C  20 39                  nota A3 por 32 quadros
+  1AC36E  FD                     ligadura
+  1AC36F  20 41                  nota C#4 por 32 quadros
+  1AC371  F1 0D                  volume 13
+  1AC373  18 48                  nota G#4 por 24 quadros
+  1AC375  20 44                  nota E4 por 32 quadros
+  1AC377  F3 06                  quantizacao 6
+  1AC379  08 44                  nota E4 por 8 quadros
+  1AC37B  F3 02                  quantizacao 2
+  1AC37D  20 48                  nota G#4 por 32 quadros
+  1AC37F  10 49                  nota A4 por 16 quadros
+  1AC381  FD                     ligadura
+  1AC382  F1 0D                  volume 13
+  1AC384  F3 07                  quantizacao 7
+  1AC386  10 44                  nota E4 por 16 quadros
+  1AC388  FD                     ligadura
+  1AC389  F3 02                  quantizacao 2
+  1AC38B  20 48                  nota G#4 por 32 quadros
+  1AC38D  18 48                  nota G#4 por 24 quadros
+  1AC38F  08 41                  nota C#4 por 8 quadros
+  1AC391  20 39                  nota A3 por 32 quadros
+  1AC393  20 48                  nota G#4 por 32 quadros
+  1AC395  FD                     ligadura
+  1AC396  F3 06                  quantizacao 6
+  1AC398  08 49                  nota A4 por 8 quadros
+  1AC39A  F3 04                  quantizacao 4
+  1AC39C  08 49                  nota A4 por 8 quadros
+  1AC39E  F1 0D                  volume 13
+  1AC3A0  F3 06                  quantizacao 6
+  1AC3A2  08 39                  nota A3 por 8 quadros
+  1AC3A4  F3 02                  quantizacao 2
+  1AC3A6  08 29                  nota A2 por 8 quadros
+  1AC3A8  F3 06                  quantizacao 6
+  1AC3AA  F1 07                  volume 7
+  1AC3AC  20 39                  nota A3 por 32 quadros
+  1AC3AE  F3 02                  quantizacao 2
+  1AC3B0  F1 0D                  volume 13
+  1AC3B2  40 38                  nota G#3 por 64 quadros
+  1AC3B4  30 38                  nota G#3 por 48 quadros
+  1AC3B6  F1 08                  volume 8
+  1AC3B8  30 34                  nota E3 por 48 quadros
+  1AC3BA  FD                     ligadura
+  1AC3BB  F1 0C                  volume 12
+  1AC3BD  20 31                  nota C#3 por 32 quadros
+  1AC3BF  F1 0D                  volume 13
+  1AC3C1  08 38                  nota G#3 por 8 quadros
+  1AC3C3  FD                     ligadura
+  1AC3C4  F1 0D                  volume 13
+  1AC3C6  F3 02                  quantizacao 2
+  1AC3C8  20 63                  nota D#6 por 32 quadros
+  1AC3CA  FD                     ligadura
+  1AC3CB  08 58                  nota G#5 por 8 quadros
+  1AC3CD  F3 03                  quantizacao 3
+  1AC3CF  08 63                  nota D#6 por 8 quadros
+  1AC3D1  F3 02                  quantizacao 2
+  1AC3D3  F1 08                  volume 8
+  1AC3D5  40 64                  nota E6 por 64 quadros
+  1AC3D7  F1 0D                  volume 13
+  1AC3D9  10 64                  nota E6 por 16 quadros
+  1AC3DB  F3 06                  quantizacao 6
+  1AC3DD  20 5B                  nota B5 por 32 quadros
+  1AC3DF  FD                     ligadura
+  1AC3E0  F3 02                  quantizacao 2
+  1AC3E2  18 54                  nota E5 por 24 quadros
+  1AC3E4  F3 06                  quantizacao 6
+  1AC3E6  F1 09                  volume 9
+  1AC3E8  08 63                  nota D#6 por 8 quadros
+  1AC3EA  F1 0D                  volume 13
+  1AC3EC  F3 06                  quantizacao 6
+  1AC3EE  20 3B                  nota B3 por 32 quadros
+  1AC3F0  FD                     ligadura
+  1AC3F1  F3 0F                  quantizacao 15
+  1AC3F3  40 44                  nota E4 por 64 quadros
+  1AC3F5  F3 02                  quantizacao 2
+  1AC3F7  08 44                  nota E4 por 8 quadros
+  1AC3F9  F3 1F                  quantizacao 31
+  1AC3FB  F1 0B                  volume 11
+  1AC3FD  20 34                  nota E3 por 32 quadros
+  1AC3FF  F3 02                  quantizacao 2
+  1AC401  F1 08                  volume 8
+  1AC403  10 43                  nota D#4 por 16 quadros
+  1AC405  FD                     ligadura
+  1AC406  F3 05                  quantizacao 5
+  1AC408  F1 0D                  volume 13
+  1AC40A  08 38                  nota G#3 por 8 quadros
+  1AC40C  F3 0C                  quantizacao 12
+  1AC40E  F1 0C                  volume 12
+  1AC410  30 43                  nota D#4 por 48 quadros
+  1AC412  F3 11                  quantizacao 17
+  1AC414  F1 0B                  volume 11
+  1AC416  30 43                  nota D#4 por 48 quadros
+  1AC418  F1 0D                  volume 13
+  1AC41A  F3 10                  quantizacao 16
+  1AC41C  20 3B                  nota B3 por 32 quadros
+  1AC41E  FD                     ligadura
+  1AC41F  F3 04                  quantizacao 4
+  1AC421  08 44                  nota E4 por 8 quadros
+  1AC423  F3 02                  quantizacao 2
+  1AC425  08 38                  nota G#3 por 8 quadros
+  1AC427  10 34                  nota E3 por 16 quadros
+  1AC429  F3 03                  quantizacao 3
+  1AC42B  F1 09                  volume 9
+  1AC42D  08 44                  nota E4 por 8 quadros
+  1AC42F  F3 11                  quantizacao 17
+  1AC431  F1 0D                  volume 13
+  1AC433  18 43                  nota D#4 por 24 quadros
+  1AC435  FD                     ligadura
+  1AC436  F3 00                  quantizacao 0
+  1AC438  08 43                  nota D#4 por 8 quadros
+  1AC43A  F3 05                  quantizacao 5
+  1AC43C  08 43                  nota D#4 por 8 quadros
+  1AC43E  F1 09                  volume 9
+  1AC440  F3 10                  quantizacao 16
+  1AC442  40 44                  nota E4 por 64 quadros
+  1AC444  F3 04                  quantizacao 4
+  1AC446  F1 0D                  volume 13
+  1AC448  08 43                  nota D#4 por 8 quadros
+  1AC44A  F3 02                  quantizacao 2
+  1AC44C  08 38                  nota G#3 por 8 quadros
+  1AC44E  18 34                  nota E3 por 24 quadros
+  1AC450  F3 0E                  quantizacao 14
+  1AC452  F1 0A                  volume 10
+  1AC454  10 3B                  nota B3 por 16 quadros
+  1AC456  FD                     ligadura
+  1AC457  F3 08                  quantizacao 8
+  1AC459  F1 0D                  volume 13
+  1AC45B  20 43                  nota D#4 por 32 quadros
+  1AC45D  FD                     ligadura
+  1AC45E  F3 06                  quantizacao 6
+  1AC460  20 44                  nota E4 por 32 quadros
+  1AC462  F3 00                  quantizacao 0
+  1AC464  18 43                  nota D#4 por 24 quadros
+  1AC466  F1 07                  volume 7
+  1AC468  F3 07                  quantizacao 7
+  1AC46A  08 63                  nota D#6 por 8 quadros
+  1AC46C  F3 06                  quantizacao 6
+  1AC46E  F1 0D                  volume 13
+  1AC470  20 64                  nota E6 por 32 quadros
+  1AC472  F3 02                  quantizacao 2
+  1AC474  08 64                  nota E6 por 8 quadros
+  1AC476  F3 0A                  quantizacao 10
+  1AC478  10 54                  nota E5 por 16 quadros
+  1AC47A  F3 02                  quantizacao 2
+  1AC47C  F1 09                  volume 9
+  1AC47E  08 58                  nota G#5 por 8 quadros
+  1AC480  F1 0D                  volume 13
+  1AC482  20 63                  nota D#6 por 32 quadros
+  1AC484  20 63                  nota D#6 por 32 quadros
+  1AC486  FD                     ligadura
+  1AC487  F3 06                  quantizacao 6
+  1AC489  08 5B                  nota B5 por 8 quadros
+  1AC48B  FD                     ligadura
+  1AC48C  F1 0D                  volume 13
+  1AC48E  F3 02                  quantizacao 2
+  1AC490  20 34                  nota E3 por 32 quadros
+  1AC492  F3 01                  quantizacao 1
+  1AC494  F1 08                  volume 8
+  1AC496  08 40                  nota C4 por 8 quadros
+  1AC498  F3 02                  quantizacao 2
+  1AC49A  F1 0D                  volume 13
+  1AC49C  08 3B                  nota B3 por 8 quadros
+  1AC49E  F3 14                  quantizacao 20
+  1AC4A0  20 37                  nota G3 por 32 quadros
+  1AC4A2  FD                     ligadura
+  1AC4A3  F3 18                  quantizacao 24
+  1AC4A5  F1 0E                  volume 14
+  1AC4A7  30 40                  nota C4 por 48 quadros
+  1AC4A9  F3 05                  quantizacao 5
+  1AC4AB  F1 0C                  volume 12
+  1AC4AD  20 3B                  nota B3 por 32 quadros
+  1AC4AF  F3 0E                  quantizacao 14
+  1AC4B1  F1 07                  volume 7
+  1AC4B3  20 3B                  nota B3 por 32 quadros
+  1AC4B5  FD                     ligadura
+  1AC4B6  F3 03                  quantizacao 3
+  1AC4B8  F1 0E                  volume 14
+  1AC4BA  08 30                  nota C3 por 8 quadros
+  1AC4BC  F1 0D                  volume 13
+  1AC4BE  F3 04                  quantizacao 4
+  1AC4C0  40 43                  nota D#4 por 64 quadros
+  1AC4C2  FD                     ligadura
+  1AC4C3  F3 02                  quantizacao 2
+  1AC4C5  20 44                  nota E4 por 32 quadros
+  1AC4C7  40 44                  nota E4 por 64 quadros
+  1AC4C9  40 3B                  nota B3 por 64 quadros
+  1AC4CB  FD                     ligadura
+  1AC4CC  40 34                  nota E3 por 64 quadros
+  1AC4CE  40 43                  nota D#4 por 64 quadros
+  1AC4D0  20 43                  nota D#4 por 32 quadros
+  1AC4D2  20 38                  nota G#3 por 32 quadros
+  1AC4D4  F1 0E                  volume 14
+  1AC4D6  F3 02                  quantizacao 2
+  1AC4D8  20 43                  nota D#4 por 32 quadros
+  1AC4DA  F1 0D                  volume 13
+  1AC4DC  20 44                  nota E4 por 32 quadros
+  1AC4DE  FD                     ligadura
+  1AC4DF  20 3B                  nota B3 por 32 quadros
+  1AC4E1  10 38                  nota G#3 por 16 quadros
+  1AC4E3  18 34                  nota E3 por 24 quadros
+  1AC4E5  FD                     ligadura
+  1AC4E6  20 3B                  nota B3 por 32 quadros
+  1AC4E8  F1 0B                  volume 11
+  1AC4EA  20 43                  nota D#4 por 32 quadros
+  1AC4EC  08 43                  nota D#4 por 8 quadros
+  1AC4EE  F1 0D                  volume 13
+  1AC4F0  F3 06                  quantizacao 6
+  1AC4F2  08 46                  nota F#4 por 8 quadros
+  1AC4F4  FD                     ligadura
+  1AC4F5  F3 02                  quantizacao 2
+  1AC4F7  08 4A                  nota A#4 por 8 quadros
+  1AC4F9  FD                     ligadura
+  1AC4FA  F3 06                  quantizacao 6
+  1AC4FC  18 43                  nota D#4 por 24 quadros
+  1AC4FE  08 4B                  nota B4 por 8 quadros
+  1AC500  F3 07                  quantizacao 7
+  1AC502  20 3B                  nota B3 por 32 quadros
+  1AC504  F3 02                  quantizacao 2
+  1AC506  20 4A                  nota A#4 por 32 quadros
+  1AC508  20 4B                  nota B4 por 32 quadros
+  1AC50A  10 4A                  nota A#4 por 16 quadros
+  1AC50C  F1 0D                  volume 13
+  1AC50E  F3 02                  quantizacao 2
+  1AC510  40 47                  nota G4 por 64 quadros
+  1AC512  FD                     ligadura
+  1AC513  30 47                  nota G4 por 48 quadros
+  1AC515  F3 06                  quantizacao 6
+  1AC517  F1 07                  volume 7
+  1AC519  08 38                  nota G#3 por 8 quadros
+  1AC51B  F3 02                  quantizacao 2
+  1AC51D  F1 08                  volume 8
+  1AC51F  30 47                  nota G4 por 48 quadros
+  1AC521  F3 06                  quantizacao 6
+  1AC523  F1 0D                  volume 13
+  1AC525  08 40                  nota C4 por 8 quadros
+  1AC527  F1 0C                  volume 12
+  1AC529  20 48                  nota G#4 por 32 quadros
+  1AC52B  F3 02                  quantizacao 2
+  1AC52D  F1 0D                  volume 13
+  1AC52F  08 48                  nota G#4 por 8 quadros
+  1AC531  20 43                  nota D#4 por 32 quadros
+  1AC533  FD                     ligadura
+  1AC534  F1 0D                  volume 13
+  1AC536  F3 06                  quantizacao 6
+  1AC538  18 43                  nota D#4 por 24 quadros
+  1AC53A  F3 03                  quantizacao 3
+  1AC53C  08 44                  nota E4 por 8 quadros
+  1AC53E  F3 06                  quantizacao 6
+  1AC540  10 43                  nota D#4 por 16 quadros
+  1AC542  F3 02                  quantizacao 2
+  1AC544  08 34                  nota E3 por 8 quadros
+  1AC546  20 43                  nota D#4 por 32 quadros
+  1AC548  FD                     ligadura
+  1AC549  20 38                  nota G#3 por 32 quadros
+  1AC54B  40 44                  nota E4 por 64 quadros
+  1AC54D  08 3B                  nota B3 por 8 quadros
+  1AC54F  FD                     ligadura
+  1AC550  F1 0B                  volume 11
+  1AC552  F3 11                  quantizacao 17
+  1AC554  40 34                  nota E3 por 64 quadros
+  1AC556  F1 0C                  volume 12
+  1AC558  30 38                  nota G#3 por 48 quadros
+  1AC55A  F3 02                  quantizacao 2
+  1AC55C  F1 08                  volume 8
+  1AC55E  08 43                  nota D#4 por 8 quadros
+  1AC560  FD                     ligadura
+  1AC561  F1 0D                  volume 13
+  1AC563  30 43                  nota D#4 por 48 quadros
+  1AC565  08 43                  nota D#4 por 8 quadros
+  1AC567  20 44                  nota E4 por 32 quadros
+  1AC569  F3 1F                  quantizacao 31
+  1AC56B  F1 0B                  volume 11
+  1AC56D  10 3B                  nota B3 por 16 quadros
+  1AC56F  FD                     ligadura
+  1AC570  F3 06                  quantizacao 6
+  1AC572  F1 0D                  volume 13
+  1AC574  20 44                  nota E4 por 32 quadros
+  1AC576  F1 0C                  volume 12
+  1AC578  F3 02                  quantizacao 2
+  1AC57A  08 46                  nota F#4 por 8 quadros
+  1AC57C  FD                     ligadura
+  1AC57D  F3 00                  quantizacao 0
+  1AC57F  08 4A                  nota A#4 por 8 quadros
+  1AC581  F3 05                  quantizacao 5
+  1AC583  F1 0D                  volume 13
+  1AC585  08 4B                  nota B4 por 8 quadros
+  1AC587  F3 11                  quantizacao 17
+  1AC589  18 4B                  nota B4 por 24 quadros
+  1AC58B  F3 10                  quantizacao 16
+  1AC58D  20 3B                  nota B3 por 32 quadros
+  1AC58F  F3 04                  quantizacao 4
+  1AC591  F1 0E                  volume 14
+  1AC593  10 4A                  nota A#4 por 16 quadros
+  1AC595  F3 02                  quantizacao 2
+  1AC597  F1 0D                  volume 13
+  1AC599  08 43                  nota D#4 por 8 quadros
+  1AC59B  F3 03                  quantizacao 3
+  1AC59D  08 4A                  nota A#4 por 8 quadros
+  1AC59F  FD                     ligadura
+  1AC5A0  F1 0D                  volume 13
+  1AC5A2  F3 06                  quantizacao 6
+  1AC5A4  40 3B                  nota B3 por 64 quadros
+  1AC5A6  F3 00                  quantizacao 0
+  1AC5A8  10 4B                  nota B4 por 16 quadros
+  1AC5AA  F3 04                  quantizacao 4
+  1AC5AC  20 4A                  nota A#4 por 32 quadros
+  1AC5AE  F3 02                  quantizacao 2
+  1AC5B0  20 4A                  nota A#4 por 32 quadros
+  1AC5B2  F3 04                  quantizacao 4
+  1AC5B4  08 4A                  nota A#4 por 8 quadros
+  1AC5B6  FD                     ligadura
+  1AC5B7  F3 06                  quantizacao 6
+  1AC5B9  18 43                  nota D#4 por 24 quadros
+  1AC5BB  F3 10                  quantizacao 16
+  1AC5BD  F1 09                  volume 9
+  1AC5BF  18 46                  nota F#4 por 24 quadros
+  1AC5C1  FD                     ligadura
+  1AC5C2  F3 06                  quantizacao 6
+  1AC5C4  F1 0A                  volume 10
+  1AC5C6  08 4B                  nota B4 por 8 quadros
+  1AC5C8  F1 0D                  volume 13
+  1AC5CA  F3 06                  quantizacao 6
+  1AC5CC  08 58                  nota G#5 por 8 quadros
+  1AC5CE  F3 02                  quantizacao 2
+  1AC5D0  F1 09                  volume 9
+  1AC5D2  20 57                  nota G5 por 32 quadros
+  1AC5D4  FD                     ligadura
+  1AC5D5  F3 0A                  quantizacao 10
+  1AC5D7  F1 0D                  volume 13
+  1AC5D9  10 50                  nota C5 por 16 quadros
+  1AC5DB  F3 02                  quantizacao 2
+  1AC5DD  08 53                  nota D#5 por 8 quadros
+  1AC5DF  FD                     ligadura
+  1AC5E0  F3 07                  quantizacao 7
+  1AC5E2  F1 07                  volume 7
+  1AC5E4  08 48                  nota G#4 por 8 quadros
+  1AC5E6  F3 06                  quantizacao 6
+  1AC5E8  08 58                  nota G#5 por 8 quadros
+  1AC5EA  F3 02                  quantizacao 2
+  1AC5EC  F1 0D                  volume 13
+  1AC5EE  20 57                  nota G5 por 32 quadros
+  1AC5F0  20 57                  nota G5 por 32 quadros
+  1AC5F2  F1 0C                  volume 12
+  1AC5F4  F3 02                  quantizacao 2
+  1AC5F6  20 54                  nota E5 por 32 quadros
+  1AC5F8  30 44                  nota E4 por 48 quadros
+  1AC5FA  08 4B                  nota B4 por 8 quadros
+  1AC5FC  FD                     ligadura
+  1AC5FD  F1 0D                  volume 13
+  1AC5FF  20 54                  nota E5 por 32 quadros
+  1AC601  F1 0C                  volume 12
+  1AC603  08 53                  nota D#5 por 8 quadros
+  1AC605  F3 04                  quantizacao 4
+  1AC607  08 48                  nota G#4 por 8 quadros
+  1AC609  F1 0D                  volume 13
+  1AC60B  20 53                  nota D#5 por 32 quadros
+  1AC60D  F1 07                  volume 7
+  1AC60F  20 53                  nota D#5 por 32 quadros
+  1AC611  FD                     ligadura
+  1AC612  F1 0D                  volume 13
+  1AC614  F3 04                  quantizacao 4
+  1AC616  40 53                  nota D#5 por 64 quadros
+  1AC618  FD                     ligadura
+  1AC619  F3 02                  quantizacao 2
+  1AC61B  20 54                  nota E5 por 32 quadros
+  1AC61D  40 54                  nota E5 por 64 quadros
+  1AC61F  40 4B                  nota B4 por 64 quadros
+  1AC621  FD                     ligadura
+  1AC622  40 44                  nota E4 por 64 quadros
+  1AC624  40 53                  nota D#5 por 64 quadros
+  1AC626  20 53                  nota D#5 por 32 quadros
+  1AC628  20 48                  nota G#4 por 32 quadros
+  1AC62A  F1 0E                  volume 14
+  1AC62C  F3 02                  quantizacao 2
+  1AC62E  20 4A                  nota A#4 por 32 quadros
+  1AC630  F1 0D                  volume 13
+  1AC632  20 4B                  nota B4 por 32 quadros
+  1AC634  FD                     ligadura
+  1AC635  20 46                  nota F#4 por 32 quadros
+  1AC637  10 43                  nota D#4 por 16 quadros
+  1AC639  18 3B                  nota B3 por 24 quadros
+  1AC63B  FD                     ligadura
+  1AC63C  20 46                  nota F#4 por 32 quadros
+  1AC63E  F1 0B                  volume 11
+  1AC640  20 4A                  nota A#4 por 32 quadros
+  1AC642  08 4A                  nota A#4 por 8 quadros
+  1AC644  F1 0D                  volume 13
+  1AC646  F3 06                  quantizacao 6
+  1AC648  08 40                  nota C4 por 8 quadros
+  1AC64A  FD                     ligadura
+  1AC64B  F3 02                  quantizacao 2
+  1AC64D  08 44                  nota E4 por 8 quadros
+  1AC64F  FD                     ligadura
+  1AC650  F3 06                  quantizacao 6
+  1AC652  18 39                  nota A3 por 24 quadros
+  1AC654  08 45                  nota F4 por 8 quadros
+  1AC656  F3 07                  quantizacao 7
+  1AC658  20 35                  nota F3 por 32 quadros
+  1AC65A  F3 02                  quantizacao 2
+  1AC65C  20 44                  nota E4 por 32 quadros
+  1AC65E  20 45                  nota F4 por 32 quadros
+  1AC660  10 44                  nota E4 por 16 quadros
+  1AC662  F1 0D                  volume 13
+  1AC664  F3 02                  quantizacao 2
+  1AC666  40 63                  nota D#6 por 64 quadros
+  1AC668  FD                     ligadura
+  1AC669  30 63                  nota D#6 por 48 quadros
+  1AC66B  F3 06                  quantizacao 6
+  1AC66D  F1 07                  volume 7
+  1AC66F  08 54                  nota E5 por 8 quadros
+  1AC671  F3 02                  quantizacao 2
+  1AC673  F1 08                  volume 8
+  1AC675  30 63                  nota D#6 por 48 quadros
+  1AC677  F3 06                  quantizacao 6
+  1AC679  F1 0D                  volume 13
+  1AC67B  08 58                  nota G#5 por 8 quadros
+  1AC67D  F1 0C                  volume 12
+  1AC67F  20 64                  nota E6 por 32 quadros
+  1AC681  F3 02                  quantizacao 2
+  1AC683  F1 0D                  volume 13
+  1AC685  08 64                  nota E6 por 8 quadros
+  1AC687  20 5B                  nota B5 por 32 quadros
+  1AC689  FD                     ligadura
+  1AC68A  F1 0D                  volume 13
+  1AC68C  F3 06                  quantizacao 6
+  1AC68E  08 64                  nota E6 por 8 quadros
+  1AC690  F3 02                  quantizacao 2
+  1AC692  F1 09                  volume 9
+  1AC694  20 63                  nota D#6 por 32 quadros
+  1AC696  FD                     ligadura
+  1AC697  F3 0A                  quantizacao 10
+  1AC699  F1 0D                  volume 13
+  1AC69B  10 58                  nota G#5 por 16 quadros
+  1AC69D  F3 02                  quantizacao 2
+  1AC69F  08 5B                  nota B5 por 8 quadros
+  1AC6A1  FD                     ligadura
+  1AC6A2  F3 07                  quantizacao 7
+  1AC6A4  F1 07                  volume 7
+  1AC6A6  08 54                  nota E5 por 8 quadros
+  1AC6A8  F3 06                  quantizacao 6
+  1AC6AA  08 64                  nota E6 por 8 quadros
+  1AC6AC  F3 02                  quantizacao 2
+  1AC6AE  F1 0D                  volume 13
+  1AC6B0  20 63                  nota D#6 por 32 quadros
+  1AC6B2  20 63                  nota D#6 por 32 quadros
+  1AC6B4  F1 0B                  volume 11
+  1AC6B6  F3 11                  quantizacao 17
+  1AC6B8  40 3B                  nota B3 por 64 quadros
+  1AC6BA  F1 0C                  volume 12
+  1AC6BC  30 43                  nota D#4 por 48 quadros
+  1AC6BE  F3 02                  quantizacao 2
+  1AC6C0  F1 08                  volume 8
+  1AC6C2  08 4A                  nota A#4 por 8 quadros
+  1AC6C4  FD                     ligadura
+  1AC6C5  F1 0D                  volume 13
+  1AC6C7  30 4A                  nota A#4 por 48 quadros
+  1AC6C9  08 4A                  nota A#4 por 8 quadros
+  1AC6CB  20 4B                  nota B4 por 32 quadros
+  1AC6CD  F3 1F                  quantizacao 31
+  1AC6CF  F1 0B                  volume 11
+  1AC6D1  10 46                  nota F#4 por 16 quadros
+  1AC6D3  FD                     ligadura
+  1AC6D4  F3 06                  quantizacao 6
+  1AC6D6  F1 0D                  volume 13
+  1AC6D8  20 4B                  nota B4 por 32 quadros
+  1AC6DA  F1 0C                  volume 12
+  1AC6DC  F3 02                  quantizacao 2
+  1AC6DE  08 46                  nota F#4 por 8 quadros
+  1AC6E0  FD                     ligadura
+  1AC6E1  F3 00                  quantizacao 0
+  1AC6E3  08 4A                  nota A#4 por 8 quadros
+  1AC6E5  F3 05                  quantizacao 5
+  1AC6E7  F1 0D                  volume 13
+  1AC6E9  08 4B                  nota B4 por 8 quadros
+  1AC6EB  F3 11                  quantizacao 17
+  1AC6ED  18 4B                  nota B4 por 24 quadros
+  1AC6EF  F3 10                  quantizacao 16
+  1AC6F1  20 3B                  nota B3 por 32 quadros
+  1AC6F3  F3 04                  quantizacao 4
+  1AC6F5  F1 0E                  volume 14
+  1AC6F7  10 4A                  nota A#4 por 16 quadros
+  1AC6F9  F3 02                  quantizacao 2
+  1AC6FB  F1 0D                  volume 13
+  1AC6FD  08 43                  nota D#4 por 8 quadros
+  1AC6FF  F3 03                  quantizacao 3
+  1AC701  08 4A                  nota A#4 por 8 quadros
+  1AC703  FD                     ligadura
+  1AC704  F1 0D                  volume 13
+  1AC706  F3 06                  quantizacao 6
+  1AC708  40 3B                  nota B3 por 64 quadros
+  1AC70A  F3 00                  quantizacao 0
+  1AC70C  10 4B                  nota B4 por 16 quadros
+  1AC70E  F3 04                  quantizacao 4
+  1AC710  20 4A                  nota A#4 por 32 quadros
+  1AC712  F3 02                  quantizacao 2
+  1AC714  20 4A                  nota A#4 por 32 quadros
+  1AC716  F3 04                  quantizacao 4
+  1AC718  08 4A                  nota A#4 por 8 quadros
+  1AC71A  FD                     ligadura
+  1AC71B  F3 06                  quantizacao 6
+  1AC71D  18 43                  nota D#4 por 24 quadros
+  1AC71F  F3 10                  quantizacao 16
+  1AC721  F1 09                  volume 9
+  1AC723  18 46                  nota F#4 por 24 quadros
+  1AC725  FD                     ligadura
+  1AC726  F3 06                  quantizacao 6
+  1AC728  F1 0A                  volume 10
+  1AC72A  08 4B                  nota B4 por 8 quadros
+  1AC72C  F1 0C                  volume 12
+  1AC72E  F3 02                  quantizacao 2
+  1AC730  20 54                  nota E5 por 32 quadros
+  1AC732  30 44                  nota E4 por 48 quadros
+  1AC734  08 4B                  nota B4 por 8 quadros
+  1AC736  FD                     ligadura
+  1AC737  F1 0D                  volume 13
+  1AC739  20 54                  nota E5 por 32 quadros
+  1AC73B  F1 0C                  volume 12
+  1AC73D  08 53                  nota D#5 por 8 quadros
+  1AC73F  F3 04                  quantizacao 4
+  1AC741  08 48                  nota G#4 por 8 quadros
+  1AC743  F1 0D                  volume 13
+  1AC745  20 53                  nota D#5 por 32 quadros
+  1AC747  F1 07                  volume 7
+  1AC749  20 53                  nota D#5 por 32 quadros
+  1AC74B  FD                     ligadura
+  1AC74C  F1 0D                  volume 13
+  1AC74E  F3 06                  quantizacao 6
+  1AC750  18 53                  nota D#5 por 24 quadros
+  1AC752  F3 03                  quantizacao 3
+  1AC754  08 54                  nota E5 por 8 quadros
+  1AC756  F3 06                  quantizacao 6
+  1AC758  10 53                  nota D#5 por 16 quadros
+  1AC75A  F3 02                  quantizacao 2
+  1AC75C  08 44                  nota E4 por 8 quadros
+  1AC75E  20 53                  nota D#5 por 32 quadros
+  1AC760  FD                     ligadura
+  1AC761  20 48                  nota G#4 por 32 quadros
+  1AC763  40 54                  nota E5 por 64 quadros
+  1AC765  08 4B                  nota B4 por 8 quadros
+  1AC767  FD                     ligadura
+  1AC768  00                     fim
+
+===== DAC  inicio 0x1AC76A  volta nenhuma  0 quadros  0 notas
+  1AC76A  00                     fim

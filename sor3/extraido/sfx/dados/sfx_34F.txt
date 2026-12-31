@@ -1,0 +1,23 @@
+efeito 34F  lamina acertando
+dados 0x1C6B02  canal FM3  duracao da sequencia 14 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C6B04  F0 00                  instrumento 0
+  1C6B06  F7 64 F3 00 00         canal3_especial 100 243 0 0
+  1C6B0B  F1 11                  volume 17
+  1C6B0D  F4 00 01 01 9C FF C8   vibrato 0 1 1 -100 200
+  1C6B14  02 47                  nota G4 por 2 quadros
+  1C6B16  02 20                  nota C2 por 2 quadros
+  1C6B18  FD                     ligadura
+  1C6B19  02 3B                  nota B3 por 2 quadros
+  1C6B1B  FD                     ligadura
+  1C6B1C  04 4B                  nota B4 por 4 quadros
+  1C6B1E  84                     pausa de 4 quadros
+  1C6B1F  00                     fim
+
+instrumento 0  (0x1C6B20)  algoritmo 3  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  4  4  7 15  33  3  12  6  1
+  2   31  5  4  7  0  34  0   9  6  1
+  3   31  4  4  7  1   7  0   0  6  1
+  4   31  1  2 12 10   0  3   1  6  1

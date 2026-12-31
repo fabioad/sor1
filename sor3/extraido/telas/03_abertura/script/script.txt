@@ -1,0 +1,34 @@
+ABERTURA: O LUTADOR DE COSTAS (MODOS 04 E 06)
+=============================================
+
+ENTRADA   fim da historia de abertura
+SAIDA     modo 0A (titulo)
+MUSICA    11D    VOZES 224 e 232
+DURACAO   413 quadros
+
+MAQUINA DE ESTADOS   $F672 (de 2 em 2), 23 passos, tabela de saltos em 0x135CC.
+ Os primeiros passos (0x135FC a 0x13730) montam o mapa 0x2F7D88 e acendem a figura trocando
+ a paleta inteira por listas prontas (0x136B6, 0x136D6, 0x13732...): 40 quadros por passo.
+ Depois entram os mapas 0x2F7E28, 0x2F7EE8, 0x2F7D4A e, no fim, o logotipo (0x2F7C4A, 0x2F7C80).
+MOVIMENTO   $F6B0, $F6A6, $F6A8 e $F6AC sao contadores e posicoes; o efeito e so de paleta e mapa.
+
+MEDIDO NO EMULADOR   414 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  4 8 0 4
+        3  6 8 0 4
+OBJETOS ANIMADOS     tipo_A0_2260
+
+TILES (origem na ROM)
+  0x2F2C02  6858 -> 12992 bytes, 406 tiles, nemesis, destino 0x0040
+
+MAPAS
+  0x2F7D88  720 blocos, base 0002  enigma, destino RAM FF0000
+  0x2F7E28  720 blocos, base 0001  enigma, destino RAM FF0000
+  0x2F7EE8  1008 blocos, base 8001  enigma, destino RAM FF0000
+  0x2F7D4A  465 blocos, base E300  enigma, destino RAM FF2000
+  0x2F7D4A  465 blocos, base 2300  enigma, destino RAM FF2000
+  0x2F7C4A  465 blocos, base 8001  enigma, destino RAM FF0000
+  0x2F7C80  608 blocos, base 2180  enigma, destino RAM FF2000
+
+SONS CITADOS NO CODIGO
+  224 232 11D

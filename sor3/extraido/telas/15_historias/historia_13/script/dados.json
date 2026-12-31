@@ -1,0 +1,70 @@
+{
+ "nome": "Historia 13: THE END",
+ "codigo": [
+  "0x046174-0x04621A",
+  "0x046EE0-0x046F52"
+ ],
+ "arte": [
+  {
+   "rom": "0x254DC2",
+   "fim": "0x255191",
+   "comprimido": 975,
+   "tamanho": 2144,
+   "destino": "0x012B",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x255192",
+   "fim": "0x25560F",
+   "comprimido": 1149,
+   "tamanho": 2176,
+   "destino": "0x00E5",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x2629FA",
+   "fim": "0x263B6F",
+   "comprimido": 4469,
+   "tamanho": 7904,
+   "destino": "0x016E",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x263B70",
+   "fim": "0x264858",
+   "comprimido": 3304,
+   "tamanho": 5408,
+   "destino": "0x0265",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x2841DA",
+   "fim": "0x285522",
+   "comprimido": 4936,
+   "tamanho": 9600,
+   "destino": "0x0020",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x26A0E8",
+   "fim": "0x26A184",
+   "palavras": 520,
+   "base": "216E",
+   "destino": "RAM FF1000",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x26A184",
+   "fim": "0x26A258",
+   "palavras": 720,
+   "base": "4265",
+   "destino": "RAM FF1800",
+   "formato": "enigma"
+  }
+ ],
+ "paletas": [],
+ "sons": []
+}

@@ -1,0 +1,82 @@
+PARAMETROS: ASH
+
+andar X (0x914C)              1.500
+andar Y                       0.750
+correr X (0x946A)             4.00
+rolamento (0x945C)            pulo 5
+impulso do pulo (0x9780)      -5.00
+moto X (0x111D8)              1.500
+som do golpe de avanco        215
+som do golpe no ar            205
+som do A parado (0xC9AA)      205
+som do A + direcao (0xCA4E)   205
+som da corrida (0x1054C)      -
+
+GOLPES (caixa: X inicial, largura, Z inicial, altura, virado para a direita da tabela; * derruba)
+
+anim  quadro  caixa                      dano  nome / estados
+52     2      01 ( -44, 44, -76, 40)      8  combo_1 / 14
+54     2      01 ( -44, 44, -76, 40)      8  combo_2 / 14
+54     4      01 ( -44, 44, -76, 40)      8  combo_2 / 14
+56     2      01 ( -44, 44, -76, 40)      8  combo_3 / 14
+56     4      01 ( -44, 44, -76, 40)      8  combo_3 / 14
+56     6      01 ( -44, 44, -76, 40)     8*  combo_3 / 14
+58     2      01 ( -44, 44, -76, 40)      8  combo_final / 02, 14, 22, 3A, 3C, 3E
+58     4      01 ( -44, 44, -76, 40)      8  combo_final / 02, 14, 22, 3A, 3C, 3E
+58     6      01 ( -44, 44, -76, 40)     8*  combo_final / 02, 14, 22, 3A, 3C, 3E
+5E     2      01 ( -44, 44, -76, 40)      8  especial_defensivo / 24, 48, 52
+5E     4      01 ( -44, 44, -76, 40)      8  especial_defensivo / 24, 48, 52
+5E     6      01 ( -44, 44, -76, 40)     8*  especial_defensivo / 24, 48, 52
+60     2      01 ( -44, 44, -76, 40)      8  especial_ofensivo / 26, 52
+60     4      01 ( -44, 44, -76, 40)      8  especial_ofensivo / 26, 52
+60     6      01 ( -44, 44, -76, 40)     8*  especial_ofensivo / 26, 52
+62     2      01 ( -44, 44, -76, 40)      8  golpe_de_avanco_sem_estrela / 02, 22, 28, 3A, 3C, 3E
+62     4      01 ( -44, 44, -76, 40)      8  golpe_de_avanco_sem_estrela / 02, 22, 28, 3A, 3C, 3E
+62     6      01 ( -44, 44, -76, 40)     8*  golpe_de_avanco_sem_estrela / 02, 22, 28, 3A, 3C, 3E
+64     3      02 (  32, 64, -48, 48)     8*  golpe_para_tras / 02, 14, 22, 3A, 3C, 3E
+8A     2      01 ( -44, 44, -76, 40)      8  golpe_de_avanco_estrela_1
+8A     4      01 ( -44, 44, -76, 40)      8  golpe_de_avanco_estrela_1
+8A     6      01 ( -44, 44, -76, 40)     8*  golpe_de_avanco_estrela_1
+8C     2      01 ( -44, 44, -76, 40)      8  golpe_de_avanco_estrela_2
+8C     4      01 ( -44, 44, -76, 40)      8  golpe_de_avanco_estrela_2
+8C     6      01 ( -44, 44, -76, 40)     8*  golpe_de_avanco_estrela_2
+8E     2      01 ( -44, 44, -76, 40)      8  golpe_de_avanco_estrela_3
+8E     4      01 ( -44, 44, -76, 40)      8  golpe_de_avanco_estrela_3
+8E     6      01 ( -44, 44, -76, 40)     8*  golpe_de_avanco_estrela_3
+98     0      03 ( -12, 24, -76, 76)      2  na_moto_f
+98     1      03 ( -12, 24, -76, 76)      2  na_moto_f
+98     2      03 ( -12, 24, -76, 76)      2  na_moto_f
+98     3      03 ( -12, 24, -76, 76)      2  na_moto_f
+98     4      03 ( -12, 24, -76, 76)      2  na_moto_f
+98     5      03 ( -12, 24, -76, 76)      2  na_moto_f
+9A     0      03 ( -12, 24, -76, 76)      2  na_moto_g
+9A     1      03 ( -12, 24, -76, 76)      2  na_moto_g
+9A     2      03 ( -12, 24, -76, 76)      2  na_moto_g
+9A     3      03 ( -12, 24, -76, 76)      2  na_moto_g
+9A     4      03 ( -12, 24, -76, 76)      2  na_moto_g
+9A     5      03 ( -12, 24, -76, 76)      2  na_moto_g
+9C     0      03 ( -12, 24, -76, 76)      2  na_moto_h
+9C     1      03 ( -12, 24, -76, 76)      2  na_moto_h
+9C     2      03 ( -12, 24, -76, 76)      2  na_moto_h
+9C     3      03 ( -12, 24, -76, 76)      2  na_moto_h
+9C     4      03 ( -12, 24, -76, 76)      2  na_moto_h
+9C     5      03 ( -12, 24, -76, 76)      2  na_moto_h
+9E     0      03 ( -12, 24, -76, 76)      2  na_moto_i
+9E     1      03 ( -12, 24, -76, 76)      2  na_moto_i
+9E     2      03 ( -12, 24, -76, 76)      2  na_moto_i
+9E     3      03 ( -12, 24, -76, 76)      2  na_moto_i
+9E     4      03 ( -12, 24, -76, 76)      2  na_moto_i
+9E     5      03 ( -12, 24, -76, 76)      2  na_moto_i
+
+Comandos (0xC8E0, 0x10498, 0x10598; $98 guarda os dois toques, com janela de 16 quadros):
+  B                      combo (52, 52, 54, 56 ou 58)
+  segurar B e soltar     58, depois de 40 quadros (28 hexa); 0x1056C
+  B+C                    golpe para tras (64)
+  dois toques em frente  corre (36); com B, golpe de avanco
+  dois toques cima/baixo rola (3A, 3C)
+  A / A + direcao        especial 5E / 60; custo = 14 - barra/8, sem gasto com a barra cheia
+Controle de 6 botoes (0x105A4): Z = B+C; Y = golpe 58 sem segurar, com espera propria de cada personagem; X e direcoes = golpes de estrela sem precisar das estrelas (ate 20 quadros entre um toque e outro).
+
+Nao tem golpes de estrela.
+
+Estados com rotina propria (ou dividida com poucos): 1A segurando_de_frente 0x0A504, 1C segurando_por_tras 0x0A8CA, 1E arremesso 0x0AC9A, 22 passa_por_cima 0x08F32, 26 especial_ofensivo 0x0CCC0, 28 golpe_de_avanco 0x0CD66, 38 estrela_3 0x0D4EC, 3A golpe_de_arma_b 0x08F32, 3C golpe_de_arma_c 0x08F32, 3E vazio 0x08F32, 40 estrela_2 0x0F3FA, 42 rolamento 0x09A66, 4C caiu_de_pe 0x09BA8, 4E caiu_de_pe_b 0x09C2A

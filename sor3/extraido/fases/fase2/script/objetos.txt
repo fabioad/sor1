@@ -1,0 +1,22 @@
+FASE 2: objetos do cenario
+
+Registro de 10 bytes: tipo.w, x.w, y.w, conteudo.b, sinais.b, valor.w. Leitor 0x49ED8.
+
+== cena 2.0 ==
+  2314FA tipo 070 x   128 y  176 conteudo A4 sinais 80 valor 0000  no inicio
+  2314DA tipo 070 x  1056 y  168 conteudo 82 sinais 80 valor 0000  conforme a camera
+  2314E4 tipo 070 x  1280 y  168 conteudo 85 sinais 80 valor 0000  conforme a camera
+  2314EE tipo 070 x  1450 y  168 conteudo 85 sinais 81 valor 0000  conforme a camera; so com dois jogadores
+  2314FA tipo 070 x   128 y  176 conteudo A4 sinais 80 valor 0000  conforme a camera
+
+== cena 2.1 ==
+  23153E tipo 072 x   256 y  176 conteudo 85 sinais 80 valor 0000  no inicio
+  231508 tipo 072 x   400 y  176 conteudo 82 sinais 80 valor 0000  conforme a camera
+  231512 tipo 072 x   928 y  176 conteudo 8B sinais 80 valor 0000  conforme a camera
+  23151C tipo 072 x  1040 y  176 conteudo B2 sinais 80 valor 0000  conforme a camera
+  231526 tipo 072 x  1280 y  176 conteudo 81 sinais 80 valor 0000  conforme a camera
+  231530 tipo 072 x  1504 y  176 conteudo 81 sinais 81 valor 0000  conforme a camera; so com dois jogadores
+
+== cena 2.2 ==
+  23154E tipo 04E x   120 y  176 conteudo 00 sinais 00 valor 0000  no inicio
+  231558 tipo 04E x   168 y  176 conteudo 00 sinais 01 valor 0000  no inicio; so com dois jogadores

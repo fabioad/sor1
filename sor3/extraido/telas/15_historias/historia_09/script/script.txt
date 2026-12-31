@@ -1,0 +1,35 @@
+HISTORIA 9: ANTES DO ROUND 1: A BOMBA
+=====================================
+
+REGISTRO 0  0x24F21A: script 0x24F4C0, tiles 0x255ADA, mapas 0x255AEC, paleta 0x255B02, tipo 5 (monta 0x45D90, anda 0x4679C)
+   retrato 0E0  fala   8: Huff... huff... phew... / We got here... just in time...
+   retrato 0F0  fala   9: We barely stopped Wood Oak's / second tragedy from happening.
+   retrato 090  fala  10: Whew, that was a close call.
+   retrato 060  fala  11: If we'd been three seconds later... / I shiver just thinking about it.
+   retrato 010  fala  12: Blaze, can you send a message / to Adam?
+   retrato 010  fala  13: There was a Rakushin bomb here / just like Zan, the scientist
+   retrato 010  fala  14: from the Syndicate, told us. / Dismantle it carefully.
+   retrato 010  fala  15: Then start looking for the second / one.
+   retrato 120  fala  16: It doesn't look like we have any / time to rest.
+   retrato 120  fala  17: Those punks are coming this way.
+
+MEDIDO NO EMULADOR   3018 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  24 9 0 0
+       10  24 9 0 5
+       74  26 9 0 5
+     2896  28 9 0 5
+OBJETOS ANIMADOS     hud_round_031C
+
+TILES (origem na ROM)
+  0x25732A  1759 -> 2432 bytes, 76 tiles, nemesis, destino 0x00A2
+  0x257A0A  801 -> 1952 bytes, 61 tiles, nemesis, destino 0x00EE
+  0x2841DA  4936 -> 9600 bytes, 300 tiles, nemesis, destino 0x0020
+  0x285522  1398 -> 2528 bytes, 79 tiles, nemesis, destino 0x25A0
+
+MAPAS
+  0x2582F2  216 blocos, base 20A2  enigma, destino RAM FF1000
+  0x258310  216 blocos, base 40EE  enigma, destino RAM FF1800
+
+SONS CITADOS NO CODIGO
+  4A4

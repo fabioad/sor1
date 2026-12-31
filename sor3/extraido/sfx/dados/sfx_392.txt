@@ -1,0 +1,31 @@
+efeito 392  Shiva tira o disfarce
+dados 0x1C7EC0  canal FM3  duracao da sequencia 51 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C7EC2  FA 26 C6               registro 26 = C6
+  1C7EC5  F0 00                  instrumento 0
+  1C7EC7  F1 09                  volume 9
+  1C7EC9  F7 96 C8 5A 00         canal3_especial 150 200 90 0
+  1C7ECE  F3 00                  quantizacao 0
+  1C7ED0  FA 6E 00               registro 6E = 00
+  1C7ED3  F4 00 09 01 78 00 FB   vibrato 0 9 1 120 251
+  1C7EDA  F2 0C FE 00            desafinacao -500 0
+  1C7EDE  F1 0C                  volume 12
+  1C7EE0  F5 16 00               repete_inicio
+  1C7EE3  F5 09 00               repete_inicio
+  1C7EE6  02 11                  nota C#1 por 2 quadros
+  1C7EE8  FD                     ligadura
+  1C7EE9  FB 01                  volume_relativo 1
+  1C7EEB  F6 05 05 08 00         repete_fim 5 vezes
+  1C7EF0  01 11                  nota C#1 por 1 quadros
+  1C7EF2  86                     pausa de 6 quadros
+  1C7EF3  FB F6                  volume_relativo -10
+  1C7EF5  F6 03 03 15 00         repete_fim 3 vezes
+  1C7EFA  00                     fim
+
+instrumento 0  (0x1C7EFB)  algoritmo 4  realimentacao 5
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  0  0  22  0   2  7  0
+  2   18 10  0  6  1  16  0   8  7  0
+  3   31  0  0  0  0  23  0   4  3  0
+  4   18 10  0  6  1  16  0   4  3  0

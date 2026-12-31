@@ -1,0 +1,99 @@
+Storm (tipo 1A) (tipo 1A) - maquina de estados
+Rotina: 0x282D2 (ponteiro em 0x22EC6); tabela de estados: 0x282E4, 17 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Mesmo codigo de: Storm / Cyclone (moto).
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  LIGA A MOTO  (0x2865C)
+    Escolhe o sentido e parte: 6 px por quadro, som 235.
+    codigo: 0C
+    sons: 235
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 +6
+
+04  ATINGIDO NA MOTO  (0x2880C)
+    Balanca (12) e volta a acelerar; a moto nao para.
+    codigo: 0E
+
+06  CAI DA MOTO  (0x288B8)
+    Sem energia: solta a moto (que vira outro objeto, 1C) e voa.
+    codigo: 1C 0A
+    sons: 236
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -4
+    tempos (quadros): $68=10, $d0=20
+
+08  MORTO PISCANDO  (0x2402A)
+    Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 122; animacoes: 16
+    codigo: apaga o objeto
+
+0A  ROLA NO CHAO  (0x28830)
+    Quica no chao depois da queda.
+    quadros vistos: 17; duracao mediana 40 quadros; animacoes: 14
+    vai para: 08 (1x)
+    codigo: 08
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75
+    tempos (quadros): $68=60
+
+0C  MOTO FREIA E VIRA  (0x286B4)
+    Fora da tela: espera $D0 (30) quadros, vira e escolhe a linha (Y) do jogador.
+    codigo: 0E
+    tempos (quadros): $d0=30
+
+0E  MOTO ATRAVESSA  (0x28702)
+    Atravessa a tela e atropela quem estiver na linha. A tatica $CE escolhe: direto, zigue-zague ou empinando (30, 32).
+    codigo: 02
+
+10  NADA A  (0x28A80)
+    Rotina curta de apoio.
+    quadros vistos: 2644; animacoes: 30 04
+
+12  NADA B  (0x28A98)
+    Rotina curta de apoio.
+    quadros vistos: 408; animacoes: 30 04
+
+14  ENTRADA  (0x28352)
+    Copia os parametros e escolhe a forma de entrar.
+    codigo: 02 12 10 16 18 1A
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 -1
+    tempos (quadros): $30=8, $30=4
+
+16  MOTO NO AR  (0x28AA8)
+    Salta uma rampa com a moto (30).
+    quadros vistos: 4996; duracao mediana 580 quadros; animacoes: 04 30 02
+    vai para: 20 (1x), 0A (1x)
+
+18  MOTO CAI  (0x28B06)
+    Amortece a queda.
+    quadros vistos: 3370; duracao mediana 185 quadros; animacoes: 04 02
+    vai para: 20 (1x)
+
+1A  MOTO JOGA GRANADA  (0x28B5A)
+    Atravessa a tela e solta uma granada.
+    quadros vistos: 31788; animacoes: 24 2C 04 30
+
+1C  MOTO SEM PILOTO  (0x289B8)
+    A moto vazia (46, 48): desliza $D0 quadros.
+    quadros vistos: 9; duracao mediana 21 quadros; animacoes: 46
+    vai para: 1E (1x)
+    codigo: 1E e apaga o objeto
+    tempos (quadros): $d0=50, $68=60
+
+1E  MOTO PARADA  (0x28A3E)
+    A moto pisca ate a memoria de efeitos ter vaga, explode e some.
+    quadros vistos: 123; animacoes: 48
+    codigo: apaga o objeto
+
+20  ANDA ATE A MOTO  (0x28DA4)
+    Vai a pe ate a moto parada.
+    quadros vistos: 15; duracao mediana 19 quadros; animacoes: 12
+    vai para: 18 (1x), 16 (1x)
+
+22  POEIRA  (0x28E96)
+    Nao e o piloto: e a poeira do pneu (26), criada a cada 10 quadros enquanto a velocidade passa de 2 px.
+    codigo: apaga o objeto
+
+Taticas do estado 02 ($CE) vistas, em % do tempo: 10: 13%, 12: 8%, 16: 16%, 18: 13%, 1A: 49%, 1C: 1%
+
+Parametro por nivel de IA: so um byte ($FF), tabela 0x28434: 60 65 70 75 80 85 90 100 110 120

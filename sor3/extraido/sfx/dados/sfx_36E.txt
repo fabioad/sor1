@@ -1,0 +1,28 @@
+efeito 36E  laser dos P-1
+dados 0x1C7415  canal FM3  duracao da sequencia 49 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C7417  FA 26 C6               registro 26 = C6
+  1C741A  F0 00                  instrumento 0
+  1C741C  F1 0A                  volume 10
+  1C741E  F7 8C 32 00 14         canal3_especial 140 50 0 20
+  1C7423  F5 09 00               repete_inicio
+  1C7426  01 70                  nota C7 por 1 quadros
+  1C7428  FD                     ligadura
+  1C7429  FB 01                  volume_relativo 1
+  1C742B  F6 07 07 08 00         repete_fim 7 vezes
+  1C7430  0C 70                  nota C7 por 12 quadros
+  1C7432  FD                     ligadura
+  1C7433  F5 09 00               repete_inicio
+  1C7436  02 70                  nota C7 por 2 quadros
+  1C7438  FD                     ligadura
+  1C7439  FB FF                  volume_relativo -1
+  1C743B  F6 0F 0F 08 00         repete_fim 15 vezes
+  1C7440  00                     fim
+
+instrumento 0  (0x1C7441)  algoritmo 3  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   29  0  0  5  0  30  1   2  3  0
+  2   29  0  0  5  0  30  1   4  0  0
+  3   29  0  0  4  0  40  1   6  6  0
+  4   10  0  0  6  0   9  1   4  0  0

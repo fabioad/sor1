@@ -1,0 +1,53 @@
+PERFIS DOS PERSONAGENS (MODOS 44 E 46)
+======================================
+
+ENTRADA   demonstracao
+SAIDA     modo guardado em $F514: 34 (ranking) ou 08 se apertar START
+MUSICA    114
+ - Duas janelas roxas com retrato (0x275D50) e texto datilografado. $F502 = 0 mostra Axel e Blaze
+   (fala 167); 1 mostra Sammy e Dr. Zan (fala 169).
+ - Entrada e saida: 14 faixas de rolagem horizontal, as pares para um lado e as impares para o
+   outro, 16 pixels por quadro (0x4B146).
+ - Os nomes e textos saem da mesma fonte das falas.
+
+TEXTO
+  fala 167 (0x247F23)
+    Axel Stone
+    Reinstated as the police
+    officer leading the Rakushin
+    case. A martial arts expert.
+    Blaze Fielding
+    Special Investigations officer
+    co-leading the Rakushin
+    case. A Judo expert.
+  fala 169 (0x247FEC)
+    Sammy Hunter
+    Adam's younger brother.
+    He heard about the case
+    and wants to help out.
+    Doctor Zan
+    An ex-syndicate researcher.
+    He made himself into a cyborg,
+    following a failed experiment.
+
+MEDIDO NO EMULADOR   764 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  44 8 0 0
+      165  46 8 0 0
+OBJETOS ANIMADOS     axel_04CE, blaze_0519, item_frango_0794, peixe_BC_60EC, garrafa_BE_614A, garrafa_BE_6155, tipo_136_0564
+
+TILES (origem na ROM)
+  0x275D50  19081 -> 32096 bytes, 1003 tiles, nemesis, destino 0x0020
+  0x27088A  869 -> 2016 bytes, 63 tiles, nemesis, destino 0xF800
+  0x270D3C  19744 -> 32288 bytes, 1009 tiles, nemesis, destino 0x0020
+
+MAPAS
+  0x270BF0  1120 blocos, base 87C0  enigma, destino RAM FF1000
+  0x270BF0  1120 blocos, base 0114  enigma, destino RAM FF16C0
+
+PALETAS
+  0x270D1C  16 cores
+  0x27AA82  1 cores
+
+SONS CITADOS NO CODIGO
+  114 358 357

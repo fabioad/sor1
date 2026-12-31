@@ -1,0 +1,20 @@
+efeito 38E  sem uso encontrado
+dados 0x1C7DAC  canal FM3  duracao da sequencia 38 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C7DAE  FA 26 C6               registro 26 = C6
+  1C7DB1  F7 00 64 C8 32         canal3_especial 0 100 200 50
+  1C7DB6  F0 00                  instrumento 0
+  1C7DB8  F1 10                  volume 16
+  1C7DBA  FA 6E 0F               registro 6E = 0F
+  1C7DBD  FA 7E 0F               registro 7E = 0F
+  1C7DC0  02 62                  nota D6 por 2 quadros
+  1C7DC2  24 5B                  nota B5 por 36 quadros
+  1C7DC4  00                     fim
+
+instrumento 0  (0x1C7DC5)  algoritmo 2  realimentacao 4
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31 18  4  8  2  48  0   0  6  0
+  2   31 18  7  7  4  10  2   6  6  0
+  3   31  5  6  7  1  48  0   0  6  0
+  4   31 13  7  7  5   4  0   1  6  0

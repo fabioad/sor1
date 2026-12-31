@@ -1,0 +1,153 @@
+Electra / Thundra / Gloria (tipo 1C) - maquina de estados
+Rotina: 0x2AF2E (ponteiro em 0x22ECA); tabela de estados: 0x2AF40, 21 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DECIDE E ANDA  (0x2B1AC)
+    Electra. Escolhe chicotada (18), chicote eletrico (1A) ou voadora rasteira (16). Foge quando o alvo encosta.
+    quadros vistos: 40411; duracao mediana 100 quadros; animacoes: 02 00
+    vai para: 1A (147x), 04 (114x), 18 (79x), 0A (44x), 06 (38x), 16 (36x), 0C (17x), 0E (6x)
+    codigo: 18 1A 16
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 -2, $4c -5.5
+    tempos (quadros): $d0=2, $d0=1
+
+04  ATINGIDO  (0x24208)
+    Levou golpe: toca o dano (10 ou 12), anda para tras e desconta a energia. Golpe que derruba leva a 0A ou 06; se foi agarrado, 0C; senao volta para 02. Rotina comum.
+    quadros vistos: 1972; duracao mediana 21 quadros; animacoes: 12 10
+    vai para: 0A (60x), 02 (58x), 06 (55x), 18 (10x), 0C (9x), 16 (3x)
+    codigo: 02 0C
+
+06  MORRENDO  (0x24096)
+    Ultimo golpe: voa para tras (14) com gravidade e bate no chao com o som 346, duas vezes (o segundo quique sobe 1,75). Depois vai para 08. Rotina comum.
+    quadros vistos: 3475; duracao mediana 62 quadros; animacoes: 14 16
+    vai para: 08 (139x)
+    codigo: 08
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75
+    tempos (quadros): $68=60, $68=100
+
+08  MORTO PISCANDO  (0x2402A)
+    Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 5493; duracao mediana 100 quadros; animacoes: 16
+    vai para: 02 (2x)
+    codigo: apaga o objeto
+
+0A  DERRUBADO  (0x24264)
+    Voa, quica, fica deitado e levanta (18). Se a energia acabou vai para 06. Rotina comum.
+    quadros vistos: 16395; duracao mediana 276 quadros; animacoes: 16 06 18 14 2C 26
+    vai para: 1E (152x), 06 (1x)
+    codigo: 06 1E 20 02 3C
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75, $48 -6, $48 +1.5, $4c -3.5, $48 -0.5
+    tempos (quadros): $5c=60, $5c=30
+
+0C  AGARRADA DE FRENTE  (0x2B750)
+    Presa: a cada tantos quadros revida com a cotovelada (1C).
+    quadros vistos: 109; duracao mediana 8 quadros; animacoes: 0C
+    vai para: 04 (16x), 10 (5x), 06 (5x), 0E (1x)
+    codigo: 1C
+
+0E  AGARRADO POR TRAS  (0x248D0)
+    Igual a 0C, com o jogador as costas (0E). Rotina comum.
+    quadros vistos: 18; duracao mediana 6 quadros; animacoes: 0E
+    vai para: 12 (5x), 04 (1x), 02 (1x)
+    codigo: 02 12 10
+
+10  ARREMESSADO A  (0x2496A)
+    Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.
+    quadros vistos: 53; duracao mediana 25 quadros; animacoes: 2A 2E
+    vai para: 06 (3x), 0A (2x)
+    codigo: 0A
+
+12  ARREMESSADO B  (0x24C28)
+    Segunda forma do arremesso (para tras). Rotina comum.
+    quadros vistos: 50; duracao mediana 26 quadros; animacoes: 26 28 2C
+    vai para: 0A (4x), 06 (1x)
+    codigo: 0A
+
+14  ENTRADA  (0x2AF94)
+    Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.
+    quadros vistos: 21; duracao mediana 2 quadros; animacoes: 00
+    vai para: 02 (21x)
+    codigo: 02 28 24 26 2A
+    tempos (quadros): $30=8
+
+16  SALTO PARA TRAS  (0x2B48A)
+    Salto curto (04) para ganhar distancia.
+    quadros vistos: 485; duracao mediana 24 quadros; animacoes: 04
+    vai para: 0A (25x), 02 (24x), 06 (2x), 1A (1x), 04 (1x)
+    codigo: 02
+
+18  CHICOTADA CURTA  (0x2B520)
+    Chicotada (48), que emenda em 1C.
+    quadros vistos: 677; duracao mediana 18 quadros; animacoes: 48
+    vai para: 1C (44x), 04 (29x), 06 (15x), 0A (8x)
+    codigo: 1C
+
+1A  CHICOTE ELETRICO  (0x2B596)
+    Chicote inteiro (4A). Quem encosta fica eletrocutado.
+    quadros vistos: 3598; duracao mediana 65 quadros; animacoes: 4A
+    vai para: 02 (114x), 04 (16x), 06 (11x), 0A (8x), 18 (3x)
+    codigo: 02
+
+1C  CHICOTADA LONGA  (0x2B686)
+    Chicote esticado (4C).
+    quadros vistos: 438; duracao mediana 30 quadros; animacoes: 4C
+    vai para: 02 (21x), 04 (11x), 16 (7x), 06 (3x), 18 (1x), 0C (1x)
+    codigo: 02
+
+1E  MORTAL AO LEVANTAR  (0x2B706)
+    Levanta com um mortal (3A), 30 quadros invencivel: por isso ela nunca passa por "levantando".
+    quadros vistos: 366; duracao mediana 6 quadros; animacoes: 3A
+    vai para: 02 (121x), 16 (9x), 04 (8x), 06 (5x), 1A (4x), 18 (3x), 0A (2x)
+    codigo: 02
+    tempos (quadros): $5c=30
+
+20  DECIDE B  (0x2B1AC)
+    Mesma rotina de 02.
+    codigo: 18 1A 16
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 -2, $4c -5.5
+    tempos (quadros): $d0=2, $d0=1
+
+22  DECIDE C  (0x2B1AC)
+    Mesma rotina de 02.
+    codigo: 18 1A 16
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 -2, $4c -5.5
+    tempos (quadros): $d0=2, $d0=1
+
+24  POSE DE DANCA  (0x2B7BE)
+    Danca parada (04) ate o jogador chegar perto.
+    quadros vistos: 439; duracao mediana 1089 quadros; animacoes: 04
+    vai para: 26 (1x)
+    codigo: 26 02
+
+26  SAI DA POSE  (0x2B812)
+    Salta da pose (04) para a luta.
+    quadros vistos: 1523; duracao mediana 45 quadros; animacoes: 04
+    vai para: 02 (69x), 0A (12x), 06 (3x), 1A (1x), 04 (1x)
+    codigo: 02
+
+28  ESPERA O JOGADOR  (0x23FE6)
+    Parado, sem poder ser atingido, ate um jogador chegar a 96 px ou ate levar a camera; ai passa a 02. Rotina comum.
+    quadros vistos: 1877; duracao mediana 63 quadros; animacoes: 00
+    vai para: 02 (20x)
+    codigo: 02
+    tempos (quadros): $d0=20
+
+2A  ESPERA O COMPANHEIRO  (0x23F5A)
+    Parado ate o bit 7 de $E1DE ser ligado pelo primeiro inimigo da lista; entao todos do grupo atacam juntos. Rotina comum.
+    quadros vistos: 2; duracao mediana 3 quadros; animacoes: 02
+    vai para: 02 (2x)
+    codigo: 02
+
+Taticas do estado 02 ($CE) vistas, em % do tempo: 2: 69%, 14: 31%
+
+Parametros por nivel de IA: 0x2B0CC, 32 bytes por nivel, niveis 0 a 6 (ver ../../parametros.txt).
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    48.4: caixa 02 ( -68, 64, -48, 16)  dano 2
+    48.5: caixa 02 ( -68, 64, -48, 16)  dano 2
+    4A.6: caixa 01 (-127, 80, -48,  8)  dano 5 derruba
+    4C.2: caixa 02 ( -68, 64, -48, 16)  dano 2
+    4C.3: caixa 02 ( -68, 64, -48, 16)  dano 2

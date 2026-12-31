@@ -1,0 +1,29 @@
+efeito 35E  cano ou taco acertando; objeto quebrando
+dados 0x1C6F6B  canal FM3  duracao da sequencia 25 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C6F6D  F0 00                  instrumento 0
+  1C6F6F  F7 64 F3 00 00         canal3_especial 100 243 0 0
+  1C6F74  F1 13                  volume 19
+  1C6F76  F4 00 01 01 74 FF 14   vibrato 0 1 1 -140 20
+  1C6F7D  01 07                  nota G0 por 1 quadros
+  1C6F7F  FD                     ligadura
+  1C6F80  01 47                  nota G4 por 1 quadros
+  1C6F82  FD                     ligadura
+  1C6F83  01 37                  nota G3 por 1 quadros
+  1C6F85  FD                     ligadura
+  1C6F86  01 27                  nota G2 por 1 quadros
+  1C6F88  FD                     ligadura
+  1C6F89  F5 09 00               repete_inicio
+  1C6F8C  03 17                  nota G1 por 3 quadros
+  1C6F8E  FD                     ligadura
+  1C6F8F  FB FE                  volume_relativo -2
+  1C6F91  F6 01 07 08 00         repete_fim 7 vezes
+  1C6F96  00                     fim
+
+instrumento 0  (0x1C6F97)  algoritmo 3  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  4  4  7 15  33  3  12  6  1
+  2   31  5  4  7  0  34  0   9  6  1
+  3   31  4  4  7  1   7  0   0  6  1
+  4   31  1  2 12 10   0  3   1  6  1

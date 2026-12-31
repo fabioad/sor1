@@ -1,0 +1,35 @@
+efeito 379  sem uso encontrado
+dados 0x1C7742  canal FM3  duracao da sequencia 378 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C7744  FA 26 C6               registro 26 = C6
+  1C7747  F0 00                  instrumento 0
+  1C7749  F1 09                  volume 9
+  1C774B  F7 96 C8 5A 00         canal3_especial 150 200 90 0
+  1C7750  F3 00                  quantizacao 0
+  1C7752  FA 6E 00               registro 6E = 00
+  1C7755  F4 00 01 01 FA 00 02   vibrato 0 1 1 250 2
+  1C775C  F2 02 FE 00            desafinacao -510 0
+  1C7760  F1 03                  volume 3
+  1C7762  F5 09 00               repete_inicio
+  1C7765  06 11                  nota C#1 por 6 quadros
+  1C7767  FD                     ligadura
+  1C7768  FB 01                  volume_relativo 1
+  1C776A  F6 0F 0F 08 00         repete_fim 15 vezes
+  1C776F  7F 11                  nota C#1 por 127 quadros
+  1C7771  FD                     ligadura
+  1C7772  47 11                  nota C#1 por 71 quadros
+  1C7774  FD                     ligadura
+  1C7775  F5 09 00               repete_inicio
+  1C7778  06 11                  nota C#1 por 6 quadros
+  1C777A  FD                     ligadura
+  1C777B  FB FF                  volume_relativo -1
+  1C777D  F6 0F 0F 08 00         repete_fim 15 vezes
+  1C7782  00                     fim
+
+instrumento 0  (0x1C7783)  algoritmo 2  realimentacao 4
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  7  0  17  3   2  6  0
+  2   31  5  4  7  0  27  0   4  6  0
+  3   31  4  4  7  1   7  0   0  6  0
+  4   31  1  2 12 10   0  3   1  6  0

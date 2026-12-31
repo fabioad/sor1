@@ -1,0 +1,234 @@
+Victy (tipo 48) - maquina de estados
+Rotina: 0x31034 (ponteiro em 0x22F22); tabela de estados: 0x31046, 23 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DECIDE E ANDA  (0x311F2)
+    Victy. Salta (16, 18, 1C) e soca (22). Danch, o palhaco, manda nela com o chicote: derrotar so o Danch a liberta.
+    quadros vistos: 1480; duracao mediana 33 quadros; animacoes: 02 00
+    vai para: 16 (20x), 18 (11x), 22 (10x), 1C (9x), 26 (7x), 0A (6x), 04 (5x), 06 (2x)
+    codigo: 1C 16 18 26 22 20 2E
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 -2.5, $4c -5
+    tempos (quadros): $d0=2, $d0=1, $d0=60
+
+04  ATINGIDO  (0x3193A)
+    Rotina comum.
+    quadros vistos: 65; duracao mediana 11 quadros; animacoes: 12
+    vai para: 02 (6x), 0A (4x), 22 (3x)
+
+06  MORRENDO  (0x24096)
+    Ultimo golpe: voa para tras (14) com gravidade e bate no chao com o som 346, duas vezes (o segundo quique sobe 1,75). Depois vai para 08. Rotina comum.
+    quadros vistos: 101; duracao mediana 66 quadros; animacoes: 14 16
+    vai para: 08 (4x)
+    codigo: 08
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75
+    tempos (quadros): $68=60, $68=100
+
+08  MORTO PISCANDO  (0x2402A)
+    Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 160; animacoes: 16
+    codigo: apaga o objeto
+
+0A  DERRUBADO  (0x24264)
+    Voa, quica, fica deitado e levanta (18). Se a energia acabou vai para 06. Rotina comum.
+    quadros vistos: 1634; duracao mediana 132 quadros; animacoes: 14 18 16
+    vai para: 02 (21x), 16 (5x), 04 (2x), 26 (1x), 22 (1x), 18 (1x)
+    codigo: 06 1E 20 02 3C
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75, $48 -6, $48 +1.5, $4c -3.5, $48 -0.5
+    tempos (quadros): $5c=60, $5c=30
+
+0C  AGARRADA  (0x31916)
+    Solta-se logo.
+
+0E  AGARRADA POR TRAS  (0x31928)
+    Idem.
+
+10  ARREMESSADO A  (0x2496A)
+    Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.
+    codigo: 0A
+
+12  ARREMESSADO B  (0x24C28)
+    Segunda forma do arremesso (para tras). Rotina comum.
+    codigo: 0A
+
+14  ENTRADA  (0x310A2)
+    Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.
+    codigo: 02 2C
+    tempos (quadros): $30=5
+
+16  SALTO COM CHUTE  (0x31730)
+    (04, 50)
+    quadros vistos: 380; duracao mediana 41 quadros; animacoes: 04 50
+    vai para: 02 (18x), 0A (5x), 22 (2x), 18 (1x)
+    codigo: 02
+
+18  SALTO COM SOCO  (0x317A4)
+    (04, 4C)
+    quadros vistos: 117; duracao mediana 21 quadros; animacoes: 04 4C
+    vai para: 0A (8x), 02 (4x), 16 (1x)
+    codigo: 02
+
+1A  ANDA  (0x31642)
+    Rotina curta de apoio.
+    codigo: 02
+
+1C  SALTO SIMPLES  (0x316BE)
+    (04)
+    quadros vistos: 148; duracao mediana 41 quadros; animacoes: 04
+    vai para: 0A (5x), 02 (3x), 22 (1x)
+    codigo: 02
+
+1E  PAUSA  (0x31824)
+    60 quadros.
+    codigo: 02
+    tempos (quadros): $d0=60
+
+20  APOIA NA CAUDA  (0x31864)
+    Equilibra na cauda (5E) e chuta (62).
+    codigo: 02 24 28
+
+22  SOCO DUPLO  (0x3167E)
+    (54)
+    quadros vistos: 95; duracao mediana 20 quadros; animacoes: 54
+    vai para: 02 (9x), 04 (6x), 0A (1x)
+    codigo: 02
+    tempos (quadros): $d0=10
+
+24  CHUTE DA CAUDA  (0x31AD0)
+    Rotina curta de apoio.
+    codigo: 02
+
+26  CHUTE DUPLO  (0x31B80)
+    Chute com as duas pernas (60).
+    quadros vistos: 153; duracao mediana 73 quadros; animacoes: 60
+    vai para: 02 (4x), 0A (2x), 06 (2x)
+    codigo: 02
+
+28  FIM DO CHUTE  (0x31A5C)
+    Rotina curta de apoio.
+    codigo: 02
+
+2A  LIVRE  (0x319A0)
+    Danch morreu com ela viva: liga o bit 1 de $FF88EF e a Victy passa a poder ser escolhida na selecao.
+
+2C  ESPERA O JOGADOR  (0x23FE6)
+    Parado, sem poder ser atingido, ate um jogador chegar a 96 px ou ate levar a camera; ai passa a 02. Rotina comum.
+    codigo: 02
+    tempos (quadros): $d0=20
+
+2E  VAI EMBORA  (0x31948)
+    Sai da tela a 2,5 px por quadro (36) e chama 2A.
+    codigo: 2A
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 -2.5
+
+Taticas do estado 02 ($CE) vistas, em % do tempo: 2: 100%
+
+Parametros por nivel de IA: 0x31152, 32 bytes por nivel, niveis 0 a 6 (ver ../../parametros.txt).
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    4A.1: caixa 01 ( -32, 48, -64, 40)  dano 1
+    4A.3: caixa 01 ( -32, 48, -64, 40)  dano 1
+    4A.5: caixa 01 ( -32, 48, -64, 40)  dano 1
+    4A.7: caixa 01 ( -32, 48, -64, 40)  dano 1
+    4A.9: caixa 01 ( -32, 48, -64, 40)  dano 1
+    4A.11: caixa 01 ( -32, 48, -64, 40)  dano 1
+    4A.13: caixa 01 ( -32, 48, -64, 40)  dano 1
+    4A.15: caixa 01 ( -32, 48, -64, 40)  dano 1
+    4A.17: caixa 01 ( -32, 48, -64, 40)  dano 1 derruba
+    4C.1: caixa 02 ( -72, 72, -56, 28)  dano 6 derruba
+    4C.2: caixa 03 ( -40, 56, -76, 28)  dano 6 derruba
+    4E.2: caixa 04 ( -88, 72, -32, 40)  dano 4 derruba
+    50.0: caixa 05 ( -24, 48, -32, 28)  dano 2
+    52.1: caixa 06 ( -44, 44, -60, 28)  dano 2
+    52.2: caixa 06 ( -44, 44, -60, 28)  dano 2
+    54.3: caixa 07 ( -56, 48, -48, 28)  dano 2
+    56.2: caixa 08 ( -56, 56, -72, 48)  dano 2
+    56.3: caixa 09 (   0,  0, -72, 28)  dano 2 derruba
+    56.4: caixa 0A ( -32, 64, -80, 56)  dano 2
+    56.5: caixa 0A ( -32, 64, -80, 56)  dano 2 derruba
+    58.2: caixa 08 ( -56, 56, -72, 48)  dano 2
+    58.3: caixa 09 (   0,  0, -72, 28)  dano 2 derruba
+    58.4: caixa 0A ( -32, 64, -80, 56)  dano 2
+    58.5: caixa 0A ( -32, 64, -80, 56)  dano 2 derruba
+    5A.1: caixa 0B ( -38, 38, -64, 32)  dano 2
+    5A.2: caixa 0B ( -38, 38, -64, 32)  dano 2
+    5A.3: caixa 0B ( -38, 38, -64, 32)  dano 2
+    5E.3: caixa 0C ( -48, 96, -80, 80)  dano 2
+    5E.4: caixa 0C ( -48, 96, -80, 80)  dano 2
+    5E.5: caixa 0C ( -48, 96, -80, 80)  dano 2
+    5E.6: caixa 0C ( -48, 96, -80, 80)  dano 2
+    5E.7: caixa 0C ( -48, 96, -80, 80)  dano 2 derruba
+    5E.8: caixa 0C ( -48, 96, -80, 80)  dano 2
+    5E.9: caixa 0C ( -48, 96, -80, 80)  dano 2
+    5E.10: caixa 0C ( -48, 96, -80, 80)  dano 2
+    5E.11: caixa 0C ( -48, 96, -80, 80)  dano 2 derruba
+    5E.12: caixa 0C ( -48, 96, -80, 80)  dano 2
+    5E.13: caixa 0C ( -48, 96, -80, 80)  dano 2
+    5E.14: caixa 0C ( -48, 96, -80, 80)  dano 2 derruba
+    5E.15: caixa 0C ( -48, 96, -80, 80)  dano 2
+    5E.16: caixa 0C ( -48, 96, -80, 80)  dano 2
+    5E.17: caixa 0C ( -48, 96, -80, 80)  dano 2 derruba
+    60.1: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.2: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.3: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.4: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.5: caixa 0D ( -48, 96, -80, 80)  dano 2 derruba
+    60.6: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.7: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.8: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.9: caixa 0D ( -48, 96, -80, 80)  dano 2 derruba
+    60.10: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.11: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.12: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.13: caixa 0D ( -48, 96, -80, 80)  dano 2 derruba
+    60.14: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.15: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.16: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.17: caixa 0D ( -48, 96, -80, 80)  dano 2 derruba
+    60.18: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.19: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.20: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.21: caixa 0D ( -48, 96, -80, 80)  dano 2 derruba
+    60.22: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.23: caixa 0D ( -48, 96, -80, 80)  dano 2
+    60.24: caixa 0D ( -48, 96, -80, 80)  dano 2 derruba
+    62.4: caixa 0E ( -44, 44, -72, 72)  dano 2
+    62.5: caixa 0E ( -44, 44, -72, 72)  dano 2
+    62.6: caixa 0E ( -44, 44, -72, 72)  dano 2
+    62.7: caixa 0E ( -44, 44, -72, 72)  dano 2
+    62.8: caixa 0E ( -44, 44, -72, 72)  dano 2
+    62.9: caixa 0E ( -44, 44, -72, 72)  dano 1
+    62.10: caixa 0E ( -44, 44, -72, 72)  dano 1
+    62.11: caixa 0E ( -44, 44, -72, 72)  dano 1
+    62.12: caixa 0E ( -44, 44, -72, 72)  dano 2 derruba
+    62.13: caixa 0E ( -44, 44, -72, 72)  dano 2 derruba
+    64.0: caixa 0F ( -32, 40, -40, 16)  dano 2 bit6
+    64.1: caixa 10 ( -12, 36, -32, 16)  dano 2 derruba bit6
+    64.2: caixa 11 (  32, 64, -48, 20)  dano 2 bit6
+    64.3: caixa 12 (  32, 32, -28, 16)  dano 2 derruba bit6
+    66.1: caixa 0B ( -38, 38, -64, 32)  dano 2
+    66.2: caixa 13 ( -48, 56, -80, 48)  dano 2 derruba
+    6C.1: caixa 14 ( -64, 48, -72, 44)  dano 2 derruba
+    6C.2: caixa 15 ( -64, 48, -80, 48)  dano 2 derruba
+    6C.3: caixa 14 ( -64, 48, -72, 44)  dano 2 derruba
+    7C.5: caixa 16 ( -44, 56, -72, 48)  dano 16 derruba
+    90.2: caixa 16 ( -44, 56, -72, 48)  dano 16 derruba
+    98.0: caixa 17 ( -16, 36, -48, 48)  dano 4
+    98.1: caixa 17 ( -16, 36, -48, 48)  dano 4
+    98.2: caixa 17 ( -16, 36, -48, 48)  dano 4
+    98.3: caixa 17 ( -16, 36, -48, 48)  dano 4
+    9A.0: caixa 17 ( -16, 36, -48, 48)  dano 4
+    9A.1: caixa 17 ( -16, 36, -48, 48)  dano 4
+    9A.2: caixa 17 ( -16, 36, -48, 48)  dano 4
+    9A.3: caixa 17 ( -16, 36, -48, 48)  dano 4
+    9C.0: caixa 17 ( -16, 36, -48, 48)  dano 4
+    9C.1: caixa 17 ( -16, 36, -48, 48)  dano 4
+    9C.2: caixa 17 ( -16, 36, -48, 48)  dano 4
+    9C.3: caixa 17 ( -16, 36, -48, 48)  dano 4
+    9E.0: caixa 17 ( -16, 36, -48, 48)  dano 4
+    9E.1: caixa 17 ( -16, 36, -48, 48)  dano 4
+    9E.2: caixa 17 ( -16, 36, -48, 48)  dano 4
+    9E.3: caixa 17 ( -16, 36, -48, 48)  dano 4

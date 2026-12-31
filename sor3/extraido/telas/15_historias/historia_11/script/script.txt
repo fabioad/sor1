@@ -1,0 +1,31 @@
+HISTORIA 11: ABERTURA: WOOD OAK CITY
+====================================
+
+REGISTRO 0  0x24F2CA: script 0x000000, tiles 0x255A86, mapas 0x255AA0, paleta 0x255ACA, tipo 7 (monta 0x45F38, anda 0x46A52)
+
+MEDIDO NO EMULADOR   1686 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  24 B 0 0
+       29  24 B 0 7
+       66  26 B 0 7
+      348  24 8 0 7
+      349  24 8 0 0
+      378  24 8 0 4
+      431  26 8 0 4
+     1565  4 8 0 4
+OBJETOS ANIMADOS     peca_10A_6185
+
+TILES (origem na ROM)
+  0x255B18  3902 -> 7264 bytes, 227 tiles, nemesis, destino 0x00A2
+  0x256A56  607 -> 2560 bytes, 80 tiles, nemesis, destino 0x0185
+  0x256CB6  1651 -> 5856 bytes, 183 tiles, nemesis, destino 0x01D5
+  0x2841DA  4936 -> 9600 bytes, 300 tiles, nemesis, destino 0x0020
+
+MAPAS
+  0x2580AC  304 blocos, base 20A2  enigma, destino RAM FF1000
+  0x258150  288 blocos, base 40A2  enigma, destino RAM FF1800
+  0x2581C6  336 blocos, base 21D5  enigma, destino RAM FF2000
+  0x2582A8  336 blocos, base 41D5  enigma, destino RAM FF2800
+
+SONS CITADOS NO CODIGO
+  35A

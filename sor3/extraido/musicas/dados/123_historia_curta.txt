@@ -1,0 +1,107 @@
+musica 123  historia curta
+cabecalho 0x1C65C9   instrumentos 0x1C66ED
+
+===== FM1  inicio 0x1C65FD  volta nenhuma  540 quadros  30 notas
+  1C65FD  F5 05 00               repete_inicio
+  1C6600  8C                     pausa de 12 quadros
+  1C6601  F6 0F 0F 04 00         repete_fim 15 vezes
+  1C6606  F0 00                  instrumento 0
+  1C6608  F1 11                  volume 17
+  1C660A  F4 00 01 01 D8 FF C8   vibrato 0 1 1 -40 200
+  1C6611  F5 0A 00               repete_inicio
+  1C6614  0C 10                  nota C1 por 12 quadros
+  1C6616  0C 10                  nota C1 por 12 quadros
+  1C6618  FB FF                  volume_relativo -1
+  1C661A  F6 0F 0F 09 00         repete_fim 15 vezes
+  1C661F  00                     fim
+
+===== FM2  inicio 0x1C6620  volta nenhuma  540 quadros  30 notas
+  1C6620  F5 05 00               repete_inicio
+  1C6623  8C                     pausa de 12 quadros
+  1C6624  F6 0F 0F 04 00         repete_fim 15 vezes
+  1C6629  F0 00                  instrumento 0
+  1C662B  F1 11                  volume 17
+  1C662D  F8 02                  panorama 2
+  1C662F  F4 00 01 01 D8 FF C8   vibrato 0 1 1 -40 200
+  1C6636  F5 0A 00               repete_inicio
+  1C6639  0C 20                  nota C2 por 12 quadros
+  1C663B  0C 20                  nota C2 por 12 quadros
+  1C663D  FB FF                  volume_relativo -1
+  1C663F  F6 0F 0F 09 00         repete_fim 15 vezes
+  1C6644  00                     fim
+
+===== FM3  inicio 0x1C6645  volta nenhuma  660 quadros  2 notas
+  1C6645  FA 26 C6               registro 26 = C6
+  1C6648  F7 64 00 32 C8         canal3_especial 100 0 50 200
+  1C664D  F4 00 01 01 14 00 02   vibrato 0 1 1 20 2
+  1C6654  F0 01                  instrumento 1
+  1C6656  FA 6E 00               registro 6E = 00
+  1C6659  F1 02                  volume 2
+  1C665B  F2 00 00 00            desafinacao 0 0
+  1C665F  F5 14 00               repete_inicio
+  1C6662  F2 14 00 01            desafinacao 20 1
+  1C6666  06 7B                  nota B7 por 6 quadros
+  1C6668  FD                     ligadura
+  1C6669  F2 14 00 01            desafinacao 20 1
+  1C666D  06 7B                  nota B7 por 6 quadros
+  1C666F  FD                     ligadura
+  1C6670  FB 01                  volume_relativo 1
+  1C6672  F6 0F 0F 13 00         repete_fim 15 vezes
+  1C6677  F0 00                  instrumento 0
+  1C6679  F1 09                  volume 9
+  1C667B  F2 96 00 00            desafinacao 150 0
+  1C667F  F4 00 01 01 B4 00 02   vibrato 0 1 1 180 2
+  1C6686  F5 09 00               repete_inicio
+  1C6689  0C 12                  nota D1 por 12 quadros
+  1C668B  FD                     ligadura
+  1C668C  FB 01                  volume_relativo 1
+  1C668E  F6 08 08 08 00         repete_fim 8 vezes
+  1C6693  7F 12                  nota D1 por 127 quadros
+  1C6695  FD                     ligadura
+  1C6696  7F 12                  nota D1 por 127 quadros
+  1C6698  FD                     ligadura
+  1C6699  7F 12                  nota D1 por 127 quadros
+  1C669B  FD                     ligadura
+  1C669C  03 12                  nota D1 por 3 quadros
+  1C669E  00                     fim
+
+===== PSG1  inicio 0x1C669F  volta nenhuma  0 quadros  0 notas
+  1C669F  00                     fim
+
+===== PSG2  inicio 0x1C66A0  volta nenhuma  0 quadros  0 notas
+  1C66A0  00                     fim
+
+===== PSG3  inicio 0x1C66A1  volta nenhuma  0 quadros  0 notas
+  1C66A1  00                     fim
+
+===== FM4  inicio 0x1C66A3  volta nenhuma  540 quadros  30 notas
+  1C66A3  F5 05 00               repete_inicio
+  1C66A6  8C                     pausa de 12 quadros
+  1C66A7  F6 0F 0F 04 00         repete_fim 15 vezes
+  1C66AC  F0 00                  instrumento 0
+  1C66AE  F1 11                  volume 17
+  1C66B0  F8 01                  panorama 1
+  1C66B2  F4 00 01 01 D8 FF C8   vibrato 0 1 1 -40 200
+  1C66B9  F5 0A 00               repete_inicio
+  1C66BC  0C 30                  nota C3 por 12 quadros
+  1C66BE  0C 30                  nota C3 por 12 quadros
+  1C66C0  FB FF                  volume_relativo -1
+  1C66C2  F6 0F 0F 09 00         repete_fim 15 vezes
+  1C66C7  00                     fim
+
+===== FM5  inicio 0x1C66C8  volta nenhuma  540 quadros  30 notas
+  1C66C8  F5 05 00               repete_inicio
+  1C66CB  8C                     pausa de 12 quadros
+  1C66CC  F6 0F 0F 04 00         repete_fim 15 vezes
+  1C66D1  F0 00                  instrumento 0
+  1C66D3  F1 11                  volume 17
+  1C66D5  F4 00 01 01 D8 FF C8   vibrato 0 1 1 -40 200
+  1C66DC  F5 0A 00               repete_inicio
+  1C66DF  0C 00                  nota C0 por 12 quadros
+  1C66E1  0C 00                  nota C0 por 12 quadros
+  1C66E3  FB FF                  volume_relativo -1
+  1C66E5  F6 0F 0F 09 00         repete_fim 15 vezes
+  1C66EA  00                     fim
+
+===== DAC  inicio 0x1C66EC  volta nenhuma  0 quadros  0 notas
+  1C66EC  00                     fim

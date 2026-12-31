@@ -1,0 +1,81 @@
+{
+ "nome": "Abertura: o lutador de costas (modos 04 e 06)",
+ "codigo": [
+  "0x013536-0x013C32"
+ ],
+ "arte": [
+  {
+   "rom": "0x2F2C02",
+   "fim": "0x2F46CC",
+   "comprimido": 6858,
+   "tamanho": 12992,
+   "destino": "0x0040",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x2F7D88",
+   "fim": "0x2F7E28",
+   "palavras": 720,
+   "base": "0002",
+   "destino": "RAM FF0000",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x2F7E28",
+   "fim": "0x2F7EE8",
+   "palavras": 720,
+   "base": "0001",
+   "destino": "RAM FF0000",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x2F7EE8",
+   "fim": "0x2F7FDC",
+   "palavras": 1008,
+   "base": "8001",
+   "destino": "RAM FF0000",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x2F7D4A",
+   "fim": "0x2F7D88",
+   "palavras": 465,
+   "base": "E300",
+   "destino": "RAM FF2000",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x2F7D4A",
+   "fim": "0x2F7D88",
+   "palavras": 465,
+   "base": "2300",
+   "destino": "RAM FF2000",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x2F7C4A",
+   "fim": "0x2F7C80",
+   "palavras": 465,
+   "base": "8001",
+   "destino": "RAM FF0000",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x2F7C80",
+   "fim": "0x2F7D4A",
+   "palavras": 608,
+   "base": "2180",
+   "destino": "RAM FF2000",
+   "formato": "enigma"
+  }
+ ],
+ "paletas": [],
+ "sons": [
+  "224",
+  "232",
+  "11D"
+ ]
+}

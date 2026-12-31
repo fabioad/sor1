@@ -1,0 +1,457 @@
+JOGADORES - maquina de estados do SOR3
+
+Despacho 0x8BBC, laco 0x8B08. Tabelas de 50 words autorrelativas: Ash 0x08C04, Shiva 0x08C68, Dr. Zan 0x08DF8, Axel 0x08E5C, Blaze 0x08D30, Sammy (Skate) 0x08D94, Victy (Roo) 0x08CCC.
+P1 em $DF00, P2 em $E000. $0 = estado (2 x posicao + 2), $C = personagem (00 a 0C), $E = animacao (bit 0 espelha).
+Numeros entre parenteses sao animacoes (ver animacoes.txt de cada personagem).
+"Quadros" foram medidos no emulador com um jogador automatico nas oito fases. Estado sem medicao esta no codigo, mas nao apareceu.
+
+02  LIVRE
+    Parado, andando ou correndo. Le o controle em d7 (byte alto = segurado, byte baixo = apertado agora) e decide nesta ordem: cutscene ($F50E), especial com X ($B5), B+C, golpe carregado ($9B), C pula, corrida ($6F bit 4), B, direcional.
+    rotina: 0x08F32 (igual para todos)
+    Ash            quadros  28593; animacoes 02 00 36 1E 1A; vai para 14 (1955x), 18 (450x), 28 (281x), 42 (228x), 04 (126x), 0A (83x)
+    Shiva          quadros  32988; animacoes 02 00 36 1E 1A; vai para 14 (2308x), 18 (480x), 28 (330x), 42 (200x), 26 (95x), 0A (63x)
+    Dr. Zan        quadros  51217; animacoes 02 00 36 38 1A; vai para 14 (3939x), 18 (777x), 28 (536x), 42 (355x), 04 (108x), 26 (100x)
+    Axel           quadros  60602; animacoes 02 00 36 38 1A; vai para 14 (3513x), 18 (896x), 28 (473x), 42 (379x), 0A (138x), 04 (82x)
+    Blaze          quadros  53811; animacoes 02 00 36 38; vai para 14 (3226x), 18 (775x), 28 (404x), 42 (321x), 32 (161x), 04 (151x)
+    Sammy (Skate)  quadros  55267; animacoes 02 00 36 38 1A; vai para 14 (3339x), 18 (714x), 28 (364x), 42 (323x), 32 (176x), 0A (143x)
+    Victy (Roo)    quadros  34606; animacoes 02 00 36; vai para 14 (2367x), 18 (529x), 28 (251x), 42 (214x), 0A (70x), 04 (65x)
+    sons: 200
+
+04  ATINGIDO
+    Levou golpe: animacao 10 ou 12, recua e volta para 02. Golpe que derruba leva a 0A.
+    rotina: 0x0C142 (igual para todos)
+    Ash            quadros    830; animacoes 12 10; vai para 02 (159x), 0A (4x), 26 (3x), 24 (2x), 0C (2x)
+    Shiva          quadros    360; animacoes 12 10; vai para 02 (50x), 0C (15x), 26 (8x), 0A (3x), 0E (2x)
+    Dr. Zan        quadros    960; animacoes 12 10 1A; vai para 02 (157x), 0C (13x), 0A (8x), 24 (4x), 26 (3x), 1C (1x)
+    Axel           quadros    676; animacoes 12 10; vai para 02 (113x), 0C (12x), 0A (8x), 26 (3x), 0E (2x), 24 (2x)
+    Blaze          quadros   1442; animacoes 12 10; vai para 02 (201x), 0C (27x), 0A (21x), 24 (10x), 0E (5x), 26 (3x)
+    Sammy (Skate)  quadros    856; animacoes 12 10; vai para 02 (135x), 0C (19x), 0A (7x), 24 (5x), 26 (4x), 0E (2x)
+    Victy (Roo)    quadros    674; animacoes 12 10 1A; vai para 02 (111x), 0C (12x), 24 (4x), 0A (2x), 10 (1x), 0E (1x)
+
+06  MORTO CAINDO
+    Sem energia: quica e fica no chao (1A, 16); pisca 60 quadros. Durante as partidas de teste o jogador nao morre, por isso nao foi medido.
+    rotina: 0x0C4DA (igual para todos)
+
+08  MORTO PISCANDO
+    Pisca, gasta uma vida ($8A) e renasce em 58; sem vidas gasta um credito ($A0) e vai para 5E. Aqui o contador de estrelas e recalculado: os pontos passam a contar de novo a partir de 0, 40000 ou 80000 antes do total, conforme as estrelas que tinha (0xC68E).
+    rotina: 0x0C624 (igual para todos)
+
+0A  DERRUBADO
+    Voa, quica (som 346), fica no chao (16) e levanta (18). Segurando cima + C na hora de tocar o chao cai de pe (4C).
+    rotina: 0x0C1C2 (igual para todos)
+    Ash            quadros  10446; animacoes 16 18 14 1A 24 26; vai para 02 (209x), 4E (2x)
+    Shiva          quadros   9573; animacoes 18 16 14 1A 24 26; vai para 02 (161x), 4E (1x)
+    Dr. Zan        quadros  13476; animacoes 16 14 18 1A 24 28; vai para 02 (273x), 4C (4x), 4A (1x)
+    Axel           quadros  15446; animacoes 16 14 18 1A 24 A8; vai para 02 (313x), 4C (1x), 4A (1x)
+    Blaze          quadros  16535; animacoes 14 18 16 1A 24 26; vai para 02 (365x), 4C (4x), 4A (1x)
+    Sammy (Skate)  quadros  16865; animacoes 14 18 16 1A 24 A8; vai para 02 (374x), 4C (2x)
+    Victy (Roo)    quadros  10414; animacoes 18 16 14 1A 24 A8; vai para 02 (200x), 4C (1x)
+    sons: 346 200
+
+0C  AGARRADO
+    Preso por um inimigo ou pelo parceiro, de frente.
+    rotina: 0x0B14C (igual para todos)
+    Ash            quadros     34; animacoes 0C; vai para 10 (2x), 04 (2x), 0A (1x)
+    Shiva          quadros    166; animacoes 0C; vai para 04 (16x), 0A (6x), 26 (3x), 10 (1x)
+    Dr. Zan        quadros    329; animacoes 0C; vai para 04 (15x), 0A (9x), 10 (8x), 24 (4x), 02 (2x)
+    Axel           quadros    195; animacoes 0C; vai para 04 (13x), 10 (9x), 0A (4x), 24 (3x), 02 (1x)
+    Blaze          quadros    439; animacoes 0C; vai para 04 (34x), 0A (12x), 24 (6x), 10 (6x), 02 (1x)
+    Sammy (Skate)  quadros    407; animacoes 0C; vai para 04 (20x), 10 (12x), 0A (8x), 24 (7x), 0E (1x)
+    Victy (Roo)    quadros    364; animacoes 0C; vai para 04 (14x), 10 (11x), 0A (6x), 24 (1x), 02 (1x)
+
+0E  AGARRADO POR TRAS
+    Preso por tras. B chuta quem vem pela frente (6C), C pode soltar.
+    rotina: 0x0B208 (igual para todos)
+    Ash            quadros    290; animacoes 0E 1A; vai para 24 (7x), 02 (3x), 0A (2x), 12 (1x)
+    Shiva          quadros    163; animacoes 0E; vai para 04 (5x), 26 (4x), 02 (2x), 12 (1x)
+    Dr. Zan        quadros    297; animacoes 0E; vai para 30 (6x), 24 (5x), 04 (3x), 02 (2x), 12 (1x)
+    Axel           quadros    180; animacoes 0E; vai para 30 (5x), 04 (3x), 24 (2x), 12 (2x), 02 (1x)
+    Blaze          quadros    116; animacoes 0E; vai para 12 (3x), 04 (3x), 24 (2x), 30 (2x), 0A (1x)
+    Sammy (Skate)  quadros    124; animacoes 0E; vai para 30 (6x), 12 (3x), 04 (1x), 0A (1x)
+    Victy (Roo)    quadros    231; animacoes 0E; vai para 30 (4x), 04 (3x), 02 (2x), 24 (2x), 12 (2x)
+    sons: 200
+
+10  ARREMESSADO A
+    A posicao vem da tabela do golpe de quem arremessa.
+    rotina: 0x0B40A (igual para todos)
+    Ash            quadros     20; animacoes 24; vai para 0A (2x)
+    Shiva          quadros      9; animacoes 24; vai para 0A (1x)
+    Dr. Zan        quadros     82; animacoes 24; vai para 0A (8x)
+    Axel           quadros     88; animacoes 24 2E A8; vai para 0A (9x)
+    Blaze          quadros     74; animacoes 24; vai para 0A (7x)
+    Sammy (Skate)  quadros    132; animacoes 24 2E A8; vai para 0A (13x)
+    Victy (Roo)    quadros    113; animacoes 24 A8; vai para 0A (12x)
+
+12  ARREMESSADO B
+    Segunda forma do arremesso (26, 28).
+    rotina: 0x0BC6C (igual para todos)
+    Ash            quadros     11; animacoes 26; vai para 0A (1x)
+    Shiva          quadros     11; animacoes 26; vai para 0A (1x)
+    Dr. Zan        quadros     18; animacoes 28; vai para 0A (1x)
+    Axel           quadros     23; animacoes 26; vai para 0A (2x)
+    Blaze          quadros     42; animacoes 26 28; vai para 0A (3x)
+    Sammy (Skate)  quadros     37; animacoes 28 26 2C; vai para 0A (3x)
+    Victy (Roo)    quadros     23; animacoes 26; vai para 0A (2x)
+
+14  COMBO
+    Golpe do combo ou para tras. $9C (0, 2, 4, 6) escolhe a animacao na tabela 0x9626 (52, 52, 54, 56); no quarto golpe, se $9E ainda e 16 ou mais, sai 58. So avanca se acertou ($9F) e o B vem em ate 22 quadros. Zan para no terceiro.
+    rotina: 0x09E48 (igual para todos)
+    Ash            quadros  11672; animacoes 52 54 58 64 56 02; vai para 02 (1883x), 0A (41x), 04 (24x), 52 (2x), 0E (1x), 0C (1x)
+    Shiva          quadros  10532; animacoes 52 54 56 58 64 02; vai para 02 (2253x), 0A (31x), 04 (16x), 0E (4x), 0C (2x), 52 (1x)
+    Dr. Zan        quadros  22546; animacoes 54 52 64 58 02 1A; vai para 02 (3792x), 0A (71x), 04 (49x), 0C (14x), 0E (5x), 52 (1x)
+    Axel           quadros  11891; animacoes 58 52 54 56 64 02; vai para 02 (3438x), 0A (49x), 04 (16x), 0C (5x), 0E (4x)
+    Blaze          quadros  15869; animacoes 52 54 56 58 64 02; vai para 02 (3064x), 0A (83x), 04 (67x), 0C (6x), 0E (2x), 52 (1x)
+    Sammy (Skate)  quadros  17515; animacoes 52 54 58 56 64 02; vai para 02 (3190x), 0A (77x), 04 (53x), 0C (15x), 0E (2x), 1A (2x)
+    Victy (Roo)    quadros  12426; animacoes 52 58 54 56 64 02; vai para 02 (2285x), 0A (45x), 04 (27x), 0C (6x), 0E (3x), 52 (1x)
+
+16  GOLPE NO AGARRADO
+    Bate em quem esta segurando (5A, 66) ou da o golpe final (5C).
+    rotina: 0x0AB24 (igual para todos)
+    Ash            quadros    325; animacoes 5C; vai para 1A (15x), 04 (2x), 0A (2x), 02 (1x)
+    Shiva          quadros    300; animacoes 5A 66; vai para 1A (66x), 02 (33x), 0A (1x), 04 (1x)
+    Dr. Zan        quadros    636; animacoes 5A 66; vai para 1A (54x), 02 (45x), 04 (4x), 0A (2x)
+    Axel           quadros    502; animacoes 5C 5A 66; vai para 02 (36x), 1A (21x), 0A (1x), 50 (1x)
+    Sammy (Skate)  quadros   1169; animacoes 5A 66; vai para 1A (75x), 02 (42x), 04 (4x), 0A (3x)
+    Victy (Roo)    quadros    597; animacoes 5A 66; vai para 1A (51x), 02 (25x), 04 (1x), 0A (1x)
+
+18  PULO
+    4 quadros abaixado e sobe; gravidade 0,25 px por quadro ao quadrado. B no ar: 4C sem direcao, 4E com direcao, 50 com baixo. Direcao no ar acelera 0,25 ate 2 px por quadro (3 se pulou correndo). Zan segurando cima plana: gravidade 0,094. Cai com o som 342.
+    rotina: 0x0979C (igual para todos)
+    Ash            quadros   8171; animacoes 04 1E; vai para 02 (401x), 0A (37x), 04 (4x), 4E (2x), 1A (1x), 26 (1x)
+    Shiva          quadros   9081; animacoes 04 4E 4C 1E 50; vai para 02 (446x), 0A (24x), 26 (3x), 0C (2x), 4E (1x)
+    Dr. Zan        quadros  22234; animacoes 04 4E 4C 1E 50 1A; vai para 02 (716x), 0A (39x), 04 (6x), 4C (5x), 24 (2x), 0C (1x)
+    Axel           quadros  15909; animacoes 04 4E 4C 1E 50 1A; vai para 02 (841x), 0A (39x), 24 (3x), 04 (3x), 0C (2x), 26 (2x)
+    Blaze          quadros  14902; animacoes 04 4E 4C 1E 50; vai para 02 (721x), 0A (38x), 04 (4x), 24 (3x), 0C (2x), 4C (2x)
+    Sammy (Skate)  quadros  13084; animacoes 04 4E 4C 1E 50; vai para 02 (651x), 0A (50x), 04 (4x), 4C (2x), 1A (1x), 0C (1x)
+    Victy (Roo)    quadros   9524; animacoes 04 4E 4C 1E 50; vai para 02 (478x), 0A (35x), 04 (3x), 4C (2x), 26 (1x), 0C (1x)
+    sons: 200
+
+1A  SEGURANDO DE FRENTE
+    Agarrou de frente (08). Frente + B bate (5A), tras + B arremessa (48), B parado da o golpe forte (5C), C passa por cima (06), A solta um especial. Apertar para tras por 20 quadros larga. Ash e Shiva tem rotina propria: Ash so arremessa ou bate; em Shiva o B parado e o golpe final.
+    rotina: 0x0A504 Ash; 0x0A5EC Shiva; 0x0A224 Dr. Zan, Axel, Blaze, Sammy (Skate), Victy (Roo)
+    Ash            quadros    112; animacoes 08; vai para 1E (36x), 16 (20x)
+    Shiva          quadros    256; animacoes 08; vai para 16 (101x), 02 (2x), 04 (1x), 26 (1x)
+    Dr. Zan        quadros    204; animacoes 08; vai para 16 (105x), 22 (2x), 24 (2x), 02 (2x)
+    Axel           quadros    118; animacoes 08; vai para 16 (59x), 02 (3x), 24 (2x)
+    Blaze          quadros     97; animacoes 08; vai para 1E (53x), 22 (1x), 02 (1x)
+    Sammy (Skate)  quadros    225; animacoes 08; vai para 16 (124x), 22 (3x), 02 (3x)
+    Victy (Roo)    quadros    166; animacoes 08; vai para 16 (78x), 22 (2x)
+    sons: 200 217 222 224
+
+1C  SEGURANDO POR TRAS
+    Agarrou por tras (0A). B arremessa com o corpo (4A), C passa por cima, A solta um especial.
+    rotina: 0x0A8CA Ash; 0x0A9CA Shiva; 0x0A6C2 Dr. Zan, Axel, Blaze, Sammy (Skate), Victy (Roo)
+    Ash            quadros     46; animacoes 0A; vai para 20 (24x)
+    Shiva          quadros     41; animacoes 0A; vai para 20 (16x), 22 (5x)
+    Dr. Zan        quadros     54; animacoes 0A; vai para 20 (30x), 22 (2x)
+    Axel           quadros     42; animacoes 0A; vai para 20 (19x), 22 (2x), 24 (1x)
+    Blaze          quadros     51; animacoes 0A; vai para 20 (24x), 22 (3x), 24 (1x)
+    Sammy (Skate)  quadros     64; animacoes 0A; vai para 20 (29x), 02 (1x), 0A (1x), 22 (1x)
+    Victy (Roo)    quadros     40; animacoes 0A; vai para 20 (23x), 24 (1x)
+    sons: 200 222
+
+1E  ARREMESSO
+    Animacao do arremesso (48, ou 6A em Blaze); solta o inimigo no quadro marcado.
+    rotina: 0x0AC9A Ash; 0x0AD0A Shiva; 0x0AB24 Dr. Zan, Sammy (Skate); 0x0ABD0 Axel, Blaze, Victy (Roo)
+    Ash            quadros    994; animacoes 48; vai para 02 (31x), 0A (3x), 4E (2x)
+    Blaze          quadros   1472; animacoes 6A; vai para 02 (52x)
+
+20  ARREMESSO POR TRAS
+    Suplex ou equivalente (4A).
+    rotina: 0x0ADAE Ash, Dr. Zan, Axel, Blaze, Victy (Roo); 0x0AD0A Shiva; 0x0AD74 Sammy (Skate)
+    Ash            quadros    375; animacoes 4A; vai para 02 (24x)
+    Shiva          quadros    431; animacoes 4A; vai para 02 (15x), 0A (1x)
+    Dr. Zan        quadros    553; animacoes 4A; vai para 02 (27x), 0A (3x)
+    Axel           quadros    550; animacoes 4A; vai para 02 (18x), 0A (1x)
+    Blaze          quadros    478; animacoes 4A; vai para 02 (24x)
+    Sammy (Skate)  quadros    538; animacoes 4A; vai para 02 (28x), 0A (1x)
+    Victy (Roo)    quadros    610; animacoes 4A; vai para 02 (23x)
+
+22  PASSA POR CIMA
+    Usa quem esta preso como apoio (06), da a volta e volta para 1A ou 1C. Com B da um golpe duplo com o parceiro (68). Ash nao tem: a tabela aponta para 02.
+    rotina: 0x08F32 Ash; 0x0AEE8 Shiva, Dr. Zan, Axel, Blaze, Sammy (Skate), Victy (Roo)
+    Shiva          quadros     54; animacoes 06; vai para 1A (5x)
+    Dr. Zan        quadros     41; animacoes 06; vai para 1C (2x), 1A (2x)
+    Axel           quadros     21; animacoes 06; vai para 1A (2x)
+    Blaze          quadros     45; animacoes 06; vai para 1A (2x), 1C (1x), 02 (1x)
+    Sammy (Skate)  quadros     26; animacoes 06; vai para 2A (3x), 1C (1x)
+    Victy (Roo)    quadros     21; animacoes 06; vai para 1C (2x)
+    sons: 200 225
+
+24  ESPECIAL DEFENSIVO
+    A parado (5E). Fica invencivel. So gasta energia se a barra ESPECIAL nao estiver cheia: custo = 14 menos (barra/8), ate zero (0xDB02).
+    rotina: 0x0CC32 Ash, Shiva, Dr. Zan, Axel, Sammy (Skate); 0x0D070 Blaze; 0x0D37E Victy (Roo)
+    Ash            quadros    370; animacoes 5E; vai para 02 (31x), 52 (2x)
+    Dr. Zan        quadros   1474; animacoes 5E; vai para 02 (59x), 0A (1x)
+    Axel           quadros    644; animacoes 5E; vai para 02 (42x), 52 (3x)
+    Blaze          quadros   1324; animacoes 5E; vai para 02 (60x), 0A (1x), 52 (1x)
+    Sammy (Skate)  quadros    894; animacoes 5E; vai para 02 (58x)
+    Victy (Roo)    quadros    664; animacoes 5E; vai para 02 (30x), 0A (2x)
+
+26  ESPECIAL OFENSIVO
+    A + direcao (60). Mesmo custo do especial parado.
+    rotina: 0x0CCC0 Ash, Axel; 0x0DA0E Shiva; 0x0D204 Dr. Zan; 0x0CF34 Blaze; 0x0CE16 Sammy (Skate); 0x0D46C Victy (Roo)
+    Ash            quadros    381; animacoes 60; vai para 02 (33x), 0A (2x)
+    Shiva          quadros   3152; animacoes 60; vai para 02 (113x), 52 (2x), 0A (2x)
+    Dr. Zan        quadros   1597; animacoes 60; vai para 02 (104x)
+    Axel           quadros   4673; animacoes 60; vai para 02 (82x)
+    Blaze          quadros   2277; animacoes 60; vai para 02 (110x), 0A (5x), 04 (2x)
+    Sammy (Skate)  quadros   2577; animacoes 60; vai para 02 (87x), 50 (1x), 0A (1x)
+    Victy (Roo)    quadros   1721; animacoes 60; vai para 02 (49x), 4A (1x), 0A (1x), 54 (1x)
+
+28  GOLPE DE AVANCO
+    Dois toques para a frente e B (corrida + B). Sem estrela 62; com uma estrela 8A. Impulso inicial X 5, Z -4.
+    rotina: 0x0CD66 Ash, Shiva, Axel; 0x0D25C Dr. Zan; 0x0CFBA Blaze; 0x0CE86 Sammy (Skate); 0x0D302 Victy (Roo)
+    Ash            quadros   3290; animacoes 62; vai para 02 (274x), 04 (6x), 0A (1x)
+    Shiva          quadros   2201; animacoes 62; vai para 02 (326x), 04 (3x), 0A (1x)
+    Dr. Zan        quadros   2681; animacoes 62; vai para 02 (513x), 0A (11x), 1A (8x), 50 (3x), 0E (1x)
+    Axel           quadros  10566; animacoes 62 7E 1A; vai para 02 (410x), 0A (38x), 04 (22x), 0C (2x)
+    Blaze          quadros   8278; animacoes 62 1A; vai para 02 (348x), 0A (48x), 04 (4x), 0C (2x)
+    Sammy (Skate)  quadros   6369; animacoes 62; vai para 02 (318x), 0A (36x), 04 (4x), 4C (3x), 0E (1x)
+    Victy (Roo)    quadros   5731; animacoes 62; vai para 02 (209x), 04 (17x), 0A (14x), 0C (3x), 0E (2x), 50 (1x)
+
+2A  GOLPE DUPLO
+    Golpe feito com o parceiro ou com o inimigo de apoio (68, 6E); vale 50 pontos, 200 na 6E.
+    rotina: 0x0B102 (igual para todos)
+    Dr. Zan        quadros    120; animacoes 6E; vai para 02 (6x)
+    Axel           quadros    103; animacoes 6E; vai para 02 (4x), 0E (1x)
+    Blaze          quadros     42; animacoes 6E; vai para 02 (2x)
+    Sammy (Skate)  quadros    161; animacoes 6E 68; vai para 02 (9x)
+    Victy (Roo)    quadros     81; animacoes 6E; vai para 02 (4x)
+
+2C  PEGA ITEM
+    Abaixa e pega arma ou comida (1C).
+    rotina: 0x0C6C4 (igual para todos)
+    Ash            quadros     95; animacoes 1C; vai para 02 (20x), 0A (1x)
+    Shiva          quadros     59; animacoes 1C; vai para 02 (14x)
+    Dr. Zan        quadros    125; animacoes 1C; vai para 02 (29x)
+    Axel           quadros    104; animacoes 1C; vai para 02 (22x), 0E (1x)
+    Blaze          quadros    131; animacoes 1C; vai para 02 (29x)
+    Sammy (Skate)  quadros    187; animacoes 1C; vai para 02 (41x)
+    Victy (Roo)    quadros     64; animacoes 1C; vai para 02 (15x)
+
+2E  SOLTA ARMA
+    B+C com arma, ou B com faca, kunai: joga a arma (92).
+    rotina: 0x0C6FA (igual para todos)
+    Axel           quadros     39; animacoes 92; vai para 02 (6x)
+    Blaze          quadros     34; animacoes 92; vai para 02 (5x)
+    Sammy (Skate)  quadros     18; animacoes 92; vai para 02 (6x)
+
+30  CHUTE PRESO
+    Preso por tras, chuta com as duas pernas (6C) e pode virar golpe duplo.
+    rotina: 0x0B364 (igual para todos)
+    Dr. Zan        quadros     44; animacoes 6C; vai para 2A (6x)
+    Axel           quadros     29; animacoes 6C; vai para 2A (5x)
+    Blaze          quadros     19; animacoes 6C; vai para 2A (2x)
+    Sammy (Skate)  quadros     51; animacoes 6C; vai para 2A (6x)
+    Victy (Roo)    quadros     26; animacoes 6C; vai para 2A (4x)
+    sons: 200
+
+32  GOLPE COM ARMA
+    Animacao pela arma (0x96A4): faca 7A, cano 76, katana 74, kunai 7A, marreta 78, taco 72, bastao 74. Cada acerto gasta a energia da arma ($6C do objeto).
+    rotina: 0x0F3FA (igual para todos)
+    Dr. Zan        quadros    379; animacoes 7E; vai para 02 (12x), 04 (2x), 0E (1x)
+    Axel           quadros    670; animacoes 72 74 76; vai para 02 (70x), 0A (1x), 04 (1x)
+    Blaze          quadros   1744; animacoes 72 74 7A 88 76; vai para 02 (155x), 0A (3x), 04 (2x), 0C (1x)
+    Sammy (Skate)  quadros   1089; animacoes 72 7A 74 76; vai para 02 (169x), 04 (3x), 0C (2x), 0A (2x)
+
+34  LEVANTA E SOLTA
+    Rotina de arremesso com o quadro de soltar proprio de cada um (0x9FA8). Existe no codigo; nao apareceu na medicao.
+    rotina: 0x09F6E (igual para todos)
+
+36  GOLPE DE ARMA A
+    Golpe especial com arma (82).
+    rotina: 0x0D4EC Ash, Shiva, Dr. Zan, Axel, Sammy (Skate), Victy (Roo); 0x0D25C Blaze
+    Axel           quadros    118; animacoes 82; vai para 02 (4x)
+    Blaze          quadros     60; animacoes 82; vai para 02 (4x)
+
+38  ESTRELA 3
+    Golpe de avanco com tres estrelas (8E).
+    rotina: 0x0D4EC Ash, Shiva, Axel; 0x0D984 Dr. Zan; 0x0D13A Blaze; 0x0D8BC Sammy (Skate); 0x08D02 Victy (Roo) (vazio)
+
+3A  GOLPE DE ARMA B
+    Golpe especial com arma (86, 80).
+    rotina: 0x08F32 Ash, Shiva; 0x0F3FA Dr. Zan; 0x08E94 Axel (vazio); 0x0D672 Blaze; 0x0D74A Sammy (Skate); 0x08D04 Victy (Roo) (vazio)
+    Dr. Zan        quadros     27; animacoes 80; vai para 02 (1x)
+    Blaze          quadros     37; animacoes 86; vai para 0A (1x), 02 (1x)
+    Sammy (Skate)  quadros    155; animacoes 86; vai para 02 (8x)
+    sons: 200
+
+3C  GOLPE DE ARMA C
+    Golpe especial com arma (7E).
+    rotina: 0x08F32 Ash, Shiva; 0x08E32 Dr. Zan (vazio); 0x08E96 Axel (vazio); 0x08D6A Blaze (vazio); 0x0D7F0 Sammy (Skate); 0x08D06 Victy (Roo) (vazio)
+    Sammy (Skate)  quadros     94; animacoes 7E; vai para 02 (5x)
+    sons: 200
+
+3E  VAZIO
+    Nao usado.
+    rotina: 0x08F32 Ash, Shiva; 0x08E34 Dr. Zan (vazio); 0x08E98 Axel (vazio); 0x08D6C Blaze (vazio); 0x08DD0 Sammy (Skate) (vazio); 0x08D08 Victy (Roo) (vazio)
+    sons: 200
+
+40  ESTRELA 2
+    Golpe de avanco com duas estrelas (8C).
+    rotina: 0x0F3FA Ash, Shiva, Axel; 0x0D984 Dr. Zan; 0x0D13A Blaze; 0x0D8BC Sammy (Skate); 0x08D0A Victy (Roo) (vazio)
+
+42  ROLAMENTO
+    Dois toques para cima ou para baixo: rola em profundidade (3A sobe, 3C desce).
+    rotina: 0x09A66 Ash, Shiva; 0x099E6 Dr. Zan, Axel, Blaze, Sammy (Skate), Victy (Roo)
+    Ash            quadros   6046; animacoes 3A 1E; vai para 02 (179x), 0A (32x), 04 (6x), 4C (6x), 52 (1x), 0C (1x)
+    Shiva          quadros   3485; animacoes 3A 1E; vai para 02 (166x), 0A (31x), 4E (1x)
+    Dr. Zan        quadros   3446; animacoes 3C 3A 00 38; vai para 02 (313x), 0A (34x), 0E (2x), 0C (2x), 04 (1x)
+    Axel           quadros   3733; animacoes 3C 3A 00 38; vai para 02 (343x), 0A (30x), 0C (3x), 1C (1x), 0E (1x)
+    Blaze          quadros   3213; animacoes 3C 3A 00 38; vai para 02 (282x), 0A (26x), 0C (5x), 50 (2x), 0E (1x), 04 (1x)
+    Sammy (Skate)  quadros   3137; animacoes 3C 3A 00 38; vai para 02 (289x), 0A (31x), 50 (1x), 0C (1x)
+    Victy (Roo)    quadros   2218; animacoes 3C 3A 00; vai para 02 (195x), 0A (12x), 50 (1x), 04 (1x), 0E (1x), 64 (1x)
+
+44  NA MOTO
+    Fases de moto: controla a moto (3E a 46), pula e da golpes (vai para 56).
+    rotina: 0x1108E (igual para todos)
+
+46  LIVRE DO ARREMESSO
+    Caiu de pe depois de ser arremessado.
+    rotina: 0x0A0E8 (igual para todos)
+
+48  PARADO PARA A CENA
+    Rotina de uma instrucao (volta sem fazer nada): o jogador fica parado durante falas e fim de fase.
+    rotina: 0x10498 (igual para todos)
+    Ash            quadros    550; animacoes 02 36 04 00 5E 1E; vai para 02 (33x), 14 (1x), 64 (1x)
+    Shiva          quadros    613; animacoes 02 36 5E 04 00 1E; vai para 02 (33x), 18 (1x), 64 (1x)
+    Dr. Zan        quadros    691; animacoes 02 36 04 00 5E 1E; vai para 02 (43x), 64 (1x)
+    Axel           quadros    791; animacoes 02 36 00 04 5E 1E; vai para 02 (42x), 18 (2x), 64 (1x)
+    Blaze          quadros    692; animacoes 02 36 04 5E 00 1E; vai para 02 (43x), 64 (1x), 14 (1x)
+    Sammy (Skate)  quadros    617; animacoes 02 36 00 04 5E 1E; vai para 02 (42x), 14 (1x), 64 (1x)
+    Victy (Roo)    quadros    521; animacoes 02 36 04 5E 00 1E; vai para 02 (33x), 64 (1x)
+
+4A  ANDANDO SOZINHO
+    Idem; a cena move o jogador por fora.
+    rotina: 0x1049A (igual para todos)
+    Ash            quadros    215; animacoes 02 00
+    Shiva          quadros     35; animacoes 00
+    Dr. Zan        quadros    296; animacoes 02 00
+    Axel           quadros    499; animacoes 02 00
+    Blaze          quadros    314; animacoes 02 00
+    Sammy (Skate)  quadros    468; animacoes 02 00
+    Victy (Roo)    quadros    178; animacoes 02 00
+
+4C  CAIU DE PE
+    Pouso agachado (1E, 94) depois do pulo alto ou da queda.
+    rotina: 0x09BA8 Ash, Shiva; 0x09B38 Dr. Zan, Axel, Blaze, Sammy (Skate), Victy (Roo) (vazio)
+    Ash            quadros    165; animacoes 22 1E; vai para 02 (9x)
+    Shiva          quadros     17; animacoes 22 1E; vai para 02 (1x)
+    Dr. Zan        quadros    291; animacoes 94; vai para 02 (18x)
+    Axel           quadros     77; animacoes 94; vai para 02 (5x)
+    Blaze          quadros    217; animacoes 94; vai para 02 (14x), 0A (1x)
+    Sammy (Skate)  quadros    274; animacoes 94; vai para 02 (16x), 0A (1x)
+    Victy (Roo)    quadros    143; animacoes 94; vai para 02 (9x)
+
+4E  CAIU DE PE B
+    Outra saida do pouso.
+    rotina: 0x09C2A Ash, Shiva; 0x09BA8 Dr. Zan, Axel, Blaze, Sammy (Skate), Victy (Roo)
+    Ash            quadros    169; animacoes 22 1E; vai para 02 (8x), 0A (1x)
+    Shiva          quadros    109; animacoes 22 1E; vai para 02 (5x), 0A (1x)
+    Dr. Zan        quadros     18; animacoes 22 1E; vai para 02 (1x)
+    Blaze          quadros     18; animacoes 22 1E; vai para 02 (1x)
+
+50  CAINDO
+    Sem chao debaixo (buracos, elevador): cai em 22 ate tocar o chao.
+    rotina: 0x09CB0 (igual para todos)
+    Ash            quadros    135; animacoes 22; vai para 4C (3x), 4E (3x)
+    Shiva          quadros     92; animacoes 22; vai para 4E (3x), 4C (1x)
+    Dr. Zan        quadros    227; animacoes 22; vai para 4C (9x), 4E (1x)
+    Axel           quadros     90; animacoes 22; vai para 4C (4x)
+    Blaze          quadros    223; animacoes 22; vai para 4C (9x), 4E (1x)
+    Sammy (Skate)  quadros    226; animacoes 22; vai para 4C (10x)
+    Victy (Roo)    quadros    137; animacoes 22; vai para 4C (6x)
+
+52  ENTRADA GUIADA
+    O programa finge o controle (d7) para levar o jogador ao lugar certo na entrada ou saida da cena (0xEF6E; depende de $FC e do caminho $FB08).
+    rotina: 0x0EF6E (igual para todos)
+    Ash            quadros    280; animacoes 02 00 1E; vai para 24 (2x)
+    Shiva          quadros    314; animacoes 02 00; vai para 26 (3x)
+    Dr. Zan        quadros    133; animacoes 02 00; vai para 24 (1x)
+    Axel           quadros    279; animacoes 02 00; vai para 24 (2x)
+    Blaze          quadros    219; animacoes 02 00; vai para 24 (1x)
+    Sammy (Skate)  quadros    143; animacoes 02; vai para 24 (1x)
+    Victy (Roo)    quadros     63; animacoes 02 00
+
+54  ELETROCUTADO
+    Choque: 1A/96, perde 16 de energia e cai (0xC0B4).
+    rotina: 0x0C088 (igual para todos)
+    Ash            quadros     58; animacoes 96; vai para 0A (1x)
+    Shiva          quadros    121; animacoes 96; vai para 0A (2x)
+    Dr. Zan        quadros     58; animacoes 96; vai para 0A (1x)
+    Axel           quadros     59; animacoes 96; vai para 0A (1x)
+    Blaze          quadros     59; animacoes 96; vai para 0A (1x)
+    Sammy (Skate)  quadros     58; animacoes 96; vai para 0A (1x)
+    Victy (Roo)    quadros    113; animacoes 96; vai para 0A (2x)
+
+56  GOLPE NA MOTO
+    Golpes em cima da moto (98 a 9E).
+    rotina: 0x01296 (igual para todos)
+
+58  ENTRA EM CENA
+    Cai do alto ao comecar ou renascer; 120 quadros invencivel.
+    rotina: 0x0F5D0 (igual para todos)
+    Ash            quadros     37; animacoes 22 1E; vai para 02 (1x)
+    Shiva          quadros     37; animacoes 22 1E; vai para 02 (1x)
+    Dr. Zan        quadros     40; animacoes 22 1E; vai para 02 (1x)
+    Axel           quadros     38; animacoes 22 1E; vai para 02 (1x)
+    Blaze          quadros     40; animacoes 22 1E; vai para 02 (1x)
+    Sammy (Skate)  quadros     37; animacoes 22 1E; vai para 02 (1x)
+    Victy (Roo)    quadros     36; animacoes 22 1E; vai para 02 (1x)
+
+5A  APERTE START
+    Jogador de fora: pisca PRESS START.
+    rotina: 0x0F832 (igual para todos)
+
+5C  FORA DO JOGO
+    Prepara 5A.
+    rotina: 0x0F64A (igual para todos)
+
+5E  CONTINUAR
+    Tela de continuar: escolhe outra vez o personagem.
+    rotina: 0x0FD36 (igual para todos)
+
+60  FIM DE JOGO
+    Mensagem GAME OVER do jogador.
+    rotina: 0x0FE08 (igual para todos)
+
+62  DIGITA INICIAIS
+    Letras do recorde.
+    rotina: 0x0FBBE (igual para todos)
+
+64  TROCA DE CENA
+    Parado enquanto a cena muda; sprites apagados.
+    rotina: 0x0F31A (igual para todos)
+    Ash            quadros   3685; animacoes 02 00; vai para 02 (1x), 48 (1x)
+    Shiva          quadros   3603; animacoes 02 00; vai para 02 (1x), 48 (1x)
+    Dr. Zan        quadros   4058; animacoes 02 1E 00; vai para 02 (3x)
+    Axel           quadros   4071; animacoes 02 4E 00; vai para 02 (2x), 48 (1x)
+    Blaze          quadros   4518; animacoes 02 00 50; vai para 02 (2x), 48 (1x)
+    Sammy (Skate)  quadros   3961; animacoes 00 02; vai para 02 (3x)
+    Victy (Roo)    quadros   3049; animacoes 00 02; vai para 02 (2x)
+
+VALORES POR PERSONAGEM (velocidades em px por quadro)
+                                   Ash    Shiva  Dr. Zan     Axel    Blaze    Sammy    Victy
+andar X (0x914C)                 1.500    1.500    1.500    1.250    1.500    1.625    1.750
+andar Y                          0.750    0.750    0.750    0.625    0.750    0.812    0.875
+correr X (0x946A)                 4.00     3.00     3.00     2.50     3.00     3.25     3.50
+rolamento (0x945C)              pulo 5   pulo 5     1.75     1.50     2.00     2.00     2.00
+impulso do pulo (0x9780)         -5.00    -5.00    -5.00    -4.75    -5.00    -5.00    -5.00
+moto X (0x111D8)                 1.500    1.500    1.500    1.250    1.500    1.625    1.750
+som do golpe de avanco             215      216      241      223      202      225      225
+som do golpe no ar                 205      216      241      224      205      225      225
+som do A parado (0xC9AA)           205      216      241      350      352      353      353
+som do A + direcao (0xCA4E)        205      222      241      350      211      247      225
+som da corrida (0x1054C)             -        -      389        -        -      38A        -
+
+Comandos (0xC8E0, 0x10498, 0x10598; $98 guarda os dois toques, com janela de 16 quadros):
+  B                      combo (52, 52, 54, 56 ou 58)
+  segurar B e soltar     58, depois de 40 quadros (28 hexa); 0x1056C
+  B+C                    golpe para tras (64)
+  dois toques em frente  corre (36); com B, golpe de avanco
+  dois toques cima/baixo rola (3A, 3C)
+  A / A + direcao        especial 5E / 60; custo = 14 - barra/8, sem gasto com a barra cheia
+Controle de 6 botoes (0x105A4): Z = B+C; Y = golpe 58 sem segurar, com espera propria de cada personagem; X e direcoes = golpes de estrela sem precisar das estrelas (ate 20 quadros entre um toque e outro).
+
+Estrelas (0xF24A): uma a cada 40.000 pontos na mesma vida, ate tres; o som 349 avisa. No modo Battle: a cada 2.000 pontos. Trocam o golpe de avanco: 62, 8A, 8C, 8E (0x92F4). Ash, Shiva e Victy nao tem.

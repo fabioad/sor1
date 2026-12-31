@@ -1,0 +1,195 @@
+{
+ "id": "38D",
+ "dados": "0x1C7D68",
+ "tipo": "FM",
+ "sequencia": [
+  {
+   "rom": "0x1C7D6A",
+   "bytes": "FA 26 C6",
+   "comando": "registro",
+   "args": [
+    38,
+    198
+   ]
+  },
+  {
+   "rom": "0x1C7D6D",
+   "bytes": "F7 64 00 32 C8",
+   "comando": "canal3_especial",
+   "args": [
+    100,
+    0,
+    50,
+    200
+   ]
+  },
+  {
+   "rom": "0x1C7D72",
+   "bytes": "F0 00",
+   "comando": "instrumento",
+   "args": [
+    0
+   ]
+  },
+  {
+   "rom": "0x1C7D74",
+   "bytes": "F1 0E",
+   "comando": "volume",
+   "args": [
+    14
+   ]
+  },
+  {
+   "rom": "0x1C7D76",
+   "bytes": "F1 03",
+   "comando": "volume",
+   "args": [
+    3
+   ]
+  },
+  {
+   "rom": "0x1C7D78",
+   "bytes": "F5 09 00",
+   "comando": "repete_inicio",
+   "args": []
+  },
+  {
+   "rom": "0x1C7D7B",
+   "bytes": "01 24",
+   "comando": "nota",
+   "args": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "rom": "0x1C7D7D",
+   "bytes": "FD",
+   "comando": "ligadura",
+   "args": []
+  },
+  {
+   "rom": "0x1C7D7E",
+   "bytes": "FB 02",
+   "comando": "volume_relativo",
+   "args": [
+    2
+   ]
+  },
+  {
+   "rom": "0x1C7D80",
+   "bytes": "F6 07 07 08 00",
+   "comando": "repete_fim",
+   "args": [
+    7
+   ]
+  },
+  {
+   "rom": "0x1C7D85",
+   "bytes": "F5 09 00",
+   "comando": "repete_inicio",
+   "args": []
+  },
+  {
+   "rom": "0x1C7D88",
+   "bytes": "03 24",
+   "comando": "nota",
+   "args": [
+    3,
+    2,
+    4
+   ]
+  },
+  {
+   "rom": "0x1C7D8A",
+   "bytes": "FD",
+   "comando": "ligadura",
+   "args": []
+  },
+  {
+   "rom": "0x1C7D8B",
+   "bytes": "FB FF",
+   "comando": "volume_relativo",
+   "args": [
+    -1
+   ]
+  },
+  {
+   "rom": "0x1C7D8D",
+   "bytes": "F6 0F 0F 08 00",
+   "comando": "repete_fim",
+   "args": [
+    15
+   ]
+  },
+  {
+   "rom": "0x1C7D92",
+   "bytes": "00",
+   "comando": "fim",
+   "args": []
+  }
+ ],
+ "instrumentos": {
+  "0": {
+   "rom": "0x1C7D93",
+   "algoritmo": 4,
+   "realimentacao": 7,
+   "operadores": [
+    {
+     "operador": 1,
+     "DT": 6,
+     "MUL": 1,
+     "TL": 26,
+     "KS": 0,
+     "AR": 16,
+     "AM": 0,
+     "DR": 6,
+     "SR": 1,
+     "SL": 0,
+     "RR": 3
+    },
+    {
+     "operador": 2,
+     "DT": 6,
+     "MUL": 1,
+     "TL": 10,
+     "KS": 0,
+     "AR": 18,
+     "AM": 0,
+     "DR": 3,
+     "SR": 6,
+     "SL": 0,
+     "RR": 12
+    },
+    {
+     "operador": 3,
+     "DT": 6,
+     "MUL": 11,
+     "TL": 36,
+     "KS": 0,
+     "AR": 31,
+     "AM": 0,
+     "DR": 15,
+     "SR": 6,
+     "SL": 15,
+     "RR": 2
+    },
+    {
+     "operador": 4,
+     "DT": 6,
+     "MUL": 1,
+     "TL": 0,
+     "KS": 0,
+     "AR": 31,
+     "AM": 0,
+     "DR": 15,
+     "SR": 4,
+     "SL": 15,
+     "RR": 2
+    }
+   ],
+   "bytes": "61 6B 61 61 1A 24 0A 00 10 1F 12 1F 06 0F 03 0F 01 06 06 04 03 F2 0C F2 3C"
+  }
+ }
+}

@@ -1,0 +1,1272 @@
+musica 113  fase6 parte8
+cabecalho 0x1BFFBA   instrumentos 0x1C0D16
+
+===== FM1  inicio 0x1BFFEE  volta 0x1BFFF4  2560 quadros  336 notas
+  1BFFEE  F8 04 0A               panorama_automatico 4 10
+  1BFFF1  FA 26 C6               registro 26 = C6
+         -------- a musica volta para ca
+  1BFFF4  F5 A6 00               repete_inicio
+  1BFFF7  F1 0C                  volume 12
+  1BFFF9  F3 00                  quantizacao 0
+  1BFFFB  F0 00                  instrumento 0
+  1BFFFD  FA 40 28               registro 40 = 28
+  1C0000  FA 44 5A               registro 44 = 5A
+  1C0003  F4 00 01 01 41 00 FF   vibrato 0 1 1 65 255
+  1C000A  05 44                  nota E4 por 5 quadros
+  1C000C  F4 01                  vibrato 1
+  1C000E  F1 0D                  volume 13
+  1C0010  05 49                  nota A4 por 5 quadros
+  1C0012  F1 0E                  volume 14
+  1C0014  05 62                  nota D6 por 5 quadros
+  1C0016  F1 0D                  volume 13
+  1C0018  05 56                  nota F#5 por 5 quadros
+  1C001A  F1 0C                  volume 12
+  1C001C  05 54                  nota E5 por 5 quadros
+  1C001E  F1 0D                  volume 13
+  1C0020  05 59                  nota A5 por 5 quadros
+  1C0022  F1 0E                  volume 14
+  1C0024  05 42                  nota D4 por 5 quadros
+  1C0026  05 29                  nota A2 por 5 quadros
+  1C0028  F4 00 01 01 07 01 FF   vibrato 0 1 1 263 255
+  1C002F  05 22                  nota D2 por 5 quadros
+  1C0031  F4 01                  vibrato 1
+  1C0033  F1 0F                  volume 15
+  1C0035  05 56                  nota F#5 por 5 quadros
+  1C0037  05 26                  nota F#2 por 5 quadros
+  1C0039  05 32                  nota D3 por 5 quadros
+  1C003B  F1 0D                  volume 13
+  1C003D  F4 00 01 01 7E FF FF   vibrato 0 1 1 -130 255
+  1C0044  05 39                  nota A3 por 5 quadros
+  1C0046  F4 01                  vibrato 1
+  1C0048  F1 0F                  volume 15
+  1C004A  05 29                  nota A2 por 5 quadros
+  1C004C  F1 0E                  volume 14
+  1C004E  05 69                  nota A6 por 5 quadros
+  1C0050  F1 0F                  volume 15
+  1C0052  05 66                  nota F#6 por 5 quadros
+  1C0054  F1 0D                  volume 13
+  1C0056  0A 42                  nota D4 por 10 quadros
+  1C0058  F1 0F                  volume 15
+  1C005A  05 49                  nota A4 por 5 quadros
+  1C005C  F1 0E                  volume 14
+  1C005E  05 36                  nota F#3 por 5 quadros
+  1C0060  F1 0F                  volume 15
+  1C0062  F4 00 01 01 B1 00 FF   vibrato 0 1 1 177 255
+  1C0069  05 29                  nota A2 por 5 quadros
+  1C006B  F4 01                  vibrato 1
+  1C006D  05 46                  nota F#4 por 5 quadros
+  1C006F  05 56                  nota F#5 por 5 quadros
+  1C0071  05 59                  nota A5 por 5 quadros
+  1C0073  F4 00 01 01 DA 00 FF   vibrato 0 1 1 218 255
+  1C007A  05 46                  nota F#4 por 5 quadros
+  1C007C  F4 01                  vibrato 1
+  1C007E  05 56                  nota F#5 por 5 quadros
+  1C0080  05 49                  nota A4 por 5 quadros
+  1C0082  05 62                  nota D6 por 5 quadros
+  1C0084  F1 0E                  volume 14
+  1C0086  F4 00 01 01 D3 FF FF   vibrato 0 1 1 -45 255
+  1C008D  05 26                  nota F#2 por 5 quadros
+  1C008F  F4 01                  vibrato 1
+  1C0091  F1 0F                  volume 15
+  1C0093  05 39                  nota A3 por 5 quadros
+  1C0095  05 22                  nota D2 por 5 quadros
+  1C0097  05 52                  nota D5 por 5 quadros
+  1C0099  F6 02 02 A5 00         repete_fim 2 vezes
+  1C009E  F5 32 00               repete_inicio
+  1C00A1  F1 11                  volume 17
+  1C00A3  F3 02                  quantizacao 2
+  1C00A5  F0 00                  instrumento 0
+  1C00A7  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C00AE  0A 43                  nota D#4 por 10 quadros
+  1C00B0  F4 01                  vibrato 1
+  1C00B2  F4 00 01 01 F2 FF FF   vibrato 0 1 1 -14 255
+  1C00B9  0A 35                  nota F3 por 10 quadros
+  1C00BB  F4 01                  vibrato 1
+  1C00BD  0A 32                  nota D3 por 10 quadros
+  1C00BF  FD                     ligadura
+  1C00C0  F3 01                  quantizacao 1
+  1C00C2  F1 10                  volume 16
+  1C00C4  F4 00 01 01 04 00 FF   vibrato 0 1 1 4 255
+  1C00CB  0A 32                  nota D3 por 10 quadros
+  1C00CD  F4 01                  vibrato 1
+  1C00CF  F6 08 08 31 00         repete_fim 8 vezes
+  1C00D4  F5 74 00               repete_inicio
+  1C00D7  F1 0F                  volume 15
+  1C00D9  F3 01                  quantizacao 1
+  1C00DB  F0 00                  instrumento 0
+  1C00DD  F4 00 01 01 33 01 FF   vibrato 0 1 1 307 255
+  1C00E4  05 13                  nota D#1 por 5 quadros
+  1C00E6  F4 01                  vibrato 1
+  1C00E8  F1 11                  volume 17
+  1C00EA  05 78                  nota G#7 por 5 quadros
+  1C00EC  F1 0F                  volume 15
+  1C00EE  F4 00 01 01 6F 01 FF   vibrato 0 1 1 367 255
+  1C00F5  05 13                  nota D#1 por 5 quadros
+  1C00F7  F4 01                  vibrato 1
+  1C00F9  F1 11                  volume 17
+  1C00FB  05 6A                  nota A#6 por 5 quadros
+  1C00FD  F1 0E                  volume 14
+  1C00FF  F4 00 01 01 B4 FF FF   vibrato 0 1 1 -76 255
+  1C0106  05 19                  nota A1 por 5 quadros
+  1C0108  F4 01                  vibrato 1
+  1C010A  F1 10                  volume 16
+  1C010C  05 13                  nota D#1 por 5 quadros
+  1C010E  F3 02                  quantizacao 2
+  1C0110  F1 11                  volume 17
+  1C0112  F4 00 01 01 E6 00 FF   vibrato 0 1 1 230 255
+  1C0119  05 19                  nota A1 por 5 quadros
+  1C011B  F4 01                  vibrato 1
+  1C011D  05 48                  nota G#4 por 5 quadros
+  1C011F  F3 01                  quantizacao 1
+  1C0121  F4 00 01 01 8F 00 FF   vibrato 0 1 1 143 255
+  1C0128  0A 19                  nota A1 por 10 quadros
+  1C012A  F4 01                  vibrato 1
+  1C012C  F3 02                  quantizacao 2
+  1C012E  05 2B                  nota B2 por 5 quadros
+  1C0130  05 19                  nota A1 por 5 quadros
+  1C0132  0A 2B                  nota B2 por 10 quadros
+  1C0134  F3 01                  quantizacao 1
+  1C0136  F1 0C                  volume 12
+  1C0138  F4 00 01 01 80 FF FF   vibrato 0 1 1 -128 255
+  1C013F  05 2B                  nota B2 por 5 quadros
+  1C0141  F4 01                  vibrato 1
+  1C0143  F1 0E                  volume 14
+  1C0145  05 79                  nota A7 por 5 quadros
+  1C0147  F6 04 04 73 00         repete_fim 4 vezes
+  1C014C  F5 32 00               repete_inicio
+  1C014F  F1 11                  volume 17
+  1C0151  F3 02                  quantizacao 2
+  1C0153  F0 00                  instrumento 0
+  1C0155  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C015C  0A 43                  nota D#4 por 10 quadros
+  1C015E  F4 01                  vibrato 1
+  1C0160  F4 00 01 01 F2 FF FF   vibrato 0 1 1 -14 255
+  1C0167  0A 35                  nota F3 por 10 quadros
+  1C0169  F4 01                  vibrato 1
+  1C016B  0A 32                  nota D3 por 10 quadros
+  1C016D  FD                     ligadura
+  1C016E  F3 01                  quantizacao 1
+  1C0170  F1 10                  volume 16
+  1C0172  F4 00 01 01 04 00 FF   vibrato 0 1 1 4 255
+  1C0179  0A 32                  nota D3 por 10 quadros
+  1C017B  F4 01                  vibrato 1
+  1C017D  F6 08 08 31 00         repete_fim 8 vezes
+  1C0182  F5 68 00               repete_inicio
+  1C0185  F1 10                  volume 16
+  1C0187  F3 02                  quantizacao 2
+  1C0189  F0 00                  instrumento 0
+  1C018B  F4 00 01 01 75 FF FF   vibrato 0 1 1 -139 255
+  1C0192  05 57                  nota G5 por 5 quadros
+  1C0194  F4 01                  vibrato 1
+  1C0196  F1 11                  volume 17
+  1C0198  05 13                  nota D#1 por 5 quadros
+  1C019A  F1 10                  volume 16
+  1C019C  05 57                  nota G5 por 5 quadros
+  1C019E  F1 11                  volume 17
+  1C01A0  05 43                  nota D#4 por 5 quadros
+  1C01A2  F1 0F                  volume 15
+  1C01A4  F4 00 01 01 20 01 FF   vibrato 0 1 1 288 255
+  1C01AB  05 57                  nota G5 por 5 quadros
+  1C01AD  F4 01                  vibrato 1
+  1C01AF  F1 10                  volume 16
+  1C01B1  05 69                  nota A6 por 5 quadros
+  1C01B3  F3 01                  quantizacao 1
+  1C01B5  F1 11                  volume 17
+  1C01B7  F4 00 01 01 64 01 FF   vibrato 0 1 1 356 255
+  1C01BE  05 24                  nota E2 por 5 quadros
+  1C01C0  F4 01                  vibrato 1
+  1C01C2  05 4A                  nota A#4 por 5 quadros
+  1C01C4  F3 02                  quantizacao 2
+  1C01C6  05 24                  nota E2 por 5 quadros
+  1C01C8  05 17                  nota G1 por 5 quadros
+  1C01CA  F3 01                  quantizacao 1
+  1C01CC  F1 0E                  volume 14
+  1C01CE  05 1B                  nota B1 por 5 quadros
+  1C01D0  F1 0F                  volume 15
+  1C01D2  05 56                  nota F#5 por 5 quadros
+  1C01D4  F3 02                  quantizacao 2
+  1C01D6  05 38                  nota G#3 por 5 quadros
+  1C01D8  F1 11                  volume 17
+  1C01DA  05 52                  nota D5 por 5 quadros
+  1C01DC  F1 0E                  volume 14
+  1C01DE  F4 00 01 01 0D 00 FF   vibrato 0 1 1 13 255
+  1C01E5  0A 38                  nota G#3 por 10 quadros
+  1C01E7  F4 01                  vibrato 1
+  1C01E9  F6 04 04 67 00         repete_fim 4 vezes
+  1C01EE  F1 11                  volume 17
+  1C01F0  F3 02                  quantizacao 2
+  1C01F2  F0 00                  instrumento 0
+  1C01F4  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C01FB  0A 43                  nota D#4 por 10 quadros
+  1C01FD  F4 01                  vibrato 1
+  1C01FF  F4 00 01 01 F2 FF FF   vibrato 0 1 1 -14 255
+  1C0206  0A 35                  nota F3 por 10 quadros
+  1C0208  F4 01                  vibrato 1
+  1C020A  0A 32                  nota D3 por 10 quadros
+  1C020C  FD                     ligadura
+  1C020D  F3 01                  quantizacao 1
+  1C020F  F1 10                  volume 16
+  1C0211  F4 00 01 01 04 00 FF   vibrato 0 1 1 4 255
+  1C0218  0A 32                  nota D3 por 10 quadros
+  1C021A  F4 01                  vibrato 1
+  1C021C  F1 11                  volume 17
+  1C021E  F3 02                  quantizacao 2
+  1C0220  F0 00                  instrumento 0
+  1C0222  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C0229  0A 43                  nota D#4 por 10 quadros
+  1C022B  F4 01                  vibrato 1
+  1C022D  F4 00 01 01 F2 FF FF   vibrato 0 1 1 -14 255
+  1C0234  0A 35                  nota F3 por 10 quadros
+  1C0236  F4 01                  vibrato 1
+  1C0238  0A 32                  nota D3 por 10 quadros
+  1C023A  FD                     ligadura
+  1C023B  F3 01                  quantizacao 1
+  1C023D  F1 10                  volume 16
+  1C023F  F4 00 01 01 04 00 FF   vibrato 0 1 1 4 255
+  1C0246  0A 32                  nota D3 por 10 quadros
+  1C0248  F4 01                  vibrato 1
+  1C024A  F1 11                  volume 17
+  1C024C  F3 02                  quantizacao 2
+  1C024E  F0 00                  instrumento 0
+  1C0250  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C0257  0A 43                  nota D#4 por 10 quadros
+  1C0259  F4 01                  vibrato 1
+  1C025B  F4 00 01 01 F2 FF FF   vibrato 0 1 1 -14 255
+  1C0262  0A 35                  nota F3 por 10 quadros
+  1C0264  F4 01                  vibrato 1
+  1C0266  0A 32                  nota D3 por 10 quadros
+  1C0268  FD                     ligadura
+  1C0269  F3 01                  quantizacao 1
+  1C026B  F1 10                  volume 16
+  1C026D  F4 00 01 01 04 00 FF   vibrato 0 1 1 4 255
+  1C0274  0A 32                  nota D3 por 10 quadros
+  1C0276  F4 01                  vibrato 1
+  1C0278  F1 11                  volume 17
+  1C027A  F3 02                  quantizacao 2
+  1C027C  F0 00                  instrumento 0
+  1C027E  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C0285  0A 43                  nota D#4 por 10 quadros
+  1C0287  F4 01                  vibrato 1
+  1C0289  F4 00 01 01 F2 FF FF   vibrato 0 1 1 -14 255
+  1C0290  0A 35                  nota F3 por 10 quadros
+  1C0292  F4 01                  vibrato 1
+  1C0294  0A 32                  nota D3 por 10 quadros
+  1C0296  FD                     ligadura
+  1C0297  F3 01                  quantizacao 1
+  1C0299  F1 10                  volume 16
+  1C029B  F4 00 01 01 04 00 FF   vibrato 0 1 1 4 255
+  1C02A2  0A 32                  nota D3 por 10 quadros
+  1C02A4  F4 01                  vibrato 1
+  1C02A6  F5 84 00               repete_inicio
+  1C02A9  F1 0C                  volume 12
+  1C02AB  F3 01                  quantizacao 1
+  1C02AD  F0 00                  instrumento 0
+  1C02AF  F4 00 01 01 57 00 FF   vibrato 0 1 1 87 255
+  1C02B6  05 29                  nota A2 por 5 quadros
+  1C02B8  F4 01                  vibrato 1
+  1C02BA  F1 0D                  volume 13
+  1C02BC  05 52                  nota D5 por 5 quadros
+  1C02BE  F3 02                  quantizacao 2
+  1C02C0  F1 0C                  volume 12
+  1C02C2  0A 29                  nota A2 por 10 quadros
+  1C02C4  FD                     ligadura
+  1C02C5  F3 01                  quantizacao 1
+  1C02C7  F4 00 01 01 57 00 FF   vibrato 0 1 1 87 255
+  1C02CE  05 29                  nota A2 por 5 quadros
+  1C02D0  F4 01                  vibrato 1
+  1C02D2  F1 0E                  volume 14
+  1C02D4  05 32                  nota D3 por 5 quadros
+  1C02D6  F3 02                  quantizacao 2
+  1C02D8  F1 10                  volume 16
+  1C02DA  F4 00 01 01 9B FF FF   vibrato 0 1 1 -101 255
+  1C02E1  05 77                  nota G7 por 5 quadros
+  1C02E3  F4 01                  vibrato 1
+  1C02E5  F1 11                  volume 17
+  1C02E7  05 29                  nota A2 por 5 quadros
+  1C02E9  F3 01                  quantizacao 1
+  1C02EB  F4 00 01 01 0D 00 FF   vibrato 0 1 1 13 255
+  1C02F2  05 76                  nota F#7 por 5 quadros
+  1C02F4  F4 01                  vibrato 1
+  1C02F6  05 77                  nota G7 por 5 quadros
+  1C02F8  F3 02                  quantizacao 2
+  1C02FA  F1 0D                  volume 13
+  1C02FC  F4 00 01 01 F6 FF FF   vibrato 0 1 1 -10 255
+  1C0303  0A 76                  nota F#7 por 10 quadros
+  1C0305  F4 01                  vibrato 1
+  1C0307  F3 01                  quantizacao 1
+  1C0309  F4 00 01 01 C7 FF FF   vibrato 0 1 1 -57 255
+  1C0310  05 74                  nota E7 por 5 quadros
+  1C0312  F4 01                  vibrato 1
+  1C0314  F1 0F                  volume 15
+  1C0316  05 6A                  nota A#6 por 5 quadros
+  1C0318  F1 0C                  volume 12
+  1C031A  F4 00 01 01 17 00 FF   vibrato 0 1 1 23 255
+  1C0321  05 74                  nota E7 por 5 quadros
+  1C0323  F4 01                  vibrato 1
+  1C0325  F1 0E                  volume 14
+  1C0327  05 62                  nota D6 por 5 quadros
+  1C0329  F6 02 02 83 00         repete_fim 2 vezes
+  1C032E  F5 32 00               repete_inicio
+  1C0331  F1 11                  volume 17
+  1C0333  F3 02                  quantizacao 2
+  1C0335  F0 00                  instrumento 0
+  1C0337  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C033E  0A 43                  nota D#4 por 10 quadros
+  1C0340  F4 01                  vibrato 1
+  1C0342  F4 00 01 01 F2 FF FF   vibrato 0 1 1 -14 255
+  1C0349  0A 35                  nota F3 por 10 quadros
+  1C034B  F4 01                  vibrato 1
+  1C034D  0A 32                  nota D3 por 10 quadros
+  1C034F  FD                     ligadura
+  1C0350  F3 01                  quantizacao 1
+  1C0352  F1 10                  volume 16
+  1C0354  F4 00 01 01 04 00 FF   vibrato 0 1 1 4 255
+  1C035B  0A 32                  nota D3 por 10 quadros
+  1C035D  F4 01                  vibrato 1
+  1C035F  F6 08 08 31 00         repete_fim 8 vezes
+  1C0364  F5 73 00               repete_inicio
+  1C0367  F1 0D                  volume 13
+  1C0369  F3 01                  quantizacao 1
+  1C036B  F0 00                  instrumento 0
+  1C036D  F4 00 01 01 33 FF FF   vibrato 0 1 1 -205 255
+  1C0374  05 6B                  nota B6 por 5 quadros
+  1C0376  F4 01                  vibrato 1
+  1C0378  F1 0E                  volume 14
+  1C037A  05 32                  nota D3 por 5 quadros
+  1C037C  F3 02                  quantizacao 2
+  1C037E  F1 0D                  volume 13
+  1C0380  F4 00 01 01 23 01 FF   vibrato 0 1 1 291 255
+  1C0387  05 6B                  nota B6 por 5 quadros
+  1C0389  F4 01                  vibrato 1
+  1C038B  F1 0E                  volume 14
+  1C038D  05 7B                  nota B7 por 5 quadros
+  1C038F  F3 01                  quantizacao 1
+  1C0391  F4 00 01 01 3E FF FF   vibrato 0 1 1 -194 255
+  1C0398  05 6B                  nota B6 por 5 quadros
+  1C039A  F4 01                  vibrato 1
+  1C039C  F1 0F                  volume 15
+  1C039E  05 34                  nota E3 por 5 quadros
+  1C03A0  F3 02                  quantizacao 2
+  1C03A2  F1 0E                  volume 14
+  1C03A4  F4 00 01 01 AB FF FF   vibrato 0 1 1 -85 255
+  1C03AB  05 64                  nota E6 por 5 quadros
+  1C03AD  F4 01                  vibrato 1
+  1C03AF  F1 0F                  volume 15
+  1C03B1  05 16                  nota F#1 por 5 quadros
+  1C03B3  0A 64                  nota E6 por 10 quadros
+  1C03B5  FD                     ligadura
+  1C03B6  F4 00 01 01 DA FF FF   vibrato 0 1 1 -38 255
+  1C03BD  0A 64                  nota E6 por 10 quadros
+  1C03BF  F4 01                  vibrato 1
+  1C03C1  05 56                  nota F#5 por 5 quadros
+  1C03C3  F1 11                  volume 17
+  1C03C5  05 49                  nota A4 por 5 quadros
+  1C03C7  F3 01                  quantizacao 1
+  1C03C9  F1 10                  volume 16
+  1C03CB  F4 00 01 01 56 00 FF   vibrato 0 1 1 86 255
+  1C03D2  0A 56                  nota F#5 por 10 quadros
+  1C03D4  F4 01                  vibrato 1
+  1C03D6  F6 04 04 72 00         repete_fim 4 vezes
+  1C03DB  00                     fim
+
+===== FM2  inicio 0x1C03DC  volta 0x1C03DF  2560 quadros  332 notas
+  1C03DC  F8 05 14               panorama_automatico 5 20
+         -------- a musica volta para ca
+  1C03DF  F5 A6 00               repete_inicio
+  1C03E2  F1 0F                  volume 15
+  1C03E4  F3 00                  quantizacao 0
+  1C03E6  F0 00                  instrumento 0
+  1C03E8  FA 41 28               registro 41 = 28
+  1C03EB  FA 45 5A               registro 45 = 5A
+  1C03EE  05 52                  nota D5 por 5 quadros
+  1C03F0  05 22                  nota D2 por 5 quadros
+  1C03F2  05 39                  nota A3 por 5 quadros
+  1C03F4  F1 0E                  volume 14
+  1C03F6  F4 00 01 01 80 00 FF   vibrato 0 1 1 128 255
+  1C03FD  05 26                  nota F#2 por 5 quadros
+  1C03FF  F4 01                  vibrato 1
+  1C0401  F1 0F                  volume 15
+  1C0403  05 62                  nota D6 por 5 quadros
+  1C0405  05 49                  nota A4 por 5 quadros
+  1C0407  05 56                  nota F#5 por 5 quadros
+  1C0409  F4 00 01 01 2D 01 FF   vibrato 0 1 1 301 255
+  1C0410  05 46                  nota F#4 por 5 quadros
+  1C0412  F4 01                  vibrato 1
+  1C0414  05 59                  nota A5 por 5 quadros
+  1C0416  05 56                  nota F#5 por 5 quadros
+  1C0418  05 46                  nota F#4 por 5 quadros
+  1C041A  F4 00 01 01 B1 00 FF   vibrato 0 1 1 177 255
+  1C0421  05 29                  nota A2 por 5 quadros
+  1C0423  F4 01                  vibrato 1
+  1C0425  F1 0E                  volume 14
+  1C0427  05 36                  nota F#3 por 5 quadros
+  1C0429  F1 0F                  volume 15
+  1C042B  05 49                  nota A4 por 5 quadros
+  1C042D  F1 0D                  volume 13
+  1C042F  0A 42                  nota D4 por 10 quadros
+  1C0431  F1 0F                  volume 15
+  1C0433  05 66                  nota F#6 por 5 quadros
+  1C0435  F1 0E                  volume 14
+  1C0437  05 69                  nota A6 por 5 quadros
+  1C0439  F1 0F                  volume 15
+  1C043B  05 29                  nota A2 por 5 quadros
+  1C043D  F1 0D                  volume 13
+  1C043F  F4 00 01 01 AA FF FF   vibrato 0 1 1 -86 255
+  1C0446  05 39                  nota A3 por 5 quadros
+  1C0448  F4 01                  vibrato 1
+  1C044A  F1 0F                  volume 15
+  1C044C  05 32                  nota D3 por 5 quadros
+  1C044E  05 26                  nota F#2 por 5 quadros
+  1C0450  05 56                  nota F#5 por 5 quadros
+  1C0452  F1 0E                  volume 14
+  1C0454  F4 00 01 01 56 00 FF   vibrato 0 1 1 86 255
+  1C045B  05 22                  nota D2 por 5 quadros
+  1C045D  F4 01                  vibrato 1
+  1C045F  05 29                  nota A2 por 5 quadros
+  1C0461  05 42                  nota D4 por 5 quadros
+  1C0463  F1 0D                  volume 13
+  1C0465  05 59                  nota A5 por 5 quadros
+  1C0467  F1 0C                  volume 12
+  1C0469  05 54                  nota E5 por 5 quadros
+  1C046B  F1 0D                  volume 13
+  1C046D  05 56                  nota F#5 por 5 quadros
+  1C046F  F1 0E                  volume 14
+  1C0471  05 62                  nota D6 por 5 quadros
+  1C0473  F1 0D                  volume 13
+  1C0475  05 49                  nota A4 por 5 quadros
+  1C0477  F1 0C                  volume 12
+  1C0479  F4 00 01 01 41 00 FF   vibrato 0 1 1 65 255
+  1C0480  05 44                  nota E4 por 5 quadros
+  1C0482  F4 01                  vibrato 1
+  1C0484  F6 02 02 A5 00         repete_fim 2 vezes
+  1C0489  F5 28 00               repete_inicio
+  1C048C  F1 11                  volume 17
+  1C048E  F3 01                  quantizacao 1
+  1C0490  F0 00                  instrumento 0
+  1C0492  0A 32                  nota D3 por 10 quadros
+  1C0494  FD                     ligadura
+  1C0495  F3 02                  quantizacao 2
+  1C0497  0A 32                  nota D3 por 10 quadros
+  1C0499  FD                     ligadura
+  1C049A  F4 00 01 01 47 00 FF   vibrato 0 1 1 71 255
+  1C04A1  0A 35                  nota F3 por 10 quadros
+  1C04A3  F4 01                  vibrato 1
+  1C04A5  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C04AC  0A 43                  nota D#4 por 10 quadros
+  1C04AE  F4 01                  vibrato 1
+  1C04B0  F6 08 08 27 00         repete_fim 8 vezes
+  1C04B5  F5 6C 00               repete_inicio
+  1C04B8  F1 0E                  volume 14
+  1C04BA  F3 01                  quantizacao 1
+  1C04BC  F0 00                  instrumento 0
+  1C04BE  05 79                  nota A7 por 5 quadros
+  1C04C0  F1 0C                  volume 12
+  1C04C2  05 2B                  nota B2 por 5 quadros
+  1C04C4  FD                     ligadura
+  1C04C5  F3 02                  quantizacao 2
+  1C04C7  F1 11                  volume 17
+  1C04C9  0A 2B                  nota B2 por 10 quadros
+  1C04CB  05 19                  nota A1 por 5 quadros
+  1C04CD  05 2B                  nota B2 por 5 quadros
+  1C04CF  F3 01                  quantizacao 1
+  1C04D1  F4 00 01 01 66 00 FF   vibrato 0 1 1 102 255
+  1C04D8  0A 19                  nota A1 por 10 quadros
+  1C04DA  F4 01                  vibrato 1
+  1C04DC  F3 02                  quantizacao 2
+  1C04DE  05 48                  nota G#4 por 5 quadros
+  1C04E0  F4 00 01 01 B4 FF FF   vibrato 0 1 1 -76 255
+  1C04E7  05 19                  nota A1 por 5 quadros
+  1C04E9  F4 01                  vibrato 1
+  1C04EB  F3 01                  quantizacao 1
+  1C04ED  F1 10                  volume 16
+  1C04EF  05 13                  nota D#1 por 5 quadros
+  1C04F1  F1 0E                  volume 14
+  1C04F3  F4 00 01 01 22 01 FF   vibrato 0 1 1 290 255
+  1C04FA  05 19                  nota A1 por 5 quadros
+  1C04FC  F4 01                  vibrato 1
+  1C04FE  F1 11                  volume 17
+  1C0500  05 6A                  nota A#6 por 5 quadros
+  1C0502  F1 0F                  volume 15
+  1C0504  F4 00 01 01 33 01 FF   vibrato 0 1 1 307 255
+  1C050B  05 13                  nota D#1 por 5 quadros
+  1C050D  F4 01                  vibrato 1
+  1C050F  F1 11                  volume 17
+  1C0511  05 78                  nota G#7 por 5 quadros
+  1C0513  F1 0F                  volume 15
+  1C0515  F4 00 01 01 33 01 FF   vibrato 0 1 1 307 255
+  1C051C  05 13                  nota D#1 por 5 quadros
+  1C051E  F4 01                  vibrato 1
+  1C0520  F6 04 04 6B 00         repete_fim 4 vezes
+  1C0525  F5 28 00               repete_inicio
+  1C0528  F1 11                  volume 17
+  1C052A  F3 01                  quantizacao 1
+  1C052C  F0 00                  instrumento 0
+  1C052E  0A 32                  nota D3 por 10 quadros
+  1C0530  FD                     ligadura
+  1C0531  F3 02                  quantizacao 2
+  1C0533  0A 32                  nota D3 por 10 quadros
+  1C0535  FD                     ligadura
+  1C0536  F4 00 01 01 47 00 FF   vibrato 0 1 1 71 255
+  1C053D  0A 35                  nota F3 por 10 quadros
+  1C053F  F4 01                  vibrato 1
+  1C0541  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C0548  0A 43                  nota D#4 por 10 quadros
+  1C054A  F4 01                  vibrato 1
+  1C054C  F6 08 08 27 00         repete_fim 8 vezes
+  1C0551  F5 68 00               repete_inicio
+  1C0554  F1 0E                  volume 14
+  1C0556  F3 02                  quantizacao 2
+  1C0558  F0 00                  instrumento 0
+  1C055A  F4 00 01 01 2D 00 FF   vibrato 0 1 1 45 255
+  1C0561  0A 38                  nota G#3 por 10 quadros
+  1C0563  F4 01                  vibrato 1
+  1C0565  F1 11                  volume 17
+  1C0567  05 52                  nota D5 por 5 quadros
+  1C0569  F1 0F                  volume 15
+  1C056B  05 38                  nota G#3 por 5 quadros
+  1C056D  F3 01                  quantizacao 1
+  1C056F  05 56                  nota F#5 por 5 quadros
+  1C0571  F1 0E                  volume 14
+  1C0573  05 1B                  nota B1 por 5 quadros
+  1C0575  F3 02                  quantizacao 2
+  1C0577  F1 11                  volume 17
+  1C0579  05 17                  nota G1 por 5 quadros
+  1C057B  05 24                  nota E2 por 5 quadros
+  1C057D  F3 01                  quantizacao 1
+  1C057F  05 4A                  nota A#4 por 5 quadros
+  1C0581  F4 00 01 01 45 01 FF   vibrato 0 1 1 325 255
+  1C0588  05 24                  nota E2 por 5 quadros
+  1C058A  F4 01                  vibrato 1
+  1C058C  F3 02                  quantizacao 2
+  1C058E  F1 10                  volume 16
+  1C0590  05 69                  nota A6 por 5 quadros
+  1C0592  F1 0F                  volume 15
+  1C0594  F4 00 01 01 75 FF FF   vibrato 0 1 1 -139 255
+  1C059B  05 57                  nota G5 por 5 quadros
+  1C059D  F4 01                  vibrato 1
+  1C059F  F1 11                  volume 17
+  1C05A1  05 43                  nota D#4 por 5 quadros
+  1C05A3  F1 10                  volume 16
+  1C05A5  05 57                  nota G5 por 5 quadros
+  1C05A7  F1 11                  volume 17
+  1C05A9  05 13                  nota D#1 por 5 quadros
+  1C05AB  F1 10                  volume 16
+  1C05AD  F4 00 01 01 75 FF FF   vibrato 0 1 1 -139 255
+  1C05B4  05 57                  nota G5 por 5 quadros
+  1C05B6  F4 01                  vibrato 1
+  1C05B8  F6 04 04 67 00         repete_fim 4 vezes
+  1C05BD  F1 11                  volume 17
+  1C05BF  F3 01                  quantizacao 1
+  1C05C1  F0 00                  instrumento 0
+  1C05C3  0A 32                  nota D3 por 10 quadros
+  1C05C5  FD                     ligadura
+  1C05C6  F3 02                  quantizacao 2
+  1C05C8  0A 32                  nota D3 por 10 quadros
+  1C05CA  FD                     ligadura
+  1C05CB  F4 00 01 01 47 00 FF   vibrato 0 1 1 71 255
+  1C05D2  0A 35                  nota F3 por 10 quadros
+  1C05D4  F4 01                  vibrato 1
+  1C05D6  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C05DD  0A 43                  nota D#4 por 10 quadros
+  1C05DF  F4 01                  vibrato 1
+  1C05E1  F1 11                  volume 17
+  1C05E3  F3 01                  quantizacao 1
+  1C05E5  F0 00                  instrumento 0
+  1C05E7  0A 32                  nota D3 por 10 quadros
+  1C05E9  FD                     ligadura
+  1C05EA  F3 02                  quantizacao 2
+  1C05EC  0A 32                  nota D3 por 10 quadros
+  1C05EE  FD                     ligadura
+  1C05EF  F4 00 01 01 47 00 FF   vibrato 0 1 1 71 255
+  1C05F6  0A 35                  nota F3 por 10 quadros
+  1C05F8  F4 01                  vibrato 1
+  1C05FA  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C0601  0A 43                  nota D#4 por 10 quadros
+  1C0603  F4 01                  vibrato 1
+  1C0605  F1 11                  volume 17
+  1C0607  F3 01                  quantizacao 1
+  1C0609  F0 00                  instrumento 0
+  1C060B  0A 32                  nota D3 por 10 quadros
+  1C060D  FD                     ligadura
+  1C060E  F3 02                  quantizacao 2
+  1C0610  0A 32                  nota D3 por 10 quadros
+  1C0612  FD                     ligadura
+  1C0613  F4 00 01 01 47 00 FF   vibrato 0 1 1 71 255
+  1C061A  0A 35                  nota F3 por 10 quadros
+  1C061C  F4 01                  vibrato 1
+  1C061E  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C0625  0A 43                  nota D#4 por 10 quadros
+  1C0627  F4 01                  vibrato 1
+  1C0629  F1 11                  volume 17
+  1C062B  F3 01                  quantizacao 1
+  1C062D  F0 00                  instrumento 0
+  1C062F  0A 32                  nota D3 por 10 quadros
+  1C0631  FD                     ligadura
+  1C0632  F3 02                  quantizacao 2
+  1C0634  0A 32                  nota D3 por 10 quadros
+  1C0636  FD                     ligadura
+  1C0637  F4 00 01 01 47 00 FF   vibrato 0 1 1 71 255
+  1C063E  0A 35                  nota F3 por 10 quadros
+  1C0640  F4 01                  vibrato 1
+  1C0642  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C0649  0A 43                  nota D#4 por 10 quadros
+  1C064B  F4 01                  vibrato 1
+  1C064D  F5 7C 00               repete_inicio
+  1C0650  F1 0E                  volume 14
+  1C0652  F3 01                  quantizacao 1
+  1C0654  F0 00                  instrumento 0
+  1C0656  05 62                  nota D6 por 5 quadros
+  1C0658  F1 0C                  volume 12
+  1C065A  F4 00 01 01 C7 FF FF   vibrato 0 1 1 -57 255
+  1C0661  05 74                  nota E7 por 5 quadros
+  1C0663  F4 01                  vibrato 1
+  1C0665  F1 0F                  volume 15
+  1C0667  05 6A                  nota A#6 por 5 quadros
+  1C0669  F1 0D                  volume 13
+  1C066B  F4 00 01 01 17 00 FF   vibrato 0 1 1 23 255
+  1C0672  05 74                  nota E7 por 5 quadros
+  1C0674  F4 01                  vibrato 1
+  1C0676  F3 02                  quantizacao 2
+  1C0678  F4 00 01 01 05 00 FF   vibrato 0 1 1 5 255
+  1C067F  0A 76                  nota F#7 por 10 quadros
+  1C0681  F4 01                  vibrato 1
+  1C0683  F3 01                  quantizacao 1
+  1C0685  F1 11                  volume 17
+  1C0687  05 77                  nota G7 por 5 quadros
+  1C0689  F4 00 01 01 A8 FF FF   vibrato 0 1 1 -88 255
+  1C0690  05 76                  nota F#7 por 5 quadros
+  1C0692  F4 01                  vibrato 1
+  1C0694  F3 02                  quantizacao 2
+  1C0696  05 29                  nota A2 por 5 quadros
+  1C0698  F1 10                  volume 16
+  1C069A  F4 00 01 01 70 FF FF   vibrato 0 1 1 -144 255
+  1C06A1  05 77                  nota G7 por 5 quadros
+  1C06A3  F4 01                  vibrato 1
+  1C06A5  F3 01                  quantizacao 1
+  1C06A7  F1 0E                  volume 14
+  1C06A9  05 32                  nota D3 por 5 quadros
+  1C06AB  F1 0C                  volume 12
+  1C06AD  05 29                  nota A2 por 5 quadros
+  1C06AF  FD                     ligadura
+  1C06B0  F3 02                  quantizacao 2
+  1C06B2  0A 29                  nota A2 por 10 quadros
+  1C06B4  FD                     ligadura
+  1C06B5  F3 01                  quantizacao 1
+  1C06B7  F1 0D                  volume 13
+  1C06B9  05 52                  nota D5 por 5 quadros
+  1C06BB  F1 0C                  volume 12
+  1C06BD  F4 00 01 01 57 00 FF   vibrato 0 1 1 87 255
+  1C06C4  05 29                  nota A2 por 5 quadros
+  1C06C6  F4 01                  vibrato 1
+  1C06C8  F6 02 02 7B 00         repete_fim 2 vezes
+  1C06CD  F5 28 00               repete_inicio
+  1C06D0  F1 11                  volume 17
+  1C06D2  F3 01                  quantizacao 1
+  1C06D4  F0 00                  instrumento 0
+  1C06D6  0A 32                  nota D3 por 10 quadros
+  1C06D8  FD                     ligadura
+  1C06D9  F3 02                  quantizacao 2
+  1C06DB  0A 32                  nota D3 por 10 quadros
+  1C06DD  FD                     ligadura
+  1C06DE  F4 00 01 01 47 00 FF   vibrato 0 1 1 71 255
+  1C06E5  0A 35                  nota F3 por 10 quadros
+  1C06E7  F4 01                  vibrato 1
+  1C06E9  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C06F0  0A 43                  nota D#4 por 10 quadros
+  1C06F2  F4 01                  vibrato 1
+  1C06F4  F6 08 08 27 00         repete_fim 8 vezes
+  1C06F9  F5 68 00               repete_inicio
+  1C06FC  F1 10                  volume 16
+  1C06FE  F3 01                  quantizacao 1
+  1C0700  F0 00                  instrumento 0
+  1C0702  F4 00 01 01 D9 FF FF   vibrato 0 1 1 -39 255
+  1C0709  0A 56                  nota F#5 por 10 quadros
+  1C070B  F4 01                  vibrato 1
+  1C070D  F3 02                  quantizacao 2
+  1C070F  F1 11                  volume 17
+  1C0711  05 49                  nota A4 por 5 quadros
+  1C0713  F1 0F                  volume 15
+  1C0715  05 56                  nota F#5 por 5 quadros
+  1C0717  14 64                  nota E6 por 20 quadros
+  1C0719  FD                     ligadura
+  1C071A  05 16                  nota F#1 por 5 quadros
+  1C071C  F1 0E                  volume 14
+  1C071E  F4 00 01 01 9F FF FF   vibrato 0 1 1 -97 255
+  1C0725  05 64                  nota E6 por 5 quadros
+  1C0727  F4 01                  vibrato 1
+  1C0729  F3 01                  quantizacao 1
+  1C072B  F1 0F                  volume 15
+  1C072D  05 34                  nota E3 por 5 quadros
+  1C072F  F1 0E                  volume 14
+  1C0731  F4 00 01 01 23 01 FF   vibrato 0 1 1 291 255
+  1C0738  05 6B                  nota B6 por 5 quadros
+  1C073A  F4 01                  vibrato 1
+  1C073C  F3 02                  quantizacao 2
+  1C073E  05 7B                  nota B7 por 5 quadros
+  1C0740  F1 0D                  volume 13
+  1C0742  F4 00 01 01 33 FF FF   vibrato 0 1 1 -205 255
+  1C0749  05 6B                  nota B6 por 5 quadros
+  1C074B  F4 01                  vibrato 1
+  1C074D  F3 01                  quantizacao 1
+  1C074F  F1 0E                  volume 14
+  1C0751  05 32                  nota D3 por 5 quadros
+  1C0753  F1 0D                  volume 13
+  1C0755  F4 00 01 01 33 FF FF   vibrato 0 1 1 -205 255
+  1C075C  05 6B                  nota B6 por 5 quadros
+  1C075E  F4 01                  vibrato 1
+  1C0760  F6 04 04 67 00         repete_fim 4 vezes
+  1C0765  00                     fim
+
+===== FM3  inicio 0x1C0766  volta 0x1C076A  2565 quadros  336 notas
+  1C0766  F8 04 1E               panorama_automatico 4 30
+  1C0769  85                     pausa de 5 quadros
+         -------- a musica volta para ca
+  1C076A  F5 A6 00               repete_inicio
+  1C076D  F1 06                  volume 6
+  1C076F  F3 00                  quantizacao 0
+  1C0771  F0 00                  instrumento 0
+  1C0773  FA 42 28               registro 42 = 28
+  1C0776  FA 46 5A               registro 46 = 5A
+  1C0779  F4 00 01 01 41 00 FF   vibrato 0 1 1 65 255
+  1C0780  05 44                  nota E4 por 5 quadros
+  1C0782  F4 01                  vibrato 1
+  1C0784  F1 07                  volume 7
+  1C0786  05 49                  nota A4 por 5 quadros
+  1C0788  F1 08                  volume 8
+  1C078A  05 62                  nota D6 por 5 quadros
+  1C078C  F1 07                  volume 7
+  1C078E  05 56                  nota F#5 por 5 quadros
+  1C0790  F1 06                  volume 6
+  1C0792  05 54                  nota E5 por 5 quadros
+  1C0794  F1 07                  volume 7
+  1C0796  05 59                  nota A5 por 5 quadros
+  1C0798  F1 08                  volume 8
+  1C079A  05 42                  nota D4 por 5 quadros
+  1C079C  05 29                  nota A2 por 5 quadros
+  1C079E  F4 00 01 01 07 01 FF   vibrato 0 1 1 263 255
+  1C07A5  05 22                  nota D2 por 5 quadros
+  1C07A7  F4 01                  vibrato 1
+  1C07A9  F1 09                  volume 9
+  1C07AB  05 56                  nota F#5 por 5 quadros
+  1C07AD  05 26                  nota F#2 por 5 quadros
+  1C07AF  05 32                  nota D3 por 5 quadros
+  1C07B1  F1 07                  volume 7
+  1C07B3  F4 00 01 01 7E FF FF   vibrato 0 1 1 -130 255
+  1C07BA  05 39                  nota A3 por 5 quadros
+  1C07BC  F4 01                  vibrato 1
+  1C07BE  F1 09                  volume 9
+  1C07C0  05 29                  nota A2 por 5 quadros
+  1C07C2  F1 08                  volume 8
+  1C07C4  05 69                  nota A6 por 5 quadros
+  1C07C6  F1 09                  volume 9
+  1C07C8  05 66                  nota F#6 por 5 quadros
+  1C07CA  F1 07                  volume 7
+  1C07CC  0A 42                  nota D4 por 10 quadros
+  1C07CE  F1 09                  volume 9
+  1C07D0  05 49                  nota A4 por 5 quadros
+  1C07D2  F1 08                  volume 8
+  1C07D4  05 36                  nota F#3 por 5 quadros
+  1C07D6  F1 09                  volume 9
+  1C07D8  F4 00 01 01 B1 00 FF   vibrato 0 1 1 177 255
+  1C07DF  05 29                  nota A2 por 5 quadros
+  1C07E1  F4 01                  vibrato 1
+  1C07E3  05 46                  nota F#4 por 5 quadros
+  1C07E5  05 56                  nota F#5 por 5 quadros
+  1C07E7  05 59                  nota A5 por 5 quadros
+  1C07E9  F4 00 01 01 DA 00 FF   vibrato 0 1 1 218 255
+  1C07F0  05 46                  nota F#4 por 5 quadros
+  1C07F2  F4 01                  vibrato 1
+  1C07F4  05 56                  nota F#5 por 5 quadros
+  1C07F6  05 49                  nota A4 por 5 quadros
+  1C07F8  05 62                  nota D6 por 5 quadros
+  1C07FA  F1 08                  volume 8
+  1C07FC  F4 00 01 01 D3 FF FF   vibrato 0 1 1 -45 255
+  1C0803  05 26                  nota F#2 por 5 quadros
+  1C0805  F4 01                  vibrato 1
+  1C0807  F1 09                  volume 9
+  1C0809  05 39                  nota A3 por 5 quadros
+  1C080B  05 22                  nota D2 por 5 quadros
+  1C080D  05 52                  nota D5 por 5 quadros
+  1C080F  F6 02 02 A5 00         repete_fim 2 vezes
+  1C0814  F5 32 00               repete_inicio
+  1C0817  F1 09                  volume 9
+  1C0819  F3 02                  quantizacao 2
+  1C081B  F0 00                  instrumento 0
+  1C081D  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C0824  0A 43                  nota D#4 por 10 quadros
+  1C0826  F4 01                  vibrato 1
+  1C0828  F4 00 01 01 F2 FF FF   vibrato 0 1 1 -14 255
+  1C082F  0A 35                  nota F3 por 10 quadros
+  1C0831  F4 01                  vibrato 1
+  1C0833  0A 32                  nota D3 por 10 quadros
+  1C0835  FD                     ligadura
+  1C0836  F3 01                  quantizacao 1
+  1C0838  F1 08                  volume 8
+  1C083A  F4 00 01 01 04 00 FF   vibrato 0 1 1 4 255
+  1C0841  0A 32                  nota D3 por 10 quadros
+  1C0843  F4 01                  vibrato 1
+  1C0845  F6 08 08 31 00         repete_fim 8 vezes
+  1C084A  F5 74 00               repete_inicio
+  1C084D  F1 07                  volume 7
+  1C084F  F3 01                  quantizacao 1
+  1C0851  F0 00                  instrumento 0
+  1C0853  F4 00 01 01 33 01 FF   vibrato 0 1 1 307 255
+  1C085A  05 13                  nota D#1 por 5 quadros
+  1C085C  F4 01                  vibrato 1
+  1C085E  F1 09                  volume 9
+  1C0860  05 78                  nota G#7 por 5 quadros
+  1C0862  F1 07                  volume 7
+  1C0864  F4 00 01 01 6F 01 FF   vibrato 0 1 1 367 255
+  1C086B  05 13                  nota D#1 por 5 quadros
+  1C086D  F4 01                  vibrato 1
+  1C086F  F1 09                  volume 9
+  1C0871  05 6A                  nota A#6 por 5 quadros
+  1C0873  F1 06                  volume 6
+  1C0875  F4 00 01 01 B4 FF FF   vibrato 0 1 1 -76 255
+  1C087C  05 19                  nota A1 por 5 quadros
+  1C087E  F4 01                  vibrato 1
+  1C0880  F1 08                  volume 8
+  1C0882  05 13                  nota D#1 por 5 quadros
+  1C0884  F3 02                  quantizacao 2
+  1C0886  F1 09                  volume 9
+  1C0888  F4 00 01 01 E6 00 FF   vibrato 0 1 1 230 255
+  1C088F  05 19                  nota A1 por 5 quadros
+  1C0891  F4 01                  vibrato 1
+  1C0893  05 48                  nota G#4 por 5 quadros
+  1C0895  F3 01                  quantizacao 1
+  1C0897  F4 00 01 01 8F 00 FF   vibrato 0 1 1 143 255
+  1C089E  0A 19                  nota A1 por 10 quadros
+  1C08A0  F4 01                  vibrato 1
+  1C08A2  F3 02                  quantizacao 2
+  1C08A4  05 2B                  nota B2 por 5 quadros
+  1C08A6  05 19                  nota A1 por 5 quadros
+  1C08A8  0A 2B                  nota B2 por 10 quadros
+  1C08AA  F3 01                  quantizacao 1
+  1C08AC  F1 04                  volume 4
+  1C08AE  F4 00 01 01 80 FF FF   vibrato 0 1 1 -128 255
+  1C08B5  05 2B                  nota B2 por 5 quadros
+  1C08B7  F4 01                  vibrato 1
+  1C08B9  F1 06                  volume 6
+  1C08BB  05 79                  nota A7 por 5 quadros
+  1C08BD  F6 04 04 73 00         repete_fim 4 vezes
+  1C08C2  F5 32 00               repete_inicio
+  1C08C5  F1 09                  volume 9
+  1C08C7  F3 02                  quantizacao 2
+  1C08C9  F0 00                  instrumento 0
+  1C08CB  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C08D2  0A 43                  nota D#4 por 10 quadros
+  1C08D4  F4 01                  vibrato 1
+  1C08D6  F4 00 01 01 F2 FF FF   vibrato 0 1 1 -14 255
+  1C08DD  0A 35                  nota F3 por 10 quadros
+  1C08DF  F4 01                  vibrato 1
+  1C08E1  0A 32                  nota D3 por 10 quadros
+  1C08E3  FD                     ligadura
+  1C08E4  F3 01                  quantizacao 1
+  1C08E6  F1 08                  volume 8
+  1C08E8  F4 00 01 01 04 00 FF   vibrato 0 1 1 4 255
+  1C08EF  0A 32                  nota D3 por 10 quadros
+  1C08F1  F4 01                  vibrato 1
+  1C08F3  F6 08 08 31 00         repete_fim 8 vezes
+  1C08F8  F5 68 00               repete_inicio
+  1C08FB  F1 08                  volume 8
+  1C08FD  F3 02                  quantizacao 2
+  1C08FF  F0 00                  instrumento 0
+  1C0901  F4 00 01 01 75 FF FF   vibrato 0 1 1 -139 255
+  1C0908  05 57                  nota G5 por 5 quadros
+  1C090A  F4 01                  vibrato 1
+  1C090C  F1 09                  volume 9
+  1C090E  05 13                  nota D#1 por 5 quadros
+  1C0910  F1 08                  volume 8
+  1C0912  05 57                  nota G5 por 5 quadros
+  1C0914  F1 09                  volume 9
+  1C0916  05 43                  nota D#4 por 5 quadros
+  1C0918  F1 07                  volume 7
+  1C091A  F4 00 01 01 20 01 FF   vibrato 0 1 1 288 255
+  1C0921  05 57                  nota G5 por 5 quadros
+  1C0923  F4 01                  vibrato 1
+  1C0925  F1 08                  volume 8
+  1C0927  05 69                  nota A6 por 5 quadros
+  1C0929  F3 01                  quantizacao 1
+  1C092B  F1 09                  volume 9
+  1C092D  F4 00 01 01 64 01 FF   vibrato 0 1 1 356 255
+  1C0934  05 24                  nota E2 por 5 quadros
+  1C0936  F4 01                  vibrato 1
+  1C0938  05 4A                  nota A#4 por 5 quadros
+  1C093A  F3 02                  quantizacao 2
+  1C093C  05 24                  nota E2 por 5 quadros
+  1C093E  05 17                  nota G1 por 5 quadros
+  1C0940  F3 01                  quantizacao 1
+  1C0942  F1 06                  volume 6
+  1C0944  05 1B                  nota B1 por 5 quadros
+  1C0946  F1 07                  volume 7
+  1C0948  05 56                  nota F#5 por 5 quadros
+  1C094A  F3 02                  quantizacao 2
+  1C094C  05 38                  nota G#3 por 5 quadros
+  1C094E  F1 09                  volume 9
+  1C0950  05 52                  nota D5 por 5 quadros
+  1C0952  F1 06                  volume 6
+  1C0954  F4 00 01 01 0D 00 FF   vibrato 0 1 1 13 255
+  1C095B  0A 38                  nota G#3 por 10 quadros
+  1C095D  F4 01                  vibrato 1
+  1C095F  F6 04 04 67 00         repete_fim 4 vezes
+  1C0964  F1 09                  volume 9
+  1C0966  F3 02                  quantizacao 2
+  1C0968  F0 00                  instrumento 0
+  1C096A  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C0971  0A 43                  nota D#4 por 10 quadros
+  1C0973  F4 01                  vibrato 1
+  1C0975  F4 00 01 01 F2 FF FF   vibrato 0 1 1 -14 255
+  1C097C  0A 35                  nota F3 por 10 quadros
+  1C097E  F4 01                  vibrato 1
+  1C0980  0A 32                  nota D3 por 10 quadros
+  1C0982  FD                     ligadura
+  1C0983  F3 01                  quantizacao 1
+  1C0985  F1 08                  volume 8
+  1C0987  F4 00 01 01 04 00 FF   vibrato 0 1 1 4 255
+  1C098E  0A 32                  nota D3 por 10 quadros
+  1C0990  F4 01                  vibrato 1
+  1C0992  F1 09                  volume 9
+  1C0994  F3 02                  quantizacao 2
+  1C0996  F0 00                  instrumento 0
+  1C0998  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C099F  0A 43                  nota D#4 por 10 quadros
+  1C09A1  F4 01                  vibrato 1
+  1C09A3  F4 00 01 01 F2 FF FF   vibrato 0 1 1 -14 255
+  1C09AA  0A 35                  nota F3 por 10 quadros
+  1C09AC  F4 01                  vibrato 1
+  1C09AE  0A 32                  nota D3 por 10 quadros
+  1C09B0  FD                     ligadura
+  1C09B1  F3 01                  quantizacao 1
+  1C09B3  F1 08                  volume 8
+  1C09B5  F4 00 01 01 04 00 FF   vibrato 0 1 1 4 255
+  1C09BC  0A 32                  nota D3 por 10 quadros
+  1C09BE  F4 01                  vibrato 1
+  1C09C0  F1 09                  volume 9
+  1C09C2  F3 02                  quantizacao 2
+  1C09C4  F0 00                  instrumento 0
+  1C09C6  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C09CD  0A 43                  nota D#4 por 10 quadros
+  1C09CF  F4 01                  vibrato 1
+  1C09D1  F4 00 01 01 F2 FF FF   vibrato 0 1 1 -14 255
+  1C09D8  0A 35                  nota F3 por 10 quadros
+  1C09DA  F4 01                  vibrato 1
+  1C09DC  0A 32                  nota D3 por 10 quadros
+  1C09DE  FD                     ligadura
+  1C09DF  F3 01                  quantizacao 1
+  1C09E1  F1 08                  volume 8
+  1C09E3  F4 00 01 01 04 00 FF   vibrato 0 1 1 4 255
+  1C09EA  0A 32                  nota D3 por 10 quadros
+  1C09EC  F4 01                  vibrato 1
+  1C09EE  F1 09                  volume 9
+  1C09F0  F3 02                  quantizacao 2
+  1C09F2  F0 00                  instrumento 0
+  1C09F4  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C09FB  0A 43                  nota D#4 por 10 quadros
+  1C09FD  F4 01                  vibrato 1
+  1C09FF  F4 00 01 01 F2 FF FF   vibrato 0 1 1 -14 255
+  1C0A06  0A 35                  nota F3 por 10 quadros
+  1C0A08  F4 01                  vibrato 1
+  1C0A0A  0A 32                  nota D3 por 10 quadros
+  1C0A0C  FD                     ligadura
+  1C0A0D  F3 01                  quantizacao 1
+  1C0A0F  F1 08                  volume 8
+  1C0A11  F4 00 01 01 04 00 FF   vibrato 0 1 1 4 255
+  1C0A18  0A 32                  nota D3 por 10 quadros
+  1C0A1A  F4 01                  vibrato 1
+  1C0A1C  F5 84 00               repete_inicio
+  1C0A1F  F1 04                  volume 4
+  1C0A21  F3 01                  quantizacao 1
+  1C0A23  F0 00                  instrumento 0
+  1C0A25  F4 00 01 01 57 00 FF   vibrato 0 1 1 87 255
+  1C0A2C  05 29                  nota A2 por 5 quadros
+  1C0A2E  F4 01                  vibrato 1
+  1C0A30  F1 05                  volume 5
+  1C0A32  05 52                  nota D5 por 5 quadros
+  1C0A34  F3 02                  quantizacao 2
+  1C0A36  F1 04                  volume 4
+  1C0A38  0A 29                  nota A2 por 10 quadros
+  1C0A3A  FD                     ligadura
+  1C0A3B  F3 01                  quantizacao 1
+  1C0A3D  F4 00 01 01 57 00 FF   vibrato 0 1 1 87 255
+  1C0A44  05 29                  nota A2 por 5 quadros
+  1C0A46  F4 01                  vibrato 1
+  1C0A48  F1 06                  volume 6
+  1C0A4A  05 32                  nota D3 por 5 quadros
+  1C0A4C  F3 02                  quantizacao 2
+  1C0A4E  F1 08                  volume 8
+  1C0A50  F4 00 01 01 9B FF FF   vibrato 0 1 1 -101 255
+  1C0A57  05 77                  nota G7 por 5 quadros
+  1C0A59  F4 01                  vibrato 1
+  1C0A5B  F1 09                  volume 9
+  1C0A5D  05 29                  nota A2 por 5 quadros
+  1C0A5F  F3 01                  quantizacao 1
+  1C0A61  F4 00 01 01 0D 00 FF   vibrato 0 1 1 13 255
+  1C0A68  05 76                  nota F#7 por 5 quadros
+  1C0A6A  F4 01                  vibrato 1
+  1C0A6C  05 77                  nota G7 por 5 quadros
+  1C0A6E  F3 02                  quantizacao 2
+  1C0A70  F1 05                  volume 5
+  1C0A72  F4 00 01 01 F6 FF FF   vibrato 0 1 1 -10 255
+  1C0A79  0A 76                  nota F#7 por 10 quadros
+  1C0A7B  F4 01                  vibrato 1
+  1C0A7D  F3 01                  quantizacao 1
+  1C0A7F  F4 00 01 01 C7 FF FF   vibrato 0 1 1 -57 255
+  1C0A86  05 74                  nota E7 por 5 quadros
+  1C0A88  F4 01                  vibrato 1
+  1C0A8A  F1 07                  volume 7
+  1C0A8C  05 6A                  nota A#6 por 5 quadros
+  1C0A8E  F1 04                  volume 4
+  1C0A90  F4 00 01 01 17 00 FF   vibrato 0 1 1 23 255
+  1C0A97  05 74                  nota E7 por 5 quadros
+  1C0A99  F4 01                  vibrato 1
+  1C0A9B  F1 06                  volume 6
+  1C0A9D  05 62                  nota D6 por 5 quadros
+  1C0A9F  F6 02 02 83 00         repete_fim 2 vezes
+  1C0AA4  F5 32 00               repete_inicio
+  1C0AA7  F1 09                  volume 9
+  1C0AA9  F3 02                  quantizacao 2
+  1C0AAB  F0 00                  instrumento 0
+  1C0AAD  F4 00 01 01 DD FF FF   vibrato 0 1 1 -35 255
+  1C0AB4  0A 43                  nota D#4 por 10 quadros
+  1C0AB6  F4 01                  vibrato 1
+  1C0AB8  F4 00 01 01 F2 FF FF   vibrato 0 1 1 -14 255
+  1C0ABF  0A 35                  nota F3 por 10 quadros
+  1C0AC1  F4 01                  vibrato 1
+  1C0AC3  0A 32                  nota D3 por 10 quadros
+  1C0AC5  FD                     ligadura
+  1C0AC6  F3 01                  quantizacao 1
+  1C0AC8  F1 08                  volume 8
+  1C0ACA  F4 00 01 01 04 00 FF   vibrato 0 1 1 4 255
+  1C0AD1  0A 32                  nota D3 por 10 quadros
+  1C0AD3  F4 01                  vibrato 1
+  1C0AD5  F6 08 08 31 00         repete_fim 8 vezes
+  1C0ADA  F5 73 00               repete_inicio
+  1C0ADD  F1 05                  volume 5
+  1C0ADF  F3 01                  quantizacao 1
+  1C0AE1  F0 00                  instrumento 0
+  1C0AE3  F4 00 01 01 33 FF FF   vibrato 0 1 1 -205 255
+  1C0AEA  05 6B                  nota B6 por 5 quadros
+  1C0AEC  F4 01                  vibrato 1
+  1C0AEE  F1 06                  volume 6
+  1C0AF0  05 32                  nota D3 por 5 quadros
+  1C0AF2  F3 02                  quantizacao 2
+  1C0AF4  F1 05                  volume 5
+  1C0AF6  F4 00 01 01 23 01 FF   vibrato 0 1 1 291 255
+  1C0AFD  05 6B                  nota B6 por 5 quadros
+  1C0AFF  F4 01                  vibrato 1
+  1C0B01  F1 06                  volume 6
+  1C0B03  05 7B                  nota B7 por 5 quadros
+  1C0B05  F3 01                  quantizacao 1
+  1C0B07  F4 00 01 01 3E FF FF   vibrato 0 1 1 -194 255
+  1C0B0E  05 6B                  nota B6 por 5 quadros
+  1C0B10  F4 01                  vibrato 1
+  1C0B12  F1 07                  volume 7
+  1C0B14  05 34                  nota E3 por 5 quadros
+  1C0B16  F3 02                  quantizacao 2
+  1C0B18  F1 06                  volume 6
+  1C0B1A  F4 00 01 01 AB FF FF   vibrato 0 1 1 -85 255
+  1C0B21  05 64                  nota E6 por 5 quadros
+  1C0B23  F4 01                  vibrato 1
+  1C0B25  F1 07                  volume 7
+  1C0B27  05 16                  nota F#1 por 5 quadros
+  1C0B29  0A 64                  nota E6 por 10 quadros
+  1C0B2B  FD                     ligadura
+  1C0B2C  F4 00 01 01 DA FF FF   vibrato 0 1 1 -38 255
+  1C0B33  0A 64                  nota E6 por 10 quadros
+  1C0B35  F4 01                  vibrato 1
+  1C0B37  05 56                  nota F#5 por 5 quadros
+  1C0B39  F1 09                  volume 9
+  1C0B3B  05 49                  nota A4 por 5 quadros
+  1C0B3D  F3 01                  quantizacao 1
+  1C0B3F  F1 08                  volume 8
+  1C0B41  F4 00 01 01 56 00 FF   vibrato 0 1 1 86 255
+  1C0B48  0A 56                  nota F#5 por 10 quadros
+  1C0B4A  F4 01                  vibrato 1
+  1C0B4C  F6 04 04 72 00         repete_fim 4 vezes
+  1C0B51  00                     fim
+
+===== PSG1  inicio 0x1C0B52  volta nenhuma  0 quadros  0 notas
+  1C0B52  00                     fim
+
+===== PSG2  inicio 0x1C0B53  volta nenhuma  0 quadros  0 notas
+  1C0B53  00                     fim
+
+===== PSG3  inicio 0x1C0B54  volta nenhuma  0 quadros  0 notas
+  1C0B54  00                     fim
+
+===== FM4  inicio 0x1C0B56  volta 0x1C0B59  960 quadros  104 notas
+  1C0B56  F8 06 18               panorama_automatico 6 24
+         -------- a musica volta para ca
+  1C0B59  F5 05 00               repete_inicio
+  1C0B5C  94                     pausa de 20 quadros
+  1C0B5D  F6 10 10 04 00         repete_fim 16 vezes
+  1C0B62  F5 84 00               repete_inicio
+  1C0B65  F1 0C                  volume 12
+  1C0B67  F3 01                  quantizacao 1
+  1C0B69  F0 00                  instrumento 0
+  1C0B6B  F4 00 01 01 57 00 FF   vibrato 0 1 1 87 255
+  1C0B72  05 29                  nota A2 por 5 quadros
+  1C0B74  F4 01                  vibrato 1
+  1C0B76  F1 0D                  volume 13
+  1C0B78  05 52                  nota D5 por 5 quadros
+  1C0B7A  F3 02                  quantizacao 2
+  1C0B7C  F1 0C                  volume 12
+  1C0B7E  0A 29                  nota A2 por 10 quadros
+  1C0B80  FD                     ligadura
+  1C0B81  F3 01                  quantizacao 1
+  1C0B83  F4 00 01 01 57 00 FF   vibrato 0 1 1 87 255
+  1C0B8A  05 29                  nota A2 por 5 quadros
+  1C0B8C  F4 01                  vibrato 1
+  1C0B8E  F1 0E                  volume 14
+  1C0B90  05 32                  nota D3 por 5 quadros
+  1C0B92  F3 02                  quantizacao 2
+  1C0B94  F1 10                  volume 16
+  1C0B96  F4 00 01 01 9B FF FF   vibrato 0 1 1 -101 255
+  1C0B9D  05 77                  nota G7 por 5 quadros
+  1C0B9F  F4 01                  vibrato 1
+  1C0BA1  F1 11                  volume 17
+  1C0BA3  05 29                  nota A2 por 5 quadros
+  1C0BA5  F3 01                  quantizacao 1
+  1C0BA7  F4 00 01 01 0D 00 FF   vibrato 0 1 1 13 255
+  1C0BAE  05 76                  nota F#7 por 5 quadros
+  1C0BB0  F4 01                  vibrato 1
+  1C0BB2  05 77                  nota G7 por 5 quadros
+  1C0BB4  F3 02                  quantizacao 2
+  1C0BB6  F1 0D                  volume 13
+  1C0BB8  F4 00 01 01 F6 FF FF   vibrato 0 1 1 -10 255
+  1C0BBF  0A 76                  nota F#7 por 10 quadros
+  1C0BC1  F4 01                  vibrato 1
+  1C0BC3  F3 01                  quantizacao 1
+  1C0BC5  F4 00 01 01 C7 FF FF   vibrato 0 1 1 -57 255
+  1C0BCC  05 74                  nota E7 por 5 quadros
+  1C0BCE  F4 01                  vibrato 1
+  1C0BD0  F1 0F                  volume 15
+  1C0BD2  05 6A                  nota A#6 por 5 quadros
+  1C0BD4  F1 0C                  volume 12
+  1C0BD6  F4 00 01 01 17 00 FF   vibrato 0 1 1 23 255
+  1C0BDD  05 74                  nota E7 por 5 quadros
+  1C0BDF  F4 01                  vibrato 1
+  1C0BE1  F1 0E                  volume 14
+  1C0BE3  05 62                  nota D6 por 5 quadros
+  1C0BE5  F6 04 04 83 00         repete_fim 4 vezes
+  1C0BEA  F5 6C 00               repete_inicio
+  1C0BED  F1 0E                  volume 14
+  1C0BEF  F3 01                  quantizacao 1
+  1C0BF1  F0 00                  instrumento 0
+  1C0BF3  05 79                  nota A7 por 5 quadros
+  1C0BF5  F1 0C                  volume 12
+  1C0BF7  05 2B                  nota B2 por 5 quadros
+  1C0BF9  FD                     ligadura
+  1C0BFA  F3 02                  quantizacao 2
+  1C0BFC  F1 11                  volume 17
+  1C0BFE  0A 2B                  nota B2 por 10 quadros
+  1C0C00  05 19                  nota A1 por 5 quadros
+  1C0C02  05 2B                  nota B2 por 5 quadros
+  1C0C04  F3 01                  quantizacao 1
+  1C0C06  F4 00 01 01 66 00 FF   vibrato 0 1 1 102 255
+  1C0C0D  0A 19                  nota A1 por 10 quadros
+  1C0C0F  F4 01                  vibrato 1
+  1C0C11  F3 02                  quantizacao 2
+  1C0C13  05 48                  nota G#4 por 5 quadros
+  1C0C15  F4 00 01 01 B4 FF FF   vibrato 0 1 1 -76 255
+  1C0C1C  05 19                  nota A1 por 5 quadros
+  1C0C1E  F4 01                  vibrato 1
+  1C0C20  F3 01                  quantizacao 1
+  1C0C22  F1 10                  volume 16
+  1C0C24  05 13                  nota D#1 por 5 quadros
+  1C0C26  F1 0E                  volume 14
+  1C0C28  F4 00 01 01 22 01 FF   vibrato 0 1 1 290 255
+  1C0C2F  05 19                  nota A1 por 5 quadros
+  1C0C31  F4 01                  vibrato 1
+  1C0C33  F1 11                  volume 17
+  1C0C35  05 6A                  nota A#6 por 5 quadros
+  1C0C37  F1 0F                  volume 15
+  1C0C39  F4 00 01 01 33 01 FF   vibrato 0 1 1 307 255
+  1C0C40  05 13                  nota D#1 por 5 quadros
+  1C0C42  F4 01                  vibrato 1
+  1C0C44  F1 11                  volume 17
+  1C0C46  05 78                  nota G#7 por 5 quadros
+  1C0C48  F1 0F                  volume 15
+  1C0C4A  F4 00 01 01 33 01 FF   vibrato 0 1 1 307 255
+  1C0C51  05 13                  nota D#1 por 5 quadros
+  1C0C53  F4 01                  vibrato 1
+  1C0C55  F6 04 04 6B 00         repete_fim 4 vezes
+  1C0C5A  00                     fim
+
+===== FM5  inicio 0x1C0C5B  volta 0x1C0C5B  2560 quadros  208 notas
+         -------- a musica volta para ca
+  1C0C5B  F5 05 00               repete_inicio
+  1C0C5E  94                     pausa de 20 quadros
+  1C0C5F  F6 10 10 04 00         repete_fim 16 vezes
+  1C0C64  F0 01                  instrumento 1
+  1C0C66  F1 0D                  volume 13
+  1C0C68  F2 46 00 00            desafinacao 70 0
+  1C0C6C  F5 0C 00               repete_inicio
+  1C0C6F  F3 08                  quantizacao 8
+  1C0C71  0A 70                  nota C7 por 10 quadros
+  1C0C73  F3 00                  quantizacao 0
+  1C0C75  0A 70                  nota C7 por 10 quadros
+  1C0C77  F6 20 20 0B 00         repete_fim 32 vezes
+  1C0C7C  F5 06 00               repete_inicio
+  1C0C7F  14 72                  nota D7 por 20 quadros
+  1C0C81  F6 10 10 05 00         repete_fim 16 vezes
+  1C0C86  F5 0C 00               repete_inicio
+  1C0C89  F3 08                  quantizacao 8
+  1C0C8B  0A 70                  nota C7 por 10 quadros
+  1C0C8D  F3 00                  quantizacao 0
+  1C0C8F  0A 70                  nota C7 por 10 quadros
+  1C0C91  F6 10 10 0B 00         repete_fim 16 vezes
+  1C0C96  F5 0C 00               repete_inicio
+  1C0C99  F3 08                  quantizacao 8
+  1C0C9B  0A 70                  nota C7 por 10 quadros
+  1C0C9D  F3 00                  quantizacao 0
+  1C0C9F  0A 70                  nota C7 por 10 quadros
+  1C0CA1  F6 10 10 0B 00         repete_fim 16 vezes
+  1C0CA6  F5 0C 00               repete_inicio
+  1C0CA9  F3 08                  quantizacao 8
+  1C0CAB  0A 70                  nota C7 por 10 quadros
+  1C0CAD  F3 00                  quantizacao 0
+  1C0CAF  0A 70                  nota C7 por 10 quadros
+  1C0CB1  F6 20 20 0B 00         repete_fim 32 vezes
+  1C0CB6  00                     fim
+
+===== DAC  inicio 0x1C0CB8  volta 0x1C0CB8  2560 quadros  128 notas
+         -------- a musica volta para ca
+  1C0CB8  F1 34                  volume 52
+  1C0CBA  F5 05 00               repete_inicio
+  1C0CBD  94                     pausa de 20 quadros
+  1C0CBE  F6 0C 0C 04 00         repete_fim 12 vezes
+  1C0CC3  F0 02                  amostra 2
+  1C0CC5  05 00                  toca a amostra por 5 quadros
+  1C0CC7  05 00                  toca a amostra por 5 quadros
+  1C0CC9  05 00                  toca a amostra por 5 quadros
+  1C0CCB  05 00                  toca a amostra por 5 quadros
+  1C0CCD  05 00                  toca a amostra por 5 quadros
+  1C0CCF  05 00                  toca a amostra por 5 quadros
+  1C0CD1  05 00                  toca a amostra por 5 quadros
+  1C0CD3  05 00                  toca a amostra por 5 quadros
+  1C0CD5  05 00                  toca a amostra por 5 quadros
+  1C0CD7  05 00                  toca a amostra por 5 quadros
+  1C0CD9  05 00                  toca a amostra por 5 quadros
+  1C0CDB  05 00                  toca a amostra por 5 quadros
+  1C0CDD  05 00                  toca a amostra por 5 quadros
+  1C0CDF  05 00                  toca a amostra por 5 quadros
+  1C0CE1  05 00                  toca a amostra por 5 quadros
+  1C0CE3  05 00                  toca a amostra por 5 quadros
+  1C0CE5  F5 08 00               repete_inicio
+  1C0CE8  F0 01                  amostra 1
+  1C0CEA  14 00                  toca a amostra por 20 quadros
+  1C0CEC  F6 20 20 07 00         repete_fim 32 vezes
+  1C0CF1  F5 08 00               repete_inicio
+  1C0CF4  F0 01                  amostra 1
+  1C0CF6  14 00                  toca a amostra por 20 quadros
+  1C0CF8  F6 20 20 07 00         repete_fim 32 vezes
+  1C0CFD  F5 08 00               repete_inicio
+  1C0D00  F0 01                  amostra 1
+  1C0D02  14 00                  toca a amostra por 20 quadros
+  1C0D04  F6 10 10 07 00         repete_fim 16 vezes
+  1C0D09  F5 08 00               repete_inicio
+  1C0D0C  F0 01                  amostra 1
+  1C0D0E  14 00                  toca a amostra por 20 quadros
+  1C0D10  F6 20 20 07 00         repete_fim 32 vezes
+  1C0D15  00                     fim

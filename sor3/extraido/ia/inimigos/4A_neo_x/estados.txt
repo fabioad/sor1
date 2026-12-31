@@ -1,0 +1,238 @@
+Neo X (tipo 4A) - maquina de estados
+Rotina: 0x20BA8 (ponteiro em 0x22F26); tabela de estados: 0x20BBA, 39 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DECIDE E ANDA  (0x20E14)
+    Neo X, ultimo chefe (Dr. Zero no comando). Anda pesado e escolhe investida (24, 28), ataque com a mao (18) ou tiro (3A).
+    quadros vistos: 1200; duracao mediana 91 quadros; animacoes: 00
+    vai para: 1E (11x), 36 (7x), 18 (7x), 30 (5x), 24 (5x), 28 (4x), 3A (2x), 06 (1x)
+    codigo: 24 28 3A 1E 36 18 30
+    tempos (quadros): $d0=1
+
+04  ATINGIDO  (0x217BC)
+    Dano comum; se estava segurando alguem, solta com 16.
+    quadros vistos: 48; duracao mediana 23 quadros; animacoes: 12
+    vai para: 16 (2x), 0A (2x), 30 (1x), 1E (1x), 06 (1x)
+    codigo: 02 0C 16
+    tempos (quadros): $5c=20
+
+06  MORRENDO  (0x21C00)
+    Na primeira morte so perde a armadura ($95): liga $FF8815 e volta. Na segunda, liga $F60D (fim) e explode.
+    quadros vistos: 2128; duracao mediana 508 quadros; animacoes: 14 16
+    vai para: 08 (14x)
+
+08  CAI A ARMADURA  (0x21C2A)
+    Primeira morte: vai para 4A e levanta em outra forma. Segunda: some piscando.
+    quadros vistos: 302; duracao mediana 4 quadros; animacoes: 16
+    vai para: 4A (7x)
+    codigo: 4A
+
+0A  DERRUBADO  (0x24264)
+    Voa, quica, fica deitado e levanta (18). Se a energia acabou vai para 06. Rotina comum.
+    quadros vistos: 383; duracao mediana 74 quadros; animacoes: 14 16 18
+    vai para: 02 (7x), 30 (2x), 28 (2x), 1E (2x)
+    codigo: 06 1E 20 02 3C
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75, $48 -6, $48 +1.5, $4c -3.5, $48 -0.5
+    tempos (quadros): $5c=60, $5c=30
+
+0C  AGARRADO  (0x21486)
+    Aguenta de 32 a 4 quadros conforme o nivel e se solta.
+    codigo: 0C
+
+0E  AGARRADO POR TRAS  (0x248D0)
+    Igual a 0C, com o jogador as costas (0E). Rotina comum.
+    codigo: 02 12 10
+
+10  ARREMESSADO A  (0x2496A)
+    Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.
+    codigo: 0A
+
+12  ARREMESSADO B  (0x24C28)
+    Segunda forma do arremesso (para tras). Rotina comum.
+    codigo: 0A
+
+14  ENTRADA  (0x20C56)
+    120 quadros, espera o dialogo.
+    codigo: 44
+    tempos (quadros): $30=4
+
+16  SOCO  (0x210BA)
+    (48)
+    quadros vistos: 26; duracao mediana 34 quadros; animacoes: 48
+    vai para: 02 (2x)
+    codigo: 02
+
+18  ESCOLHE O GOLPE  (0x210D6)
+    (4A) ou (4C).
+    quadros vistos: 16; duracao mediana 3 quadros; animacoes: 00
+    vai para: 36 (8x)
+    codigo: 36
+
+1A  AGARRA  (0x2111E)
+    (38)
+    codigo: 2A
+
+1C  PISADA  (0x21138)
+    (0A) agacha.
+    quadros vistos: 29; duracao mediana 10 quadros; animacoes: 0A
+    vai para: 34 (7x)
+    codigo: 34
+
+1E  SOCO LONGO  (0x211B6)
+    (4E)
+    quadros vistos: 137; duracao mediana 29 quadros; animacoes: 4E
+    vai para: 04 (7x), 02 (6x), 18 (1x), 06 (1x)
+    codigo: 02
+
+20  SOCO DESLIZANDO  (0x211E8)
+    (50) avanca 8 px por quadro, freando 0,25.
+    quadros vistos: 5; duracao mediana 11 quadros; animacoes: 50
+    vai para: 06 (1x), 02 (1x)
+    codigo: 02
+
+22  SOCO PARA CIMA  (0x21218)
+    (52)
+    quadros vistos: 8; duracao mediana 22 quadros; animacoes: 52
+    vai para: 02 (1x)
+    codigo: 02 28
+
+24  SALTO CURTO  (0x21270)
+    (34) avanca 4 px.
+    quadros vistos: 39; duracao mediana 20 quadros; animacoes: 34
+    vai para: 2E (5x)
+    codigo: 02 2E
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 +4
+
+26  VOO BAIXO  (0x2136E)
+    (54) avanca 8 px por quadro; ao cair (som 35F) sorteia: 60% salta de novo (30), senao 20 ou 22 conforme a distancia.
+    quadros vistos: 38; duracao mediana 15 quadros; animacoes: 54
+    vai para: 20 (2x), 0A (2x), 02 (2x)
+    codigo: 36 18 02 30 20 22
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 +8
+    tempos (quadros): $d0=1, $d0=40
+
+28  PREPARA O VOO  (0x2131A)
+    (3A) e dispara.
+    quadros vistos: 70; duracao mediana 30 quadros; animacoes: 3A
+    vai para: 26 (6x)
+    codigo: 02 26
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 +8
+
+2A  ERGUE O AGARRADO  (0x2151A)
+    (3C) 30 quadros.
+    codigo: 2C
+    tempos (quadros): $d0=30
+
+2C  APERTA O AGARRADO  (0x2154C)
+    A cada 30 quadros bate; 3 vezes e joga longe.
+    codigo: 0A
+    tempos (quadros): $5c=20
+
+2E  SALTO DE ATAQUE  (0x212C0)
+    (3E)
+    quadros vistos: 51; duracao mediana 25 quadros; animacoes: 3E
+    vai para: 0A (3x), 22 (1x), 02 (1x)
+    codigo: 02 22
+
+30  PREPARA SALTO ALTO  (0x21618)
+    (34) sobe Z -8, X 3.
+    quadros vistos: 74; duracao mediana 20 quadros; animacoes: 34
+    vai para: 32 (9x)
+    codigo: 32
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -8, $48 +3
+
+32  SALTO ALTO  (0x21656)
+    (3E) cai com pisada (1C).
+    quadros vistos: 75; duracao mediana 23 quadros; animacoes: 3E
+    vai para: 1C (7x), 1E (1x), 0A (1x)
+
+34  LEVANTA DA PISADA A  (0x2175A)
+    (1A)
+    quadros vistos: 82; duracao mediana 30 quadros; animacoes: 1A
+    vai para: 38 (7x)
+    codigo: 38
+
+36  GOLPE COM O BRACO  (0x21186)
+    (4A, 4C)
+    quadros vistos: 223; duracao mediana 35 quadros; animacoes: 4C 4A
+    vai para: 02 (8x), 0A (4x), 06 (3x)
+    codigo: 02
+
+38  LEVANTA DA PISADA B  (0x217A4)
+    (1C)
+    quadros vistos: 171; duracao mediana 60 quadros; animacoes: 1C
+    vai para: 02 (7x)
+    codigo: 02
+
+3A  ATIRA  (0x21882)
+    (40) $D0 tiros; cada um cria a bala (40), o clarao (42) e o rastro (48). Som 366.
+    quadros vistos: 67; duracao mediana 111 quadros; animacoes: 40
+    vai para: 0A (1x), 02 (1x)
+
+3C  CAPACETE  (0x21A70)
+    Nao e ele: a cabeca (5A) desenhada por cima do corpo em quadros alternados.
+    quadros vistos: 12382; animacoes: 00 5A
+
+3E  DESLIZA NO AR  (0x21B34)
+    Rotina curta de apoio.
+
+40  BALA  (0x2194E)
+    (5E) sai a 4 vezes a velocidade de mira e cai 1 px por quadro; explode no chao (som 35A).
+    quadros vistos: 115; animacoes: 5E
+
+42  CLARAO  (0x21988)
+    (5C)
+    quadros vistos: 42; animacoes: 5C
+    codigo: apaga o objeto
+
+44  ESPERA A TROCA DE CENA  (0x21B52)
+    Quando o dialogo acaba, carrega os tiles 0x147B32 e 0x14806C e a paleta 0x21BE2 e comeca.
+    quadros vistos: 3836; duracao mediana 1646 quadros; animacoes: 00
+    vai para: 02 (6x), 30 (1x)
+
+46  FIM DA QUEDA  (0x21BC2)
+    Rotina curta de apoio.
+
+48  RASTRO  (0x21A56)
+    (60) acompanha a bala.
+    quadros vistos: 115; animacoes: 60
+    codigo: apaga o objeto
+
+4A  AJOELHA  (0x21C4A)
+    (18)
+    quadros vistos: 18; duracao mediana 6 quadros; animacoes: 18
+    vai para: 4C (7x)
+    codigo: 4C
+
+4C  TROCA DE FORMA  (0x21C76)
+    (00) 115 quadros piscando e volta a lutar.
+    quadros vistos: 351; duracao mediana 115 quadros; animacoes: 00
+    vai para: 06 (7x)
+
+4E  NADA  (0x21DC6)
+    Rotina vazia: volta sem fazer nada.
+
+Nao usa a tabela de parametros $E0-$FF: os numeros estao escritos no codigo.
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    48.2: caixa 05 ( -56, 40, -80, 40)  dano 8 derruba
+    48.3: caixa 06 ( -64, 40, -80, 40)  dano 8 derruba
+    48.4: caixa 05 ( -56, 40, -80, 40)  dano 8 derruba
+    4A.3: caixa 01 ( -36, 32, -80, 40)  dano 6 derruba
+    4A.4: caixa 01 ( -36, 32, -80, 40)  dano 6 derruba
+    4A.5: caixa 01 ( -36, 32, -80, 40)  dano 6 derruba
+    4C.2: caixa 02 ( -20, 32, -64, 40)  dano 6 derruba
+    4C.3: caixa 02 ( -20, 32, -64, 40)  dano 6 derruba
+    4C.4: caixa 02 ( -20, 32, -64, 40)  dano 6 derruba
+    4E.3: caixa 04 ( -80, 64, -48, 40)  dano 4 derruba
+    4E.4: caixa 04 ( -80, 64, -48, 40)  dano 4 derruba
+    4E.5: caixa 04 ( -80, 64, -48, 40)  dano 4 derruba
+    50.2: caixa 08 ( -52, 48, -48, 48)  dano 4 derruba
+    52.4: caixa 03 ( -48, 48, -72, 48)  dano 8 derruba
+    52.5: caixa 03 ( -48, 48, -72, 48)  dano 8 derruba
+    54.0: caixa 07 ( -48, 40, -96, 56)  dano 8 derruba
+    5E.0: caixa 09 (  -8, 16,  -8, 16)  dano 8 derruba
+    5E.1: caixa 09 (  -8, 16,  -8, 16)  dano 8 derruba

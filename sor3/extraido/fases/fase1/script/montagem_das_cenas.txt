@@ -1,0 +1,172 @@
+FASE 1: montagem de cada cena
+
+$FB04 = fase, $FB02 = cena. As linhas abaixo sao as cargas feitas pelo proprio codigo do jogo, na ordem
+(obtidas executando a rotina de montagem 0x3346 num 68000 emulado e anotando cada chamada).
+Mapa: telas de 32x32 celulas em FF0000 (0x800 bytes cada); $FF8A00 = indices do plano B e $FF8C00 = indices do plano A, 16 words por linha.
+
+== cena 1.0 ==
+  cabecalho das ondas 0x22A910
+  paradas da camera (X): 448 704 1728   (sentido invertido: 1728)
+  indices do plano A: 0000 0800 1000 1800 2000 2800 3000 3800; plano B: 0000 0800
+    tiles Nemesis 0x23EBE4 -> VRAM D3C0
+    copia 48 bytes 0x28C39E -> FFFA40
+    copia 40 bytes 0x28C3A6 -> FFFA48
+    copia 32 bytes 0x28C3BE -> FFFA60
+    tiles Nemesis 0x2841DA -> VRAM 0020
+    tiles Nemesis 0x285522 -> VRAM 25A0
+    tiles Nemesis 0x23AF1C -> VRAM AC80
+    tiles Nemesis 0x23AC48 -> VRAM AE00
+    DMA 0x2E96A2 -> VRAM D460, 240 bytes
+    mapa Enigma 0x288E60 -> RAM FF0000 (base 4001)
+    mapa Enigma 0x2890DC -> RAM FF0800 (base 4001)
+    mapa Enigma 0x2892B6 -> RAM FF1000 (base 4001)
+    mapa Enigma 0x2894B0 -> RAM FF1800 (base 4001)
+    mapa Enigma 0x2896BA -> RAM FF2000 (base 4001)
+    mapa Enigma 0x289984 -> RAM FF2800 (base 4001)
+    mapa Enigma 0x289C32 -> RAM FF3000 (base 4001)
+    mapa Enigma 0x289F58 -> RAM FF3800 (base 4001)
+    mapa Enigma 0x28A312 -> RAM FF4000 (base 412D)
+    mapa Enigma 0x28A3A4 -> RAM FF4800 (base C12D)
+    mapa Enigma 0x28A404 -> RAM FF5000 (base C12D)
+    copia 32 bytes 0x035CFA -> FF8C00
+    desenha 0xFF4000 no VRAM E000, 31+1 x 13+1 celulas, base 0000
+    desenha 0xFF4000 no VRAM E040, 31+1 x 13+1 celulas, base 0000
+    desenha 0xFF4800 no VRAM EC00, 31+1 x 13+1 celulas, base 0000
+    desenha 0xFF5000 no VRAM EC40, 31+1 x 13+1 celulas, base 0000
+    som 0x101
+    desenha 0x005096 no VRAM E082, 1+1 x 1+1 celulas, base 8000
+    desenha 0x00509E no VRAM E182, 1+1 x 1+1 celulas, base 8000
+    paleta 0x0088C6 -> RAM FFFA00
+    tiles Nemesis 0x26CDB8 -> VRAM D6A0
+    desenha 0x005096 no VRAM E082, 1+1 x 1+1 celulas, base 8000
+    desenha 0x00509E no VRAM E182, 1+1 x 1+1 celulas, base 8000
+    desenha 0x0050A6 no VRAM E0AC, 1+1 x 1+1 celulas, base 8000
+    desenha 0x0050AE no VRAM E1AC, 1+1 x 1+1 celulas, base 8000
+    tiles Nemesis 0x21DC96 -> VRAM 3000
+    tiles Nemesis 0x220748 -> VRAM 64E0
+    tiles Nemesis 0x26D24E -> VRAM F800
+    blocos de tiles, indices 0B0A0403 (tabela 0x22AC)
+    tiles Nemesis 0x23A60C -> VRAM F280
+    tiles Nemesis 0x23A75A -> VRAM D000
+    tiles Nemesis 0x23BD16 -> VRAM BEC0
+    tiles Nemesis 0x23BC78 -> VRAM BBA0
+    blocos de tiles, indices 1F1E0F00 (tabela 0x22AC)
+    tiles Nemesis 0x23BDDE -> VRAM BD40
+    tiles Nemesis 0x23BBB6 -> VRAM B1C0
+    tiles Nemesis 0x23BEA2 -> VRAM B560
+    DMA direto 0xFFFA00 -> 0000, 80 bytes (cram)
+
+== cena 1.1 ==
+  cabecalho das ondas 0x22A940
+  paradas da camera (X): 448 1216 1600 1984   (sentido invertido: 1984)
+  indices do plano A: 4800 5000 5800 6000; plano B: 0000 0000 0000 0800 1000 1800 2000 2800 3000
+    tiles Nemesis 0x23EBE4 -> VRAM D3C0
+    copia 64 bytes 0x28C3DE -> FFFA20
+    copia 48 bytes 0x28C3FE -> FFFA40
+    copia 40 bytes 0x28C406 -> FFFA48
+    copia 32 bytes 0x28C41E -> FFFA60
+    tiles Nemesis 0x285A9A -> VRAM 0020
+    tiles Nemesis 0x286336 -> VRAM 0C80
+    tiles Nemesis 0x286D6A -> VRAM 2580
+    tiles Nemesis 0x23AF1C -> VRAM AC80
+    tiles Nemesis 0x23A8B8 -> VRAM AE00
+    DMA 0x2EA962 -> VRAM 2300, 140 bytes
+    DMA 0x2EAE62 -> VRAM 2440, 140 bytes
+    mapa Enigma 0x28A452 -> RAM FF0000 (base 4001)
+    mapa Enigma 0x28A596 -> RAM FF0800 (base 4001)
+    mapa Enigma 0x28A700 -> RAM FF1000 (base C001)
+    mapa Enigma 0x28A86C -> RAM FF1800 (base C001)
+    mapa Enigma 0x28A9D8 -> RAM FF2000 (base C001)
+    mapa Enigma 0x28AB44 -> RAM FF2800 (base C001)
+    mapa Enigma 0x28ACAC -> RAM FF3000 (base C001)
+    mapa Enigma 0x28AE0E -> RAM FF3800 (base 4001)
+    mapa Enigma 0x28AEAA -> RAM FF4000 (base 4001)
+    mapa Enigma 0x28AF5A -> RAM FF4800 (base 6064)
+    mapa Enigma 0x28B12A -> RAM FF5000 (base 6064)
+    mapa Enigma 0x28B314 -> RAM FF5800 (base 6064)
+    mapa Enigma 0x28B49C -> RAM FF6000 (base 6064)
+    mapa Enigma 0x28B50A -> RAM FF6800 (base 6064)
+    copia 32 bytes 0x035F7C -> FF8A00
+    copia 32 bytes 0x035F9C -> FF8C00
+    desenha 0xFF3800 no VRAM E000, 31+1 x 16+1 celulas, base 0000
+    desenha 0xFF4000 no VRAM E040, 31+1 x 16+1 celulas, base 0000
+    desenha 0x2E3CDE no VRAM E880, 4+1 x 1+1 celulas, base 4118
+    desenha 0x2E3CDE no VRAM E88A, 4+1 x 1+1 celulas, base 4118
+    desenha 0x2E3CDE no VRAM E894, 4+1 x 1+1 celulas, base 4118
+    desenha 0x2E3CDE no VRAM E89E, 4+1 x 1+1 celulas, base 4118
+    desenha 0x2E3CDE no VRAM E8A8, 4+1 x 1+1 celulas, base 4118
+    desenha 0x2E3CDE no VRAM E8B2, 4+1 x 1+1 celulas, base 4118
+    desenha 0x2E3CDE no VRAM E8BC, 4+1 x 1+1 celulas, base 4118
+    desenha 0x2E3CDE no VRAM E8C6, 4+1 x 1+1 celulas, base 4118
+    som 0x109
+    desenha 0x005096 no VRAM E082, 1+1 x 1+1 celulas, base 8000
+    desenha 0x00509E no VRAM E182, 1+1 x 1+1 celulas, base 8000
+    paleta 0x0088C6 -> RAM FFFA00
+    tiles Nemesis 0x26CDB8 -> VRAM D6A0
+    desenha 0x005096 no VRAM E082, 1+1 x 1+1 celulas, base 8000
+    desenha 0x00509E no VRAM E182, 1+1 x 1+1 celulas, base 8000
+    desenha 0x0050A6 no VRAM E0AC, 1+1 x 1+1 celulas, base 8000
+    desenha 0x0050AE no VRAM E1AC, 1+1 x 1+1 celulas, base 8000
+    tiles Nemesis 0x200000 -> VRAM 3000
+    tiles Nemesis 0x21ADB0 -> VRAM 64E0
+    tiles Nemesis 0x26D72E -> VRAM F800
+    paleta 0x231BA2 -> RAM FFFA00
+    blocos de tiles, indices 0B0A0403 (tabela 0x22AC)
+    tiles Nemesis 0x23A60C -> VRAM F280
+    tiles Nemesis 0x23A75A -> VRAM D000
+    tiles Nemesis 0x23BD16 -> VRAM BEC0
+    tiles Nemesis 0x23BC78 -> VRAM BBA0
+    blocos de tiles, indices 1F1E0F00 (tabela 0x22AC)
+    tiles Nemesis 0x23BDDE -> VRAM BD40
+    tiles Nemesis 0x23BBB6 -> VRAM B1C0
+    tiles Nemesis 0x23BEA2 -> VRAM B560
+    DMA direto 0xFFFA00 -> 0000, 80 bytes (cram)
+
+== cena 1.2 ==
+  cabecalho das ondas 0x22A974
+  paradas da camera (X): 160 448   (sentido invertido: 448)
+  indices do plano A: 0000 0800 1000; plano B: 1800 2000 2800
+    tiles Nemesis 0x23EBE4 -> VRAM D3C0
+    copia 48 bytes 0x28C43E -> FFFA40
+    copia 40 bytes 0x28C446 -> FFFA48
+    copia 32 bytes 0x28C45E -> FFFA60
+    tiles Nemesis 0x286F62 -> VRAM 0020
+    tiles Nemesis 0x288404 -> VRAM 1E00
+    tiles Nemesis 0x23AF1C -> VRAM AC80
+    tiles Nemesis 0x23AA20 -> VRAM AE00
+    DMA 0x2EA1E2 -> VRAM D460, 180 bytes
+    mapa Enigma 0x28B564 -> RAM FF0000 (base 4001)
+    mapa Enigma 0x28B8B2 -> RAM FF0800 (base 4001)
+    mapa Enigma 0x28BCF2 -> RAM FF1000 (base 4001)
+    mapa Enigma 0x28C03A -> RAM FF1800 (base C0F0)
+    mapa Enigma 0x28C13A -> RAM FF2000 (base C0F0)
+    mapa Enigma 0x28C196 -> RAM FF2800 (base C0F0)
+    mapa Enigma 0x28C20A -> RAM FF3000 (base 60F0)
+    mapa Enigma 0x28C2E0 -> RAM FF3800 (base 60F0)
+    copia 32 bytes 0x03615C -> FF8A00
+    copia 32 bytes 0x03617C -> FF8C00
+    desenha 0xFF3000 no VRAM E000, 31+1 x 17+1 celulas, base 0000
+    desenha 0xFF3800 no VRAM E040, 31+1 x 17+1 celulas, base 0000
+    som 0x108
+    desenha 0x005096 no VRAM E082, 1+1 x 1+1 celulas, base 8000
+    desenha 0x00509E no VRAM E182, 1+1 x 1+1 celulas, base 8000
+    paleta 0x0088C6 -> RAM FFFA00
+    tiles Nemesis 0x26CDB8 -> VRAM D6A0
+    desenha 0x005096 no VRAM E082, 1+1 x 1+1 celulas, base 8000
+    desenha 0x00509E no VRAM E182, 1+1 x 1+1 celulas, base 8000
+    desenha 0x0050A6 no VRAM E0AC, 1+1 x 1+1 celulas, base 8000
+    desenha 0x0050AE no VRAM E1AC, 1+1 x 1+1 celulas, base 8000
+    tiles Nemesis 0x200000 -> VRAM 3000
+    tiles Nemesis 0x20E8AC -> VRAM 64E0
+    tiles Nemesis 0x26DA80 -> VRAM F800
+    paleta 0x231CCA -> RAM FFFA00
+    blocos de tiles, indices 0B0A0403 (tabela 0x22AC)
+    tiles Nemesis 0x23A60C -> VRAM F280
+    tiles Nemesis 0x23A75A -> VRAM D000
+    tiles Nemesis 0x23BD16 -> VRAM BEC0
+    tiles Nemesis 0x23BC78 -> VRAM BBA0
+    blocos de tiles, indices 1F1E0F00 (tabela 0x22AC)
+    tiles Nemesis 0x23BDDE -> VRAM BD40
+    tiles Nemesis 0x23BBB6 -> VRAM B1C0
+    tiles Nemesis 0x23BEA2 -> VRAM B560
+    DMA direto 0xFFFA00 -> 0000, 80 bytes (cram)

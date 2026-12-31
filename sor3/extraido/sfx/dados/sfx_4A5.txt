@@ -1,0 +1,18 @@
+efeito 4A5  sem uso encontrado
+dados 0x1C814E  canal PSG3 + ruido  duracao da sequencia 40 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C814E  F0 00                  envelope 0
+  1C8150  F8 14                  frequencia_ruido 20
+  1C8152  F7 01                  modo_ruido 1
+  1C8154  F1 05                  volume 5
+  1C8156  F5 08 00               repete_inicio
+  1C8159  01 30                  nota C3 por 1 quadros
+  1C815B  FB 01                  volume_relativo 1
+  1C815D  F6 0A 0A 07 00         repete_fim 10 vezes
+  1C8162  F1 0F                  volume 15
+  1C8164  F5 08 00               repete_inicio
+  1C8167  02 30                  nota C3 por 2 quadros
+  1C8169  FB FF                  volume_relativo -1
+  1C816B  F6 0F 0F 07 00         repete_fim 15 vezes
+  1C8170  00                     fim

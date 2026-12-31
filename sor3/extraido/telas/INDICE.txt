@@ -1,0 +1,30 @@
+TELAS DO JOGO
+
+Cada pasta: script/ (roteiro), codigo/ (rotinas), tiles, mapas, paletas, quadros, animacoes (quando ha sprites) e tela.gif.
+
+01_sega                                   LOGOTIPO SEGA (MODOS 00 E 02)
+02_historia_de_abertura                   HISTORIA DE ABERTURA (MODO 24, HISTORIAS 11 E 8)
+03_abertura                               ABERTURA: O LUTADOR DE COSTAS (MODOS 04 E 06)
+04_titulo                                 TITULO BARE KNUCKLE III (MODOS 08 E 0A)
+05_carta_e_recortes                       CARTA DA BLAZE E RECORTES DE JORNAL (MODO 3A)
+06_demonstracao                           DEMONSTRACAO (MODOS 48 E 4A)
+07_perfis                                 PERFIS DOS PERSONAGENS (MODOS 44 E 46)
+08_ranking                                TOP 10 PLAYERS (MODOS 34 E 36)
+09_menu                                   MENU PRINCIPAL (MODOS 18 E 1A)
+10_opcoes                                 OPCOES (MODOS 1C E 1E)
+11_selecao_de_personagem                  SELECAO DE PERSONAGEM (MODOS 14 E 16)
+11_selecao_de_personagem_battle           SELECAO DE PERSONAGEM: BATTLE
+11_selecao_de_personagem_dois_jogadores   SELECAO DE PERSONAGEM: DOIS JOGADORES
+12_terminal                               TERMINAL: RAKUSHIN WILL EXPLODE (MODO 38)
+13_inicio_de_round                        ROUND N START (MODOS 28 E 2A)
+14_bonus_de_fim_de_fase                   BONUS DE FIM DE FASE (MODOS 2C E 2E)
+15_historias                              HISTORIAS E FINAIS (MODOS 24 E 26), uma pasta por historia: ver INDICE.txt de la
+16_continuar_e_game_over                  CONTINUAR, INICIAIS E GAME OVER (DENTRO DO MODO 0E)
+17_battle                                 BATTLE (MODOS 30 E 32)
+18_resultado_do_battle                    RESULTADO DO BATTLE (MODOS 40 E 42)
+19_selecao_de_cena                        SELECAO DE CENA ESCONDIDA (MODOS 10 E 12)
+20_epilogo_1                              EPILOGO 1 (MODO 3C)
+21_epilogo_2                              EPILOGO 2 (MODO 3E)
+
+O jogo em si (modos 0C e 0E) esta em ../fases. Os modos 20 e 22 so escolhem a proxima cena e nao tem imagem.
+A ordem das telas esta em ../motor/interpretadores/01_transicao_de_telas.md.

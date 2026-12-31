@@ -1,0 +1,103 @@
+{
+ "nome": "ROUND n START (modos 28 e 2A)",
+ "codigo": [
+  "0x005558-0x005CAC"
+ ],
+ "arte": [
+  {
+   "rom": "0x23E028",
+   "fim": "0x23E190",
+   "comprimido": 360,
+   "tamanho": 640,
+   "destino": "0x6380",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x23E028",
+   "fim": "0x23E190",
+   "comprimido": 360,
+   "tamanho": 640,
+   "destino": "0x6600",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x23E190",
+   "fim": "0x23E279",
+   "comprimido": 233,
+   "tamanho": 384,
+   "destino": "0x6680",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x23E27A",
+   "fim": "0x23E378",
+   "comprimido": 254,
+   "tamanho": 512,
+   "destino": "0x6680",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x21DC96",
+   "fim": "0x21FDFE",
+   "comprimido": 8552,
+   "tamanho": 13408,
+   "destino": "0x3000",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x220748",
+   "fim": "0x2228EF",
+   "comprimido": 8615,
+   "tamanho": 13536,
+   "destino": "0x64E0",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x23DD94",
+   "fim": "0x23DDE6",
+   "comprimido": 82,
+   "tamanho": 128,
+   "destino": "0x6600",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x23C69E",
+   "fim": "0x23C73F",
+   "comprimido": 161,
+   "tamanho": 256,
+   "destino": "0x6700",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  }
+ ],
+ "mapas": [],
+ "paletas": [
+  {
+   "rom": "0x26D22E",
+   "cores": {
+    "0": "000",
+    "1": "EEE",
+    "2": "222",
+    "3": "6AE",
+    "4": "26A",
+    "5": "026",
+    "6": "02E",
+    "7": "008",
+    "8": "EAA",
+    "9": "C66",
+    "10": "842",
+    "11": "AAA",
+    "12": "666",
+    "13": "0EE",
+    "14": "08E",
+    "15": "000"
+   }
+  }
+ ],
+ "sons": [
+  "115"
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "id": "375",
+ "dados": "0x1C764F",
+ "tipo": "FM",
+ "sequencia": [
+  {
+   "rom": "0x1C7651",
+   "bytes": "FA 26 C6",
+   "comando": "registro",
+   "args": [
+    38,
+    198
+   ]
+  },
+  {
+   "rom": "0x1C7654",
+   "bytes": "F1 02",
+   "comando": "volume",
+   "args": [
+    2
+   ]
+  },
+  {
+   "rom": "0x1C7656",
+   "bytes": "F4 00 01 01 D8 FF 32",
+   "comando": "vibrato",
+   "args": [
+    0,
+    1,
+    1,
+    -40,
+    50
+   ]
+  },
+  {
+   "rom": "0x1C765D",
+   "bytes": "F0 00",
+   "comando": "instrumento",
+   "args": [
+    0
+   ]
+  },
+  {
+   "rom": "0x1C765F",
+   "bytes": "F1 11",
+   "comando": "volume",
+   "args": [
+    17
+   ]
+  },
+  {
+   "rom": "0x1C7661",
+   "bytes": "F5 09 00",
+   "comando": "repete_inicio",
+   "args": []
+  },
+  {
+   "rom": "0x1C7664",
+   "bytes": "03 30",
+   "comando": "nota",
+   "args": [
+    3,
+    3,
+    0
+   ]
+  },
+  {
+   "rom": "0x1C7666",
+   "bytes": "82",
+   "comando": "pausa",
+   "args": [
+    2
+   ]
+  },
+  {
+   "rom": "0x1C7667",
+   "bytes": "FB FE",
+   "comando": "volume_relativo",
+   "args": [
+    -2
+   ]
+  },
+  {
+   "rom": "0x1C7669",
+   "bytes": "F6 04 04 08 00",
+   "comando": "repete_fim",
+   "args": [
+    4
+   ]
+  },
+  {
+   "rom": "0x1C766E",
+   "bytes": "00",
+   "comando": "fim",
+   "args": []
+  }
+ ],
+ "instrumentos": {
+  "0": {
+   "rom": "0x1C766F",
+   "algoritmo": 4,
+   "realimentacao": 7,
+   "operadores": [
+    {
+     "operador": 1,
+     "DT": 5,
+     "MUL": 0,
+     "TL": 0,
+     "KS": 1,
+     "AR": 31,
+     "AM": 0,
+     "DR": 31,
+     "SR": 11,
+     "SL": 15,
+     "RR": 8
+    },
+    {
+     "operador": 2,
+     "DT": 4,
+     "MUL": 0,
+     "TL": 12,
+     "KS": 1,
+     "AR": 31,
+     "AM": 0,
+     "DR": 13,
+     "SR": 10,
+     "SL": 0,
+     "RR": 12
+    },
+    {
+     "operador": 3,
+     "DT": 1,
+     "MUL": 0,
+     "TL": 0,
+     "KS": 1,
+     "AR": 31,
+     "AM": 0,
+     "DR": 20,
+     "SR": 20,
+     "SL": 0,
+     "RR": 10
+    },
+    {
+     "operador": 4,
+     "DT": 6,
+     "MUL": 0,
+     "TL": 12,
+     "KS": 1,
+     "AR": 31,
+     "AM": 0,
+     "DR": 19,
+     "SR": 16,
+     "SL": 0,
+     "RR": 12
+    }
+   ],
+   "bytes": "50 10 40 60 00 00 0C 0C 5F 5F 5F 5F 1F 14 0D 13 0B 14 0A 10 F8 0A 0C 0C 3C"
+  }
+ }
+}

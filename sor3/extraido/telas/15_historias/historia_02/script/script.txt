@@ -1,0 +1,34 @@
+HISTORIA 2: DEPOIS DA FASE 3
+============================
+
+REGISTRO 0  0x24F24A: script 0x24F40C, tiles 0x24F32A, mapas 0x24F33C, paleta 0x24F352, tipo 2 (monta 0x45B48, anda 0x46334)
+   retrato 020  fala  33: A robot...
+   retrato 100  fala  34: Hey, old man. I think you're still / working for them!
+   retrato 0C0  fala  35: The general isn't anywhere in sight.
+   retrato 0C0  fala  36: And there was no bomb in the / disco either...
+   retrato 0D0  fala  37: I knew we shouldn't have / trusted a syndicate scientist!
+   retrato 130  fala  38: Is that so...
+   retrato 070  fala  39: Think about what you're saying!
+   retrato 070  fala  40: Zan's put his own life in jeopardy / by betraying the syndicate.
+   retrato 070  fala  41: Now he's relying on us. That's...
+   retrato 020  fala  42: Enough bickering. / Look down here instead.
+   retrato 240  fala  43: Seems those punks are looking / for a fight.
+
+MEDIDO NO EMULADOR   3042 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  24 2 0 0
+       15  24 2 0 2
+       47  26 2 0 2
+     2836  26 2 1 2
+     2920  20 2 1 2
+
+TILES (origem na ROM)
+  0x2504F4  2839 -> 3968 bytes, 124 tiles, nemesis, destino 0x00A2
+  0x25100C  1498 -> 1984 bytes, 62 tiles, nemesis, destino 0x011E
+
+MAPAS
+  0x255650  216 blocos, base 211E  enigma, destino RAM FF1000
+  0x25563A  216 blocos, base 40A2  enigma, destino RAM FF1800
+
+SONS CITADOS NO CODIGO
+  38D

@@ -1,0 +1,55 @@
+AMOSTRAS DIGITAIS
+
+Formato: DPCM de 4 bits, dois passos por byte (nibble alto primeiro). Tabela de passos fixa, no programa do Z80
+(ROM 0x1A9FB5): repete +0 +1 +2 +6 +12 +24 +48 +96 -96 -48 -24 -12 -6 -2 -1
+O nibble 0 nao e um passo: repete o ultimo passo tres vezes. O valor comeca em 0x80 e soma com volta em 8 bits.
+Seis bancos de 32 KB a partir de 0x1D0000; no inicio de cada um, 16 entradas de 4 bytes (endereco na janela
+$8000-$FFFF e tamanho, little-endian). ID 2xy = banco x, entrada y. Ver ../../motor/interpretadores/07_som.md.
+
+arquivo       entrada   dados     bytes  amostras   musica toca como
+voz_200       1D0000    1D0040    1232     3478
+voz_201       1D0004    1D0510    1012     2036
+voz_202       1D0008    1D0904    6417    12884
+voz_203       1D000C    1D2215    3833     8036
+voz_204       1D0010    1D310E    7201    14504
+voz_205       1D0014    1D4D2F    1402     3004
+voz_206       1D0018    1D52A9    2575     5224
+voz_207       1D001C    1D5CB8    4630     9342
+voz_208       1D0020    1D6ECE    4112     8552
+voz_210       1D8000    1D8040    7674    15534
+voz_211       1D8004    1D9E3A    4586     9556
+voz_212       1D8008    1DB024    5584    11260
+voz_213       1D800C    1DC5F4    1452     2980
+voz_214       1D8010    1DCBA0    2699     5556
+voz_215       1D8014    1DD62B    1208     2506
+voz_216       1D8018    1DDAE3     943     2040
+voz_217       1D801C    1DDE92    5396    11428
+voz_218       1D8020    1DF3A6    1418     2846
+voz_219       1D8024    1DF930    1189     2416
+voz_220       1E0000    1E0040    5873    11898
+voz_221       1E0004    1E1731    1884     3798
+voz_222       1E0008    1E1E8D    5782    12216
+voz_223       1E000C    1E3523    7324    15180
+voz_224       1E0010    1E51BF    4629     9342
+voz_225       1E0014    1E63D4    1374     2860
+voz_226       1E0018    1E6932    1573     3156
+voz_230       1E8000    1E8040    3604     7442
+voz_231       1E8004    1E8E54    2531     5130
+voz_232       1E8008    1E9837    1731     3524
+voz_233       1E800C    1E9EFA    5464    11072
+voz_234       1E8010    1EB452    3898     7828
+voz_235       1E8014    1EC38C    6179    12466
+voz_236       1E8018    1EDBAF    7484    15052
+voz_240       1F0000    1F0040    3298     6890
+voz_241       1F0004    1F0D22    3037     6142
+voz_242       1F0008    1F18FF    2938     6040
+voz_243       1F000C    1F2479    2259     4536
+voz_244       1F0010    1F2D4C    3833     7740
+voz_245       1F0014    1F3C45    4133     8302
+voz_246       1F0018    1F4C6A    1616     3266
+voz_247       1F001C    1F52BA    5700    11528
+voz_248       1F0020    1F68FE    5853    12216
+voz_250       1F8000    1F8040    6027    12390
+voz_251       1F8004    1F97CB    5250    11108
+
+200 (bumbo) e 201 (caixa) sao as unicas amostras usadas pelas musicas (instrumento 1 e 2 do canal DAC); o jogo nao as pede como efeito.

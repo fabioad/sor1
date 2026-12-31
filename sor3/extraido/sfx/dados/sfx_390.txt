@@ -1,0 +1,18 @@
+efeito 390  dialogo abre
+dados 0x1C7E1B  canal FM3  duracao da sequencia 6 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C7E1D  FA 26 C6               registro 26 = C6
+  1C7E20  F7 64 28 14 C8         canal3_especial 100 40 20 200
+  1C7E25  F0 00                  instrumento 0
+  1C7E27  F1 11                  volume 17
+  1C7E29  F4 00 0A 01 14 00 FA   vibrato 0 10 1 20 250
+  1C7E30  06 60                  nota C6 por 6 quadros
+  1C7E32  00                     fim
+
+instrumento 0  (0x1C7E33)  algoritmo 4  realimentacao 4
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  0  0  32  0  11  7  0
+  2   15 15  1  8  3  10  0   5  7  0
+  3   31  0  0  0  0  11  0   7  3  0
+  4   11 15  1  8  3  16  0   4  3  0

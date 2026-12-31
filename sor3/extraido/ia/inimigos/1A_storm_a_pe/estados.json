@@ -1,0 +1,434 @@
+{
+ "id": "1A",
+ "nome": "Storm (tipo 1A)",
+ "rotina": "0x282D2",
+ "tabela": "0x282E4",
+ "estados": [
+  {
+   "estado": "02",
+   "rom": "0x2865C",
+   "nome": "liga_a_moto",
+   "descricao": "Escolhe o sentido e parte: 6 px por quadro, som 235.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "40"
+   ],
+   "sons": [
+    "235"
+   ],
+   "velocidades": {
+    "$48 +6": 6.0
+   },
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x2880C",
+   "nome": "atingido_na_moto",
+   "descricao": "Balanca (12) e volta a acelerar; a moto nao para.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0E"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "42"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x288B8",
+   "nome": "cai_da_moto",
+   "descricao": "Sem energia: solta a moto (que vira outro objeto, 1C) e voa.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "1C",
+    "0A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "46",
+    "14"
+   ],
+   "sons": [
+    "236"
+   ],
+   "velocidades": {
+    "$4c -4": -4.0
+   },
+   "tempos": [
+    "$68=10",
+    "$d0=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x2402A",
+   "nome": "morto_piscando",
+   "descricao": "Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 122,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": true,
+   "animacoes_vistas": [
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x28830",
+   "nome": "rola_no_chao",
+   "descricao": "Quica no chao depois da queda.",
+   "comum": false,
+   "quadros_vistos": 17,
+   "duracao_mediana": 40,
+   "transicoes_vistas": {
+    "08": 1
+   },
+   "transicoes_no_codigo": [
+    "08"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "14"
+   ],
+   "animacoes_no_codigo": [
+    "16"
+   ],
+   "sons": [
+    "346"
+   ],
+   "velocidades": {
+    "$4c -1.75": -1.75
+   },
+   "tempos": [
+    "$68=60"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x286B4",
+   "nome": "moto_freia_e_vira",
+   "descricao": "Fora da tela: espera $D0 (30) quadros, vira e escolhe a linha (Y) do jogador.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0E"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x28702",
+   "nome": "moto_atravessa",
+   "descricao": "Atravessa a tela e atropela quem estiver na linha. A tatica $CE escolhe: direto, zigue-zague ou empinando (30, 32).",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "30",
+    "32",
+    "40",
+    "42",
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x28A80",
+   "nome": "nada_a",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 2644,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "30",
+    "04"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x28A98",
+   "nome": "nada_b",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 408,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "30",
+    "04"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "14",
+   "rom": "0x28352",
+   "nome": "entrada",
+   "descricao": "Copia os parametros e escolhe a forma de entrar.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "02",
+    "12",
+    "10",
+    "16",
+    "18",
+    "1A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "42",
+    "04",
+    "30",
+    "24"
+   ],
+   "sons": [],
+   "velocidades": {
+    "$48 -1": -1.0
+   },
+   "tempos": [
+    "$30=8",
+    "$30=4"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "16",
+   "rom": "0x28AA8",
+   "nome": "moto_no_ar",
+   "descricao": "Salta uma rampa com a moto (30).",
+   "comum": false,
+   "quadros_vistos": 4996,
+   "duracao_mediana": 580,
+   "transicoes_vistas": {
+    "20": 1,
+    "0A": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "04",
+    "30",
+    "02"
+   ],
+   "animacoes_no_codigo": [
+    "30"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "18",
+   "rom": "0x28B06",
+   "nome": "moto_cai",
+   "descricao": "Amortece a queda.",
+   "comum": false,
+   "quadros_vistos": 3370,
+   "duracao_mediana": 185,
+   "transicoes_vistas": {
+    "20": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "04",
+    "02"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1A",
+   "rom": "0x28B5A",
+   "nome": "moto_joga_granada",
+   "descricao": "Atravessa a tela e solta uma granada.",
+   "comum": false,
+   "quadros_vistos": 31788,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "24",
+    "2C",
+    "04",
+    "30"
+   ],
+   "animacoes_no_codigo": [
+    "30",
+    "2C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1C",
+   "rom": "0x289B8",
+   "nome": "moto_sem_piloto",
+   "descricao": "A moto vazia (46, 48): desliza $D0 quadros.",
+   "comum": false,
+   "quadros_vistos": 9,
+   "duracao_mediana": 21,
+   "transicoes_vistas": {
+    "1E": 1
+   },
+   "transicoes_no_codigo": [
+    "1E"
+   ],
+   "apaga": true,
+   "animacoes_vistas": [
+    "46"
+   ],
+   "animacoes_no_codigo": [
+    "48"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=50",
+    "$68=60"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "1E",
+   "rom": "0x28A3E",
+   "nome": "moto_parada",
+   "descricao": "A moto pisca ate a memoria de efeitos ter vaga, explode e some.",
+   "comum": false,
+   "quadros_vistos": 123,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": true,
+   "animacoes_vistas": [
+    "48"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "20",
+   "rom": "0x28DA4",
+   "nome": "anda_ate_a_moto",
+   "descricao": "Vai a pe ate a moto parada.",
+   "comum": false,
+   "quadros_vistos": 15,
+   "duracao_mediana": 19,
+   "transicoes_vistas": {
+    "18": 1,
+    "16": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "12"
+   ],
+   "animacoes_no_codigo": [
+    "02"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "22",
+   "rom": "0x28E96",
+   "nome": "poeira",
+   "descricao": "Nao e o piloto: e a poeira do pneu (26), criada a cada 10 quadros enquanto a velocidade passa de 2 px.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": true,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

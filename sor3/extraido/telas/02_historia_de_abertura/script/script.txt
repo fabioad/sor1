@@ -1,0 +1,42 @@
+HISTORIA DE ABERTURA (MODO 24, HISTORIAS 11 E 8)
+================================================
+
+ENTRADA   SEGA
+SAIDA     modo 04 (abertura); START vai ao titulo (modo 08)
+E o mesmo interpretador de ../../15_historias, com os indices B e 8:
+ historia 11 (B)  letreiro "Wood Oak City / Casualties: 30,000 / Wounded: 80,000" (falas 0)
+ historia 8       cidade, falas 1 a 4, explosao do Rakushin (a tela clareia por paleta)
+Ver ../../15_historias/historia_08 e historia_11 para o registro e os sons.
+
+TEXTO
+  fala 0 (0x245FAC)
+    Wood Oak City
+    Casualties: 30,000
+    Wounded: 80,000
+  fala 1 (0x245FE0)
+    It is the year 19XX.
+  fala 2 (0x245FF6)
+    Rakushin, or element 122, has
+    been discovered by Dr. Gilbert.
+  fala 3 (0x246036)
+    This element emits a massive
+    amount of radiation as it decays.
+  fala 4 (0x246077)
+    Harnessed as a weapon, this element
+    caused the worst disaster in history.
+
+MEDIDO NO EMULADOR   1568 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  24 B 0 0
+       30  24 B 0 7
+       67  26 B 0 7
+      349  24 8 0 7
+      350  24 8 0 0
+      379  24 8 0 4
+      432  26 8 0 4
+OBJETOS ANIMADOS     peca_10A_6185
+
+TILES (origem na ROM)
+  0x23A000  848 -> 1568 bytes, 49 tiles, nemesis, destino 0x0020
+  0x255B18  3902 -> 7264 bytes, 227 tiles, nemesis, destino 0x1440
+  0x256A56  607 -> 2560 bytes, 80 tiles, nemesis, destino 0x30A0

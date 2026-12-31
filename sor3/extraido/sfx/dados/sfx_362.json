@@ -1,0 +1,154 @@
+{
+ "id": "362",
+ "dados": "0x1C7075",
+ "tipo": "FM",
+ "sequencia": [
+  {
+   "rom": "0x1C7077",
+   "bytes": "FA 26 C6",
+   "comando": "registro",
+   "args": [
+    38,
+    198
+   ]
+  },
+  {
+   "rom": "0x1C707A",
+   "bytes": "F0 00",
+   "comando": "instrumento",
+   "args": [
+    0
+   ]
+  },
+  {
+   "rom": "0x1C707C",
+   "bytes": "F1 13",
+   "comando": "volume",
+   "args": [
+    19
+   ]
+  },
+  {
+   "rom": "0x1C707E",
+   "bytes": "0C 24",
+   "comando": "nota",
+   "args": [
+    12,
+    2,
+    4
+   ]
+  },
+  {
+   "rom": "0x1C7080",
+   "bytes": "FD",
+   "comando": "ligadura",
+   "args": []
+  },
+  {
+   "rom": "0x1C7081",
+   "bytes": "F5 09 00",
+   "comando": "repete_inicio",
+   "args": []
+  },
+  {
+   "rom": "0x1C7084",
+   "bytes": "03 24",
+   "comando": "nota",
+   "args": [
+    3,
+    2,
+    4
+   ]
+  },
+  {
+   "rom": "0x1C7086",
+   "bytes": "FD",
+   "comando": "ligadura",
+   "args": []
+  },
+  {
+   "rom": "0x1C7087",
+   "bytes": "FB FF",
+   "comando": "volume_relativo",
+   "args": [
+    -1
+   ]
+  },
+  {
+   "rom": "0x1C7089",
+   "bytes": "F6 01 0F 08 00",
+   "comando": "repete_fim",
+   "args": [
+    15
+   ]
+  },
+  {
+   "rom": "0x1C708E",
+   "bytes": "00",
+   "comando": "fim",
+   "args": []
+  }
+ ],
+ "instrumentos": {
+  "0": {
+   "rom": "0x1C708F",
+   "algoritmo": 3,
+   "realimentacao": 5,
+   "operadores": [
+    {
+     "operador": 1,
+     "DT": 0,
+     "MUL": 1,
+     "TL": 25,
+     "KS": 0,
+     "AR": 23,
+     "AM": 1,
+     "DR": 0,
+     "SR": 1,
+     "SL": 10,
+     "RR": 10
+    },
+    {
+     "operador": 2,
+     "DT": 0,
+     "MUL": 2,
+     "TL": 18,
+     "KS": 1,
+     "AR": 24,
+     "AM": 1,
+     "DR": 0,
+     "SR": 23,
+     "SL": 10,
+     "RR": 15
+    },
+    {
+     "operador": 3,
+     "DT": 0,
+     "MUL": 8,
+     "TL": 28,
+     "KS": 2,
+     "AR": 24,
+     "AM": 1,
+     "DR": 0,
+     "SR": 18,
+     "SL": 15,
+     "RR": 9
+    },
+    {
+     "operador": 4,
+     "DT": 0,
+     "MUL": 1,
+     "TL": 5,
+     "KS": 1,
+     "AR": 26,
+     "AM": 1,
+     "DR": 11,
+     "SR": 0,
+     "SL": 1,
+     "RR": 12
+    }
+   ],
+   "bytes": "01 08 02 01 19 1C 12 05 17 98 58 5A 80 80 80 8B 01 12 17 00 AA F9 AF 1C 2B"
+  }
+ }
+}

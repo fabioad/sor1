@@ -1,0 +1,80 @@
+{
+ "nome": "Historia 11: abertura: Wood Oak City",
+ "codigo": [
+  "0x045F38-0x045FBA",
+  "0x046A52-0x046AAE"
+ ],
+ "arte": [
+  {
+   "rom": "0x255B18",
+   "fim": "0x256A56",
+   "comprimido": 3902,
+   "tamanho": 7264,
+   "destino": "0x00A2",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x256A56",
+   "fim": "0x256CB5",
+   "comprimido": 607,
+   "tamanho": 2560,
+   "destino": "0x0185",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x256CB6",
+   "fim": "0x257329",
+   "comprimido": 1651,
+   "tamanho": 5856,
+   "destino": "0x01D5",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x2841DA",
+   "fim": "0x285522",
+   "comprimido": 4936,
+   "tamanho": 9600,
+   "destino": "0x0020",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x2580AC",
+   "fim": "0x258150",
+   "palavras": 304,
+   "base": "20A2",
+   "destino": "RAM FF1000",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x258150",
+   "fim": "0x25819C",
+   "palavras": 288,
+   "base": "40A2",
+   "destino": "RAM FF1800",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x2581C6",
+   "fim": "0x2582A8",
+   "palavras": 336,
+   "base": "21D5",
+   "destino": "RAM FF2000",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x2582A8",
+   "fim": "0x2582F2",
+   "palavras": 336,
+   "base": "41D5",
+   "destino": "RAM FF2800",
+   "formato": "enigma"
+  }
+ ],
+ "paletas": [],
+ "sons": [
+  "35A"
+ ]
+}

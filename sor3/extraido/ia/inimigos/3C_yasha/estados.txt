@@ -1,0 +1,224 @@
+Yasha (tipo 3C) - maquina de estados
+Rotina: 0x1B4BC (ponteiro em 0x22F0A); tabela de estados: 0x1B4CE, 38 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Mesmo codigo de: Onihime.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DECIDE E ANDA  (0x1B890)
+    Onihime e Yasha dividem o mesmo codigo; $CC guarda a irma. Taticas 11 e 12 sao so delas.
+    quadros vistos: 3267; duracao mediana 44 quadros; animacoes: 02 00 34
+    vai para: 1E (52x), 16 (29x), 42 (18x), 04 (12x), 40 (4x), 0A (3x), 06 (3x), 3A (2x)
+    tempos (quadros): $d0=2
+
+04  ATINGIDO  (0x1B566)
+    Chama a rotina comum e, antes, limpa o que estava combinado com a irma.
+    quadros vistos: 180; duracao mediana 18 quadros; animacoes: 12 10
+    vai para: 02 (11x), 0A (4x), 0C (2x), 06 (2x)
+
+06  MORRENDO  (0x1CB52)
+    A luta so termina quando a segunda cai: apaga a trava de fim se a irma ainda vive.
+    quadros vistos: 483; duracao mediana 241 quadros; animacoes: 14 16
+    vai para: 08 (7x)
+
+08  MORTA PISCANDO  (0x1B576)
+    Chama a rotina comum e, antes, limpa o que estava combinado com a irma.
+    quadros vistos: 285; animacoes: 16
+
+0A  DERRUBADA  (0x1B586)
+    Chama a rotina comum e, antes, limpa o que estava combinado com a irma.
+    quadros vistos: 349; duracao mediana 84 quadros; animacoes: 14 16 18 30
+    vai para: 02 (9x), 20 (1x), 16 (1x)
+
+0C  AGARRADA DE FRENTE  (0x1B596)
+    Chama a rotina comum e, antes, limpa o que estava combinado com a irma.
+    quadros vistos: 20; duracao mediana 14 quadros; animacoes: 0C
+    vai para: 04 (2x), 06 (1x)
+
+0E  AGARRADA POR TRAS  (0x1B5A6)
+    Chama a rotina comum e, antes, limpa o que estava combinado com a irma.
+    quadros vistos: 3; duracao mediana 8 quadros; animacoes: 0E
+    vai para: 12 (1x)
+
+10  ARREMESSADA A  (0x1B5B6)
+    Chama a rotina comum e, antes, limpa o que estava combinado com a irma.
+
+12  ARREMESSADA B  (0x1B5C6)
+    Chama a rotina comum e, antes, limpa o que estava combinado com a irma.
+    quadros vistos: 8; duracao mediana 20 quadros; animacoes: 30
+    vai para: 0A (1x)
+
+14  ENTRADA  (0x1B5D6)
+    Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.
+    codigo: 22
+    tempos (quadros): $30=4
+
+16  SALTO  (0x1C1C6)
+    Salta (04) por cima do alvo.
+    quadros vistos: 335; duracao mediana 20 quadros; animacoes: 04 08
+    vai para: 18 (41x), 46 (1x)
+
+18  GIRO NO AR  (0x1C20E)
+    Bola giratoria (4A); acertou, termina no chute (24).
+    quadros vistos: 324; duracao mediana 14 quadros; animacoes: 4A 62
+    vai para: 24 (26x), 02 (14x), 1E (1x)
+    codigo: 24
+
+1A  AGARRA DE FRENTE  (0x1C374)
+    Segura (08), grito 213.
+    codigo: 28
+    sons: 213
+
+1C  AGARRA POR TRAS  (0x1C3D8)
+    Segura pelas costas (0A).
+    codigo: 26
+    sons: 213
+
+1E  MORTAL COM CHUTE  (0x1C28C)
+    Mortal de ataque (48).
+    quadros vistos: 1494; duracao mediana 55 quadros; animacoes: 48
+    vai para: 20 (67x), 04 (3x)
+    codigo: 20
+
+20  CAI AGACHADA  (0x1C314)
+    Pouso (06).
+    quadros vistos: 370; duracao mediana 14 quadros; animacoes: 06
+    vai para: 02 (53x), 1E (11x), 16 (4x)
+    codigo: 02
+
+22  ENTRADA  (0x1B7B0)
+    Agachada (06) ate a paleta e o nome aparecerem.
+    quadros vistos: 556; duracao mediana 199 quadros; animacoes: 00
+    vai para: 16 (6x), 02 (1x)
+    tempos (quadros): $5c=60
+
+24  CHUTE  (0x1C32C)
+    (4C)
+    quadros vistos: 214; duracao mediana 20 quadros; animacoes: 4C
+    vai para: 02 (20x), 1E (6x), 06 (1x)
+
+26  ARREMESSA PARA TRAS  (0x1C442)
+    Suplex (4E).
+    codigo: 02
+
+28  ARREMESSA ROLANDO  (0x1C442)
+    Rola com o jogador (50).
+    codigo: 02
+
+2A  CARREGA A ENERGIA  (0x1C44E)
+    Agacha (52) e, no fim, cria a rajada (objeto 8E, estado 2C), grito 213.
+    codigo: 2E
+    sons: 213
+    cria objetos: 8E
+
+2C  RAJADA  (0x1C50E)
+    Nao e ela: e a rajada. Sai a 14 px por quadro, freia 0,25 por quadro ate 2 px, e some fora da tela.
+
+2E  SOLTA A RAJADA  (0x1C572)
+    Pisca (58) enquanto a rajada existir.
+    codigo: 02
+
+30  CARREGA A FORTE  (0x1C5B4)
+    Versao forte (54): a rajada sai a 17,6 px por quadro com 4 bolas girando.
+    codigo: 32
+    cria objetos: 8E
+
+32  SOLTA A FORTE  (0x1C7A2)
+    Brilha (5C) ate a rajada sumir.
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $54 -32
+
+34  RAJADA FORTE  (0x1C718)
+    A rajada forte: pisca e freia 0,375 por quadro.
+
+36  BOLAS DA RAJADA  (0x1C81C)
+    As 4 bolas: sobem e descem pela tabela de seno 0x1C872 (64 passos).
+
+38  ARREMESSO DUPLO  (0x1C902)
+    Uma segura e a outra bate (56).
+    codigo: 4C
+    sons: 213
+    tempos (quadros): $d0=60
+
+3A  LANCADA PELA IRMA  (0x1C96C)
+    No quadro 3 a irma a joga.
+    quadros vistos: 33; duracao mediana 42 quadros; animacoes: 04
+    vai para: 3C (2x)
+
+3C  SOBE NA IRMA  (0x1C9AE)
+    Rotina curta de apoio.
+    quadros vistos: 2; duracao mediana 3 quadros; animacoes: 04
+    vai para: 3E (2x)
+    codigo: 3E
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c +2
+
+3E  SALTA DA IRMA  (0x1C9F4)
+    Pega impulso nas maos da irma: X 1,75, Z -8, e entra no salto (16).
+    quadros vistos: 6; duracao mediana 7 quadros; animacoes: 08
+    vai para: 16 (1x), 0A (1x)
+    codigo: 16
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 -1.75, $4c -8
+
+40  ESPERA A IRMA  (0x1C7DC)
+    Invisivel para a mira ate a irma terminar.
+    quadros vistos: 87; duracao mediana 56 quadros; animacoes: 02
+    vai para: 02 (4x)
+    codigo: 02
+
+42  SEGURA A IRMA  (0x1CB82)
+    (60)
+    quadros vistos: 171; duracao mediana 29 quadros; animacoes: 60 04
+    vai para: 02 (13x), 0A (2x), 04 (2x), 16 (1x)
+
+44  VIRA BOLA  (0x1CA60)
+    Enrola (50) no ar.
+    quadros vistos: 5; duracao mediana 12 quadros; animacoes: 50
+    vai para: 46 (1x)
+    codigo: 46
+
+46  BOLA ALTERNADA  (0x1CA98)
+    Alterna 50 e 52 ate parar.
+    quadros vistos: 9; duracao mediana 13 quadros; animacoes: 4A 52
+    vai para: 44 (1x), 24 (1x)
+    codigo: 44
+
+48  ARREMESSADA POR ELA  (0x1CB00)
+    Voo com gravidade guardada em $C6.
+
+4A  NADA  (0x1CBB6)
+    Rotina vazia: volta sem fazer nada.
+
+4C  PAUSA  (0x1C948)
+    Encara o alvo por 60 quadros.
+
+Parametros por nivel de IA: 0x1B6D0, 32 bytes por nivel, niveis 0 a 5 (ver ../../parametros.txt).
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    48.2: caixa 01 ( -44, 24, -32, 40)  dano 0
+    48.3: caixa 02 ( -52, 28,-124, 36)  dano 0
+    48.4: caixa 03 (  32, 32,-116, 24)  dano 0
+    4A.0: caixa 05 ( -19, 40, -61, 48)  dano 0
+    4A.1: caixa 06 ( -16, 48, -66, 40)  dano 0
+    4A.2: caixa 07 ( -20, 40, -78, 48)  dano 0
+    4A.3: caixa 08 ( -32, 48, -65, 40)  dano 0
+    4C.0: caixa 04 ( -56, 72, -56, 24)  dano 8 derruba
+    50.0: caixa 05 ( -19, 40, -61, 48)  dano 0
+    50.1: caixa 06 ( -16, 48, -66, 40)  dano 0
+    50.2: caixa 07 ( -20, 40, -78, 48)  dano 0
+    50.3: caixa 08 ( -32, 48, -65, 40)  dano 0
+    50.4: caixa 05 ( -19, 40, -61, 48)  dano 0
+    50.5: caixa 06 ( -16, 48, -66, 40)  dano 0
+    50.6: caixa 07 ( -20, 40, -78, 48)  dano 0
+    50.7: caixa 08 ( -32, 48, -65, 40)  dano 0
+    52.0: caixa 05 ( -19, 40, -61, 48)  dano 0
+    52.1: caixa 06 ( -16, 48, -66, 40)  dano 0
+    52.2: caixa 07 ( -20, 40, -78, 48)  dano 0
+    52.3: caixa 08 ( -32, 48, -65, 40)  dano 0
+    54.0: caixa 04 ( -56, 72, -56, 24)  dano 10 derruba
+    56.0: caixa 04 ( -56, 72, -56, 24)  dano 4
+    58.0: caixa 04 ( -56, 72, -56, 24)  dano 4
+    5A.0: caixa 04 ( -56, 72, -56, 24)  dano 4
+    5C.0: caixa 04 ( -56, 72, -56, 24)  dano 4
+    5E.0: caixa 04 ( -56, 72, -56, 24)  dano 4
+    60.0: caixa 04 ( -56, 72, -56, 24)  dano 4
+    62.0: caixa 04 ( -56, 72, -56, 24)  dano 6 derruba
+    62.1: caixa 04 ( -56, 72, -56, 24)  dano 6 derruba

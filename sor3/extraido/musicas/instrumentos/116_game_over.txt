@@ -1,0 +1,27 @@
+instrumento 0  (0x1C14FE)  algoritmo 4  realimentacao 0
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31 10 14  8 15  23  2   0  0  0
+  2   31 10 10  8  4   8  0   0  0  0
+  3   31 17 14  8 15   7  2   1  0  0
+  4   31 20 14  8 15  16  0   2  0  0
+
+instrumento 1  (0x1C1517)  algoritmo 2  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  3  0  30  0   2  3  0
+  2   31  0  0  3  0  30  0   1  7  0
+  3   31  0  0  3  0  20  0   2  7  0
+  4   31  0  1  7  0  16  0   1  4  0
+
+instrumento 2  (0x1C1530)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31 31  5 15  2   0  0  15  1  0
+  2   19 17 19 15  5   9  0   9  7  0
+  3   31 11 31 15 10   4  0  15  3  0
+  4   31 22 31 15  8  10  0  15  3  0
+
+instrumento 4  (0x1C1562)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  8  0  14  0  15  3  0
+  2   31 15 17 12  2  17  0   0  3  0
+  3   31 24  0  8 11  19  0   0  3  0
+  4   31 19 16 12  2   0  0   0  3  0

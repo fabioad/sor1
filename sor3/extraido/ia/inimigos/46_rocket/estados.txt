@@ -1,0 +1,245 @@
+Rocket / Jet (tipo 46) (tipo 46) - maquina de estados
+Rotina: 0x1F07E (ponteiro em 0x22F1E); tabela de estados: 0x1F090, 43 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Mesmo codigo de: Jet.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DECIDE E VOA  (0x1F464)
+    Jet, nunca pisa no chao. Flutua, circunda o alvo e escolhe rasante (1E), agarrao (28) ou subida (38). Rocket (46) usa a mesma rotina.
+    quadros vistos: 11068; duracao mediana 293 quadros; animacoes: 00 08 0A
+    vai para: 0A (25x), 1E (20x), 04 (10x), 24 (7x), 26 (3x), 06 (1x)
+    codigo: 0A 38 1E 24 28 44
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -3, $4c +1, $4c +0.5
+    tempos (quadros): $d0=2, $d0=30, $d0=7168
+
+04  ATINGIDO  (0x24208)
+    Levou golpe: toca o dano (10 ou 12), anda para tras e desconta a energia. Golpe que derruba leva a 0A ou 06; se foi agarrado, 0C; senao volta para 02. Rotina comum.
+    quadros vistos: 161; duracao mediana 29 quadros; animacoes: 12
+    vai para: 06 (7x), 0A (5x), 02 (3x)
+    codigo: 02 0C
+
+06  MORRENDO  (0x20BA0)
+    Perde altura girando e cai.
+    quadros vistos: 473; duracao mediana 17 quadros; animacoes: 14 16
+    vai para: 08 (34x), 02 (1x)
+
+08  EXPLODE  (0x20914)
+    Rotina curta de apoio.
+    quadros vistos: 1359; animacoes: 16
+
+0A  DERRUBADO NO AR  (0x1F940)
+    Cai um pouco (14), recupera (1E) e volta a voar.
+    quadros vistos: 633; duracao mediana 40 quadros; animacoes: 14
+    vai para: 06 (22x), 18 (20x)
+    codigo: 18 06 02
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75, $48 +0.25, $4c +0.125, $4c +0.5
+    tempos (quadros): $5c=50, $d0=16, $5c=30
+
+0C  AGARRADO DE FRENTE  (0x2481A)
+    Preso pelo jogador (0C). A posicao vem do jogador; cada joelhada desconta energia. Solta-se se o jogador larga, apanha ou o tempo acaba. Rotina comum.
+    codigo: 10 02
+
+0E  AGARRADO POR TRAS  (0x2017E)
+    Solta-se acelerando o jato.
+    codigo: 12 10 30 02
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 +1, $4c -0.5
+    tempos (quadros): $5c=10
+
+10  ARREMESSADO A  (0x2496A)
+    Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.
+    codigo: 0A
+
+12  ARREMESSADO B  (0x24C28)
+    Segunda forma do arremesso (para tras). Rotina comum.
+    codigo: 0A
+
+14  ENTRADA  (0x1F13C)
+    Escolhe chegar voando reto (36), subindo (34) ou deitado (4E) a 6 ou 8 px por quadro.
+    codigo: 54 36 34 4E
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 +6, $48 +8
+    tempos (quadros): $30=8
+
+16  RASANTE  (0x1FE7C)
+    Voa deitado em linha reta (48).
+    quadros vistos: 126; duracao mediana 34 quadros; animacoes: 48
+    vai para: 0A (7x), 02 (3x)
+    codigo: 02
+
+18  RECUPERA NO AR  (0x1FB8A)
+    Freia com o jato (1E) e recua por 20 quadros.
+    quadros vistos: 33; duracao mediana 5 quadros; animacoes: 1E
+    vai para: 02 (20x)
+    codigo: 02
+    tempos (quadros): $d0=20
+
+1A  AGARROU  (0x1FFA2)
+    Segura (08) e sobe (2A) a 4 px por quadro.
+    codigo: 2A 02
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -4
+
+1C  AGARROU POR TRAS  (0x1FFA2)
+    Mesma rotina de 1A.
+    codigo: 2A 02
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -4
+
+1E  ACERTA ALTURA  (0x1FC30)
+    Ajusta a altura (0A).
+    quadros vistos: 303; duracao mediana 18 quadros; animacoes: 0A
+    vai para: 20 (11x), 04 (5x), 0A (3x), 06 (2x)
+    codigo: 20
+
+20  MERGULHO  (0x1FC84)
+    Mergulha (4A); pode emendar 3C ou 3E.
+    quadros vistos: 157; duracao mediana 38 quadros; animacoes: 4A
+    vai para: 02 (9x), 0A (2x)
+    codigo: 02 3E 3C
+    tempos (quadros): $d0=20, $d0=4, $d0=10
+
+22  CAI  (0x1FDD4)
+    Rotina curta de apoio.
+    codigo: 02
+
+24  DESCE PARA ATACAR  (0x1FDF6)
+    (06)
+    quadros vistos: 25; duracao mediana 7 quadros; animacoes: 06
+    vai para: 26 (7x)
+    codigo: 26
+
+26  IMPULSO  (0x1FE32)
+    (40), 40 quadros.
+    quadros vistos: 21; duracao mediana 5 quadros; animacoes: 40
+    vai para: 16 (10x)
+    codigo: 16
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 +1
+    tempos (quadros): $d0=40
+
+28  TENTA AGARRAR  (0x1FECE)
+    Avanca baixo (06) por 15 quadros; encostou, agarra (1A).
+    codigo: 26 0C
+    tempos (quadros): $d0=15
+
+2A  SOBE COM O JOGADOR  (0x1FFE4)
+    (08)
+    codigo: 2C
+
+2C  DESCE E SOLTA  (0x20024)
+    (06) solta o jogador do alto; 20 quadros invencivel.
+    codigo: 0A 2E
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 +4
+    tempos (quadros): $5c=20
+
+2E  VAI EMBORA SUBINDO  (0x20108)
+    (1C)
+    codigo: 32
+    tempos (quadros): $d0=240
+
+30  SOBE ATACANDO  (0x202B0)
+    Rotina curta de apoio.
+
+32  FLUTUA LONGE  (0x20164)
+    (00) 240 quadros.
+    codigo: 02
+
+34  ENTRADA SUBINDO  (0x2030E)
+    Sobe de baixo da tela.
+    quadros vistos: 8637; duracao mediana 1378 quadros; animacoes: 00
+    vai para: 02 (14x)
+    codigo: 02
+
+36  ENTRADA RETA  (0x2037C)
+    Rotina curta de apoio.
+    quadros vistos: 970; duracao mediana 120 quadros; animacoes: 00
+    vai para: 02 (16x), 06 (3x), 1E (1x)
+    codigo: 02
+
+38  SOBE PARA O GIRO  (0x20444)
+    (0A)
+    codigo: 3A
+
+3A  GIRO DE CABECA  (0x20498)
+    Broca de cabeca para baixo (52).
+    tempos (quadros): $d0=20
+
+3C  PARA E VIRA  (0x20520)
+    (38)
+    codigo: 16 20
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 +1
+    tempos (quadros): $d0=40
+
+3E  MIRA O LASER  (0x205BA)
+    (42)
+    codigo: 40
+    tempos (quadros): $d0=60
+
+40  DISPARA  (0x205FA)
+    Arma nas maos (50): cria o tiro (42).
+
+42  TIRO  (0x206B8)
+    A bola de energia (54).
+    codigo: apaga o objeto
+
+44  SOLTA BOMBAS  (0x206DE)
+    Rotina curta de apoio.
+
+46  BOMBA A  (0x207B8)
+    Rotina curta de apoio.
+    codigo: 48
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c +2
+
+48  BOMBA B  (0x2081C)
+    A bomba (56) caindo.
+    codigo: 4A e apaga o objeto
+
+4A  BOMBA C  (0x20856)
+    (58)
+    codigo: 4C e apaga o objeto
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -0.5
+
+4C  BOMBA SOME  (0x20896)
+    Rotina curta de apoio.
+    codigo: apaga o objeto
+
+4E  ENTRADA DE CHEFE A  (0x203A4)
+    Cruza a tela deitado (48).
+    codigo: 50
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c +2
+
+50  ENTRADA DE CHEFE B  (0x203EE)
+    Para no alto (00).
+    codigo: 52
+    tempos (quadros): $d0=180
+
+52  ENTRADA DE CHEFE C  (0x20418)
+    180 quadros e comeca.
+    codigo: 02
+
+54  ROCKET NA ESTEIRA  (0x209B8)
+    Rocket parado (08) ate o jogador chegar.
+    quadros vistos: 4573; animacoes: 08 1A
+
+56  APAGA  (0x2097A)
+    Rotina curta de apoio.
+    codigo: apaga o objeto
+
+Nao usa a tabela de parametros $E0-$FF: os numeros estao escritos no codigo.
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    48.0: caixa 0A (  32, 64, -48, 48)  dano 10 derruba
+    48.1: caixa 0A (  32, 64, -48, 48)  dano 10 derruba
+    48.2: caixa 0A (  32, 64, -48, 48)  dano 10 derruba
+    48.3: caixa 0A (  32, 64, -48, 48)  dano 10 derruba
+    48.4: caixa 0A (  32, 64, -48, 48)  dano 10 derruba
+    48.5: caixa 0A (  32, 64, -48, 48)  dano 10 derruba
+    48.6: caixa 0A (  32, 64, -48, 48)  dano 10 derruba
+    48.7: caixa 0A (  32, 64, -48, 48)  dano 10 derruba
+    48.8: caixa 0A (  32, 64, -48, 48)  dano 10 derruba
+    48.9: caixa 0A (  32, 64, -48, 48)  dano 10 derruba
+    48.10: caixa 0A (  32, 64, -48, 48)  dano 10 derruba
+    48.11: caixa 0A (  32, 64, -48, 48)  dano 10 derruba
+    4A.0: caixa 0C (   0,  0,   0,  0)  dano 10 derruba
+    4A.1: caixa 0C (   0,  0,   0,  0)  dano 10 derruba
+    4C.0: caixa 07 (  20, 20, -48, 24)  dano 10
+    4E.0: caixa 07 (  20, 20, -48, 24)  dano 10
+    4E.1: caixa 07 (  20, 20, -48, 24)  dano 10

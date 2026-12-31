@@ -1,0 +1,136 @@
+musica 116  game over
+cabecalho 0x1C13D5   instrumentos 0x1C14FE
+
+===== FM1  inicio 0x1C1409  volta nenhuma  256 quadros  24 notas
+  1C1409  F0 00                  instrumento 0
+  1C140B  F1 10                  volume 16
+  1C140D  F5 0A 00               repete_inicio
+  1C1410  10 34                  nota E3 por 16 quadros
+  1C1412  08 34                  nota E3 por 8 quadros
+  1C1414  08 34                  nota E3 por 8 quadros
+  1C1416  F6 08 08 09 00         repete_fim 8 vezes
+  1C141B  00                     fim
+
+===== FM2  inicio 0x1C141C  volta nenhuma  256 quadros  10 notas
+  1C141C  F0 01                  instrumento 1
+  1C141E  F1 0E                  volume 14
+  1C1420  F3 03                  quantizacao 3
+  1C1422  08 34                  nota E3 por 8 quadros
+  1C1424  08 34                  nota E3 por 8 quadros
+  1C1426  08 34                  nota E3 por 8 quadros
+  1C1428  88                     pausa de 8 quadros
+  1C1429  08 32                  nota D3 por 8 quadros
+  1C142B  08 34                  nota E3 por 8 quadros
+  1C142D  88                     pausa de 8 quadros
+  1C142E  7F 39                  nota A3 por 127 quadros
+  1C1430  FD                     ligadura
+  1C1431  29 39                  nota A3 por 41 quadros
+  1C1433  08 44                  nota E4 por 8 quadros
+  1C1435  08 44                  nota E4 por 8 quadros
+  1C1437  08 44                  nota E4 por 8 quadros
+  1C1439  08 44                  nota E4 por 8 quadros
+  1C143B  00                     fim
+
+===== FM3  inicio 0x1C143C  volta nenhuma  256 quadros  32 notas
+  1C143C  F0 02                  instrumento 2
+  1C143E  F1 0F                  volume 15
+  1C1440  F3 00                  quantizacao 0
+  1C1442  F5 1C 00               repete_inicio
+  1C1445  08 50                  nota C5 por 8 quadros
+  1C1447  FB FD                  volume_relativo -3
+  1C1449  08 50                  nota C5 por 8 quadros
+  1C144B  08 50                  nota C5 por 8 quadros
+  1C144D  08 50                  nota C5 por 8 quadros
+  1C144F  08 50                  nota C5 por 8 quadros
+  1C1451  FB 03                  volume_relativo 3
+  1C1453  08 50                  nota C5 por 8 quadros
+  1C1455  FB FD                  volume_relativo -3
+  1C1457  08 50                  nota C5 por 8 quadros
+  1C1459  08 50                  nota C5 por 8 quadros
+  1C145B  FB 03                  volume_relativo 3
+  1C145D  F6 04 04 1B 00         repete_fim 4 vezes
+  1C1462  00                     fim
+
+===== PSG1  inicio 0x1C1463  volta nenhuma  0 quadros  0 notas
+  1C1463  00                     fim
+
+===== PSG2  inicio 0x1C1464  volta nenhuma  1536 quadros  0 notas
+  1C1464  F5 06 00               repete_inicio
+  1C1467  EF                     pausa de 111 quadros
+  1C1468  91                     pausa de 17 quadros
+  1C1469  F6 0C 0C 05 00         repete_fim 12 vezes
+  1C146E  00                     fim
+
+===== PSG3  inicio 0x1C146F  volta nenhuma  0 quadros  0 notas
+  1C146F  F1 0F                  volume 15
+  1C1471  F0 00                  envelope 0
+  1C1473  F1 08                  volume 8
+  1C1475  00                     fim
+
+===== FM4  inicio 0x1C1477  volta nenhuma  256 quadros  10 notas
+  1C1477  F0 01                  instrumento 1
+  1C1479  F1 0C                  volume 12
+  1C147B  F2 04 00 00            desafinacao 4 0
+  1C147F  F3 03                  quantizacao 3
+  1C1481  08 2B                  nota B2 por 8 quadros
+  1C1483  08 2B                  nota B2 por 8 quadros
+  1C1485  08 2B                  nota B2 por 8 quadros
+  1C1487  88                     pausa de 8 quadros
+  1C1488  08 29                  nota A2 por 8 quadros
+  1C148A  08 2B                  nota B2 por 8 quadros
+  1C148C  88                     pausa de 8 quadros
+  1C148D  7F 34                  nota E3 por 127 quadros
+  1C148F  FD                     ligadura
+  1C1490  29 34                  nota E3 por 41 quadros
+  1C1492  08 3B                  nota B3 por 8 quadros
+  1C1494  08 3B                  nota B3 por 8 quadros
+  1C1496  08 3B                  nota B3 por 8 quadros
+  1C1498  08 3B                  nota B3 por 8 quadros
+  1C149A  00                     fim
+
+===== FM5  inicio 0x1C149B  volta nenhuma  208 quadros  2 notas
+  1C149B  F0 03                  instrumento 3
+  1C149D  F1 11                  volume 17
+  1C149F  FA 85 6F               registro 85 = 6F
+  1C14A2  F4 00 01 01 B0 FF FA   vibrato 0 1 1 -80 250
+  1C14A9  F5 19 00               repete_inicio
+  1C14AC  A0                     pausa de 32 quadros
+  1C14AD  F0 03                  instrumento 3
+  1C14AF  FA 85 82               registro 85 = 82
+  1C14B2  B0                     pausa de 48 quadros
+  1C14B3  FE 0E 00               sai_na_ultima
+  1C14B6  F0 04                  instrumento 4
+  1C14B8  FB FC                  volume_relativo -4
+  1C14BA  10 50                  nota C5 por 16 quadros
+  1C14BC  FB 04                  volume_relativo 4
+  1C14BE  10 50                  nota C5 por 16 quadros
+  1C14C0  90                     pausa de 16 quadros
+  1C14C1  F6 02 02 18 00         repete_fim 2 vezes
+  1C14C6  00                     fim
+
+===== DAC  inicio 0x1C14C8  volta nenhuma  256 quadros  18 notas
+  1C14C8  FA 26 C5               registro 26 = C5
+  1C14CB  F1 66                  volume 102
+  1C14CD  F5 24 00               repete_inicio
+  1C14D0  F0 01                  amostra 1
+  1C14D2  18 00                  toca a amostra por 24 quadros
+  1C14D4  08 00                  toca a amostra por 8 quadros
+  1C14D6  F0 02                  amostra 2
+  1C14D8  10 00                  toca a amostra por 16 quadros
+  1C14DA  F0 01                  amostra 1
+  1C14DC  18 00                  toca a amostra por 24 quadros
+  1C14DE  F0 01                  amostra 1
+  1C14E0  08 00                  toca a amostra por 8 quadros
+  1C14E2  10 00                  toca a amostra por 16 quadros
+  1C14E4  F0 02                  amostra 2
+  1C14E6  FE 0A 00               sai_na_ultima
+  1C14E9  10 00                  toca a amostra por 16 quadros
+  1C14EB  F0 01                  amostra 1
+  1C14ED  0C 00                  toca a amostra por 12 quadros
+  1C14EF  84                     pausa de 4 quadros
+  1C14F0  F6 02 02 23 00         repete_fim 2 vezes
+  1C14F5  08 00                  toca a amostra por 8 quadros
+  1C14F7  08 00                  toca a amostra por 8 quadros
+  1C14F9  08 00                  toca a amostra por 8 quadros
+  1C14FB  08 00                  toca a amostra por 8 quadros
+  1C14FD  00                     fim

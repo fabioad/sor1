@@ -1,0 +1,20 @@
+efeito 342  pes tocando o chao
+dados 0x1C67B9  canal FM3  duracao da sequencia 4 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C67BB  F0 00                  instrumento 0
+  1C67BD  F7 64 00 00 64         canal3_especial 100 0 0 100
+  1C67C2  FA 46 0A               registro 46 = 0A
+  1C67C5  F1 11                  volume 17
+  1C67C7  01 20                  nota C2 por 1 quadros
+  1C67C9  81                     pausa de 1 quadros
+  1C67CA  01 3B                  nota B3 por 1 quadros
+  1C67CC  81                     pausa de 1 quadros
+  1C67CD  00                     fim
+
+instrumento 0  (0x1C67CE)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0 15  0   0  0  15  4  1
+  2   31 19 14 15  3   0  0  10  4  1
+  3   31 21  0 15 11   0  0   2  1  1
+  4   31 17 17 15  2   0  0   0  7  1

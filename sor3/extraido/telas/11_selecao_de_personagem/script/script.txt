@@ -1,0 +1,26 @@
+SELECAO DE PERSONAGEM (MODOS 14 E 16)
+=====================================
+
+ENTRADA   menu
+SAIDA     modo 38 (terminal); se a fase inicial nao for a primeira, modo 28; BATTLE vai ao modo 30
+MUSICA    114
+ - Ordem na tela Axel, Blaze, Sammy, Zan e, escondida, Victy. Tabela 0x48E22: 6, 8, A, 4, C.
+ - $FF8850 cursor do jogador 1, $FF8854 do jogador 2, $FF8814/15 escolha feita.
+ - Os retratos sao os mesmos das falas, 36 tiles por rosto, montados na RAM com o remendo de
+   boca e olhos (0x48686) e mandados por DMA (ver ../../../motor/dados/retratos).
+ - O boneco e um objeto comum: anda e faz a pose com as animacoes da propria fase (ver animacoes/).
+ - $FF8856 = 2 e a escolha do cenario do BATTLE (0x485B4), so depois dos dois personagens.
+SEGREDOS   $FF88EF libera a Victy; $FF88F0 deixa repetir personagem.
+
+MEDIDO NO EMULADOR   375 quadros gravados em tela.gif
+OBJETOS ANIMADOS     axel_04CE, blaze_04CE, sammy_04CE, tipo_11A_0132
+
+TILES (origem na ROM)
+  0x26CDB8  1142 -> 2144 bytes, 67 tiles, nemesis, destino 0x00B5
+  0x26AC9E  926 -> 1856 bytes, 58 tiles, nemesis, destino 0x1F00
+  0x26B03C  751 -> 2144 bytes, 67 tiles, nemesis, destino 0x2640
+  0x26B32C  4861 -> 8288 bytes, 259 tiles, nemesis, destino 0x3000
+  0x2F2276  2444 -> 4544 bytes, 142 tiles, nemesis, destino 0x4C00
+
+SONS CITADOS NO CODIGO
+  114 358 362 357

@@ -1,0 +1,181 @@
+{
+ "nome": "Opcoes (modos 1C e 1E)",
+ "codigo": [
+  "0x000760-0x00180C"
+ ],
+ "arte": [
+  {
+   "rom": "0x26CDB8",
+   "fim": "0x26D22E",
+   "comprimido": 1142,
+   "tamanho": 2144,
+   "destino": "0xD6A0",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x26B32C",
+   "fim": "0x26C629",
+   "comprimido": 4861,
+   "tamanho": 8288,
+   "destino": "0x3000",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x2F2276",
+   "fim": "0x2F2C02",
+   "comprimido": 2444,
+   "tamanho": 4544,
+   "destino": "0x4C00",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x000864",
+   "largura": 8,
+   "altura": 1,
+   "destino": "VRAM 0x0000",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x00087A",
+   "largura": 9,
+   "altura": 1,
+   "destino": "VRAM 0xC428",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x000D06",
+   "largura": 3,
+   "altura": 1,
+   "destino": "VRAM 0xC62C",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x000DD6",
+   "largura": 2,
+   "altura": 1,
+   "destino": "VRAM 0xC72C",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x000ED2",
+   "largura": 5,
+   "altura": 1,
+   "destino": "VRAM 0xC82C",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x001198",
+   "largura": 7,
+   "altura": 1,
+   "destino": "VRAM 0xC192",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x001198",
+   "largura": 9,
+   "altura": 1,
+   "destino": "VRAM 0xC292",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x001198",
+   "largura": 9,
+   "altura": 1,
+   "destino": "VRAM 0xC392",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x001198",
+   "largura": 9,
+   "altura": 1,
+   "destino": "VRAM 0xC492",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x001312",
+   "largura": 7,
+   "altura": 1,
+   "destino": "VRAM 0xC1AC",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x001312",
+   "largura": 9,
+   "altura": 1,
+   "destino": "VRAM 0xC2AC",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x001312",
+   "largura": 9,
+   "altura": 1,
+   "destino": "VRAM 0xC3AC",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x001312",
+   "largura": 9,
+   "altura": 1,
+   "destino": "VRAM 0xC4AC",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x001312",
+   "largura": 9,
+   "altura": 1,
+   "destino": "VRAM 0xC5AC",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x001312",
+   "largura": 9,
+   "altura": 1,
+   "destino": "VRAM 0xC6AC",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x001312",
+   "largura": 9,
+   "altura": 1,
+   "destino": "VRAM 0xC7AC",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x001744",
+   "largura": 9,
+   "altura": 1,
+   "destino": "VRAM 0xC1B4",
+   "formato": "word por bloco"
+  }
+ ],
+ "paletas": [
+  {
+   "rom": "0x000846",
+   "cores": {
+    "0": "000",
+    "1": "EEE",
+    "3": "6AE",
+    "8": "EAA",
+    "9": "C66",
+    "13": "0EE",
+    "14": "08E",
+    "15": "000",
+    "17": "888",
+    "19": "048",
+    "24": "666",
+    "25": "444",
+    "29": "088",
+    "30": "024",
+    "31": "000"
+   }
+  }
+ ],
+ "sons": [
+  "358",
+  "357"
+ ]
+}

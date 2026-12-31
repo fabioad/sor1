@@ -1,0 +1,27 @@
+efeito 34D  chicote da Electra
+dados 0x1C6A6C  canal FM3  duracao da sequencia 16 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C6A6E  FA 26 C6               registro 26 = C6
+  1C6A71  F0 00                  instrumento 0
+  1C6A73  F1 13                  volume 19
+  1C6A75  F7 96 FA C8 64         canal3_especial 150 250 200 100
+  1C6A7A  F5 09 00               repete_inicio
+  1C6A7D  01 19                  nota A1 por 1 quadros
+  1C6A7F  FD                     ligadura
+  1C6A80  FB FF                  volume_relativo -1
+  1C6A82  F6 01 04 08 00         repete_fim 4 vezes
+  1C6A87  F4 00 01 01 D8 FF FA   vibrato 0 1 1 -40 250
+  1C6A8E  F5 09 00               repete_inicio
+  1C6A91  02 29                  nota A2 por 2 quadros
+  1C6A93  FD                     ligadura
+  1C6A94  FB FF                  volume_relativo -1
+  1C6A96  F6 01 06 08 00         repete_fim 6 vezes
+  1C6A9B  00                     fim
+
+instrumento 0  (0x1C6A9C)  algoritmo 2  realimentacao 4
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  7  0  17  3   2  6  1
+  2   31  5  4  7  0  27  0   4  6  1
+  3   31  4  4  7  1   7  0   0  6  1
+  4   31  1  2 12 10   0  3   1  6  1

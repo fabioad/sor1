@@ -1,0 +1,57 @@
+{
+ "nome": "Selecao de cena escondida (modos 10 e 12)",
+ "codigo": [
+  "0x044FD0-0x0456BA"
+ ],
+ "arte": [
+  {
+   "rom": "0x26CDB8",
+   "fim": "0x26D22E",
+   "comprimido": 1142,
+   "tamanho": 2144,
+   "destino": "0x0000",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x26B32C",
+   "fim": "0x26C629",
+   "comprimido": 4861,
+   "tamanho": 8288,
+   "destino": "0x0100",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x2841DA",
+   "fim": "0x285522",
+   "comprimido": 4936,
+   "tamanho": 9600,
+   "destino": "0x0020",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x21DC96",
+   "fim": "0x21FDFE",
+   "comprimido": 8552,
+   "tamanho": 13408,
+   "destino": "0x3000",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x26C886",
+   "fim": "0x26CD38",
+   "palavras": 1280,
+   "base": "6100",
+   "destino": "RAM FF0000",
+   "formato": "enigma"
+  }
+ ],
+ "paletas": [],
+ "sons": [
+  "358",
+  "357"
+ ]
+}

@@ -1,0 +1,44 @@
+efeito 391  sem uso encontrado
+dados 0x1C7E4C  canal FM3  duracao da sequencia 70 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C7E4E  FA 26 C6               registro 26 = C6
+  1C7E51  F0 00                  instrumento 0
+  1C7E53  F1 09                  volume 9
+  1C7E55  F7 96 C8 5A 00         canal3_especial 150 200 90 0
+  1C7E5A  F3 00                  quantizacao 0
+  1C7E5C  FA 6E 00               registro 6E = 00
+  1C7E5F  F4 00 01 01 6E 00 01   vibrato 0 1 1 110 1
+  1C7E66  F2 02 FE 00            desafinacao -510 0
+  1C7E6A  F1 09                  volume 9
+  1C7E6C  F5 09 00               repete_inicio
+  1C7E6F  02 01                  nota C#0 por 2 quadros
+  1C7E71  FD                     ligadura
+  1C7E72  FB 01                  volume_relativo 1
+  1C7E74  F6 07 07 08 00         repete_fim 7 vezes
+  1C7E79  0C 01                  nota C#0 por 12 quadros
+  1C7E7B  F5 09 00               repete_inicio
+  1C7E7E  01 01                  nota C#0 por 1 quadros
+  1C7E80  FD                     ligadura
+  1C7E81  FB FF                  volume_relativo -1
+  1C7E83  F6 0F 0F 08 00         repete_fim 15 vezes
+  1C7E88  F1 02                  volume 2
+  1C7E8A  F5 09 00               repete_inicio
+  1C7E8D  01 01                  nota C#0 por 1 quadros
+  1C7E8F  FD                     ligadura
+  1C7E90  FB 01                  volume_relativo 1
+  1C7E92  F6 07 07 08 00         repete_fim 7 vezes
+  1C7E97  0C 01                  nota C#0 por 12 quadros
+  1C7E99  F5 09 00               repete_inicio
+  1C7E9C  01 01                  nota C#0 por 1 quadros
+  1C7E9E  FD                     ligadura
+  1C7E9F  FB FF                  volume_relativo -1
+  1C7EA1  F6 0A 0A 08 00         repete_fim 10 vezes
+  1C7EA6  00                     fim
+
+instrumento 0  (0x1C7EA7)  algoritmo 2  realimentacao 4
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  7  0  17  3   2  6  0
+  2   31  5  4  7  0  27  0   4  6  0
+  3   31  4  4  7  1   7  0   0  6  0
+  4   31  1  2 12 10   0  3   1  6  0

@@ -1,0 +1,1525 @@
+musica 10C  fase4
+cabecalho 0x1BBE84   instrumentos 0x1BCBEA
+
+===== FM1  inicio 0x1BBEB8  volta 0x1BBEBD  5376 quadros  400 notas
+  1BBEB8  FA 26 C6               registro 26 = C6
+  1BBEBB  F0 00                  instrumento 0
+         -------- a musica volta para ca
+  1BBEBD  F5 55 00               repete_inicio
+  1BBEC0  F1 12                  volume 18
+  1BBEC2  F3 07                  quantizacao 7
+  1BBEC4  0E 33                  nota D#3 por 14 quadros
+  1BBEC6  F3 02                  quantizacao 2
+  1BBEC8  07 22                  nota D2 por 7 quadros
+  1BBECA  F3 0B                  quantizacao 11
+  1BBECC  15 23                  nota D#2 por 21 quadros
+  1BBECE  F3 02                  quantizacao 2
+  1BBED0  15 29                  nota A2 por 21 quadros
+  1BBED2  0E 28                  nota G#2 por 14 quadros
+  1BBED4  F3 04                  quantizacao 4
+  1BBED6  07 36                  nota F#3 por 7 quadros
+  1BBED8  F3 00                  quantizacao 0
+  1BBEDA  07 36                  nota F#3 por 7 quadros
+  1BBEDC  F3 03                  quantizacao 3
+  1BBEDE  07 30                  nota C3 por 7 quadros
+  1BBEE0  07 38                  nota G#3 por 7 quadros
+  1BBEE2  07 38                  nota G#3 por 7 quadros
+  1BBEE4  0E 41                  nota C#4 por 14 quadros
+  1BBEE6  F3 09                  quantizacao 9
+  1BBEE8  07 3A                  nota A#3 por 7 quadros
+  1BBEEA  F4 00 01 01 F9 FF FF   vibrato 0 1 1 -7 255
+  1BBEF1  15 33                  nota D#3 por 21 quadros
+  1BBEF3  F4 01                  vibrato 1
+  1BBEF5  F3 02                  quantizacao 2
+  1BBEF7  15 2B                  nota B2 por 21 quadros
+  1BBEF9  F3 00                  quantizacao 0
+  1BBEFB  07 30                  nota C3 por 7 quadros
+  1BBEFD  F3 02                  quantizacao 2
+  1BBEFF  07 23                  nota D#2 por 7 quadros
+  1BBF01  F3 04                  quantizacao 4
+  1BBF03  07 25                  nota F2 por 7 quadros
+  1BBF05  F3 01                  quantizacao 1
+  1BBF07  0E 34                  nota E3 por 14 quadros
+  1BBF09  F3 00                  quantizacao 0
+  1BBF0B  07 3A                  nota A#3 por 7 quadros
+  1BBF0D  F3 02                  quantizacao 2
+  1BBF0F  07 37                  nota G3 por 7 quadros
+  1BBF11  F6 14 14 54 00         repete_fim 20 vezes
+  1BBF16  F5 06 00               repete_inicio
+  1BBF19  EF                     pausa de 111 quadros
+  1BBF1A  81                     pausa de 1 quadros
+  1BBF1B  F6 08 08 05 00         repete_fim 8 vezes
+  1BBF20  00                     fim
+
+===== FM2  inicio 0x1BBF21  volta 0x1BBF29  112 quadros  15 notas
+  1BBF21  F0 01                  instrumento 1
+  1BBF23  F1 0D                  volume 13
+  1BBF25  F2 0E 01 00            desafinacao 270 0
+         -------- a musica volta para ca
+  1BBF29  F1 0F                  volume 15
+  1BBF2B  F3 08                  quantizacao 8
+  1BBF2D  F0 01                  instrumento 1
+  1BBF2F  F0 01                  instrumento 1
+  1BBF31  F1 0E                  volume 14
+  1BBF33  F2 0E 01 00            desafinacao 270 0
+  1BBF37  07 70                  nota C7 por 7 quadros
+  1BBF39  F3 07                  quantizacao 7
+  1BBF3B  FB FD                  volume_relativo -3
+  1BBF3D  07 70                  nota C7 por 7 quadros
+  1BBF3F  FB 03                  volume_relativo 3
+  1BBF41  07 70                  nota C7 por 7 quadros
+  1BBF43  FB FD                  volume_relativo -3
+  1BBF45  07 70                  nota C7 por 7 quadros
+  1BBF47  FB 03                  volume_relativo 3
+  1BBF49  07 70                  nota C7 por 7 quadros
+  1BBF4B  FB FD                  volume_relativo -3
+  1BBF4D  07 70                  nota C7 por 7 quadros
+  1BBF4F  FB 03                  volume_relativo 3
+  1BBF51  F3 02                  quantizacao 2
+  1BBF53  0E 70                  nota C7 por 14 quadros
+  1BBF55  F3 07                  quantizacao 7
+  1BBF57  07 70                  nota C7 por 7 quadros
+  1BBF59  FB FD                  volume_relativo -3
+  1BBF5B  07 70                  nota C7 por 7 quadros
+  1BBF5D  FB 03                  volume_relativo 3
+  1BBF5F  F3 07                  quantizacao 7
+  1BBF61  07 70                  nota C7 por 7 quadros
+  1BBF63  FB FD                  volume_relativo -3
+  1BBF65  07 70                  nota C7 por 7 quadros
+  1BBF67  FB 03                  volume_relativo 3
+  1BBF69  07 70                  nota C7 por 7 quadros
+  1BBF6B  07 70                  nota C7 por 7 quadros
+  1BBF6D  F3 07                  quantizacao 7
+  1BBF6F  07 70                  nota C7 por 7 quadros
+  1BBF71  FB FD                  volume_relativo -3
+  1BBF73  07 70                  nota C7 por 7 quadros
+  1BBF75  FB 03                  volume_relativo 3
+  1BBF77  00                     fim
+
+===== FM3  inicio 0x1BBF78  volta 0x1BBF81  5386 quadros  768 notas
+  1BBF78  F2 04 00 00            desafinacao 4 0
+  1BBF7C  8A                     pausa de 10 quadros
+  1BBF7D  FC 04 00 02            lfo_do_chip 4 0 2
+         -------- a musica volta para ca
+  1BBF81  F8 06 0A               panorama_automatico 6 10
+  1BBF84  F5 2C 01               repete_inicio
+  1BBF87  F1 04                  volume 4
+  1BBF89  F3 00                  quantizacao 0
+  1BBF8B  F0 02                  instrumento 2
+  1BBF8D  FA 42 22               registro 42 = 22
+  1BBF90  07 3A                  nota A#3 por 7 quadros
+  1BBF92  F1 03                  volume 3
+  1BBF94  F0 03                  instrumento 3
+  1BBF96  FA 42 22               registro 42 = 22
+  1BBF99  07 2A                  nota A#2 por 7 quadros
+  1BBF9B  F0 02                  instrumento 2
+  1BBF9D  FA 42 0C               registro 42 = 0C
+  1BBFA0  07 48                  nota G#4 por 7 quadros
+  1BBFA2  F1 07                  volume 7
+  1BBFA4  F0 04                  instrumento 4
+  1BBFA6  FA 42 1B               registro 42 = 1B
+  1BBFA9  07 3A                  nota A#3 por 7 quadros
+  1BBFAB  F1 09                  volume 9
+  1BBFAD  F0 05                  instrumento 5
+  1BBFAF  FA 42 1F               registro 42 = 1F
+  1BBFB2  07 39                  nota A3 por 7 quadros
+  1BBFB4  F1 02                  volume 2
+  1BBFB6  F0 06                  instrumento 6
+  1BBFB8  FA 42 25               registro 42 = 25
+  1BBFBB  07 3A                  nota A#3 por 7 quadros
+  1BBFBD  F3 04                  quantizacao 4
+  1BBFBF  F1 09                  volume 9
+  1BBFC1  F0 07                  instrumento 7
+  1BBFC3  FA 42 0D               registro 42 = 0D
+  1BBFC6  07 51                  nota C#5 por 7 quadros
+  1BBFC8  F3 00                  quantizacao 0
+  1BBFCA  F0 08                  instrumento 8
+  1BBFCC  FA 42 27               registro 42 = 27
+  1BBFCF  07 38                  nota G#3 por 7 quadros
+  1BBFD1  F1 04                  volume 4
+  1BBFD3  F3 00                  quantizacao 0
+  1BBFD5  F0 02                  instrumento 2
+  1BBFD7  FA 42 22               registro 42 = 22
+  1BBFDA  07 3A                  nota A#3 por 7 quadros
+  1BBFDC  F1 03                  volume 3
+  1BBFDE  F0 03                  instrumento 3
+  1BBFE0  FA 42 22               registro 42 = 22
+  1BBFE3  07 2A                  nota A#2 por 7 quadros
+  1BBFE5  F0 02                  instrumento 2
+  1BBFE7  FA 42 0C               registro 42 = 0C
+  1BBFEA  07 48                  nota G#4 por 7 quadros
+  1BBFEC  F1 07                  volume 7
+  1BBFEE  F0 04                  instrumento 4
+  1BBFF0  FA 42 1B               registro 42 = 1B
+  1BBFF3  07 3A                  nota A#3 por 7 quadros
+  1BBFF5  F1 09                  volume 9
+  1BBFF7  F0 05                  instrumento 5
+  1BBFF9  FA 42 1F               registro 42 = 1F
+  1BBFFC  07 39                  nota A3 por 7 quadros
+  1BBFFE  F1 02                  volume 2
+  1BC000  F0 06                  instrumento 6
+  1BC002  FA 42 25               registro 42 = 25
+  1BC005  07 3A                  nota A#3 por 7 quadros
+  1BC007  F3 04                  quantizacao 4
+  1BC009  F1 09                  volume 9
+  1BC00B  F0 07                  instrumento 7
+  1BC00D  FA 42 0D               registro 42 = 0D
+  1BC010  07 51                  nota C#5 por 7 quadros
+  1BC012  F3 00                  quantizacao 0
+  1BC014  F0 08                  instrumento 8
+  1BC016  FA 42 27               registro 42 = 27
+  1BC019  07 38                  nota G#3 por 7 quadros
+  1BC01B  F1 04                  volume 4
+  1BC01D  F3 00                  quantizacao 0
+  1BC01F  F0 02                  instrumento 2
+  1BC021  FA 42 22               registro 42 = 22
+  1BC024  07 3A                  nota A#3 por 7 quadros
+  1BC026  F1 03                  volume 3
+  1BC028  F0 03                  instrumento 3
+  1BC02A  FA 42 22               registro 42 = 22
+  1BC02D  07 2A                  nota A#2 por 7 quadros
+  1BC02F  F0 02                  instrumento 2
+  1BC031  FA 42 0C               registro 42 = 0C
+  1BC034  07 48                  nota G#4 por 7 quadros
+  1BC036  F1 07                  volume 7
+  1BC038  F0 04                  instrumento 4
+  1BC03A  FA 42 1B               registro 42 = 1B
+  1BC03D  07 3A                  nota A#3 por 7 quadros
+  1BC03F  F1 09                  volume 9
+  1BC041  F0 05                  instrumento 5
+  1BC043  FA 42 1F               registro 42 = 1F
+  1BC046  07 39                  nota A3 por 7 quadros
+  1BC048  F1 02                  volume 2
+  1BC04A  F0 06                  instrumento 6
+  1BC04C  FA 42 25               registro 42 = 25
+  1BC04F  07 3A                  nota A#3 por 7 quadros
+  1BC051  F3 04                  quantizacao 4
+  1BC053  F1 09                  volume 9
+  1BC055  F0 07                  instrumento 7
+  1BC057  FA 42 0D               registro 42 = 0D
+  1BC05A  07 51                  nota C#5 por 7 quadros
+  1BC05C  F3 00                  quantizacao 0
+  1BC05E  F0 08                  instrumento 8
+  1BC060  FA 42 27               registro 42 = 27
+  1BC063  07 38                  nota G#3 por 7 quadros
+  1BC065  F1 04                  volume 4
+  1BC067  F3 00                  quantizacao 0
+  1BC069  F0 02                  instrumento 2
+  1BC06B  FA 42 22               registro 42 = 22
+  1BC06E  07 3A                  nota A#3 por 7 quadros
+  1BC070  F1 03                  volume 3
+  1BC072  F0 03                  instrumento 3
+  1BC074  FA 42 22               registro 42 = 22
+  1BC077  07 2A                  nota A#2 por 7 quadros
+  1BC079  F0 02                  instrumento 2
+  1BC07B  FA 42 0C               registro 42 = 0C
+  1BC07E  07 48                  nota G#4 por 7 quadros
+  1BC080  F1 07                  volume 7
+  1BC082  F0 04                  instrumento 4
+  1BC084  FA 42 1B               registro 42 = 1B
+  1BC087  07 3A                  nota A#3 por 7 quadros
+  1BC089  F1 09                  volume 9
+  1BC08B  F0 05                  instrumento 5
+  1BC08D  FA 42 1F               registro 42 = 1F
+  1BC090  07 39                  nota A3 por 7 quadros
+  1BC092  F1 02                  volume 2
+  1BC094  F0 06                  instrumento 6
+  1BC096  FA 42 25               registro 42 = 25
+  1BC099  07 3A                  nota A#3 por 7 quadros
+  1BC09B  F3 04                  quantizacao 4
+  1BC09D  F1 09                  volume 9
+  1BC09F  F0 07                  instrumento 7
+  1BC0A1  FA 42 0D               registro 42 = 0D
+  1BC0A4  07 51                  nota C#5 por 7 quadros
+  1BC0A6  F3 00                  quantizacao 0
+  1BC0A8  F0 08                  instrumento 8
+  1BC0AA  FA 42 27               registro 42 = 27
+  1BC0AD  07 38                  nota G#3 por 7 quadros
+  1BC0AF  F6 08 08 2B 01         repete_fim 8 vezes
+  1BC0B4  F8 06 0A               panorama_automatico 6 10
+  1BC0B7  F5 E8 00               repete_inicio
+  1BC0BA  F1 09                  volume 9
+  1BC0BC  F3 06                  quantizacao 6
+  1BC0BE  F0 09                  instrumento 9
+  1BC0C0  FA 42 0A               registro 42 = 0A
+  1BC0C3  07 63                  nota D#6 por 7 quadros
+  1BC0C5  F3 07                  quantizacao 7
+  1BC0C7  FA 42 22               registro 42 = 22
+  1BC0CA  07 43                  nota D#4 por 7 quadros
+  1BC0CC  F3 05                  quantizacao 5
+  1BC0CE  FA 42 16               registro 42 = 16
+  1BC0D1  07 53                  nota D#5 por 7 quadros
+  1BC0D3  FA 42 1F               registro 42 = 1F
+  1BC0D6  07 73                  nota D#7 por 7 quadros
+  1BC0D8  FA 42 0B               registro 42 = 0B
+  1BC0DB  07 3A                  nota A#3 por 7 quadros
+  1BC0DD  FA 42 15               registro 42 = 15
+  1BC0E0  07 3A                  nota A#3 por 7 quadros
+  1BC0E2  F3 07                  quantizacao 7
+  1BC0E4  FA 42 12               registro 42 = 12
+  1BC0E7  07 53                  nota D#5 por 7 quadros
+  1BC0E9  F3 05                  quantizacao 5
+  1BC0EB  FA 42 22               registro 42 = 22
+  1BC0EE  07 4A                  nota A#4 por 7 quadros
+  1BC0F0  F1 09                  volume 9
+  1BC0F2  F3 07                  quantizacao 7
+  1BC0F4  F0 09                  instrumento 9
+  1BC0F6  FA 42 0F               registro 42 = 0F
+  1BC0F9  07 63                  nota D#6 por 7 quadros
+  1BC0FB  F3 04                  quantizacao 4
+  1BC0FD  FA 42 11               registro 42 = 11
+  1BC100  07 4A                  nota A#4 por 7 quadros
+  1BC102  F3 07                  quantizacao 7
+  1BC104  FA 42 1D               registro 42 = 1D
+  1BC107  07 5A                  nota A#5 por 7 quadros
+  1BC109  F3 04                  quantizacao 4
+  1BC10B  FA 42 20               registro 42 = 20
+  1BC10E  07 5A                  nota A#5 por 7 quadros
+  1BC110  F3 05                  quantizacao 5
+  1BC112  FA 42 10               registro 42 = 10
+  1BC115  07 5A                  nota A#5 por 7 quadros
+  1BC117  F3 06                  quantizacao 6
+  1BC119  FA 42 1D               registro 42 = 1D
+  1BC11C  07 33                  nota D#3 por 7 quadros
+  1BC11E  F3 07                  quantizacao 7
+  1BC120  FA 42 17               registro 42 = 17
+  1BC123  07 53                  nota D#5 por 7 quadros
+  1BC125  FA 42 23               registro 42 = 23
+  1BC128  07 7A                  nota A#7 por 7 quadros
+  1BC12A  F1 09                  volume 9
+  1BC12C  F3 04                  quantizacao 4
+  1BC12E  F0 09                  instrumento 9
+  1BC130  FA 42 1C               registro 42 = 1C
+  1BC133  07 7A                  nota A#7 por 7 quadros
+  1BC135  F3 06                  quantizacao 6
+  1BC137  FA 42 26               registro 42 = 26
+  1BC13A  07 63                  nota D#6 por 7 quadros
+  1BC13C  F3 05                  quantizacao 5
+  1BC13E  FA 42 0C               registro 42 = 0C
+  1BC141  07 53                  nota D#5 por 7 quadros
+  1BC143  F3 06                  quantizacao 6
+  1BC145  FA 42 15               registro 42 = 15
+  1BC148  07 4A                  nota A#4 por 7 quadros
+  1BC14A  FA 42 27               registro 42 = 27
+  1BC14D  07 6A                  nota A#6 por 7 quadros
+  1BC14F  F3 04                  quantizacao 4
+  1BC151  FA 42 21               registro 42 = 21
+  1BC154  07 4A                  nota A#4 por 7 quadros
+  1BC156  F3 07                  quantizacao 7
+  1BC158  FA 42 12               registro 42 = 12
+  1BC15B  07 33                  nota D#3 por 7 quadros
+  1BC15D  F3 04                  quantizacao 4
+  1BC15F  FA 42 16               registro 42 = 16
+  1BC162  07 4A                  nota A#4 por 7 quadros
+  1BC164  F1 09                  volume 9
+  1BC166  F3 04                  quantizacao 4
+  1BC168  F0 09                  instrumento 9
+  1BC16A  FA 42 20               registro 42 = 20
+  1BC16D  07 53                  nota D#5 por 7 quadros
+  1BC16F  F3 07                  quantizacao 7
+  1BC171  FA 42 17               registro 42 = 17
+  1BC174  07 4A                  nota A#4 por 7 quadros
+  1BC176  F3 04                  quantizacao 4
+  1BC178  FA 42 1A               registro 42 = 1A
+  1BC17B  07 5A                  nota A#5 por 7 quadros
+  1BC17D  FA 42 25               registro 42 = 25
+  1BC180  07 3A                  nota A#3 por 7 quadros
+  1BC182  F3 05                  quantizacao 5
+  1BC184  FA 42 13               registro 42 = 13
+  1BC187  07 53                  nota D#5 por 7 quadros
+  1BC189  F3 04                  quantizacao 4
+  1BC18B  FA 42 0D               registro 42 = 0D
+  1BC18E  07 53                  nota D#5 por 7 quadros
+  1BC190  F3 05                  quantizacao 5
+  1BC192  FA 42 20               registro 42 = 20
+  1BC195  07 43                  nota D#4 por 7 quadros
+  1BC197  F3 06                  quantizacao 6
+  1BC199  FA 42 10               registro 42 = 10
+  1BC19C  07 33                  nota D#3 por 7 quadros
+  1BC19E  F6 08 08 E7 00         repete_fim 8 vezes
+  1BC1A3  F8 06 0A               panorama_automatico 6 10
+  1BC1A6  F5 CA 00               repete_inicio
+  1BC1A9  F1 09                  volume 9
+  1BC1AB  F3 00                  quantizacao 0
+  1BC1AD  F0 0A                  instrumento 10
+  1BC1AF  07 55                  nota F5 por 7 quadros
+  1BC1B1  F3 01                  quantizacao 1
+  1BC1B3  07 46                  nota F#4 por 7 quadros
+  1BC1B5  F1 05                  volume 5
+  1BC1B7  07 4A                  nota A#4 por 7 quadros
+  1BC1B9  F1 09                  volume 9
+  1BC1BB  07 53                  nota D#5 por 7 quadros
+  1BC1BD  F1 04                  volume 4
+  1BC1BF  07 4A                  nota A#4 por 7 quadros
+  1BC1C1  F3 00                  quantizacao 0
+  1BC1C3  F1 06                  volume 6
+  1BC1C5  07 48                  nota G#4 por 7 quadros
+  1BC1C7  F1 09                  volume 9
+  1BC1C9  07 54                  nota E5 por 7 quadros
+  1BC1CB  F1 05                  volume 5
+  1BC1CD  07 54                  nota E5 por 7 quadros
+  1BC1CF  F1 09                  volume 9
+  1BC1D1  F3 00                  quantizacao 0
+  1BC1D3  F0 0A                  instrumento 10
+  1BC1D5  07 55                  nota F5 por 7 quadros
+  1BC1D7  F3 01                  quantizacao 1
+  1BC1D9  07 54                  nota E5 por 7 quadros
+  1BC1DB  F1 05                  volume 5
+  1BC1DD  07 4A                  nota A#4 por 7 quadros
+  1BC1DF  F1 06                  volume 6
+  1BC1E1  07 4A                  nota A#4 por 7 quadros
+  1BC1E3  F1 09                  volume 9
+  1BC1E5  07 53                  nota D#5 por 7 quadros
+  1BC1E7  F3 00                  quantizacao 0
+  1BC1E9  07 48                  nota G#4 por 7 quadros
+  1BC1EB  F1 05                  volume 5
+  1BC1ED  07 46                  nota F#4 por 7 quadros
+  1BC1EF  F1 04                  volume 4
+  1BC1F1  07 54                  nota E5 por 7 quadros
+  1BC1F3  F1 05                  volume 5
+  1BC1F5  F3 00                  quantizacao 0
+  1BC1F7  F0 0A                  instrumento 10
+  1BC1F9  FA 42 1C               registro 42 = 1C
+  1BC1FC  07 43                  nota D#4 por 7 quadros
+  1BC1FE  F3 01                  quantizacao 1
+  1BC200  FA 42 12               registro 42 = 12
+  1BC203  07 46                  nota F#4 por 7 quadros
+  1BC205  F1 09                  volume 9
+  1BC207  FA 42 23               registro 42 = 23
+  1BC20A  07 3A                  nota A#3 por 7 quadros
+  1BC20C  F1 04                  volume 4
+  1BC20E  FA 42 10               registro 42 = 10
+  1BC211  07 33                  nota D#3 por 7 quadros
+  1BC213  FA 42 28               registro 42 = 28
+  1BC216  07 42                  nota D4 por 7 quadros
+  1BC218  F3 00                  quantizacao 0
+  1BC21A  F1 09                  volume 9
+  1BC21C  F0 0B                  instrumento 11
+  1BC21E  FA 42 1D               registro 42 = 1D
+  1BC221  07 36                  nota F#3 por 7 quadros
+  1BC223  F0 0C                  instrumento 12
+  1BC225  FA 42 19               registro 42 = 19
+  1BC228  07 25                  nota F2 por 7 quadros
+  1BC22A  F0 0D                  instrumento 13
+  1BC22C  FA 42 13               registro 42 = 13
+  1BC22F  07 19                  nota A1 por 7 quadros
+  1BC231  F1 05                  volume 5
+  1BC233  F3 00                  quantizacao 0
+  1BC235  F0 0A                  instrumento 10
+  1BC237  FA 42 1C               registro 42 = 1C
+  1BC23A  07 43                  nota D#4 por 7 quadros
+  1BC23C  F3 01                  quantizacao 1
+  1BC23E  FA 42 12               registro 42 = 12
+  1BC241  07 46                  nota F#4 por 7 quadros
+  1BC243  F1 09                  volume 9
+  1BC245  FA 42 23               registro 42 = 23
+  1BC248  07 3A                  nota A#3 por 7 quadros
+  1BC24A  F1 04                  volume 4
+  1BC24C  FA 42 10               registro 42 = 10
+  1BC24F  07 33                  nota D#3 por 7 quadros
+  1BC251  FA 42 28               registro 42 = 28
+  1BC254  07 42                  nota D4 por 7 quadros
+  1BC256  F3 00                  quantizacao 0
+  1BC258  F1 09                  volume 9
+  1BC25A  F0 0B                  instrumento 11
+  1BC25C  FA 42 1D               registro 42 = 1D
+  1BC25F  07 36                  nota F#3 por 7 quadros
+  1BC261  F0 0C                  instrumento 12
+  1BC263  FA 42 19               registro 42 = 19
+  1BC266  07 25                  nota F2 por 7 quadros
+  1BC268  F0 0D                  instrumento 13
+  1BC26A  FA 42 13               registro 42 = 13
+  1BC26D  07 19                  nota A1 por 7 quadros
+  1BC26F  F6 04 04 C9 00         repete_fim 4 vezes
+  1BC274  F5 2C 01               repete_inicio
+  1BC277  F1 04                  volume 4
+  1BC279  F3 00                  quantizacao 0
+  1BC27B  F0 02                  instrumento 2
+  1BC27D  FA 42 22               registro 42 = 22
+  1BC280  07 3A                  nota A#3 por 7 quadros
+  1BC282  F1 03                  volume 3
+  1BC284  F0 03                  instrumento 3
+  1BC286  FA 42 22               registro 42 = 22
+  1BC289  07 2A                  nota A#2 por 7 quadros
+  1BC28B  F0 02                  instrumento 2
+  1BC28D  FA 42 0C               registro 42 = 0C
+  1BC290  07 48                  nota G#4 por 7 quadros
+  1BC292  F1 07                  volume 7
+  1BC294  F0 04                  instrumento 4
+  1BC296  FA 42 1B               registro 42 = 1B
+  1BC299  07 3A                  nota A#3 por 7 quadros
+  1BC29B  F1 09                  volume 9
+  1BC29D  F0 05                  instrumento 5
+  1BC29F  FA 42 1F               registro 42 = 1F
+  1BC2A2  07 39                  nota A3 por 7 quadros
+  1BC2A4  F1 02                  volume 2
+  1BC2A6  F0 06                  instrumento 6
+  1BC2A8  FA 42 25               registro 42 = 25
+  1BC2AB  07 3A                  nota A#3 por 7 quadros
+  1BC2AD  F3 04                  quantizacao 4
+  1BC2AF  F1 09                  volume 9
+  1BC2B1  F0 07                  instrumento 7
+  1BC2B3  FA 42 0D               registro 42 = 0D
+  1BC2B6  07 51                  nota C#5 por 7 quadros
+  1BC2B8  F3 00                  quantizacao 0
+  1BC2BA  F0 08                  instrumento 8
+  1BC2BC  FA 42 27               registro 42 = 27
+  1BC2BF  07 38                  nota G#3 por 7 quadros
+  1BC2C1  F1 04                  volume 4
+  1BC2C3  F3 00                  quantizacao 0
+  1BC2C5  F0 02                  instrumento 2
+  1BC2C7  FA 42 22               registro 42 = 22
+  1BC2CA  07 3A                  nota A#3 por 7 quadros
+  1BC2CC  F1 03                  volume 3
+  1BC2CE  F0 03                  instrumento 3
+  1BC2D0  FA 42 22               registro 42 = 22
+  1BC2D3  07 2A                  nota A#2 por 7 quadros
+  1BC2D5  F0 02                  instrumento 2
+  1BC2D7  FA 42 0C               registro 42 = 0C
+  1BC2DA  07 48                  nota G#4 por 7 quadros
+  1BC2DC  F1 07                  volume 7
+  1BC2DE  F0 04                  instrumento 4
+  1BC2E0  FA 42 1B               registro 42 = 1B
+  1BC2E3  07 3A                  nota A#3 por 7 quadros
+  1BC2E5  F1 09                  volume 9
+  1BC2E7  F0 05                  instrumento 5
+  1BC2E9  FA 42 1F               registro 42 = 1F
+  1BC2EC  07 39                  nota A3 por 7 quadros
+  1BC2EE  F1 02                  volume 2
+  1BC2F0  F0 06                  instrumento 6
+  1BC2F2  FA 42 25               registro 42 = 25
+  1BC2F5  07 3A                  nota A#3 por 7 quadros
+  1BC2F7  F3 04                  quantizacao 4
+  1BC2F9  F1 09                  volume 9
+  1BC2FB  F0 07                  instrumento 7
+  1BC2FD  FA 42 0D               registro 42 = 0D
+  1BC300  07 51                  nota C#5 por 7 quadros
+  1BC302  F3 00                  quantizacao 0
+  1BC304  F0 08                  instrumento 8
+  1BC306  FA 42 27               registro 42 = 27
+  1BC309  07 38                  nota G#3 por 7 quadros
+  1BC30B  F1 04                  volume 4
+  1BC30D  F3 00                  quantizacao 0
+  1BC30F  F0 02                  instrumento 2
+  1BC311  FA 42 22               registro 42 = 22
+  1BC314  07 3A                  nota A#3 por 7 quadros
+  1BC316  F1 03                  volume 3
+  1BC318  F0 03                  instrumento 3
+  1BC31A  FA 42 22               registro 42 = 22
+  1BC31D  07 2A                  nota A#2 por 7 quadros
+  1BC31F  F0 02                  instrumento 2
+  1BC321  FA 42 0C               registro 42 = 0C
+  1BC324  07 48                  nota G#4 por 7 quadros
+  1BC326  F1 07                  volume 7
+  1BC328  F0 04                  instrumento 4
+  1BC32A  FA 42 1B               registro 42 = 1B
+  1BC32D  07 3A                  nota A#3 por 7 quadros
+  1BC32F  F1 09                  volume 9
+  1BC331  F0 05                  instrumento 5
+  1BC333  FA 42 1F               registro 42 = 1F
+  1BC336  07 39                  nota A3 por 7 quadros
+  1BC338  F1 02                  volume 2
+  1BC33A  F0 06                  instrumento 6
+  1BC33C  FA 42 25               registro 42 = 25
+  1BC33F  07 3A                  nota A#3 por 7 quadros
+  1BC341  F3 04                  quantizacao 4
+  1BC343  F1 09                  volume 9
+  1BC345  F0 07                  instrumento 7
+  1BC347  FA 42 0D               registro 42 = 0D
+  1BC34A  07 51                  nota C#5 por 7 quadros
+  1BC34C  F3 00                  quantizacao 0
+  1BC34E  F0 08                  instrumento 8
+  1BC350  FA 42 27               registro 42 = 27
+  1BC353  07 38                  nota G#3 por 7 quadros
+  1BC355  F1 04                  volume 4
+  1BC357  F3 00                  quantizacao 0
+  1BC359  F0 02                  instrumento 2
+  1BC35B  FA 42 22               registro 42 = 22
+  1BC35E  07 3A                  nota A#3 por 7 quadros
+  1BC360  F1 03                  volume 3
+  1BC362  F0 03                  instrumento 3
+  1BC364  FA 42 22               registro 42 = 22
+  1BC367  07 2A                  nota A#2 por 7 quadros
+  1BC369  F0 02                  instrumento 2
+  1BC36B  FA 42 0C               registro 42 = 0C
+  1BC36E  07 48                  nota G#4 por 7 quadros
+  1BC370  F1 07                  volume 7
+  1BC372  F0 04                  instrumento 4
+  1BC374  FA 42 1B               registro 42 = 1B
+  1BC377  07 3A                  nota A#3 por 7 quadros
+  1BC379  F1 09                  volume 9
+  1BC37B  F0 05                  instrumento 5
+  1BC37D  FA 42 1F               registro 42 = 1F
+  1BC380  07 39                  nota A3 por 7 quadros
+  1BC382  F1 02                  volume 2
+  1BC384  F0 06                  instrumento 6
+  1BC386  FA 42 25               registro 42 = 25
+  1BC389  07 3A                  nota A#3 por 7 quadros
+  1BC38B  F3 04                  quantizacao 4
+  1BC38D  F1 09                  volume 9
+  1BC38F  F0 07                  instrumento 7
+  1BC391  FA 42 0D               registro 42 = 0D
+  1BC394  07 51                  nota C#5 por 7 quadros
+  1BC396  F3 00                  quantizacao 0
+  1BC398  F0 08                  instrumento 8
+  1BC39A  FA 42 27               registro 42 = 27
+  1BC39D  07 38                  nota G#3 por 7 quadros
+  1BC39F  F6 04 04 2B 01         repete_fim 4 vezes
+  1BC3A4  00                     fim
+
+===== PSG1  inicio 0x1BC3A5  volta 0x1BC3A9  5376 quadros  256 notas
+  1BC3A5  F0 00                  envelope 0
+  1BC3A7  F3 00                  quantizacao 0
+         -------- a musica volta para ca
+  1BC3A9  F5 8C 00               repete_inicio
+  1BC3AC  F1 0C                  volume 12
+  1BC3AE  07 33                  nota D#3 por 7 quadros
+  1BC3B0  F1 0D                  volume 13
+  1BC3B2  07 37                  nota G3 por 7 quadros
+  1BC3B4  F1 09                  volume 9
+  1BC3B6  F4 00 01 01 57 FF FF   vibrato 0 1 1 -169 255
+  1BC3BD  07 33                  nota D#3 por 7 quadros
+  1BC3BF  F4 01                  vibrato 1
+  1BC3C1  07 42                  nota D4 por 7 quadros
+  1BC3C3  F1 0A                  volume 10
+  1BC3C5  07 43                  nota D#4 por 7 quadros
+  1BC3C7  F1 0B                  volume 11
+  1BC3C9  07 33                  nota D#3 por 7 quadros
+  1BC3CB  F1 09                  volume 9
+  1BC3CD  07 37                  nota G3 por 7 quadros
+  1BC3CF  F1 0B                  volume 11
+  1BC3D1  07 3A                  nota A#3 por 7 quadros
+  1BC3D3  F4 00 01 01 F8 00 FF   vibrato 0 1 1 248 255
+  1BC3DA  07 37                  nota G3 por 7 quadros
+  1BC3DC  F4 01                  vibrato 1
+  1BC3DE  F1 0C                  volume 12
+  1BC3E0  07 42                  nota D4 por 7 quadros
+  1BC3E2  F1 0D                  volume 13
+  1BC3E4  07 3A                  nota A#3 por 7 quadros
+  1BC3E6  F1 0A                  volume 10
+  1BC3E8  07 4A                  nota A#4 por 7 quadros
+  1BC3EA  F1 09                  volume 9
+  1BC3EC  07 4A                  nota A#4 por 7 quadros
+  1BC3EE  F1 0A                  volume 10
+  1BC3F0  07 37                  nota G3 por 7 quadros
+  1BC3F2  F1 0B                  volume 11
+  1BC3F4  07 42                  nota D4 por 7 quadros
+  1BC3F6  F1 0A                  volume 10
+  1BC3F8  07 43                  nota D#4 por 7 quadros
+  1BC3FA  F1 09                  volume 9
+  1BC3FC  07 36                  nota F#3 por 7 quadros
+  1BC3FE  F1 0A                  volume 10
+  1BC400  07 43                  nota D#4 por 7 quadros
+  1BC402  F1 0B                  volume 11
+  1BC404  07 3A                  nota A#3 por 7 quadros
+  1BC406  F1 09                  volume 9
+  1BC408  07 36                  nota F#3 por 7 quadros
+  1BC40A  07 43                  nota D#4 por 7 quadros
+  1BC40C  F1 0A                  volume 10
+  1BC40E  07 38                  nota G#3 por 7 quadros
+  1BC410  F1 0B                  volume 11
+  1BC412  07 41                  nota C#4 por 7 quadros
+  1BC414  F1 0C                  volume 12
+  1BC416  07 43                  nota D#4 por 7 quadros
+  1BC418  F1 0B                  volume 11
+  1BC41A  07 36                  nota F#3 por 7 quadros
+  1BC41C  07 4A                  nota A#4 por 7 quadros
+  1BC41E  F1 0A                  volume 10
+  1BC420  07 33                  nota D#3 por 7 quadros
+  1BC422  F1 0D                  volume 13
+  1BC424  07 38                  nota G#3 por 7 quadros
+  1BC426  F1 0C                  volume 12
+  1BC428  07 43                  nota D#4 por 7 quadros
+  1BC42A  F1 0B                  volume 11
+  1BC42C  07 3A                  nota A#3 por 7 quadros
+  1BC42E  07 3A                  nota A#3 por 7 quadros
+  1BC430  F1 09                  volume 9
+  1BC432  07 41                  nota C#4 por 7 quadros
+  1BC434  F6 04 04 8B 00         repete_fim 4 vezes
+  1BC439  F5 06 00               repete_inicio
+  1BC43C  EF                     pausa de 111 quadros
+  1BC43D  81                     pausa de 1 quadros
+  1BC43E  F6 20 20 05 00         repete_fim 32 vezes
+  1BC443  F5 8C 00               repete_inicio
+  1BC446  F1 0C                  volume 12
+  1BC448  07 33                  nota D#3 por 7 quadros
+  1BC44A  F1 0D                  volume 13
+  1BC44C  07 37                  nota G3 por 7 quadros
+  1BC44E  F1 09                  volume 9
+  1BC450  F4 00 01 01 57 FF FF   vibrato 0 1 1 -169 255
+  1BC457  07 33                  nota D#3 por 7 quadros
+  1BC459  F4 01                  vibrato 1
+  1BC45B  07 42                  nota D4 por 7 quadros
+  1BC45D  F1 0A                  volume 10
+  1BC45F  07 43                  nota D#4 por 7 quadros
+  1BC461  F1 0B                  volume 11
+  1BC463  07 33                  nota D#3 por 7 quadros
+  1BC465  F1 09                  volume 9
+  1BC467  07 37                  nota G3 por 7 quadros
+  1BC469  F1 0B                  volume 11
+  1BC46B  07 3A                  nota A#3 por 7 quadros
+  1BC46D  F4 00 01 01 F8 00 FF   vibrato 0 1 1 248 255
+  1BC474  07 37                  nota G3 por 7 quadros
+  1BC476  F4 01                  vibrato 1
+  1BC478  F1 0C                  volume 12
+  1BC47A  07 42                  nota D4 por 7 quadros
+  1BC47C  F1 0D                  volume 13
+  1BC47E  07 3A                  nota A#3 por 7 quadros
+  1BC480  F1 0A                  volume 10
+  1BC482  07 4A                  nota A#4 por 7 quadros
+  1BC484  F1 09                  volume 9
+  1BC486  07 4A                  nota A#4 por 7 quadros
+  1BC488  F1 0A                  volume 10
+  1BC48A  07 37                  nota G3 por 7 quadros
+  1BC48C  F1 0B                  volume 11
+  1BC48E  07 42                  nota D4 por 7 quadros
+  1BC490  F1 0A                  volume 10
+  1BC492  07 43                  nota D#4 por 7 quadros
+  1BC494  F1 09                  volume 9
+  1BC496  07 36                  nota F#3 por 7 quadros
+  1BC498  F1 0A                  volume 10
+  1BC49A  07 43                  nota D#4 por 7 quadros
+  1BC49C  F1 0B                  volume 11
+  1BC49E  07 3A                  nota A#3 por 7 quadros
+  1BC4A0  F1 09                  volume 9
+  1BC4A2  07 36                  nota F#3 por 7 quadros
+  1BC4A4  07 43                  nota D#4 por 7 quadros
+  1BC4A6  F1 0A                  volume 10
+  1BC4A8  07 38                  nota G#3 por 7 quadros
+  1BC4AA  F1 0B                  volume 11
+  1BC4AC  07 41                  nota C#4 por 7 quadros
+  1BC4AE  F1 0C                  volume 12
+  1BC4B0  07 43                  nota D#4 por 7 quadros
+  1BC4B2  F1 0B                  volume 11
+  1BC4B4  07 36                  nota F#3 por 7 quadros
+  1BC4B6  07 4A                  nota A#4 por 7 quadros
+  1BC4B8  F1 0A                  volume 10
+  1BC4BA  07 33                  nota D#3 por 7 quadros
+  1BC4BC  F1 0D                  volume 13
+  1BC4BE  07 38                  nota G#3 por 7 quadros
+  1BC4C0  F1 0C                  volume 12
+  1BC4C2  07 43                  nota D#4 por 7 quadros
+  1BC4C4  F1 0B                  volume 11
+  1BC4C6  07 3A                  nota A#3 por 7 quadros
+  1BC4C8  07 3A                  nota A#3 por 7 quadros
+  1BC4CA  F1 09                  volume 9
+  1BC4CC  07 41                  nota C#4 por 7 quadros
+  1BC4CE  F6 04 04 8B 00         repete_fim 4 vezes
+  1BC4D3  00                     fim
+
+===== PSG2  inicio 0x1BC4D4  volta 0x1BC4DD  5397 quadros  256 notas
+  1BC4D4  F0 00                  envelope 0
+  1BC4D6  95                     pausa de 21 quadros
+  1BC4D7  F2 F0 FF 00            desafinacao -16 0
+  1BC4DB  F3 00                  quantizacao 0
+         -------- a musica volta para ca
+  1BC4DD  F5 8C 00               repete_inicio
+  1BC4E0  F1 09                  volume 9
+  1BC4E2  07 23                  nota D#2 por 7 quadros
+  1BC4E4  F1 0A                  volume 10
+  1BC4E6  07 27                  nota G2 por 7 quadros
+  1BC4E8  F1 06                  volume 6
+  1BC4EA  F4 00 01 01 57 FF FF   vibrato 0 1 1 -169 255
+  1BC4F1  07 23                  nota D#2 por 7 quadros
+  1BC4F3  F4 01                  vibrato 1
+  1BC4F5  07 32                  nota D3 por 7 quadros
+  1BC4F7  F1 07                  volume 7
+  1BC4F9  07 33                  nota D#3 por 7 quadros
+  1BC4FB  F1 08                  volume 8
+  1BC4FD  07 23                  nota D#2 por 7 quadros
+  1BC4FF  F1 06                  volume 6
+  1BC501  07 27                  nota G2 por 7 quadros
+  1BC503  F1 08                  volume 8
+  1BC505  07 2A                  nota A#2 por 7 quadros
+  1BC507  F4 00 01 01 F8 00 FF   vibrato 0 1 1 248 255
+  1BC50E  07 27                  nota G2 por 7 quadros
+  1BC510  F4 01                  vibrato 1
+  1BC512  F1 09                  volume 9
+  1BC514  07 32                  nota D3 por 7 quadros
+  1BC516  F1 0A                  volume 10
+  1BC518  07 2A                  nota A#2 por 7 quadros
+  1BC51A  F1 07                  volume 7
+  1BC51C  07 3A                  nota A#3 por 7 quadros
+  1BC51E  F1 06                  volume 6
+  1BC520  07 3A                  nota A#3 por 7 quadros
+  1BC522  F1 07                  volume 7
+  1BC524  07 27                  nota G2 por 7 quadros
+  1BC526  F1 08                  volume 8
+  1BC528  07 32                  nota D3 por 7 quadros
+  1BC52A  F1 07                  volume 7
+  1BC52C  07 33                  nota D#3 por 7 quadros
+  1BC52E  F1 06                  volume 6
+  1BC530  07 26                  nota F#2 por 7 quadros
+  1BC532  F1 07                  volume 7
+  1BC534  07 33                  nota D#3 por 7 quadros
+  1BC536  F1 08                  volume 8
+  1BC538  07 2A                  nota A#2 por 7 quadros
+  1BC53A  F1 06                  volume 6
+  1BC53C  07 26                  nota F#2 por 7 quadros
+  1BC53E  07 33                  nota D#3 por 7 quadros
+  1BC540  F1 07                  volume 7
+  1BC542  07 28                  nota G#2 por 7 quadros
+  1BC544  F1 08                  volume 8
+  1BC546  07 31                  nota C#3 por 7 quadros
+  1BC548  F1 09                  volume 9
+  1BC54A  07 33                  nota D#3 por 7 quadros
+  1BC54C  F1 08                  volume 8
+  1BC54E  07 26                  nota F#2 por 7 quadros
+  1BC550  07 3A                  nota A#3 por 7 quadros
+  1BC552  F1 07                  volume 7
+  1BC554  07 23                  nota D#2 por 7 quadros
+  1BC556  F1 0A                  volume 10
+  1BC558  07 28                  nota G#2 por 7 quadros
+  1BC55A  F1 09                  volume 9
+  1BC55C  07 33                  nota D#3 por 7 quadros
+  1BC55E  F1 08                  volume 8
+  1BC560  07 2A                  nota A#2 por 7 quadros
+  1BC562  07 2A                  nota A#2 por 7 quadros
+  1BC564  F1 06                  volume 6
+  1BC566  07 31                  nota C#3 por 7 quadros
+  1BC568  F6 04 04 8B 00         repete_fim 4 vezes
+  1BC56D  F5 06 00               repete_inicio
+  1BC570  EF                     pausa de 111 quadros
+  1BC571  81                     pausa de 1 quadros
+  1BC572  F6 20 20 05 00         repete_fim 32 vezes
+  1BC577  F5 8C 00               repete_inicio
+  1BC57A  F1 09                  volume 9
+  1BC57C  07 23                  nota D#2 por 7 quadros
+  1BC57E  F1 0A                  volume 10
+  1BC580  07 27                  nota G2 por 7 quadros
+  1BC582  F1 06                  volume 6
+  1BC584  F4 00 01 01 57 FF FF   vibrato 0 1 1 -169 255
+  1BC58B  07 23                  nota D#2 por 7 quadros
+  1BC58D  F4 01                  vibrato 1
+  1BC58F  07 32                  nota D3 por 7 quadros
+  1BC591  F1 07                  volume 7
+  1BC593  07 33                  nota D#3 por 7 quadros
+  1BC595  F1 08                  volume 8
+  1BC597  07 23                  nota D#2 por 7 quadros
+  1BC599  F1 06                  volume 6
+  1BC59B  07 27                  nota G2 por 7 quadros
+  1BC59D  F1 08                  volume 8
+  1BC59F  07 2A                  nota A#2 por 7 quadros
+  1BC5A1  F4 00 01 01 F8 00 FF   vibrato 0 1 1 248 255
+  1BC5A8  07 27                  nota G2 por 7 quadros
+  1BC5AA  F4 01                  vibrato 1
+  1BC5AC  F1 09                  volume 9
+  1BC5AE  07 32                  nota D3 por 7 quadros
+  1BC5B0  F1 0A                  volume 10
+  1BC5B2  07 2A                  nota A#2 por 7 quadros
+  1BC5B4  F1 07                  volume 7
+  1BC5B6  07 3A                  nota A#3 por 7 quadros
+  1BC5B8  F1 06                  volume 6
+  1BC5BA  07 3A                  nota A#3 por 7 quadros
+  1BC5BC  F1 07                  volume 7
+  1BC5BE  07 27                  nota G2 por 7 quadros
+  1BC5C0  F1 08                  volume 8
+  1BC5C2  07 32                  nota D3 por 7 quadros
+  1BC5C4  F1 07                  volume 7
+  1BC5C6  07 33                  nota D#3 por 7 quadros
+  1BC5C8  F1 06                  volume 6
+  1BC5CA  07 26                  nota F#2 por 7 quadros
+  1BC5CC  F1 07                  volume 7
+  1BC5CE  07 33                  nota D#3 por 7 quadros
+  1BC5D0  F1 08                  volume 8
+  1BC5D2  07 2A                  nota A#2 por 7 quadros
+  1BC5D4  F1 06                  volume 6
+  1BC5D6  07 26                  nota F#2 por 7 quadros
+  1BC5D8  07 33                  nota D#3 por 7 quadros
+  1BC5DA  F1 07                  volume 7
+  1BC5DC  07 28                  nota G#2 por 7 quadros
+  1BC5DE  F1 08                  volume 8
+  1BC5E0  07 31                  nota C#3 por 7 quadros
+  1BC5E2  F1 09                  volume 9
+  1BC5E4  07 33                  nota D#3 por 7 quadros
+  1BC5E6  F1 08                  volume 8
+  1BC5E8  07 26                  nota F#2 por 7 quadros
+  1BC5EA  07 3A                  nota A#3 por 7 quadros
+  1BC5EC  F1 07                  volume 7
+  1BC5EE  07 23                  nota D#2 por 7 quadros
+  1BC5F0  F1 0A                  volume 10
+  1BC5F2  07 28                  nota G#2 por 7 quadros
+  1BC5F4  F1 09                  volume 9
+  1BC5F6  07 33                  nota D#3 por 7 quadros
+  1BC5F8  F1 08                  volume 8
+  1BC5FA  07 2A                  nota A#2 por 7 quadros
+  1BC5FC  07 2A                  nota A#2 por 7 quadros
+  1BC5FE  F1 06                  volume 6
+  1BC600  07 31                  nota C#3 por 7 quadros
+  1BC602  F6 04 04 8B 00         repete_fim 4 vezes
+  1BC607  00                     fim
+
+===== PSG3  inicio 0x1BC608  volta nenhuma  0 quadros  0 notas
+  1BC608  00                     fim
+
+===== FM4  inicio 0x1BC60A  volta 0x1BC60E  5376 quadros  768 notas
+  1BC60A  FC 04 00 02            lfo_do_chip 4 0 2
+         -------- a musica volta para ca
+  1BC60E  F8 06 07               panorama_automatico 6 7
+  1BC611  F5 2C 01               repete_inicio
+  1BC614  F1 08                  volume 8
+  1BC616  F3 00                  quantizacao 0
+  1BC618  F0 02                  instrumento 2
+  1BC61A  FA 40 22               registro 40 = 22
+  1BC61D  07 3A                  nota A#3 por 7 quadros
+  1BC61F  F1 07                  volume 7
+  1BC621  F0 03                  instrumento 3
+  1BC623  FA 40 22               registro 40 = 22
+  1BC626  07 2A                  nota A#2 por 7 quadros
+  1BC628  F0 02                  instrumento 2
+  1BC62A  FA 40 0C               registro 40 = 0C
+  1BC62D  07 48                  nota G#4 por 7 quadros
+  1BC62F  F1 0B                  volume 11
+  1BC631  F0 04                  instrumento 4
+  1BC633  FA 40 1B               registro 40 = 1B
+  1BC636  07 3A                  nota A#3 por 7 quadros
+  1BC638  F1 0D                  volume 13
+  1BC63A  F0 05                  instrumento 5
+  1BC63C  FA 40 1F               registro 40 = 1F
+  1BC63F  07 39                  nota A3 por 7 quadros
+  1BC641  F1 06                  volume 6
+  1BC643  F0 06                  instrumento 6
+  1BC645  FA 40 25               registro 40 = 25
+  1BC648  07 3A                  nota A#3 por 7 quadros
+  1BC64A  F3 04                  quantizacao 4
+  1BC64C  F1 0D                  volume 13
+  1BC64E  F0 07                  instrumento 7
+  1BC650  FA 40 0D               registro 40 = 0D
+  1BC653  07 51                  nota C#5 por 7 quadros
+  1BC655  F3 00                  quantizacao 0
+  1BC657  F0 08                  instrumento 8
+  1BC659  FA 40 27               registro 40 = 27
+  1BC65C  07 38                  nota G#3 por 7 quadros
+  1BC65E  F1 08                  volume 8
+  1BC660  F3 00                  quantizacao 0
+  1BC662  F0 02                  instrumento 2
+  1BC664  FA 40 22               registro 40 = 22
+  1BC667  07 3A                  nota A#3 por 7 quadros
+  1BC669  F1 07                  volume 7
+  1BC66B  F0 03                  instrumento 3
+  1BC66D  FA 40 22               registro 40 = 22
+  1BC670  07 2A                  nota A#2 por 7 quadros
+  1BC672  F0 02                  instrumento 2
+  1BC674  FA 40 0C               registro 40 = 0C
+  1BC677  07 48                  nota G#4 por 7 quadros
+  1BC679  F1 0B                  volume 11
+  1BC67B  F0 04                  instrumento 4
+  1BC67D  FA 40 1B               registro 40 = 1B
+  1BC680  07 3A                  nota A#3 por 7 quadros
+  1BC682  F1 0D                  volume 13
+  1BC684  F0 05                  instrumento 5
+  1BC686  FA 40 1F               registro 40 = 1F
+  1BC689  07 39                  nota A3 por 7 quadros
+  1BC68B  F1 06                  volume 6
+  1BC68D  F0 06                  instrumento 6
+  1BC68F  FA 40 25               registro 40 = 25
+  1BC692  07 3A                  nota A#3 por 7 quadros
+  1BC694  F3 04                  quantizacao 4
+  1BC696  F1 0D                  volume 13
+  1BC698  F0 07                  instrumento 7
+  1BC69A  FA 40 0D               registro 40 = 0D
+  1BC69D  07 51                  nota C#5 por 7 quadros
+  1BC69F  F3 00                  quantizacao 0
+  1BC6A1  F0 08                  instrumento 8
+  1BC6A3  FA 40 27               registro 40 = 27
+  1BC6A6  07 38                  nota G#3 por 7 quadros
+  1BC6A8  F1 08                  volume 8
+  1BC6AA  F3 00                  quantizacao 0
+  1BC6AC  F0 02                  instrumento 2
+  1BC6AE  FA 40 22               registro 40 = 22
+  1BC6B1  07 3A                  nota A#3 por 7 quadros
+  1BC6B3  F1 07                  volume 7
+  1BC6B5  F0 03                  instrumento 3
+  1BC6B7  FA 40 22               registro 40 = 22
+  1BC6BA  07 2A                  nota A#2 por 7 quadros
+  1BC6BC  F0 02                  instrumento 2
+  1BC6BE  FA 40 0C               registro 40 = 0C
+  1BC6C1  07 48                  nota G#4 por 7 quadros
+  1BC6C3  F1 0B                  volume 11
+  1BC6C5  F0 04                  instrumento 4
+  1BC6C7  FA 40 1B               registro 40 = 1B
+  1BC6CA  07 3A                  nota A#3 por 7 quadros
+  1BC6CC  F1 0D                  volume 13
+  1BC6CE  F0 05                  instrumento 5
+  1BC6D0  FA 40 1F               registro 40 = 1F
+  1BC6D3  07 39                  nota A3 por 7 quadros
+  1BC6D5  F1 06                  volume 6
+  1BC6D7  F0 06                  instrumento 6
+  1BC6D9  FA 40 25               registro 40 = 25
+  1BC6DC  07 3A                  nota A#3 por 7 quadros
+  1BC6DE  F3 04                  quantizacao 4
+  1BC6E0  F1 0D                  volume 13
+  1BC6E2  F0 07                  instrumento 7
+  1BC6E4  FA 40 0D               registro 40 = 0D
+  1BC6E7  07 51                  nota C#5 por 7 quadros
+  1BC6E9  F3 00                  quantizacao 0
+  1BC6EB  F0 08                  instrumento 8
+  1BC6ED  FA 40 27               registro 40 = 27
+  1BC6F0  07 38                  nota G#3 por 7 quadros
+  1BC6F2  F1 08                  volume 8
+  1BC6F4  F3 00                  quantizacao 0
+  1BC6F6  F0 02                  instrumento 2
+  1BC6F8  FA 40 22               registro 40 = 22
+  1BC6FB  07 3A                  nota A#3 por 7 quadros
+  1BC6FD  F1 07                  volume 7
+  1BC6FF  F0 03                  instrumento 3
+  1BC701  FA 40 22               registro 40 = 22
+  1BC704  07 2A                  nota A#2 por 7 quadros
+  1BC706  F0 02                  instrumento 2
+  1BC708  FA 40 0C               registro 40 = 0C
+  1BC70B  07 48                  nota G#4 por 7 quadros
+  1BC70D  F1 0B                  volume 11
+  1BC70F  F0 04                  instrumento 4
+  1BC711  FA 40 1B               registro 40 = 1B
+  1BC714  07 3A                  nota A#3 por 7 quadros
+  1BC716  F1 0D                  volume 13
+  1BC718  F0 05                  instrumento 5
+  1BC71A  FA 40 1F               registro 40 = 1F
+  1BC71D  07 39                  nota A3 por 7 quadros
+  1BC71F  F1 06                  volume 6
+  1BC721  F0 06                  instrumento 6
+  1BC723  FA 40 25               registro 40 = 25
+  1BC726  07 3A                  nota A#3 por 7 quadros
+  1BC728  F3 04                  quantizacao 4
+  1BC72A  F1 0D                  volume 13
+  1BC72C  F0 07                  instrumento 7
+  1BC72E  FA 40 0D               registro 40 = 0D
+  1BC731  07 51                  nota C#5 por 7 quadros
+  1BC733  F3 00                  quantizacao 0
+  1BC735  F0 08                  instrumento 8
+  1BC737  FA 40 27               registro 40 = 27
+  1BC73A  07 38                  nota G#3 por 7 quadros
+  1BC73C  F6 08 08 2B 01         repete_fim 8 vezes
+  1BC741  F8 06 07               panorama_automatico 6 7
+  1BC744  F5 E8 00               repete_inicio
+  1BC747  F1 0B                  volume 11
+  1BC749  F3 06                  quantizacao 6
+  1BC74B  F0 09                  instrumento 9
+  1BC74D  FA 40 0A               registro 40 = 0A
+  1BC750  07 63                  nota D#6 por 7 quadros
+  1BC752  F3 07                  quantizacao 7
+  1BC754  FA 40 22               registro 40 = 22
+  1BC757  07 43                  nota D#4 por 7 quadros
+  1BC759  F3 05                  quantizacao 5
+  1BC75B  FA 40 16               registro 40 = 16
+  1BC75E  07 53                  nota D#5 por 7 quadros
+  1BC760  FA 40 1F               registro 40 = 1F
+  1BC763  07 73                  nota D#7 por 7 quadros
+  1BC765  FA 40 0B               registro 40 = 0B
+  1BC768  07 3A                  nota A#3 por 7 quadros
+  1BC76A  FA 40 15               registro 40 = 15
+  1BC76D  07 3A                  nota A#3 por 7 quadros
+  1BC76F  F3 07                  quantizacao 7
+  1BC771  FA 40 12               registro 40 = 12
+  1BC774  07 53                  nota D#5 por 7 quadros
+  1BC776  F3 05                  quantizacao 5
+  1BC778  FA 40 22               registro 40 = 22
+  1BC77B  07 4A                  nota A#4 por 7 quadros
+  1BC77D  F1 0B                  volume 11
+  1BC77F  F3 07                  quantizacao 7
+  1BC781  F0 09                  instrumento 9
+  1BC783  FA 40 0F               registro 40 = 0F
+  1BC786  07 63                  nota D#6 por 7 quadros
+  1BC788  F3 04                  quantizacao 4
+  1BC78A  FA 40 11               registro 40 = 11
+  1BC78D  07 4A                  nota A#4 por 7 quadros
+  1BC78F  F3 07                  quantizacao 7
+  1BC791  FA 40 1D               registro 40 = 1D
+  1BC794  07 5A                  nota A#5 por 7 quadros
+  1BC796  F3 04                  quantizacao 4
+  1BC798  FA 40 20               registro 40 = 20
+  1BC79B  07 5A                  nota A#5 por 7 quadros
+  1BC79D  F3 05                  quantizacao 5
+  1BC79F  FA 40 10               registro 40 = 10
+  1BC7A2  07 5A                  nota A#5 por 7 quadros
+  1BC7A4  F3 06                  quantizacao 6
+  1BC7A6  FA 40 1D               registro 40 = 1D
+  1BC7A9  07 33                  nota D#3 por 7 quadros
+  1BC7AB  F3 07                  quantizacao 7
+  1BC7AD  FA 40 17               registro 40 = 17
+  1BC7B0  07 53                  nota D#5 por 7 quadros
+  1BC7B2  FA 40 23               registro 40 = 23
+  1BC7B5  07 7A                  nota A#7 por 7 quadros
+  1BC7B7  F1 0B                  volume 11
+  1BC7B9  F3 04                  quantizacao 4
+  1BC7BB  F0 09                  instrumento 9
+  1BC7BD  FA 40 1C               registro 40 = 1C
+  1BC7C0  07 7A                  nota A#7 por 7 quadros
+  1BC7C2  F3 06                  quantizacao 6
+  1BC7C4  FA 40 26               registro 40 = 26
+  1BC7C7  07 63                  nota D#6 por 7 quadros
+  1BC7C9  F3 05                  quantizacao 5
+  1BC7CB  FA 40 0C               registro 40 = 0C
+  1BC7CE  07 53                  nota D#5 por 7 quadros
+  1BC7D0  F3 06                  quantizacao 6
+  1BC7D2  FA 40 15               registro 40 = 15
+  1BC7D5  07 4A                  nota A#4 por 7 quadros
+  1BC7D7  FA 40 27               registro 40 = 27
+  1BC7DA  07 6A                  nota A#6 por 7 quadros
+  1BC7DC  F3 04                  quantizacao 4
+  1BC7DE  FA 40 21               registro 40 = 21
+  1BC7E1  07 4A                  nota A#4 por 7 quadros
+  1BC7E3  F3 07                  quantizacao 7
+  1BC7E5  FA 40 12               registro 40 = 12
+  1BC7E8  07 33                  nota D#3 por 7 quadros
+  1BC7EA  F3 04                  quantizacao 4
+  1BC7EC  FA 40 16               registro 40 = 16
+  1BC7EF  07 4A                  nota A#4 por 7 quadros
+  1BC7F1  F1 0B                  volume 11
+  1BC7F3  F3 04                  quantizacao 4
+  1BC7F5  F0 09                  instrumento 9
+  1BC7F7  FA 40 20               registro 40 = 20
+  1BC7FA  07 53                  nota D#5 por 7 quadros
+  1BC7FC  F3 07                  quantizacao 7
+  1BC7FE  FA 40 17               registro 40 = 17
+  1BC801  07 4A                  nota A#4 por 7 quadros
+  1BC803  F3 04                  quantizacao 4
+  1BC805  FA 40 1A               registro 40 = 1A
+  1BC808  07 5A                  nota A#5 por 7 quadros
+  1BC80A  FA 40 25               registro 40 = 25
+  1BC80D  07 3A                  nota A#3 por 7 quadros
+  1BC80F  F3 05                  quantizacao 5
+  1BC811  FA 40 13               registro 40 = 13
+  1BC814  07 53                  nota D#5 por 7 quadros
+  1BC816  F3 04                  quantizacao 4
+  1BC818  FA 40 0D               registro 40 = 0D
+  1BC81B  07 53                  nota D#5 por 7 quadros
+  1BC81D  F3 05                  quantizacao 5
+  1BC81F  FA 40 20               registro 40 = 20
+  1BC822  07 43                  nota D#4 por 7 quadros
+  1BC824  F3 06                  quantizacao 6
+  1BC826  FA 40 10               registro 40 = 10
+  1BC829  07 33                  nota D#3 por 7 quadros
+  1BC82B  F6 08 08 E7 00         repete_fim 8 vezes
+  1BC830  F8 06 07               panorama_automatico 6 7
+  1BC833  F5 CA 00               repete_inicio
+  1BC836  F1 0D                  volume 13
+  1BC838  F3 00                  quantizacao 0
+  1BC83A  F0 0A                  instrumento 10
+  1BC83C  07 55                  nota F5 por 7 quadros
+  1BC83E  F3 01                  quantizacao 1
+  1BC840  07 46                  nota F#4 por 7 quadros
+  1BC842  F1 09                  volume 9
+  1BC844  07 4A                  nota A#4 por 7 quadros
+  1BC846  F1 0D                  volume 13
+  1BC848  07 53                  nota D#5 por 7 quadros
+  1BC84A  F1 08                  volume 8
+  1BC84C  07 4A                  nota A#4 por 7 quadros
+  1BC84E  F3 00                  quantizacao 0
+  1BC850  F1 0A                  volume 10
+  1BC852  07 48                  nota G#4 por 7 quadros
+  1BC854  F1 0D                  volume 13
+  1BC856  07 54                  nota E5 por 7 quadros
+  1BC858  F1 09                  volume 9
+  1BC85A  07 54                  nota E5 por 7 quadros
+  1BC85C  F1 0D                  volume 13
+  1BC85E  F3 00                  quantizacao 0
+  1BC860  F0 0A                  instrumento 10
+  1BC862  07 55                  nota F5 por 7 quadros
+  1BC864  F3 01                  quantizacao 1
+  1BC866  07 54                  nota E5 por 7 quadros
+  1BC868  F1 09                  volume 9
+  1BC86A  07 4A                  nota A#4 por 7 quadros
+  1BC86C  F1 0A                  volume 10
+  1BC86E  07 4A                  nota A#4 por 7 quadros
+  1BC870  F1 0D                  volume 13
+  1BC872  07 53                  nota D#5 por 7 quadros
+  1BC874  F3 00                  quantizacao 0
+  1BC876  07 48                  nota G#4 por 7 quadros
+  1BC878  F1 09                  volume 9
+  1BC87A  07 46                  nota F#4 por 7 quadros
+  1BC87C  F1 08                  volume 8
+  1BC87E  07 54                  nota E5 por 7 quadros
+  1BC880  F1 09                  volume 9
+  1BC882  F3 00                  quantizacao 0
+  1BC884  F0 0A                  instrumento 10
+  1BC886  FA 40 1C               registro 40 = 1C
+  1BC889  07 43                  nota D#4 por 7 quadros
+  1BC88B  F3 01                  quantizacao 1
+  1BC88D  FA 40 12               registro 40 = 12
+  1BC890  07 46                  nota F#4 por 7 quadros
+  1BC892  F1 0D                  volume 13
+  1BC894  FA 40 23               registro 40 = 23
+  1BC897  07 3A                  nota A#3 por 7 quadros
+  1BC899  F1 08                  volume 8
+  1BC89B  FA 40 10               registro 40 = 10
+  1BC89E  07 33                  nota D#3 por 7 quadros
+  1BC8A0  FA 40 28               registro 40 = 28
+  1BC8A3  07 42                  nota D4 por 7 quadros
+  1BC8A5  F3 00                  quantizacao 0
+  1BC8A7  F1 0D                  volume 13
+  1BC8A9  F0 0B                  instrumento 11
+  1BC8AB  FA 40 1D               registro 40 = 1D
+  1BC8AE  07 36                  nota F#3 por 7 quadros
+  1BC8B0  F0 0C                  instrumento 12
+  1BC8B2  FA 40 19               registro 40 = 19
+  1BC8B5  07 25                  nota F2 por 7 quadros
+  1BC8B7  F0 0D                  instrumento 13
+  1BC8B9  FA 40 13               registro 40 = 13
+  1BC8BC  07 19                  nota A1 por 7 quadros
+  1BC8BE  F1 09                  volume 9
+  1BC8C0  F3 00                  quantizacao 0
+  1BC8C2  F0 0A                  instrumento 10
+  1BC8C4  FA 40 1C               registro 40 = 1C
+  1BC8C7  07 43                  nota D#4 por 7 quadros
+  1BC8C9  F3 01                  quantizacao 1
+  1BC8CB  FA 40 12               registro 40 = 12
+  1BC8CE  07 46                  nota F#4 por 7 quadros
+  1BC8D0  F1 0D                  volume 13
+  1BC8D2  FA 40 23               registro 40 = 23
+  1BC8D5  07 3A                  nota A#3 por 7 quadros
+  1BC8D7  F1 08                  volume 8
+  1BC8D9  FA 40 10               registro 40 = 10
+  1BC8DC  07 33                  nota D#3 por 7 quadros
+  1BC8DE  FA 40 28               registro 40 = 28
+  1BC8E1  07 42                  nota D4 por 7 quadros
+  1BC8E3  F3 00                  quantizacao 0
+  1BC8E5  F1 0D                  volume 13
+  1BC8E7  F0 0B                  instrumento 11
+  1BC8E9  FA 40 1D               registro 40 = 1D
+  1BC8EC  07 36                  nota F#3 por 7 quadros
+  1BC8EE  F0 0C                  instrumento 12
+  1BC8F0  FA 40 19               registro 40 = 19
+  1BC8F3  07 25                  nota F2 por 7 quadros
+  1BC8F5  F0 0D                  instrumento 13
+  1BC8F7  FA 40 13               registro 40 = 13
+  1BC8FA  07 19                  nota A1 por 7 quadros
+  1BC8FC  F6 04 04 C9 00         repete_fim 4 vezes
+  1BC901  F5 2C 01               repete_inicio
+  1BC904  F1 08                  volume 8
+  1BC906  F3 00                  quantizacao 0
+  1BC908  F0 02                  instrumento 2
+  1BC90A  FA 40 22               registro 40 = 22
+  1BC90D  07 3A                  nota A#3 por 7 quadros
+  1BC90F  F1 07                  volume 7
+  1BC911  F0 03                  instrumento 3
+  1BC913  FA 40 22               registro 40 = 22
+  1BC916  07 2A                  nota A#2 por 7 quadros
+  1BC918  F0 02                  instrumento 2
+  1BC91A  FA 40 0C               registro 40 = 0C
+  1BC91D  07 48                  nota G#4 por 7 quadros
+  1BC91F  F1 0B                  volume 11
+  1BC921  F0 04                  instrumento 4
+  1BC923  FA 40 1B               registro 40 = 1B
+  1BC926  07 3A                  nota A#3 por 7 quadros
+  1BC928  F1 0D                  volume 13
+  1BC92A  F0 05                  instrumento 5
+  1BC92C  FA 40 1F               registro 40 = 1F
+  1BC92F  07 39                  nota A3 por 7 quadros
+  1BC931  F1 06                  volume 6
+  1BC933  F0 06                  instrumento 6
+  1BC935  FA 40 25               registro 40 = 25
+  1BC938  07 3A                  nota A#3 por 7 quadros
+  1BC93A  F3 04                  quantizacao 4
+  1BC93C  F1 0D                  volume 13
+  1BC93E  F0 07                  instrumento 7
+  1BC940  FA 40 0D               registro 40 = 0D
+  1BC943  07 51                  nota C#5 por 7 quadros
+  1BC945  F3 00                  quantizacao 0
+  1BC947  F0 08                  instrumento 8
+  1BC949  FA 40 27               registro 40 = 27
+  1BC94C  07 38                  nota G#3 por 7 quadros
+  1BC94E  F1 08                  volume 8
+  1BC950  F3 00                  quantizacao 0
+  1BC952  F0 02                  instrumento 2
+  1BC954  FA 40 22               registro 40 = 22
+  1BC957  07 3A                  nota A#3 por 7 quadros
+  1BC959  F1 07                  volume 7
+  1BC95B  F0 03                  instrumento 3
+  1BC95D  FA 40 22               registro 40 = 22
+  1BC960  07 2A                  nota A#2 por 7 quadros
+  1BC962  F0 02                  instrumento 2
+  1BC964  FA 40 0C               registro 40 = 0C
+  1BC967  07 48                  nota G#4 por 7 quadros
+  1BC969  F1 0B                  volume 11
+  1BC96B  F0 04                  instrumento 4
+  1BC96D  FA 40 1B               registro 40 = 1B
+  1BC970  07 3A                  nota A#3 por 7 quadros
+  1BC972  F1 0D                  volume 13
+  1BC974  F0 05                  instrumento 5
+  1BC976  FA 40 1F               registro 40 = 1F
+  1BC979  07 39                  nota A3 por 7 quadros
+  1BC97B  F1 06                  volume 6
+  1BC97D  F0 06                  instrumento 6
+  1BC97F  FA 40 25               registro 40 = 25
+  1BC982  07 3A                  nota A#3 por 7 quadros
+  1BC984  F3 04                  quantizacao 4
+  1BC986  F1 0D                  volume 13
+  1BC988  F0 07                  instrumento 7
+  1BC98A  FA 40 0D               registro 40 = 0D
+  1BC98D  07 51                  nota C#5 por 7 quadros
+  1BC98F  F3 00                  quantizacao 0
+  1BC991  F0 08                  instrumento 8
+  1BC993  FA 40 27               registro 40 = 27
+  1BC996  07 38                  nota G#3 por 7 quadros
+  1BC998  F1 08                  volume 8
+  1BC99A  F3 00                  quantizacao 0
+  1BC99C  F0 02                  instrumento 2
+  1BC99E  FA 40 22               registro 40 = 22
+  1BC9A1  07 3A                  nota A#3 por 7 quadros
+  1BC9A3  F1 07                  volume 7
+  1BC9A5  F0 03                  instrumento 3
+  1BC9A7  FA 40 22               registro 40 = 22
+  1BC9AA  07 2A                  nota A#2 por 7 quadros
+  1BC9AC  F0 02                  instrumento 2
+  1BC9AE  FA 40 0C               registro 40 = 0C
+  1BC9B1  07 48                  nota G#4 por 7 quadros
+  1BC9B3  F1 0B                  volume 11
+  1BC9B5  F0 04                  instrumento 4
+  1BC9B7  FA 40 1B               registro 40 = 1B
+  1BC9BA  07 3A                  nota A#3 por 7 quadros
+  1BC9BC  F1 0D                  volume 13
+  1BC9BE  F0 05                  instrumento 5
+  1BC9C0  FA 40 1F               registro 40 = 1F
+  1BC9C3  07 39                  nota A3 por 7 quadros
+  1BC9C5  F1 06                  volume 6
+  1BC9C7  F0 06                  instrumento 6
+  1BC9C9  FA 40 25               registro 40 = 25
+  1BC9CC  07 3A                  nota A#3 por 7 quadros
+  1BC9CE  F3 04                  quantizacao 4
+  1BC9D0  F1 0D                  volume 13
+  1BC9D2  F0 07                  instrumento 7
+  1BC9D4  FA 40 0D               registro 40 = 0D
+  1BC9D7  07 51                  nota C#5 por 7 quadros
+  1BC9D9  F3 00                  quantizacao 0
+  1BC9DB  F0 08                  instrumento 8
+  1BC9DD  FA 40 27               registro 40 = 27
+  1BC9E0  07 38                  nota G#3 por 7 quadros
+  1BC9E2  F1 08                  volume 8
+  1BC9E4  F3 00                  quantizacao 0
+  1BC9E6  F0 02                  instrumento 2
+  1BC9E8  FA 40 22               registro 40 = 22
+  1BC9EB  07 3A                  nota A#3 por 7 quadros
+  1BC9ED  F1 07                  volume 7
+  1BC9EF  F0 03                  instrumento 3
+  1BC9F1  FA 40 22               registro 40 = 22
+  1BC9F4  07 2A                  nota A#2 por 7 quadros
+  1BC9F6  F0 02                  instrumento 2
+  1BC9F8  FA 40 0C               registro 40 = 0C
+  1BC9FB  07 48                  nota G#4 por 7 quadros
+  1BC9FD  F1 0B                  volume 11
+  1BC9FF  F0 04                  instrumento 4
+  1BCA01  FA 40 1B               registro 40 = 1B
+  1BCA04  07 3A                  nota A#3 por 7 quadros
+  1BCA06  F1 0D                  volume 13
+  1BCA08  F0 05                  instrumento 5
+  1BCA0A  FA 40 1F               registro 40 = 1F
+  1BCA0D  07 39                  nota A3 por 7 quadros
+  1BCA0F  F1 06                  volume 6
+  1BCA11  F0 06                  instrumento 6
+  1BCA13  FA 40 25               registro 40 = 25
+  1BCA16  07 3A                  nota A#3 por 7 quadros
+  1BCA18  F3 04                  quantizacao 4
+  1BCA1A  F1 0D                  volume 13
+  1BCA1C  F0 07                  instrumento 7
+  1BCA1E  FA 40 0D               registro 40 = 0D
+  1BCA21  07 51                  nota C#5 por 7 quadros
+  1BCA23  F3 00                  quantizacao 0
+  1BCA25  F0 08                  instrumento 8
+  1BCA27  FA 40 27               registro 40 = 27
+  1BCA2A  07 38                  nota G#3 por 7 quadros
+  1BCA2C  F6 04 04 2B 01         repete_fim 4 vezes
+  1BCA31  00                     fim
+
+===== FM5  inicio 0x1BCA32  volta 0x1BCA35  5376 quadros  320 notas
+  1BCA32  F8 06 10               panorama_automatico 6 16
+         -------- a musica volta para ca
+  1BCA35  F5 06 00               repete_inicio
+  1BCA38  EF                     pausa de 111 quadros
+  1BCA39  81                     pausa de 1 quadros
+  1BCA3A  F6 14 14 05 00         repete_fim 20 vezes
+  1BCA3F  F5 62 01               repete_inicio
+  1BCA42  F1 0C                  volume 12
+  1BCA44  F3 03                  quantizacao 3
+  1BCA46  F0 0E                  instrumento 14
+  1BCA48  F4 00 01 01 56 00 FF   vibrato 0 1 1 86 255
+  1BCA4F  07 39                  nota A3 por 7 quadros
+  1BCA51  F4 01                  vibrato 1
+  1BCA53  F1 0A                  volume 10
+  1BCA55  07 39                  nota A3 por 7 quadros
+  1BCA57  07 33                  nota D#3 por 7 quadros
+  1BCA59  F1 0B                  volume 11
+  1BCA5B  07 38                  nota G#3 por 7 quadros
+  1BCA5D  F1 08                  volume 8
+  1BCA5F  F0 0F                  instrumento 15
+  1BCA61  07 38                  nota G#3 por 7 quadros
+  1BCA63  07 2A                  nota A#2 por 7 quadros
+  1BCA65  F4 00 01 01 D1 FF FF   vibrato 0 1 1 -47 255
+  1BCA6C  07 38                  nota G#3 por 7 quadros
+  1BCA6E  F4 01                  vibrato 1
+  1BCA70  07 37                  nota G3 por 7 quadros
+  1BCA72  07 33                  nota D#3 por 7 quadros
+  1BCA74  F1 0A                  volume 10
+  1BCA76  07 39                  nota A3 por 7 quadros
+  1BCA78  F1 08                  volume 8
+  1BCA7A  07 2A                  nota A#2 por 7 quadros
+  1BCA7C  F1 07                  volume 7
+  1BCA7E  07 39                  nota A3 por 7 quadros
+  1BCA80  07 38                  nota G#3 por 7 quadros
+  1BCA82  F1 06                  volume 6
+  1BCA84  07 37                  nota G3 por 7 quadros
+  1BCA86  07 33                  nota D#3 por 7 quadros
+  1BCA88  F1 0B                  volume 11
+  1BCA8A  F0 10                  instrumento 16
+  1BCA8C  07 2A                  nota A#2 por 7 quadros
+  1BCA8E  F1 0C                  volume 12
+  1BCA90  F3 03                  quantizacao 3
+  1BCA92  F0 11                  instrumento 17
+  1BCA94  F4 00 01 01 4C 00 FF   vibrato 0 1 1 76 255
+  1BCA9B  07 3A                  nota A#3 por 7 quadros
+  1BCA9D  F4 01                  vibrato 1
+  1BCA9F  F1 0A                  volume 10
+  1BCAA1  F0 12                  instrumento 18
+  1BCAA3  07 2A                  nota A#2 por 7 quadros
+  1BCAA5  F0 13                  instrumento 19
+  1BCAA7  07 33                  nota D#3 por 7 quadros
+  1BCAA9  F1 0B                  volume 11
+  1BCAAB  F0 14                  instrumento 20
+  1BCAAD  07 2A                  nota A#2 por 7 quadros
+  1BCAAF  F1 0C                  volume 12
+  1BCAB1  F0 15                  instrumento 21
+  1BCAB3  07 3A                  nota A#3 por 7 quadros
+  1BCAB5  F1 0D                  volume 13
+  1BCAB7  F0 16                  instrumento 22
+  1BCAB9  07 3A                  nota A#3 por 7 quadros
+  1BCABB  F1 0C                  volume 12
+  1BCABD  F0 17                  instrumento 23
+  1BCABF  07 38                  nota G#3 por 7 quadros
+  1BCAC1  F0 18                  instrumento 24
+  1BCAC3  07 39                  nota A3 por 7 quadros
+  1BCAC5  F1 0B                  volume 11
+  1BCAC7  F0 19                  instrumento 25
+  1BCAC9  07 37                  nota G3 por 7 quadros
+  1BCACB  F1 0E                  volume 14
+  1BCACD  F0 1A                  instrumento 26
+  1BCACF  07 3A                  nota A#3 por 7 quadros
+  1BCAD1  F1 0D                  volume 13
+  1BCAD3  F0 1B                  instrumento 27
+  1BCAD5  07 3A                  nota A#3 por 7 quadros
+  1BCAD7  F1 0C                  volume 12
+  1BCAD9  F0 1C                  instrumento 28
+  1BCADB  07 38                  nota G#3 por 7 quadros
+  1BCADD  F0 1D                  instrumento 29
+  1BCADF  07 3A                  nota A#3 por 7 quadros
+  1BCAE1  F1 0A                  volume 10
+  1BCAE3  F0 1E                  instrumento 30
+  1BCAE5  07 3A                  nota A#3 por 7 quadros
+  1BCAE7  F0 07                  instrumento 7
+  1BCAE9  07 37                  nota G3 por 7 quadros
+  1BCAEB  F1 0B                  volume 11
+  1BCAED  F0 1D                  instrumento 29
+  1BCAEF  07 33                  nota D#3 por 7 quadros
+  1BCAF1  F1 0C                  volume 12
+  1BCAF3  F3 03                  quantizacao 3
+  1BCAF5  F0 0E                  instrumento 14
+  1BCAF7  F4 00 01 01 56 00 FF   vibrato 0 1 1 86 255
+  1BCAFE  07 39                  nota A3 por 7 quadros
+  1BCB00  F4 01                  vibrato 1
+  1BCB02  F1 0A                  volume 10
+  1BCB04  07 39                  nota A3 por 7 quadros
+  1BCB06  07 33                  nota D#3 por 7 quadros
+  1BCB08  F1 0B                  volume 11
+  1BCB0A  07 38                  nota G#3 por 7 quadros
+  1BCB0C  F1 08                  volume 8
+  1BCB0E  F0 0F                  instrumento 15
+  1BCB10  07 38                  nota G#3 por 7 quadros
+  1BCB12  07 2A                  nota A#2 por 7 quadros
+  1BCB14  F4 00 01 01 D1 FF FF   vibrato 0 1 1 -47 255
+  1BCB1B  07 38                  nota G#3 por 7 quadros
+  1BCB1D  F4 01                  vibrato 1
+  1BCB1F  07 37                  nota G3 por 7 quadros
+  1BCB21  07 33                  nota D#3 por 7 quadros
+  1BCB23  F1 0A                  volume 10
+  1BCB25  07 39                  nota A3 por 7 quadros
+  1BCB27  F1 08                  volume 8
+  1BCB29  07 2A                  nota A#2 por 7 quadros
+  1BCB2B  F1 07                  volume 7
+  1BCB2D  07 39                  nota A3 por 7 quadros
+  1BCB2F  07 38                  nota G#3 por 7 quadros
+  1BCB31  F1 06                  volume 6
+  1BCB33  07 37                  nota G3 por 7 quadros
+  1BCB35  07 33                  nota D#3 por 7 quadros
+  1BCB37  F1 0B                  volume 11
+  1BCB39  F0 10                  instrumento 16
+  1BCB3B  07 2A                  nota A#2 por 7 quadros
+  1BCB3D  F1 0C                  volume 12
+  1BCB3F  F3 03                  quantizacao 3
+  1BCB41  F0 11                  instrumento 17
+  1BCB43  F4 00 01 01 4C 00 FF   vibrato 0 1 1 76 255
+  1BCB4A  07 3A                  nota A#3 por 7 quadros
+  1BCB4C  F4 01                  vibrato 1
+  1BCB4E  F1 0A                  volume 10
+  1BCB50  F0 12                  instrumento 18
+  1BCB52  07 2A                  nota A#2 por 7 quadros
+  1BCB54  F0 13                  instrumento 19
+  1BCB56  07 33                  nota D#3 por 7 quadros
+  1BCB58  F1 0B                  volume 11
+  1BCB5A  F0 14                  instrumento 20
+  1BCB5C  07 2A                  nota A#2 por 7 quadros
+  1BCB5E  F1 0C                  volume 12
+  1BCB60  F0 15                  instrumento 21
+  1BCB62  07 3A                  nota A#3 por 7 quadros
+  1BCB64  F1 0D                  volume 13
+  1BCB66  F0 16                  instrumento 22
+  1BCB68  07 3A                  nota A#3 por 7 quadros
+  1BCB6A  F1 0C                  volume 12
+  1BCB6C  F0 17                  instrumento 23
+  1BCB6E  07 38                  nota G#3 por 7 quadros
+  1BCB70  F0 18                  instrumento 24
+  1BCB72  07 39                  nota A3 por 7 quadros
+  1BCB74  F1 0B                  volume 11
+  1BCB76  F0 19                  instrumento 25
+  1BCB78  07 37                  nota G3 por 7 quadros
+  1BCB7A  F1 0E                  volume 14
+  1BCB7C  F0 1A                  instrumento 26
+  1BCB7E  07 3A                  nota A#3 por 7 quadros
+  1BCB80  F1 0D                  volume 13
+  1BCB82  F0 1B                  instrumento 27
+  1BCB84  07 3A                  nota A#3 por 7 quadros
+  1BCB86  F1 0C                  volume 12
+  1BCB88  F0 1C                  instrumento 28
+  1BCB8A  07 38                  nota G#3 por 7 quadros
+  1BCB8C  F0 1D                  instrumento 29
+  1BCB8E  07 3A                  nota A#3 por 7 quadros
+  1BCB90  F1 0A                  volume 10
+  1BCB92  F0 1E                  instrumento 30
+  1BCB94  07 3A                  nota A#3 por 7 quadros
+  1BCB96  F0 07                  instrumento 7
+  1BCB98  07 37                  nota G3 por 7 quadros
+  1BCB9A  F1 0B                  volume 11
+  1BCB9C  F0 1D                  instrumento 29
+  1BCB9E  07 33                  nota D#3 por 7 quadros
+  1BCBA0  F6 05 05 61 01         repete_fim 5 vezes
+  1BCBA5  F5 06 00               repete_inicio
+  1BCBA8  EF                     pausa de 111 quadros
+  1BCBA9  81                     pausa de 1 quadros
+  1BCBAA  F6 08 08 05 00         repete_fim 8 vezes
+  1BCBAF  00                     fim
+
+===== DAC  inicio 0x1BCBB1  volta 0x1BCBB1  5376 quadros  224 notas
+         -------- a musica volta para ca
+  1BCBB1  F5 06 00               repete_inicio
+  1BCBB4  EF                     pausa de 111 quadros
+  1BCBB5  81                     pausa de 1 quadros
+  1BCBB6  F6 08 08 05 00         repete_fim 8 vezes
+  1BCBBB  F5 20 00               repete_inicio
+  1BCBBE  F1 34                  volume 52
+  1BCBC0  F3 00                  quantizacao 0
+  1BCBC2  F0 01                  amostra 1
+  1BCBC4  1C 00                  toca a amostra por 28 quadros
+  1BCBC6  F0 02                  amostra 2
+  1BCBC8  0E 00                  toca a amostra por 14 quadros
+  1BCBCA  F0 01                  amostra 1
+  1BCBCC  15 00                  toca a amostra por 21 quadros
+  1BCBCE  07 00                  toca a amostra por 7 quadros
+  1BCBD0  0E 00                  toca a amostra por 14 quadros
+  1BCBD2  F0 02                  amostra 2
+  1BCBD4  15 00                  toca a amostra por 21 quadros
+  1BCBD6  F0 01                  amostra 1
+  1BCBD8  07 00                  toca a amostra por 7 quadros
+  1BCBDA  F6 20 20 1F 00         repete_fim 32 vezes
+  1BCBDF  F5 06 00               repete_inicio
+  1BCBE2  EF                     pausa de 111 quadros
+  1BCBE3  81                     pausa de 1 quadros
+  1BCBE4  F6 08 08 05 00         repete_fim 8 vezes
+  1BCBE9  00                     fim

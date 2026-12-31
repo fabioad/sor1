@@ -1,0 +1,44 @@
+CARTA DA BLAZE E RECORTES DE JORNAL (MODO 3A)
+=============================================
+
+ENTRADA   titulo parado por 300 quadros
+SAIDA     modo 48 (demonstracao); START volta ao titulo
+MUSICA    117
+ 1. Fundo: tiles 0x27AE9A e mapa 0x27AE04 (20x18), paletas em 0x27AE52 e seguintes.
+ 2. A carta e a fala 5, escrita por inteiro na RAM (0x24B6BC) e copiada para a VRAM.
+ 3. Ela sobe com o interpretador de texto rolante (../../../motor/interpretadores/08_textos.md).
+ 4. A assinatura "Blaze" e desenhada por ultimo, com fade.
+Este modo nao volta ao laco principal a cada quadro: ele mesmo espera o VBlank (0x2202) ate acabar.
+
+TEXTO
+  fala 5 (0x2460C3)
+    Axel,
+    Check out these clippings.
+    "An enormous Rakushin explosion in
+    Wood Oak city has left
+    30,000 dead and 80,000 wounded.
+    Sources reveal that a large cache of
+    the chemical has vanished from Syndicate-
+    operated Killey Research Institute.
+    Are they responsible for this crime?"
+    "Mysteriously, General Petrov
+    has been missing since the
+    devastating event. Is there
+    a cabal to start a conflict
+    between the Lima Nations?"
+    We've been assigned these two cases,
+    Axel.
+
+MEDIDO NO EMULADOR   2334 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  3A 8 0 4
+
+TILES (origem na ROM)
+  0x27AE9A  4652 -> 10080 bytes, 315 tiles, nemesis, destino 0x0000
+
+MAPAS
+  0x27AE04  360 blocos, base 0000  enigma, destino RAM 00AA00
+  0x00AA00  20x18  word por bloco, destino VRAM 0xE314
+
+SONS CITADOS NO CODIGO
+  117

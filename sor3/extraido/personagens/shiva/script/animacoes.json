@@ -1,0 +1,3364 @@
+{
+ "personagem": "Shiva",
+ "tipo": "02",
+ "animacoes": [
+  {
+   "animacao": "00",
+   "nome": "parado",
+   "rom": "0x124E68",
+   "estados": [
+    "02",
+    "04",
+    "0A",
+    "14",
+    "16",
+    "18",
+    "1A",
+    "24",
+    "26",
+    "28",
+    "2C",
+    "2E",
+    "32",
+    "34",
+    "36",
+    "38",
+    "3A",
+    "3C",
+    "3E",
+    "40",
+    "42",
+    "46",
+    "48",
+    "4A",
+    "4C",
+    "4E",
+    "52",
+    "58",
+    "64"
+   ],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "02",
+   "nome": "andando",
+   "rom": "0x124E94",
+   "estados": [
+    "02",
+    "14",
+    "3A",
+    "3C",
+    "3E",
+    "48",
+    "52",
+    "64"
+   ],
+   "quadros": [
+    {
+     "mapa": "126C14",
+     "espelhado": false,
+     "dur": 7,
+     "dma": "164B52",
+     "ataque": 0,
+     "corpo": 4,
+     "golpe": 0
+    },
+    {
+     "mapa": "126C34",
+     "espelhado": false,
+     "dur": 7,
+     "dma": "164F52",
+     "ataque": 0,
+     "corpo": 4,
+     "golpe": 0
+    },
+    {
+     "mapa": "126C58",
+     "espelhado": false,
+     "dur": 9,
+     "dma": "165452",
+     "ataque": 0,
+     "corpo": 4,
+     "golpe": 0
+    },
+    {
+     "mapa": "126C82",
+     "espelhado": false,
+     "dur": 7,
+     "dma": "165A92",
+     "ataque": 0,
+     "corpo": 4,
+     "golpe": 0
+    },
+    {
+     "mapa": "126CA2",
+     "espelhado": false,
+     "dur": 7,
+     "dma": "165E92",
+     "ataque": 0,
+     "corpo": 4,
+     "golpe": 0
+    },
+    {
+     "mapa": "126CC6",
+     "espelhado": false,
+     "dur": 9,
+     "dma": "166352",
+     "ataque": 0,
+     "corpo": 4,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "04",
+   "nome": "pulo",
+   "rom": "0x124EEA",
+   "estados": [
+    "18",
+    "48"
+   ],
+   "quadros": [
+    {
+     "mapa": "126BA8",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "163C12",
+     "ataque": 0,
+     "corpo": 2,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BC2",
+     "espelhado": false,
+     "dur": 25,
+     "dma": "164012",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BF0",
+     "espelhado": false,
+     "dur": 40,
+     "dma": "1645F2",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "06",
+   "nome": "giro_por_cima",
+   "rom": "0x124F16",
+   "estados": [
+    "1A",
+    "1C",
+    "22"
+   ],
+   "quadros": [
+    {
+     "mapa": "126CF4",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "166892",
+     "ataque": 0,
+     "corpo": 5,
+     "golpe": 0
+    },
+    {
+     "mapa": "126D5C",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "166E72",
+     "ataque": 0,
+     "corpo": 6,
+     "golpe": 0
+    },
+    {
+     "mapa": "126DCC",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "167432",
+     "ataque": 0,
+     "corpo": 7,
+     "golpe": 0
+    },
+    {
+     "mapa": "12571E",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "166E72",
+     "ataque": 0,
+     "corpo": 0,
+     "golpe": 0
+    },
+    {
+     "mapa": "1256EA",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "166892",
+     "ataque": 0,
+     "corpo": 0,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "08",
+   "nome": "agarrando",
+   "rom": "0x124F5E",
+   "estados": [
+    "16",
+    "1A",
+    "22"
+   ],
+   "quadros": [
+    {
+     "mapa": "126DF6",
+     "espelhado": false,
+     "dur": 40,
+     "dma": "167A92",
+     "ataque": 0,
+     "corpo": 8,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "0A",
+   "nome": "segurando",
+   "rom": "0x124F5E",
+   "estados": [
+    "1C"
+   ],
+   "quadros": [
+    {
+     "mapa": "126DF6",
+     "espelhado": false,
+     "dur": 40,
+     "dma": "167A92",
+     "ataque": 0,
+     "corpo": 8,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "0C",
+   "nome": "agarrado_dano",
+   "rom": "0x124F6E",
+   "estados": [
+    "04",
+    "0C"
+   ],
+   "quadros": [
+    {
+     "mapa": "126E20",
+     "espelhado": false,
+     "dur": 12,
+     "dma": "167F52",
+     "ataque": 0,
+     "corpo": 9,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "0E",
+   "nome": "agarrado_erguido",
+   "rom": "0x124F7E",
+   "estados": [
+    "0E",
+    "30"
+   ],
+   "quadros": [
+    {
+     "mapa": "126E54",
+     "espelhado": false,
+     "dur": 12,
+     "dma": "1685F2",
+     "ataque": 0,
+     "corpo": 10,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "10",
+   "nome": "dano_1",
+   "rom": "0x124F8E",
+   "estados": [
+    "04"
+   ],
+   "quadros": [
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "12567A",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "12567A",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "12",
+   "nome": "dano_2",
+   "rom": "0x124FC8",
+   "estados": [
+    "04"
+   ],
+   "quadros": [
+    {
+     "mapa": "126F26",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "169012",
+     "ataque": 0,
+     "corpo": 12,
+     "golpe": 0
+    },
+    {
+     "mapa": "1256B2",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "169012",
+     "ataque": 0,
+     "corpo": 12,
+     "golpe": 0
+    },
+    {
+     "mapa": "126F26",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "169012",
+     "ataque": 0,
+     "corpo": 12,
+     "golpe": 0
+    },
+    {
+     "mapa": "1256B2",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "169012",
+     "ataque": 0,
+     "corpo": 12,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "14",
+   "nome": "queda",
+   "rom": "0x125002",
+   "estados": [
+    "0A",
+    "16"
+   ],
+   "quadros": [
+    {
+     "mapa": "126F5E",
+     "espelhado": false,
+     "dur": 12,
+     "dma": "1695D2",
+     "ataque": 0,
+     "corpo": 13,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "16",
+   "nome": "caido",
+   "rom": "0x125012",
+   "estados": [
+    "06",
+    "0A",
+    "54"
+   ],
+   "quadros": [
+    {
+     "mapa": "126FB2",
+     "espelhado": false,
+     "dur": 40,
+     "dma": "169BD2",
+     "ataque": 0,
+     "corpo": 14,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "18",
+   "nome": "levantando",
+   "rom": "0x125022",
+   "estados": [
+    "0A"
+   ],
+   "quadros": [
+    {
+     "mapa": "126FE0",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "16A072",
+     "ataque": 0,
+     "corpo": 0,
+     "golpe": 0
+    },
+    {
+     "mapa": "12777C",
+     "espelhado": true,
+     "dur": 4,
+     "dma": "17AD66",
+     "ataque": 0,
+     "corpo": 43,
+     "golpe": 0
+    },
+    {
+     "mapa": "12700E",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "16A552",
+     "ataque": 0,
+     "corpo": 46,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BF0",
+     "espelhado": false,
+     "dur": 30,
+     "dma": "1645F2",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BA8",
+     "espelhado": false,
+     "dur": 12,
+     "dma": "163C12",
+     "ataque": 0,
+     "corpo": 2,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "1A",
+   "nome": "eletrocutado",
+   "rom": "0x125002",
+   "estados": [
+    "06",
+    "0A"
+   ],
+   "quadros": [
+    {
+     "mapa": "126F5E",
+     "espelhado": false,
+     "dur": 12,
+     "dma": "1695D2",
+     "ataque": 0,
+     "corpo": 13,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "1C",
+   "nome": "apoiado_no_chao",
+   "rom": "0x12506A",
+   "estados": [
+    "02",
+    "2C",
+    "3A",
+    "3C",
+    "3E"
+   ],
+   "quadros": [
+    {
+     "mapa": "126BA8",
+     "espelhado": false,
+     "dur": 12,
+     "dma": "163C12",
+     "ataque": 0,
+     "corpo": 2,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "1E",
+   "nome": "agachado",
+   "rom": "0x12507A",
+   "estados": [
+    "02",
+    "18",
+    "34",
+    "42",
+    "4C",
+    "4E",
+    "58"
+   ],
+   "quadros": [
+    {
+     "mapa": "126BA8",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "163C12",
+     "ataque": 0,
+     "corpo": 2,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "20",
+   "nome": "dano_e_queda",
+   "rom": "0x12508A",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 12,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 2,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126F5E",
+     "espelhado": false,
+     "dur": 99,
+     "dma": "1695D2",
+     "ataque": 0,
+     "corpo": 13,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "22",
+   "nome": "no_ar",
+   "rom": "0x1250D2",
+   "estados": [
+    "4C",
+    "4E",
+    "50",
+    "58"
+   ],
+   "quadros": [
+    {
+     "mapa": "126BF0",
+     "espelhado": false,
+     "dur": 40,
+     "dma": "1645F2",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "24",
+   "nome": "arremessado_a",
+   "rom": "0x1250E2",
+   "estados": [
+    "0A",
+    "0E",
+    "10",
+    "1C"
+   ],
+   "quadros": [
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 16,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126F88",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "1695D2",
+     "ataque": 0,
+     "corpo": 47,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EEE",
+     "espelhado": false,
+     "dur": 20,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 48,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EEE",
+     "espelhado": false,
+     "dur": 99,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 48,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "26",
+   "nome": "arremessado_b",
+   "rom": "0x12512A",
+   "estados": [
+    "12"
+   ],
+   "quadros": [
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 16,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126FB2",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "169BD2",
+     "ataque": 0,
+     "corpo": 14,
+     "golpe": 0
+    },
+    {
+     "mapa": "126F5E",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "1695D2",
+     "ataque": 0,
+     "corpo": 13,
+     "golpe": 0
+    },
+    {
+     "mapa": "126FB2",
+     "espelhado": false,
+     "dur": 99,
+     "dma": "169BD2",
+     "ataque": 0,
+     "corpo": 14,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "28",
+   "nome": "arremessado_c",
+   "rom": "0x125172",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 16,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EEE",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 48,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EEE",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 48,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EEE",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 48,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EEE",
+     "espelhado": false,
+     "dur": 99,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 48,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "2A",
+   "nome": "arremessado_d",
+   "rom": "0x1251C8",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126F26",
+     "espelhado": false,
+     "dur": 16,
+     "dma": "169012",
+     "ataque": 0,
+     "corpo": 12,
+     "golpe": 0
+    },
+    {
+     "mapa": "126F5E",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "1695D2",
+     "ataque": 0,
+     "corpo": 13,
+     "golpe": 0
+    },
+    {
+     "mapa": "126FB2",
+     "espelhado": false,
+     "dur": 99,
+     "dma": "169BD2",
+     "ataque": 0,
+     "corpo": 14,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "2C",
+   "nome": "arremessado_e",
+   "rom": "0x125606",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126EEE",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 48,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EEE",
+     "espelhado": false,
+     "dur": 9,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 48,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EEE",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 48,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EEE",
+     "espelhado": false,
+     "dur": 99,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 48,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "2E",
+   "nome": "arremessado_f",
+   "rom": "0x125640",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 5,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 23,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126F5E",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "1695D2",
+     "ataque": 0,
+     "corpo": 13,
+     "golpe": 0
+    },
+    {
+     "mapa": "126FB2",
+     "espelhado": false,
+     "dur": 99,
+     "dma": "169BD2",
+     "ataque": 0,
+     "corpo": 14,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "30",
+   "nome": "arremessado_g",
+   "rom": "0x1251F4",
+   "estados": [
+    "0E"
+   ],
+   "quadros": [
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 16,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 20,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 99,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "32",
+   "nome": "arremessado_h",
+   "rom": "0x12523C",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 16,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126FB2",
+     "espelhado": false,
+     "dur": 99,
+     "dma": "169BD2",
+     "ataque": 0,
+     "corpo": 14,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "34",
+   "nome": "na_moto_parado",
+   "rom": "0x124F8E",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "12567A",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "12567A",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "36",
+   "nome": "correndo",
+   "rom": "0x1252BC",
+   "estados": [
+    "02",
+    "3A",
+    "3C",
+    "3E",
+    "48"
+   ],
+   "quadros": [
+    {
+     "mapa": "127070",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B152",
+     "ataque": 0,
+     "corpo": 16,
+     "golpe": 0
+    },
+    {
+     "mapa": "12709A",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B832",
+     "ataque": 0,
+     "corpo": 16,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "38",
+   "nome": "parado_em_guarda",
+   "rom": "0x124E68",
+   "estados": [
+    "02",
+    "3A",
+    "3C",
+    "3E"
+   ],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "3A",
+   "nome": "rolamento_a",
+   "rom": "0x1255BC",
+   "estados": [
+    "02",
+    "3A",
+    "3C",
+    "3E",
+    "42"
+   ],
+   "quadros": [
+    {
+     "mapa": "126BA8",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "163C12",
+     "ataque": 0,
+     "corpo": 2,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BC2",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "164012",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BF0",
+     "espelhado": false,
+     "dur": 99,
+     "dma": "1645F2",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "3C",
+   "nome": "rolamento_b",
+   "rom": "0x1255BC",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126BA8",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "163C12",
+     "ataque": 0,
+     "corpo": 2,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BC2",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "164012",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BF0",
+     "espelhado": false,
+     "dur": 99,
+     "dma": "1645F2",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "3E",
+   "nome": "na_moto_a",
+   "rom": "0x1252BC",
+   "estados": [
+    "44"
+   ],
+   "quadros": [
+    {
+     "mapa": "127070",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B152",
+     "ataque": 0,
+     "corpo": 16,
+     "golpe": 0
+    },
+    {
+     "mapa": "12709A",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B832",
+     "ataque": 0,
+     "corpo": 16,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "40",
+   "nome": "na_moto_b",
+   "rom": "0x1252BC",
+   "estados": [
+    "44"
+   ],
+   "quadros": [
+    {
+     "mapa": "127070",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B152",
+     "ataque": 0,
+     "corpo": 16,
+     "golpe": 0
+    },
+    {
+     "mapa": "12709A",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B832",
+     "ataque": 0,
+     "corpo": 16,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "42",
+   "nome": "na_moto_c",
+   "rom": "0x1252BC",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "127070",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B152",
+     "ataque": 0,
+     "corpo": 16,
+     "golpe": 0
+    },
+    {
+     "mapa": "12709A",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B832",
+     "ataque": 0,
+     "corpo": 16,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "44",
+   "nome": "na_moto_d",
+   "rom": "0x1252BC",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "127070",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B152",
+     "ataque": 0,
+     "corpo": 16,
+     "golpe": 0
+    },
+    {
+     "mapa": "12709A",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B832",
+     "ataque": 0,
+     "corpo": 16,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "46",
+   "nome": "na_moto_e",
+   "rom": "0x1252BC",
+   "estados": [
+    "44"
+   ],
+   "quadros": [
+    {
+     "mapa": "127070",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B152",
+     "ataque": 0,
+     "corpo": 16,
+     "golpe": 0
+    },
+    {
+     "mapa": "12709A",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B832",
+     "ataque": 0,
+     "corpo": 16,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "48",
+   "nome": "arremesso_para_tras",
+   "rom": "0x12554A",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126DF6",
+     "espelhado": false,
+     "dur": 16,
+     "dma": "167A92",
+     "ataque": 0,
+     "corpo": 8,
+     "golpe": 0
+    },
+    {
+     "mapa": "126DF6",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "167A92",
+     "ataque": 0,
+     "corpo": 8,
+     "golpe": 0
+    },
+    {
+     "mapa": "127536",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "176CE6",
+     "ataque": 0,
+     "corpo": 34,
+     "golpe": 0
+    },
+    {
+     "mapa": "12756E",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "177386",
+     "ataque": 0,
+     "corpo": 35,
+     "golpe": 0
+    },
+    {
+     "mapa": "1275B0",
+     "espelhado": false,
+     "dur": 14,
+     "dma": "1779C6",
+     "ataque": 0,
+     "corpo": 36,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BC2",
+     "espelhado": false,
+     "dur": 7,
+     "dma": "164012",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BC2",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "164012",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BA8",
+     "espelhado": false,
+     "dur": 12,
+     "dma": "163C12",
+     "ataque": 0,
+     "corpo": 2,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "4A",
+   "nome": "arremesso_por_cima",
+   "rom": "0x12554A",
+   "estados": [
+    "1C",
+    "20"
+   ],
+   "quadros": [
+    {
+     "mapa": "126DF6",
+     "espelhado": false,
+     "dur": 16,
+     "dma": "167A92",
+     "ataque": 0,
+     "corpo": 8,
+     "golpe": 0
+    },
+    {
+     "mapa": "126DF6",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "167A92",
+     "ataque": 0,
+     "corpo": 8,
+     "golpe": 0
+    },
+    {
+     "mapa": "127536",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "176CE6",
+     "ataque": 0,
+     "corpo": 34,
+     "golpe": 0
+    },
+    {
+     "mapa": "12756E",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "177386",
+     "ataque": 0,
+     "corpo": 35,
+     "golpe": 0
+    },
+    {
+     "mapa": "1275B0",
+     "espelhado": false,
+     "dur": 14,
+     "dma": "1779C6",
+     "ataque": 0,
+     "corpo": 36,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BC2",
+     "espelhado": false,
+     "dur": 7,
+     "dma": "164012",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BC2",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "164012",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BA8",
+     "espelhado": false,
+     "dur": 12,
+     "dma": "163C12",
+     "ataque": 0,
+     "corpo": 2,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "4C",
+   "nome": "golpe_aereo_neutro",
+   "rom": "0x12539C",
+   "estados": [
+    "18"
+   ],
+   "quadros": [
+    {
+     "mapa": "127164",
+     "espelhado": false,
+     "dur": 99,
+     "dma": "16D132",
+     "ataque": 6,
+     "corpo": 21,
+     "golpe": 134
+    }
+   ]
+  },
+  {
+   "animacao": "4E",
+   "nome": "voadora",
+   "rom": "0x1252F8",
+   "estados": [
+    "18"
+   ],
+   "quadros": [
+    {
+     "mapa": "127198",
+     "espelhado": false,
+     "dur": 46,
+     "dma": "16D852",
+     "ataque": 7,
+     "corpo": 22,
+     "golpe": 134
+    }
+   ]
+  },
+  {
+   "animacao": "50",
+   "nome": "golpe_aereo_para_baixo",
+   "rom": "0x12538C",
+   "estados": [
+    "18"
+   ],
+   "quadros": [
+    {
+     "mapa": "127164",
+     "espelhado": false,
+     "dur": 99,
+     "dma": "16D132",
+     "ataque": 6,
+     "corpo": 21,
+     "golpe": 4
+    }
+   ]
+  },
+  {
+   "animacao": "52",
+   "nome": "combo_1",
+   "rom": "0x125308",
+   "estados": [
+    "14"
+   ],
+   "quadros": [
+    {
+     "mapa": "1273AC",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "173FC6",
+     "ataque": 0,
+     "corpo": 30,
+     "golpe": 0
+    },
+    {
+     "mapa": "1273E0",
+     "espelhado": false,
+     "dur": 5,
+     "dma": "174666",
+     "ataque": 1,
+     "corpo": 31,
+     "golpe": 3
+    }
+   ]
+  },
+  {
+   "animacao": "54",
+   "nome": "combo_2",
+   "rom": "0x125360",
+   "estados": [
+    "14"
+   ],
+   "quadros": [
+    {
+     "mapa": "1270CE",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "16BF12",
+     "ataque": 0,
+     "corpo": 18,
+     "golpe": 0
+    },
+    {
+     "mapa": "127106",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "16C552",
+     "ataque": 8,
+     "corpo": 19,
+     "golpe": 3
+    },
+    {
+     "mapa": "127130",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "16CB52",
+     "ataque": 9,
+     "corpo": 20,
+     "golpe": 3
+    }
+   ]
+  },
+  {
+   "animacao": "56",
+   "nome": "combo_3",
+   "rom": "0x125326",
+   "estados": [
+    "14"
+   ],
+   "quadros": [
+    {
+     "mapa": "127418",
+     "espelhado": false,
+     "dur": 2,
+     "dma": "174D26",
+     "ataque": 17,
+     "corpo": 32,
+     "golpe": 136
+    },
+    {
+     "mapa": "12745A",
+     "espelhado": false,
+     "dur": 2,
+     "dma": "1754A6",
+     "ataque": 18,
+     "corpo": 32,
+     "golpe": 136
+    },
+    {
+     "mapa": "1274A2",
+     "espelhado": false,
+     "dur": 2,
+     "dma": "175CC6",
+     "ataque": 19,
+     "corpo": 33,
+     "golpe": 136
+    },
+    {
+     "mapa": "1274EE",
+     "espelhado": false,
+     "dur": 18,
+     "dma": "176506",
+     "ataque": 20,
+     "corpo": 33,
+     "golpe": 136
+    }
+   ]
+  },
+  {
+   "animacao": "58",
+   "nome": "combo_final",
+   "rom": "0x125326",
+   "estados": [
+    "02",
+    "14",
+    "3A",
+    "3C",
+    "3E"
+   ],
+   "quadros": [
+    {
+     "mapa": "127418",
+     "espelhado": false,
+     "dur": 2,
+     "dma": "174D26",
+     "ataque": 17,
+     "corpo": 32,
+     "golpe": 136
+    },
+    {
+     "mapa": "12745A",
+     "espelhado": false,
+     "dur": 2,
+     "dma": "1754A6",
+     "ataque": 18,
+     "corpo": 32,
+     "golpe": 136
+    },
+    {
+     "mapa": "1274A2",
+     "espelhado": false,
+     "dur": 2,
+     "dma": "175CC6",
+     "ataque": 19,
+     "corpo": 33,
+     "golpe": 136
+    },
+    {
+     "mapa": "1274EE",
+     "espelhado": false,
+     "dur": 18,
+     "dma": "176506",
+     "ataque": 20,
+     "corpo": 33,
+     "golpe": 136
+    }
+   ]
+  },
+  {
+   "animacao": "5A",
+   "nome": "golpe_agarrado",
+   "rom": "0x125308",
+   "estados": [
+    "16"
+   ],
+   "quadros": [
+    {
+     "mapa": "1273AC",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "173FC6",
+     "ataque": 0,
+     "corpo": 30,
+     "golpe": 0
+    },
+    {
+     "mapa": "1273E0",
+     "espelhado": false,
+     "dur": 5,
+     "dma": "174666",
+     "ataque": 1,
+     "corpo": 31,
+     "golpe": 3
+    }
+   ]
+  },
+  {
+   "animacao": "5C",
+   "nome": "golpe_agarrado_final",
+   "rom": "0x125308",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "1273AC",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "173FC6",
+     "ataque": 0,
+     "corpo": 30,
+     "golpe": 0
+    },
+    {
+     "mapa": "1273E0",
+     "espelhado": false,
+     "dur": 5,
+     "dma": "174666",
+     "ataque": 1,
+     "corpo": 31,
+     "golpe": 3
+    }
+   ]
+  },
+  {
+   "animacao": "5E",
+   "nome": "especial_defensivo",
+   "rom": "0x12541E",
+   "estados": [
+    "1A",
+    "48",
+    "52"
+   ],
+   "quadros": [
+    {
+     "mapa": "1275EE",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "1780C6",
+     "ataque": 0,
+     "corpo": 37,
+     "golpe": 0
+    },
+    {
+     "mapa": "12761C",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "178726",
+     "ataque": 0,
+     "corpo": 38,
+     "golpe": 0
+    },
+    {
+     "mapa": "12764A",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "178CE6",
+     "ataque": 0,
+     "corpo": 40,
+     "golpe": 0
+    },
+    {
+     "mapa": "12767E",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "179346",
+     "ataque": 10,
+     "corpo": 39,
+     "golpe": 10
+    },
+    {
+     "mapa": "1276DA",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "179B86",
+     "ataque": 11,
+     "corpo": 41,
+     "golpe": 142
+    },
+    {
+     "mapa": "12773A",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "17A4E6",
+     "ataque": 0,
+     "corpo": 42,
+     "golpe": 0
+    },
+    {
+     "mapa": "12777C",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "17AD66",
+     "ataque": 0,
+     "corpo": 43,
+     "golpe": 0
+    },
+    {
+     "mapa": "12700E",
+     "espelhado": true,
+     "dur": 6,
+     "dma": "16A552",
+     "ataque": 0,
+     "corpo": 46,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BF0",
+     "espelhado": true,
+     "dur": 40,
+     "dma": "1645F2",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BA8",
+     "espelhado": true,
+     "dur": 14,
+     "dma": "163C12",
+     "ataque": 0,
+     "corpo": 2,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "60",
+   "nome": "especial_ofensivo",
+   "rom": "0x12541E",
+   "estados": [
+    "1A",
+    "26",
+    "52"
+   ],
+   "quadros": [
+    {
+     "mapa": "1275EE",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "1780C6",
+     "ataque": 0,
+     "corpo": 37,
+     "golpe": 0
+    },
+    {
+     "mapa": "12761C",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "178726",
+     "ataque": 0,
+     "corpo": 38,
+     "golpe": 0
+    },
+    {
+     "mapa": "12764A",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "178CE6",
+     "ataque": 0,
+     "corpo": 40,
+     "golpe": 0
+    },
+    {
+     "mapa": "12767E",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "179346",
+     "ataque": 10,
+     "corpo": 39,
+     "golpe": 10
+    },
+    {
+     "mapa": "1276DA",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "179B86",
+     "ataque": 11,
+     "corpo": 41,
+     "golpe": 142
+    },
+    {
+     "mapa": "12773A",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "17A4E6",
+     "ataque": 0,
+     "corpo": 42,
+     "golpe": 0
+    },
+    {
+     "mapa": "12777C",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "17AD66",
+     "ataque": 0,
+     "corpo": 43,
+     "golpe": 0
+    },
+    {
+     "mapa": "12700E",
+     "espelhado": true,
+     "dur": 6,
+     "dma": "16A552",
+     "ataque": 0,
+     "corpo": 46,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BF0",
+     "espelhado": true,
+     "dur": 40,
+     "dma": "1645F2",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BA8",
+     "espelhado": true,
+     "dur": 14,
+     "dma": "163C12",
+     "ataque": 0,
+     "corpo": 2,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "62",
+   "nome": "golpe_de_avanco_sem_estrela",
+   "rom": "0x125360",
+   "estados": [
+    "02",
+    "28",
+    "3A",
+    "3C",
+    "3E"
+   ],
+   "quadros": [
+    {
+     "mapa": "1270CE",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "16BF12",
+     "ataque": 0,
+     "corpo": 18,
+     "golpe": 0
+    },
+    {
+     "mapa": "127106",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "16C552",
+     "ataque": 8,
+     "corpo": 19,
+     "golpe": 3
+    },
+    {
+     "mapa": "127130",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "16CB52",
+     "ataque": 9,
+     "corpo": 20,
+     "golpe": 3
+    }
+   ]
+  },
+  {
+   "animacao": "64",
+   "nome": "golpe_para_tras",
+   "rom": "0x125360",
+   "estados": [
+    "02",
+    "14",
+    "3A",
+    "3C",
+    "3E"
+   ],
+   "quadros": [
+    {
+     "mapa": "1270CE",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "16BF12",
+     "ataque": 0,
+     "corpo": 18,
+     "golpe": 0
+    },
+    {
+     "mapa": "127106",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "16C552",
+     "ataque": 8,
+     "corpo": 19,
+     "golpe": 3
+    },
+    {
+     "mapa": "127130",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "16CB52",
+     "ataque": 9,
+     "corpo": 20,
+     "golpe": 3
+    }
+   ]
+  },
+  {
+   "animacao": "66",
+   "nome": "golpe_agarrado_c",
+   "rom": "0x1255E8",
+   "estados": [
+    "16"
+   ],
+   "quadros": [
+    {
+     "mapa": "1273AC",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "173FC6",
+     "ataque": 0,
+     "corpo": 30,
+     "golpe": 0
+    },
+    {
+     "mapa": "1273E0",
+     "espelhado": false,
+     "dur": 5,
+     "dma": "174666",
+     "ataque": 1,
+     "corpo": 31,
+     "golpe": 133
+    }
+   ]
+  },
+  {
+   "animacao": "68",
+   "nome": "",
+   "rom": "0x124E68",
+   "estados": [
+    "22"
+   ],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "6A",
+   "nome": "",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "6C",
+   "nome": "",
+   "rom": "0x124E68",
+   "estados": [
+    "0E"
+   ],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "6E",
+   "nome": "",
+   "rom": "0x124E68",
+   "estados": [
+    "30"
+   ],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "70",
+   "nome": "",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "72",
+   "nome": "arma_72",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "74",
+   "nome": "arma_74",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "76",
+   "nome": "arma_76",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "78",
+   "nome": "arma_78",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "7A",
+   "nome": "arma_7A",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "7C",
+   "nome": "",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "7E",
+   "nome": "golpe_com_arma_7E",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "80",
+   "nome": "golpe_com_arma_80",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "82",
+   "nome": "golpe_com_arma_82",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "84",
+   "nome": "golpe_com_arma_84",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "86",
+   "nome": "golpe_com_arma_86",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "88",
+   "nome": "golpe_com_arma_88",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "8A",
+   "nome": "golpe_de_avanco_estrela_1",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "8C",
+   "nome": "golpe_de_avanco_estrela_2",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "8E",
+   "nome": "golpe_de_avanco_estrela_3",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "90",
+   "nome": "",
+   "rom": "0x124E68",
+   "estados": [
+    "12"
+   ],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "92",
+   "nome": "",
+   "rom": "0x124E68",
+   "estados": [
+    "02",
+    "3A",
+    "3C",
+    "3E"
+   ],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "94",
+   "nome": "giro_e_pouso",
+   "rom": "0x1254AC",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126BF0",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "1645F2",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BF0",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "1645F2",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BF0",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "1645F2",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BF0",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "1645F2",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    },
+    {
+     "mapa": "126BF0",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "1645F2",
+     "ataque": 0,
+     "corpo": 3,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "96",
+   "nome": "",
+   "rom": "0x1254F4",
+   "estados": [
+    "54"
+   ],
+   "quadros": [
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126F5E",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "1695D2",
+     "ataque": 0,
+     "corpo": 13,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EEE",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 48,
+     "golpe": 0
+    },
+    {
+     "mapa": "126DCC",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "167432",
+     "ataque": 0,
+     "corpo": 7,
+     "golpe": 0
+    },
+    {
+     "mapa": "126DCC",
+     "espelhado": false,
+     "dur": 40,
+     "dma": "167432",
+     "ataque": 0,
+     "corpo": 7,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EEE",
+     "espelhado": false,
+     "dur": 99,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 48,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "98",
+   "nome": "na_moto_f",
+   "rom": "0x1252DA",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "127070",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B152",
+     "ataque": 21,
+     "corpo": 16,
+     "golpe": 2
+    },
+    {
+     "mapa": "12709A",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B832",
+     "ataque": 21,
+     "corpo": 16,
+     "golpe": 2
+    }
+   ]
+  },
+  {
+   "animacao": "9A",
+   "nome": "na_moto_g",
+   "rom": "0x1252DA",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "127070",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B152",
+     "ataque": 21,
+     "corpo": 16,
+     "golpe": 2
+    },
+    {
+     "mapa": "12709A",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B832",
+     "ataque": 21,
+     "corpo": 16,
+     "golpe": 2
+    }
+   ]
+  },
+  {
+   "animacao": "9C",
+   "nome": "na_moto_h",
+   "rom": "0x1252DA",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "127070",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B152",
+     "ataque": 21,
+     "corpo": 16,
+     "golpe": 2
+    },
+    {
+     "mapa": "12709A",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B832",
+     "ataque": 21,
+     "corpo": 16,
+     "golpe": 2
+    }
+   ]
+  },
+  {
+   "animacao": "9E",
+   "nome": "na_moto_i",
+   "rom": "0x1252DA",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "127070",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B152",
+     "ataque": 21,
+     "corpo": 16,
+     "golpe": 2
+    },
+    {
+     "mapa": "12709A",
+     "espelhado": false,
+     "dur": 3,
+     "dma": "16B832",
+     "ataque": 21,
+     "corpo": 16,
+     "golpe": 2
+    }
+   ]
+  },
+  {
+   "animacao": "A0",
+   "nome": "",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "A2",
+   "nome": "",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "A4",
+   "nome": "",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "A6",
+   "nome": "",
+   "rom": "0x124E68",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126B36",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162A12",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B56",
+     "espelhado": false,
+     "dur": 8,
+     "dma": "162FF2",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    },
+    {
+     "mapa": "126B7A",
+     "espelhado": false,
+     "dur": 10,
+     "dma": "163612",
+     "ataque": 0,
+     "corpo": 1,
+     "golpe": 0
+    }
+   ]
+  },
+  {
+   "animacao": "A8",
+   "nome": "",
+   "rom": "0x125756",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "126EB6",
+     "espelhado": false,
+     "dur": 16,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 11,
+     "golpe": 0
+    },
+    {
+     "mapa": "126F88",
+     "espelhado": false,
+     "dur": 4,
+     "dma": "1695D2",
+     "ataque": 0,
+     "corpo": 47,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EEE",
+     "espelhado": false,
+     "dur": 6,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 48,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EEE",
+     "espelhado": false,
+     "dur": 20,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 48,
+     "golpe": 0
+    },
+    {
+     "mapa": "126EEE",
+     "espelhado": false,
+     "dur": 99,
+     "dma": "168A52",
+     "ataque": 0,
+     "corpo": 48,
+     "golpe": 0
+    }
+   ]
+  }
+ ]
+}

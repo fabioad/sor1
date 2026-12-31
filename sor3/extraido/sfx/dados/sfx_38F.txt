@@ -1,0 +1,24 @@
+efeito 38F  sem uso encontrado
+dados 0x1C7DDE  canal FM3  duracao da sequencia 2040 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C7DE0  FA 26 C6               registro 26 = C6
+  1C7DE3  F7 64 28 32 C8         canal3_especial 100 40 50 200
+  1C7DE8  F0 00                  instrumento 0
+  1C7DEA  F1 11                  volume 17
+  1C7DEC  F2 2C 01 00            desafinacao 300 0
+  1C7DF0  F5 0D 00               repete_inicio
+  1C7DF3  FB FC                  volume_relativo -4
+  1C7DF5  01 7B                  nota B7 por 1 quadros
+  1C7DF7  FB 04                  volume_relativo 4
+  1C7DF9  01 7B                  nota B7 por 1 quadros
+  1C7DFB  86                     pausa de 6 quadros
+  1C7DFC  F6 FF FF 0C 00         repete_fim 255 vezes
+  1C7E01  00                     fim
+
+instrumento 0  (0x1C7E02)  algoritmo 0  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0 15  3  26  0   3  7  0
+  2   31  0  0 15  0  28  0   1  3  0
+  3   31  0  0 15  0  30  0   1  3  0
+  4   31  0  0 15  0   0  0   1  3  0

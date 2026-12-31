@@ -1,0 +1,16 @@
+efeito 357  cursor dos menus
+dados 0x1C6DB8  canal FM3  duracao da sequencia 3 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C6DBA  FA 26 C6               registro 26 = C6
+  1C6DBD  F0 00                  instrumento 0
+  1C6DBF  F1 13                  volume 19
+  1C6DC1  03 6A                  nota A#6 por 3 quadros
+  1C6DC3  00                     fim
+
+instrumento 0  (0x1C6DC4)  algoritmo 2  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   28  4  3  7  1  33  2   1  6  1
+  2   27  9  1  2  0  71  3  12  3  1
+  3   28  4  3  6  0  49  2   4  1  1
+  4   26  3  0  5 10   0  3   1  3  1

@@ -1,0 +1,119 @@
+FASE 8: posicao dos inimigos, por onda
+
+Cabecalho da cena na tabela 0x22A800; leitor 0x498FC (um registro de 0x1A bytes por inimigo).
+x,y = posicao no mapa; "cam" = relativo a camera quando o bit 0 dos sinais esta ligado. Vida em pontos (52 = uma barra). Nivel = agressividade inicial ($DF).
+
+== cena 8.0 (cabecalho 0x22AF60) ==
+  tiles: 0x20B56A -> VRAM 7D80, 0x26DF4A -> VRAM F800
+  onda 1 (0x230B18, 29 itens):
+    230B1A 100 -          cam+360,184  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230B34 100 -          cam+360,216  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230B4E 100 -          cam+360,192  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230B68 100 -          cam+360,208  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230B82 100 -          cam+360,216  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230B9C 100 -          cam+360,208  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230BB6 100 -          cam+360,184  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230BD0 100 -          cam+360,192  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230BEA comando: chama a condicao 12 da tabela 0x49CBE
+    230BEE comando: chama a condicao 18 da tabela 0x49CBE
+    230BF2 100 -          cam+360,184  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230C0C 100 -          cam+360,216  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230C26 100 -          cam+360,192  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230C40 100 -          cam+360,208  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230C5A 100 -          cam+360,216  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230C74 100 -          cam+360,208  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230C8E 100 -          cam+360,192  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230CA8 100 -          cam+360,184  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230CC2 comando: chama a condicao 14 da tabela 0x49CBE
+    230CC6 comando: chama a condicao 18 da tabela 0x49CBE
+    230CCA 100 -          cam+360,184  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230CE4 100 -          cam+360,216  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230CFE 100 -          cam+360,192  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230D18 100 -          cam+360,208  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230D32 100 -          cam+360,216  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230D4C 100 -          cam+360,208  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230D66 100 -          cam+360,192  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230D80 100 -          cam+360,184  vida   4           nivel 0 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    230D9A comando: chama a condicao 16 da tabela 0x49CBE
+
+== cena 8.1 (cabecalho 0x22AF88) ==
+  tiles: 0x200000 -> VRAM 3000, 0x2117E4 -> VRAM 64E0, 0x26FF34 -> VRAM F800; paleta 0x231D7E na linha 1
+  presentes no inicio (0x23107C):
+    23107E 28 BRONZ          256,176  vida  56           nivel 4 IA 03  entra quando a camera chega perto do X
+    231098 2A SILVER         272,208  vida  72           nivel 4 IA 03  entra quando a camera chega perto do X
+  onda 1 (0x230DAA, 13 itens):
+    230DAC 10 DONOVAN     cam-32,192  vida  12           nivel 8 IA 00  entra quando restam no maximo 3 inimigos; depois de 90 quadros; so com dois jogadores
+    230DC6 10 DONOVAN    cam+352,200  vida  24           nivel 8 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros
+    230DE0 0E GALSIA      cam-32,184  vida  24           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros
+    230DFA 10 DONOVAN    cam+352,192  vida  12           nivel 8 IA 00  entra quando restam no maximo 3 inimigos; depois de 30 quadros; dificuldade minima 2 (NORMAL)
+    230E14 0E GALSIA      cam-32,208  vida  24           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 40 quadros; dificuldade minima 2 (NORMAL)
+    230E2E 10 DONOVAN     cam-32,176  vida  24           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 60 quadros; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    230E48 0E GALSIA      cam-32,208  vida  24           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 40 quadros; dificuldade minima 2 (NORMAL)
+    230E62 10 DONOVAN     cam-32,176  vida  32           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 60 quadros; so com dois jogadores; dificuldade minima 3 (HARD)
+    230E7C 0E GALSIA     cam+352,192  vida  40           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 3 (HARD)
+    230E96 0E GALSIA     cam+352,192  vida  40           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 4 (VERY HARD)
+    230EB0 comando: quando restarem 0 inimigos: tiles 0x20E8AC -> VRAM 3000
+    230EB8 comando: quando nao restar inimigo: paleta 0x231D06 na linha 1
+    230EBE comando: fim da onda: libera a camera quando nao restar inimigo
+  onda 2 (0x230EC0, 17 itens):
+    230EC2 28 BRONZ      cam+416,176  vida  24           nivel 4 IA 02  entra quando a camera chega perto do X; dificuldade minima 2 (NORMAL)
+    230EDC 28 BRONZ      cam+432,192  vida  24           nivel 4 IA 02  entra quando a camera chega perto do X
+    230EF6 1C GLORIA     cam+440,184  vida  40           nivel 6 IA 02  entra quando a camera chega perto do X
+    230F10 1C ELECTRA    cam+352,200  vida  24           nivel 2 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 2 (NORMAL)
+    230F2A 1C ELECTRA    cam+352,200  vida  24           nivel 2 IA 00  entra quando restam no maximo 4 inimigos; depois de 10 quadros; dificuldade minima 3 (HARD)
+    230F44 1C THUNDRA    cam+352,192  vida  48           nivel 6 IA 00  entra quando restam no maximo 4 inimigos; depois de 120 quadros; dificuldade minima 3 (HARD)
+    230F5E 1C ELECTRA    cam+352,200  vida  16           nivel 4 IA 00  entra quando restam no maximo 4 inimigos; depois de 10 quadros
+    230F78 1C ELECTRA     cam-32,208  vida  16           nivel 4 IA 00  entra quando restam no maximo 4 inimigos; depois de 20 quadros; so com dois jogadores
+    230F92 28 BRONZ      cam+352,200  vida  24           nivel 4 IA 00  entra quando restam no maximo 1 inimigos; depois de 60 quadros
+    230FAC 2A SILVER      cam-32,208  vida  24           nivel 4 IA 00  entra quando restam no maximo 2 inimigos; depois de 10 quadros; dificuldade minima 4 (VERY HARD)
+    230FC6 1C THUNDRA     cam-32,192  vida  40           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 30 quadros
+    230FE0 28 BRONZ      cam+352,208  vida  48           nivel 4 IA 00  entra quando restam no maximo 0 inimigos; depois de 40 quadros; dificuldade minima 3 (HARD)
+    230FFA 2C GOLD       cam+352,192  vida  96           nivel 6 IA 00  entra quando restam no maximo 1 inimigos; depois de 60 quadros
+    231014 2A SILVER      cam-32,192  vida  80           nivel 4 IA 00  entra quando restam no maximo 2 inimigos; depois de 10 quadros; dificuldade minima 2 (NORMAL)
+    23102E 1C GLORIA        1440,192  vida  24+1 barras  nivel 6 IA 03  entra quando a camera chega perto do X; depois de 20 quadros; dificuldade minima 2 (NORMAL)
+    231048 1C ELECTRA    cam+352,200  vida  24           nivel 2 IA 00  entra quando restam no maximo 1 inimigos; depois de 10 quadros; dificuldade minima 3 (HARD)
+    231062 1C ELECTRA    cam+352,200  vida  24           nivel 2 IA 00  entra quando restam no maximo 2 inimigos; depois de 10 quadros; dificuldade minima 3 (HARD)
+
+== cena 8.2 (cabecalho 0x22AFBC) ==
+  tiles: 0x2117E4 -> VRAM 64E0, 0x220748 -> VRAM 3000, 0x26FAC6 -> VRAM F800; paleta 0x2321D4 na linha 1
+  onda 1 (0x2310BE, 16 itens):
+    2310C0 1E SWAY       cam+352,192  vida  92           nivel 7 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    2310DA 1E NASTY      cam+352,200  vida  48           nivel 4 IA 00  entra quando restam no maximo 1 inimigos; depois de 10 quadros
+    2310F4 20 CASINO      cam-32,208  vida  92           nivel 7 IA 00  entra quando restam no maximo 2 inimigos; depois de 120 quadros; dificuldade minima 2 (NORMAL)
+    23110E 20 HARLEM     cam+352,200  vida  48           nivel 4 IA 00  entra quando restam no maximo 3 inimigos; depois de 60 quadros
+    231128 2A SILVER      cam-32,208  vida  48           nivel 4 IA 00  entra quando restam no maximo 3 inimigos; depois de 90 quadros; dificuldade minima 2 (NORMAL)
+    231142 20 CASINO      cam-32,192  vida  92           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 30 quadros; dificuldade minima 2 (NORMAL)
+    23115C 28 BRONZ      cam+352,208  vida  48           nivel 4 IA 00  entra quando restam no maximo 1 inimigos; depois de 40 quadros; dificuldade minima 2 (NORMAL)
+    231176 1E NASTY       cam-32,192  vida  40           nivel 4 IA 00  entra quando restam no maximo 1 inimigos; depois de 90 quadros; dificuldade minima 2 (NORMAL)
+    231190 2C GOLD        cam-32,192  vida  12+1 barras  nivel 6 IA 00  entra quando restam no maximo 2 inimigos; depois de 120 quadros; dificuldade minima 3 (HARD)
+    2311AA 1E VICE       cam+352,208  vida  24           nivel 4 IA 00  entra quando restam no maximo 3 inimigos; depois de 120 quadros
+    2311C4 1E NASTY       cam-32,192  vida  40           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 100 quadros; dificuldade minima 2 (NORMAL)
+    2311DE 1E NASTY       cam-32,192  vida  40           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 100 quadros; dificuldade minima 3 (HARD)
+    2311F8 2C GOLD       cam+352,192  vida  12+1 barras  nivel 8 IA 00  entra quando restam no maximo 0 inimigos; depois de 60 quadros; dificuldade minima 4 (VERY HARD)
+    231212 comando: quando restarem 0 inimigos: tiles 0x21ADB0 -> VRAM 3000
+    23121A comando: quando nao restar inimigo: paleta 0x232030 na linha 1
+    231220 comando: fim da onda: libera a camera quando nao restar inimigo
+  onda 2 (0x231222, 18 itens):
+    231224 2A SILVER         864,200  vida  80           nivel 8 IA 02  entra quando restam no maximo 0 inimigos
+    23123E 28 BRONZ          896,232  vida  48           nivel 6 IA 02  entra quando restam no maximo 1 inimigos
+    231258 2C GOLD           920,208  vida   8+1 barras  nivel 1 IA 03  entra quando restam no maximo 2 inimigos
+    231272 16 BIG BEN    cam+352,192  vida  48+1 barras  nivel 6 IA 00  entra quando restam no maximo 3 inimigos
+    23128C 16 HEART      cam+352,200  vida  32           nivel 10 IA 00  entra quando restam no maximo 4 inimigos
+    2312A6 16 BIG BEN     cam-32,208  vida   8+1 barras  nivel 6 IA 00  entra quando restam no maximo 3 inimigos; dificuldade minima 3 (HARD)
+    2312C0 16 HEART      cam+352,200  vida  32           nivel 10 IA 00  entra quando restam no maximo 4 inimigos; so com dois jogadores; dificuldade minima 3 (HARD)
+    2312DA 28 BRONZ      cam+352,200  vida  32           nivel 4 IA 00  entra quando restam no maximo 3 inimigos; dificuldade minima 4 (VERY HARD)
+    2312F4 2A SILVER      cam-32,208  vida  80           nivel 4 IA 00  entra quando restam no maximo 4 inimigos; so com dois jogadores; dificuldade minima 4 (VERY HARD)
+    23130E 16 HEART       cam-32,192  vida  64           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; so com dois jogadores
+    231328 16 BIG BEN    cam+352,192  vida   8+1 barras  nivel 6 IA 00  entra quando restam no maximo 3 inimigos; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    231342 28 BRONZ      cam+352,208  vida  40           nivel 4 IA 00  entra quando restam no maximo 3 inimigos; so com dois jogadores; dificuldade minima 3 (HARD)
+    23135C 2A SILVER      cam-32,192  vida  64           nivel 4 IA 00  entra quando restam no maximo 3 inimigos; so com dois jogadores; dificuldade minima 4 (VERY HARD)
+    231376 16 BONGO       cam-32,200  vida  32           nivel 4 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 2 (NORMAL)
+    231390 16 BONGO       cam-32,200  vida  32           nivel 4 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 2 (NORMAL)
+    2313AA 16 BONGO       cam-32,200  vida  32           nivel 4 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 2 (NORMAL)
+    2313C4 16 HEART       cam-32,200  vida  40           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 3 (HARD)
+    2313DE 16 HEART       cam-32,200  vida  48           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 4 (VERY HARD)
+
+== cena 8.3 (cabecalho 0x22AFF0) ==
+  tiles: 0x16F332 -> VRAM 7AC0; paleta 0x231BDE na linha 1
+  onda 1 (0x231402, 1 itens):
+    231404 42 SHIVA           256,80  vida  52+2 barras  nivel 3 IA 01  usa vaga de chefe (0x4A2A8); entra sem esperar

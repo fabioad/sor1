@@ -1,0 +1,1831 @@
+{
+ "nome": "Dr. Zan",
+ "tipo": "04",
+ "tabela_de_estados": "0x08DF8",
+ "valores": {
+  "andar X (0x914C)": "1.500",
+  "andar Y": "0.750",
+  "correr X (0x946A)": "3.00",
+  "rolamento (0x945C)": "1.75",
+  "impulso do pulo (0x9780)": "-5.00",
+  "moto X (0x111D8)": "1.500",
+  "som do golpe de avanco": "241",
+  "som do golpe no ar": "241",
+  "som do A parado (0xC9AA)": "241",
+  "som do A + direcao (0xCA4E)": "241",
+  "som da corrida (0x1054C)": "389"
+ },
+ "golpes": [
+  {
+   "animacao": "4C",
+   "quadro": 1,
+   "caixa": 20,
+   "normal": [
+    -56,
+    40,
+    -56,
+    44
+   ],
+   "espelhada": [
+    16,
+    40,
+    -56,
+    44
+   ],
+   "dano": 6,
+   "derruba": true
+  },
+  {
+   "animacao": "4E",
+   "quadro": 0,
+   "caixa": 2,
+   "normal": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "espelhada": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "dano": 1,
+   "derruba": false
+  },
+  {
+   "animacao": "4E",
+   "quadro": 1,
+   "caixa": 2,
+   "normal": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "espelhada": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "dano": 5,
+   "derruba": true
+  },
+  {
+   "animacao": "4E",
+   "quadro": 2,
+   "caixa": 2,
+   "normal": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "espelhada": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "dano": 6,
+   "derruba": true
+  },
+  {
+   "animacao": "4E",
+   "quadro": 3,
+   "caixa": 2,
+   "normal": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "espelhada": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "4E",
+   "quadro": 4,
+   "caixa": 3,
+   "normal": [
+    -28,
+    32,
+    -64,
+    48
+   ],
+   "espelhada": [
+    -4,
+    32,
+    -64,
+    48
+   ],
+   "dano": 4,
+   "derruba": true
+  },
+  {
+   "animacao": "50",
+   "quadro": 3,
+   "caixa": 4,
+   "normal": [
+    -72,
+    56,
+    -72,
+    32
+   ],
+   "espelhada": [
+    16,
+    56,
+    -72,
+    32
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "50",
+   "quadro": 4,
+   "caixa": 5,
+   "normal": [
+    -48,
+    32,
+    -56,
+    68
+   ],
+   "espelhada": [
+    16,
+    32,
+    -56,
+    68
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "50",
+   "quadro": 5,
+   "caixa": 4,
+   "normal": [
+    -72,
+    56,
+    -72,
+    32
+   ],
+   "espelhada": [
+    16,
+    56,
+    -72,
+    32
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "52",
+   "quadro": 1,
+   "caixa": 6,
+   "normal": [
+    -76,
+    64,
+    -72,
+    28
+   ],
+   "espelhada": [
+    12,
+    64,
+    -72,
+    28
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "54",
+   "quadro": 2,
+   "caixa": 7,
+   "normal": [
+    -76,
+    64,
+    -72,
+    28
+   ],
+   "espelhada": [
+    12,
+    64,
+    -72,
+    28
+   ],
+   "dano": 3,
+   "derruba": false
+  },
+  {
+   "animacao": "54",
+   "quadro": 3,
+   "caixa": 8,
+   "normal": [
+    -92,
+    72,
+    -72,
+    28
+   ],
+   "espelhada": [
+    20,
+    72,
+    -72,
+    28
+   ],
+   "dano": 3,
+   "derruba": true
+  },
+  {
+   "animacao": "56",
+   "quadro": 2,
+   "caixa": 7,
+   "normal": [
+    -76,
+    64,
+    -72,
+    28
+   ],
+   "espelhada": [
+    12,
+    64,
+    -72,
+    28
+   ],
+   "dano": 3,
+   "derruba": false
+  },
+  {
+   "animacao": "56",
+   "quadro": 3,
+   "caixa": 8,
+   "normal": [
+    -92,
+    72,
+    -72,
+    28
+   ],
+   "espelhada": [
+    20,
+    72,
+    -72,
+    28
+   ],
+   "dano": 3,
+   "derruba": true
+  },
+  {
+   "animacao": "58",
+   "quadro": 2,
+   "caixa": 7,
+   "normal": [
+    -76,
+    64,
+    -72,
+    28
+   ],
+   "espelhada": [
+    12,
+    64,
+    -72,
+    28
+   ],
+   "dano": 3,
+   "derruba": false
+  },
+  {
+   "animacao": "58",
+   "quadro": 3,
+   "caixa": 8,
+   "normal": [
+    -92,
+    72,
+    -72,
+    28
+   ],
+   "espelhada": [
+    20,
+    72,
+    -72,
+    28
+   ],
+   "dano": 3,
+   "derruba": true
+  },
+  {
+   "animacao": "5A",
+   "quadro": 3,
+   "caixa": 1,
+   "normal": [
+    -44,
+    32,
+    -80,
+    48
+   ],
+   "espelhada": [
+    12,
+    32,
+    -80,
+    48
+   ],
+   "dano": 4,
+   "derruba": false
+  },
+  {
+   "animacao": "5C",
+   "quadro": 2,
+   "caixa": 9,
+   "normal": [
+    -56,
+    48,
+    -80,
+    56
+   ],
+   "espelhada": [
+    8,
+    48,
+    -80,
+    56
+   ],
+   "dano": 6,
+   "derruba": true
+  },
+  {
+   "animacao": "5E",
+   "quadro": 1,
+   "caixa": 10,
+   "normal": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "espelhada": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "5E",
+   "quadro": 3,
+   "caixa": 10,
+   "normal": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "espelhada": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "5E",
+   "quadro": 4,
+   "caixa": 10,
+   "normal": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "espelhada": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "5E",
+   "quadro": 6,
+   "caixa": 10,
+   "normal": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "espelhada": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "dano": 2,
+   "derruba": true
+  },
+  {
+   "animacao": "5E",
+   "quadro": 7,
+   "caixa": 10,
+   "normal": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "espelhada": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "5E",
+   "quadro": 9,
+   "caixa": 10,
+   "normal": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "espelhada": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "5E",
+   "quadro": 10,
+   "caixa": 10,
+   "normal": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "espelhada": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "5E",
+   "quadro": 12,
+   "caixa": 10,
+   "normal": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "espelhada": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "dano": 2,
+   "derruba": true
+  },
+  {
+   "animacao": "5E",
+   "quadro": 13,
+   "caixa": 10,
+   "normal": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "espelhada": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "5E",
+   "quadro": 15,
+   "caixa": 10,
+   "normal": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "espelhada": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "5E",
+   "quadro": 16,
+   "caixa": 10,
+   "normal": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "espelhada": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "5E",
+   "quadro": 17,
+   "caixa": 10,
+   "normal": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "espelhada": [
+    -40,
+    80,
+    -80,
+    80
+   ],
+   "dano": 2,
+   "derruba": true
+  },
+  {
+   "animacao": "60",
+   "quadro": 5,
+   "caixa": 11,
+   "normal": [
+    -120,
+    96,
+    -72,
+    40
+   ],
+   "espelhada": [
+    24,
+    96,
+    -72,
+    40
+   ],
+   "dano": 3,
+   "derruba": false
+  },
+  {
+   "animacao": "60",
+   "quadro": 7,
+   "caixa": 11,
+   "normal": [
+    -120,
+    96,
+    -72,
+    40
+   ],
+   "espelhada": [
+    24,
+    96,
+    -72,
+    40
+   ],
+   "dano": 3,
+   "derruba": false
+  },
+  {
+   "animacao": "60",
+   "quadro": 9,
+   "caixa": 11,
+   "normal": [
+    -120,
+    96,
+    -72,
+    40
+   ],
+   "espelhada": [
+    24,
+    96,
+    -72,
+    40
+   ],
+   "dano": 4,
+   "derruba": false
+  },
+  {
+   "animacao": "60",
+   "quadro": 11,
+   "caixa": 11,
+   "normal": [
+    -120,
+    96,
+    -72,
+    40
+   ],
+   "espelhada": [
+    24,
+    96,
+    -72,
+    40
+   ],
+   "dano": 6,
+   "derruba": true
+  },
+  {
+   "animacao": "62",
+   "quadro": 1,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 8,
+   "derruba": true
+  },
+  {
+   "animacao": "62",
+   "quadro": 2,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 8,
+   "derruba": true
+  },
+  {
+   "animacao": "64",
+   "quadro": 2,
+   "caixa": 13,
+   "normal": [
+    4,
+    72,
+    -72,
+    32
+   ],
+   "espelhada": [
+    -76,
+    72,
+    -72,
+    32
+   ],
+   "dano": 4,
+   "derruba": true
+  },
+  {
+   "animacao": "66",
+   "quadro": 0,
+   "caixa": 14,
+   "normal": [
+    -44,
+    40,
+    -64,
+    64
+   ],
+   "espelhada": [
+    4,
+    40,
+    -64,
+    64
+   ],
+   "dano": 6,
+   "derruba": true
+  },
+  {
+   "animacao": "6C",
+   "quadro": 1,
+   "caixa": 15,
+   "normal": [
+    -79,
+    64,
+    -84,
+    48
+   ],
+   "espelhada": [
+    15,
+    64,
+    -84,
+    48
+   ],
+   "dano": 4,
+   "derruba": true
+  },
+  {
+   "animacao": "6C",
+   "quadro": 2,
+   "caixa": 16,
+   "normal": [
+    -88,
+    72,
+    -84,
+    48
+   ],
+   "espelhada": [
+    16,
+    72,
+    -84,
+    48
+   ],
+   "dano": 8,
+   "derruba": true
+  },
+  {
+   "animacao": "7C",
+   "quadro": 3,
+   "caixa": 2,
+   "normal": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "espelhada": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "dano": 16,
+   "derruba": true
+  },
+  {
+   "animacao": "7C",
+   "quadro": 4,
+   "caixa": 2,
+   "normal": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "espelhada": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "dano": 16,
+   "derruba": true
+  },
+  {
+   "animacao": "7C",
+   "quadro": 5,
+   "caixa": 2,
+   "normal": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "espelhada": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "dano": 16,
+   "derruba": true
+  },
+  {
+   "animacao": "7C",
+   "quadro": 6,
+   "caixa": 6,
+   "normal": [
+    -76,
+    64,
+    -72,
+    28
+   ],
+   "espelhada": [
+    12,
+    64,
+    -72,
+    28
+   ],
+   "dano": 16,
+   "derruba": true
+  },
+  {
+   "animacao": "7C",
+   "quadro": 7,
+   "caixa": 3,
+   "normal": [
+    -28,
+    32,
+    -64,
+    48
+   ],
+   "espelhada": [
+    -4,
+    32,
+    -64,
+    48
+   ],
+   "dano": 16,
+   "derruba": true
+  },
+  {
+   "animacao": "8A",
+   "quadro": 1,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "8A",
+   "quadro": 2,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 8,
+   "derruba": true
+  },
+  {
+   "animacao": "8A",
+   "quadro": 3,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 8,
+   "derruba": true
+  },
+  {
+   "animacao": "8A",
+   "quadro": 4,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 8,
+   "derruba": true
+  },
+  {
+   "animacao": "8C",
+   "quadro": 0,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 8,
+   "derruba": true
+  },
+  {
+   "animacao": "8C",
+   "quadro": 1,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 8,
+   "derruba": true
+  },
+  {
+   "animacao": "8C",
+   "quadro": 2,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 8,
+   "derruba": true
+  },
+  {
+   "animacao": "8C",
+   "quadro": 3,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 8,
+   "derruba": true
+  },
+  {
+   "animacao": "8C",
+   "quadro": 4,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 8,
+   "derruba": true
+  },
+  {
+   "animacao": "8C",
+   "quadro": 5,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 8,
+   "derruba": true
+  },
+  {
+   "animacao": "8C",
+   "quadro": 6,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 8,
+   "derruba": true
+  },
+  {
+   "animacao": "8E",
+   "quadro": 0,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "8E",
+   "quadro": 1,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "8E",
+   "quadro": 2,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "8E",
+   "quadro": 3,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 8,
+   "derruba": true
+  },
+  {
+   "animacao": "8E",
+   "quadro": 4,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "8E",
+   "quadro": 5,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "8E",
+   "quadro": 6,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 6,
+   "derruba": true
+  },
+  {
+   "animacao": "8E",
+   "quadro": 7,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "8E",
+   "quadro": 8,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "8E",
+   "quadro": 9,
+   "caixa": 12,
+   "normal": [
+    -56,
+    48,
+    -72,
+    72
+   ],
+   "espelhada": [
+    8,
+    48,
+    -72,
+    72
+   ],
+   "dano": 6,
+   "derruba": true
+  },
+  {
+   "animacao": "90",
+   "quadro": 0,
+   "caixa": 2,
+   "normal": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "espelhada": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "dano": 16,
+   "derruba": true
+  },
+  {
+   "animacao": "90",
+   "quadro": 1,
+   "caixa": 2,
+   "normal": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "espelhada": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "dano": 16,
+   "derruba": true
+  },
+  {
+   "animacao": "90",
+   "quadro": 2,
+   "caixa": 2,
+   "normal": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "espelhada": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "dano": 16,
+   "derruba": true
+  },
+  {
+   "animacao": "90",
+   "quadro": 3,
+   "caixa": 2,
+   "normal": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "espelhada": [
+    -16,
+    32,
+    -68,
+    40
+   ],
+   "dano": 16,
+   "derruba": true
+  },
+  {
+   "animacao": "90",
+   "quadro": 4,
+   "caixa": 3,
+   "normal": [
+    -28,
+    32,
+    -64,
+    48
+   ],
+   "espelhada": [
+    -4,
+    32,
+    -64,
+    48
+   ],
+   "dano": 16,
+   "derruba": true
+  },
+  {
+   "animacao": "98",
+   "quadro": 0,
+   "caixa": 17,
+   "normal": [
+    -48,
+    32,
+    -48,
+    48
+   ],
+   "espelhada": [
+    16,
+    32,
+    -48,
+    48
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "98",
+   "quadro": 1,
+   "caixa": 17,
+   "normal": [
+    -48,
+    32,
+    -48,
+    48
+   ],
+   "espelhada": [
+    16,
+    32,
+    -48,
+    48
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "98",
+   "quadro": 2,
+   "caixa": 17,
+   "normal": [
+    -48,
+    32,
+    -48,
+    48
+   ],
+   "espelhada": [
+    16,
+    32,
+    -48,
+    48
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "98",
+   "quadro": 3,
+   "caixa": 17,
+   "normal": [
+    -48,
+    32,
+    -48,
+    48
+   ],
+   "espelhada": [
+    16,
+    32,
+    -48,
+    48
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "9A",
+   "quadro": 0,
+   "caixa": 18,
+   "normal": [
+    8,
+    32,
+    -48,
+    48
+   ],
+   "espelhada": [
+    -40,
+    32,
+    -48,
+    48
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "9A",
+   "quadro": 1,
+   "caixa": 18,
+   "normal": [
+    8,
+    32,
+    -48,
+    48
+   ],
+   "espelhada": [
+    -40,
+    32,
+    -48,
+    48
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "9A",
+   "quadro": 2,
+   "caixa": 18,
+   "normal": [
+    8,
+    32,
+    -48,
+    48
+   ],
+   "espelhada": [
+    -40,
+    32,
+    -48,
+    48
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "9A",
+   "quadro": 3,
+   "caixa": 18,
+   "normal": [
+    8,
+    32,
+    -48,
+    48
+   ],
+   "espelhada": [
+    -40,
+    32,
+    -48,
+    48
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "9C",
+   "quadro": 0,
+   "caixa": 19,
+   "normal": [
+    -56,
+    104,
+    -48,
+    48
+   ],
+   "espelhada": [
+    -48,
+    104,
+    -48,
+    48
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "9C",
+   "quadro": 1,
+   "caixa": 19,
+   "normal": [
+    -56,
+    104,
+    -48,
+    48
+   ],
+   "espelhada": [
+    -48,
+    104,
+    -48,
+    48
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "9C",
+   "quadro": 2,
+   "caixa": 19,
+   "normal": [
+    -56,
+    104,
+    -48,
+    48
+   ],
+   "espelhada": [
+    -48,
+    104,
+    -48,
+    48
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "9C",
+   "quadro": 3,
+   "caixa": 19,
+   "normal": [
+    -56,
+    104,
+    -48,
+    48
+   ],
+   "espelhada": [
+    -48,
+    104,
+    -48,
+    48
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "9E",
+   "quadro": 0,
+   "caixa": 19,
+   "normal": [
+    -56,
+    104,
+    -48,
+    48
+   ],
+   "espelhada": [
+    -48,
+    104,
+    -48,
+    48
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "9E",
+   "quadro": 1,
+   "caixa": 19,
+   "normal": [
+    -56,
+    104,
+    -48,
+    48
+   ],
+   "espelhada": [
+    -48,
+    104,
+    -48,
+    48
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "9E",
+   "quadro": 2,
+   "caixa": 19,
+   "normal": [
+    -56,
+    104,
+    -48,
+    48
+   ],
+   "espelhada": [
+    -48,
+    104,
+    -48,
+    48
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "9E",
+   "quadro": 3,
+   "caixa": 19,
+   "normal": [
+    -56,
+    104,
+    -48,
+    48
+   ],
+   "espelhada": [
+    -48,
+    104,
+    -48,
+    48
+   ],
+   "dano": 2,
+   "derruba": false
+  },
+  {
+   "animacao": "A0",
+   "quadro": 1,
+   "caixa": 7,
+   "normal": [
+    -76,
+    64,
+    -72,
+    28
+   ],
+   "espelhada": [
+    12,
+    64,
+    -72,
+    28
+   ],
+   "dano": 8,
+   "derruba": false
+  },
+  {
+   "animacao": "A0",
+   "quadro": 2,
+   "caixa": 8,
+   "normal": [
+    -92,
+    72,
+    -72,
+    28
+   ],
+   "espelhada": [
+    20,
+    72,
+    -72,
+    28
+   ],
+   "dano": 8,
+   "derruba": false
+  },
+  {
+   "animacao": "A0",
+   "quadro": 3,
+   "caixa": 7,
+   "normal": [
+    -76,
+    64,
+    -72,
+    28
+   ],
+   "espelhada": [
+    12,
+    64,
+    -72,
+    28
+   ],
+   "dano": 8,
+   "derruba": false
+  },
+  {
+   "animacao": "A0",
+   "quadro": 4,
+   "caixa": 8,
+   "normal": [
+    -92,
+    72,
+    -72,
+    28
+   ],
+   "espelhada": [
+    20,
+    72,
+    -72,
+    28
+   ],
+   "dano": 8,
+   "derruba": false
+  },
+  {
+   "animacao": "A0",
+   "quadro": 5,
+   "caixa": 7,
+   "normal": [
+    -76,
+    64,
+    -72,
+    28
+   ],
+   "espelhada": [
+    12,
+    64,
+    -72,
+    28
+   ],
+   "dano": 8,
+   "derruba": false
+  },
+  {
+   "animacao": "A0",
+   "quadro": 6,
+   "caixa": 8,
+   "normal": [
+    -92,
+    72,
+    -72,
+    28
+   ],
+   "espelhada": [
+    20,
+    72,
+    -72,
+    28
+   ],
+   "dano": 8,
+   "derruba": false
+  },
+  {
+   "animacao": "A0",
+   "quadro": 7,
+   "caixa": 7,
+   "normal": [
+    -76,
+    64,
+    -72,
+    28
+   ],
+   "espelhada": [
+    12,
+    64,
+    -72,
+    28
+   ],
+   "dano": 8,
+   "derruba": false
+  },
+  {
+   "animacao": "A0",
+   "quadro": 8,
+   "caixa": 8,
+   "normal": [
+    -92,
+    72,
+    -72,
+    28
+   ],
+   "espelhada": [
+    20,
+    72,
+    -72,
+    28
+   ],
+   "dano": 16,
+   "derruba": true
+  }
+ ],
+ "comandos_com_X": [
+  "frente, frente = estrela 1 (8A)",
+  "tras, cima = estrela 2 (8C)",
+  "cima, tras, frente = estrela 3 (8E)"
+ ],
+ "segredo": "Escolher Zan e entrar na fase 1 com C apertado nos dois controles ($FF1E): o B parado vira a animacao A0."
+}

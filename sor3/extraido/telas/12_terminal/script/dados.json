@@ -1,0 +1,38 @@
+{
+ "nome": "Terminal: RAKUSHIN WILL EXPLODE (modo 38)",
+ "codigo": [
+  "0x04A340-0x04A570"
+ ],
+ "arte": [
+  {
+   "rom": "0x27ABFC",
+   "fim": "0x27ADC3",
+   "comprimido": 455,
+   "tamanho": 1760,
+   "destino": "0x0000",
+   "formato": "nemesis"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x27AAFE",
+   "fim": "0x27ABFC",
+   "palavras": 1120,
+   "base": "0000",
+   "destino": "RAM 00AA00",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x00AA00",
+   "largura": 40,
+   "altura": 28,
+   "destino": "VRAM 0xE000",
+   "formato": "word por bloco"
+  }
+ ],
+ "paletas": [],
+ "sons": [
+  "121",
+  "357"
+ ]
+}

@@ -1,0 +1,22 @@
+efeito 375  sem uso encontrado
+dados 0x1C764F  canal FM3  duracao da sequencia 20 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C7651  FA 26 C6               registro 26 = C6
+  1C7654  F1 02                  volume 2
+  1C7656  F4 00 01 01 D8 FF 32   vibrato 0 1 1 -40 50
+  1C765D  F0 00                  instrumento 0
+  1C765F  F1 11                  volume 17
+  1C7661  F5 09 00               repete_inicio
+  1C7664  03 30                  nota C3 por 3 quadros
+  1C7666  82                     pausa de 2 quadros
+  1C7667  FB FE                  volume_relativo -2
+  1C7669  F6 04 04 08 00         repete_fim 4 vezes
+  1C766E  00                     fim
+
+instrumento 0  (0x1C766F)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31 31 11  8 15   0  1   0  5  0
+  2   31 13 10 12  0  12  1   0  4  0
+  3   31 20 20 10  0   0  1   0  1  0
+  4   31 19 16 12  0  12  1   0  6  0

@@ -1,0 +1,33 @@
+efeito 395  sem uso encontrado
+dados 0x1C7FB6  canal FM3  duracao da sequencia 65 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C7FB8  FA 26 C6               registro 26 = C6
+  1C7FBB  F0 00                  instrumento 0
+  1C7FBD  F7 96 C8 5A 00         canal3_especial 150 200 90 0
+  1C7FC2  F4 00 01 01 B0 FF 14   vibrato 0 1 1 -80 20
+  1C7FC9  FA 6E 00               registro 6E = 00
+  1C7FCC  F3 00                  quantizacao 0
+  1C7FCE  F1 0C                  volume 12
+  1C7FD0  F5 09 00               repete_inicio
+  1C7FD3  01 60                  nota C6 por 1 quadros
+  1C7FD5  FD                     ligadura
+  1C7FD6  FB FF                  volume_relativo -1
+  1C7FD8  F6 05 05 08 00         repete_fim 5 vezes
+  1C7FDD  F1 11                  volume 17
+  1C7FDF  F5 10 00               repete_inicio
+  1C7FE2  F2 9C FF 01            desafinacao -100 1
+  1C7FE6  03 50                  nota C5 por 3 quadros
+  1C7FE8  FD                     ligadura
+  1C7FE9  01 5B                  nota B5 por 1 quadros
+  1C7FEB  FD                     ligadura
+  1C7FEC  FB FF                  volume_relativo -1
+  1C7FEE  F6 0F 0F 0F 00         repete_fim 15 vezes
+  1C7FF3  00                     fim
+
+instrumento 0  (0x1C7FF4)  algoritmo 2  realimentacao 4
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  7  0  17  3   2  6  0
+  2   31  5  4  7  0  27  0   4  6  0
+  3   31  4  4  7  1   7  0   0  6  0
+  4   31  1  2 12 10   0  3   1  6  0

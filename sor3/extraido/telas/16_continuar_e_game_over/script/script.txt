@@ -1,0 +1,37 @@
+CONTINUAR, INICIAIS E GAME OVER (DENTRO DO MODO 0E)
+===================================================
+
+Nao ha troca de modo: sao estados do proprio jogador, no canto do painel.
+ estado 5A a 64 do objeto do jogador (ver ../../../personagens/codigo/estados.txt)
+ CONTINUE / GAME OVER   cima e baixo escolhem; $DFA0 e $E0A0 guardam os continues (3)
+ Quem continua troca de personagem com esquerda e direita e volta caindo na fase.
+ INICIAIS   tres letras, se a pontuacao entra no TOP 10
+ GAME OVER  quando os dois acabam, modo 34 (0x35B4)
+A pasta continuando/ mostra a escolha de continuar e a troca de personagem.
+
+MEDIDO NO EMULADOR   12572 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  E 2
+       93  E 1A
+      163  E 2
+      164  E 6
+      225  E 8
+      285  E 5E
+     2085  E 60
+     2489  34 60
+     2500  36 60
+     3142  0 60
+OBJETOS ANIMADOS     axel_04CE, vice_0327, slum_0327, item_ouro_0680, item_1up_0680, tipo_66_06BB
+
+TILES (origem na ROM)
+  0x23E4B8  1155 -> 2528 bytes, 79 tiles, nemesis, destino 0x0000
+  0x2841DA  4936 -> 9600 bytes, 300 tiles, nemesis, destino 0x0020
+  0x23C69E  161 -> 256 bytes, 8 tiles, nemesis, destino 0x09E0
+  0x285522  1398 -> 2528 bytes, 79 tiles, nemesis, destino 0x25A0
+  0x220748  8615 -> 13536 bytes, 423 tiles, nemesis, destino 0x64E0
+  0x23A75A  350 -> 448 bytes, 14 tiles, nemesis, destino 0xD000
+  0x26CDB8  1142 -> 2144 bytes, 67 tiles, nemesis, destino 0xD6A0
+  0x26D24E  1171 -> 1920 bytes, 60 tiles, nemesis, destino 0xF800
+
+SONS CITADOS NO CODIGO
+  116

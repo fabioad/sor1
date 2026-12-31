@@ -1,0 +1,31 @@
+TERMINAL: RAKUSHIN WILL EXPLODE (MODO 38)
+=========================================
+
+ENTRADA   selecao de personagem
+SAIDA     modo 24 com a historia 9; START pula para o modo 28 (inicio do round 1)
+MUSICA    121    SOM 357 a cada letra
+ - Moldura do monitor: tiles 0x27ABFC, mapa 0x27AAFE (40x28).
+ - O texto e a fala 7, inteira na RAM; $A90A guarda o tile atual e a rotina 0x4A4B2 mostra uma
+   letra por vez, com o cursor piscando.
+
+TEXTO
+  fala 7 (0x24628E)
+    RAKUSHIN WILL EXPLODE
+    URGENT THAT YOU COME
+    LOCATION IS SOUTH PIER WAREHOUSE
+    LOCATION IS SOUTH PIER WAREHOUSE
+
+MEDIDO NO EMULADOR   1272 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  38
+     1210  24
+
+TILES (origem na ROM)
+  0x27ABFC  455 -> 1760 bytes, 55 tiles, nemesis, destino 0x0000
+
+MAPAS
+  0x27AAFE  1120 blocos, base 0000  enigma, destino RAM 00AA00
+  0x00AA00  40x28  word por bloco, destino VRAM 0xE000
+
+SONS CITADOS NO CODIGO
+  121 357

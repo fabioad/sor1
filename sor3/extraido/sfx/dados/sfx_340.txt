@@ -1,0 +1,27 @@
+efeito 340  katana girando / folhagem
+dados 0x1C671F  canal FM3  duracao da sequencia 11 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C6721  F0 00                  instrumento 0
+  1C6723  F1 08                  volume 8
+  1C6725  F7 64 32 00 C8         canal3_especial 100 50 0 200
+  1C672A  FA 46 14               registro 46 = 14
+  1C672D  F4 00 01 01 C4 FF 32   vibrato 0 1 1 -60 50
+  1C6734  F5 09 00               repete_inicio
+  1C6737  01 4B                  nota B4 por 1 quadros
+  1C6739  FD                     ligadura
+  1C673A  FB 04                  volume_relativo 4
+  1C673C  F6 01 02 08 00         repete_fim 2 vezes
+  1C6741  F5 09 00               repete_inicio
+  1C6744  03 4B                  nota B4 por 3 quadros
+  1C6746  FD                     ligadura
+  1C6747  FB FB                  volume_relativo -5
+  1C6749  F6 01 03 08 00         repete_fim 3 vezes
+  1C674E  00                     fim
+
+instrumento 0  (0x1C674F)  algoritmo 0  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   16 14  0  3  3  26  0   3  6  1
+  2   19  0  0  5  0  25  0   1  3  1
+  3   26  0  0  3  0  26  0   1  3  1
+  4   27  0  0 11  0   0  0   1  3  1

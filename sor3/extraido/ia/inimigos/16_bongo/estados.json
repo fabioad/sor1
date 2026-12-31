@@ -1,0 +1,854 @@
+{
+ "id": "16",
+ "nome": "Bongo / Heart / Big Ben",
+ "rotina": "0x2939C",
+ "tabela": "0x293B8",
+ "estados": [
+  {
+   "estado": "02",
+   "rom": "0x29696",
+   "nome": "decide_e_anda",
+   "descricao": "Big Ben. Tapa (16), corrida (1A), aviso e fogo (22, 24), rolamento (28), risada (38).",
+   "comum": false,
+   "quadros_vistos": 9031,
+   "duracao_mediana": 25,
+   "transicoes_vistas": {
+    "04": 116,
+    "2C": 76,
+    "0A": 55,
+    "06": 27,
+    "0C": 21,
+    "38": 19,
+    "1A": 8,
+    "28": 7,
+    "1C": 6,
+    "0E": 6,
+    "16": 4,
+    "22": 3
+   },
+   "transicoes_no_codigo": [
+    "38",
+    "22",
+    "2C",
+    "28",
+    "1A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "02",
+    "00",
+    "04"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "04",
+    "4C",
+    "02",
+    "54"
+   ],
+   "sons": [
+    "250"
+   ],
+   "velocidades": {},
+   "tempos": [
+    "$d0=2",
+    "$d2=2",
+    "$d2=6"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x24208",
+   "nome": "atingido",
+   "descricao": "Levou golpe: toca o dano (10 ou 12), anda para tras e desconta a energia. Golpe que derruba leva a 0A ou 06; se foi agarrado, 0C; senao volta para 02. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 2737,
+   "duracao_mediana": 30,
+   "transicoes_vistas": {
+    "0A": 96,
+    "06": 75,
+    "02": 28,
+    "38": 3,
+    "0C": 3,
+    "2C": 2,
+    "10": 1
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "0C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "12",
+    "10"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "0C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x24096",
+   "nome": "morrendo",
+   "descricao": "Ultimo golpe: voa para tras (14) com gravidade e bate no chao com o som 346, duas vezes (o segundo quique sobe 1,75). Depois vai para 08. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 3095,
+   "duracao_mediana": 62,
+   "transicoes_vistas": {
+    "08": 126
+   },
+   "transicoes_no_codigo": [
+    "08"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "14",
+    "16"
+   ],
+   "animacoes_no_codigo": [
+    "16"
+   ],
+   "sons": [
+    "346"
+   ],
+   "velocidades": {
+    "$4c -1.75": -1.75
+   },
+   "tempos": [
+    "$68=60",
+    "$68=100"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x2402A",
+   "nome": "morto_piscando",
+   "descricao": "Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 5067,
+   "duracao_mediana": 100,
+   "transicoes_vistas": {
+    "34": 2,
+    "02": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": true,
+   "animacoes_vistas": [
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x24264",
+   "nome": "derrubado",
+   "descricao": "Voa, quica, fica deitado e levanta (18). Se a energia acabou vai para 06. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 15521,
+   "duracao_mediana": 177,
+   "transicoes_vistas": {
+    "02": 149,
+    "04": 10,
+    "06": 9,
+    "38": 7,
+    "2C": 7,
+    "22": 2,
+    "1A": 2,
+    "28": 1
+   },
+   "transicoes_no_codigo": [
+    "06",
+    "1E",
+    "20",
+    "02",
+    "3C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "18",
+    "14",
+    "16",
+    "30",
+    "2E",
+    "24"
+   ],
+   "animacoes_no_codigo": [
+    "16",
+    "1E",
+    "06",
+    "18",
+    "00",
+    "3A",
+    "50"
+   ],
+   "sons": [
+    "346"
+   ],
+   "velocidades": {
+    "$4c -1.75": -1.75,
+    "$48 -6": -6.0,
+    "$48 +1.5": 1.5,
+    "$4c -3.5": -3.5,
+    "$48 -0.5": -0.5
+   },
+   "tempos": [
+    "$5c=60",
+    "$5c=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x2481A",
+   "nome": "agarrado_de_frente",
+   "descricao": "Preso pelo jogador (0C). A posicao vem do jogador; cada joelhada desconta energia. Solta-se se o jogador larga, apanha ou o tempo acaba. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 139,
+   "duracao_mediana": 10,
+   "transicoes_vistas": {
+    "04": 15,
+    "10": 8,
+    "0A": 1,
+    "06": 1,
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "10",
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "0C"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x248D0",
+   "nome": "agarrado_por_tras",
+   "descricao": "Igual a 0C, com o jogador as costas (0E). Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 31,
+   "duracao_mediana": 10,
+   "transicoes_vistas": {
+    "12": 4,
+    "04": 2,
+    "0C": 1,
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "12",
+    "10"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "0E",
+    "0C"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "30",
+    "24"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x2496A",
+   "nome": "arremessado_a",
+   "descricao": "Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 61,
+   "duracao_mediana": 23,
+   "transicoes_vistas": {
+    "0A": 9
+   },
+   "transicoes_no_codigo": [
+    "0A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "2A",
+    "24",
+    "2E"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x24C28",
+   "nome": "arremessado_b",
+   "descricao": "Segunda forma do arremesso (para tras). Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 34,
+   "duracao_mediana": 20,
+   "transicoes_vistas": {
+    "0A": 4
+   },
+   "transicoes_no_codigo": [
+    "0A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "30",
+    "26"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "14",
+   "rom": "0x29428",
+   "nome": "entrada",
+   "descricao": "Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.",
+   "comum": false,
+   "quadros_vistos": 21,
+   "duracao_mediana": 3,
+   "transicoes_vistas": {
+    "02": 21
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "2E",
+    "32",
+    "30",
+    "34"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "04",
+    "22",
+    "02"
+   ],
+   "sons": [
+    "35D"
+   ],
+   "velocidades": {},
+   "tempos": [
+    "$30=12"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "16",
+   "rom": "0x24D7C",
+   "nome": "tapa",
+   "descricao": "Tapa (48). Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.",
+   "comum": true,
+   "quadros_vistos": 39,
+   "duracao_mediana": 29,
+   "transicoes_vistas": {
+    "38": 2,
+    "04": 2
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "48"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "18",
+   "rom": "0x24D7C",
+   "nome": "tapa_b",
+   "descricao": "Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.",
+   "comum": true,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1A",
+   "rom": "0x29A38",
+   "nome": "corre",
+   "descricao": "Corre para o alvo e comeca a barrigada (1C).",
+   "comum": false,
+   "quadros_vistos": 332,
+   "duracao_mediana": 16,
+   "transicoes_vistas": {
+    "1C": 7,
+    "02": 2,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "02"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1C",
+   "rom": "0x29AC6",
+   "nome": "ameaca",
+   "descricao": "Chama com a mao (06).",
+   "comum": false,
+   "quadros_vistos": 232,
+   "duracao_mediana": 44,
+   "transicoes_vistas": {
+    "1E": 7,
+    "0A": 6
+   },
+   "transicoes_no_codigo": [
+    "1E"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "06"
+   ],
+   "animacoes_no_codigo": [
+    "08"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1E",
+   "rom": "0x29B4A",
+   "nome": "investida",
+   "descricao": "Corre com os bracos abertos (som 216) e agarra quem encostar.",
+   "comum": false,
+   "quadros_vistos": 666,
+   "duracao_mediana": 118,
+   "transicoes_vistas": {
+    "20": 3,
+    "0A": 3,
+    "06": 1
+   },
+   "transicoes_no_codigo": [
+    "20"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "02",
+    "08",
+    "56"
+   ],
+   "animacoes_no_codigo": [
+    "56",
+    "0A"
+   ],
+   "sons": [
+    "216"
+   ],
+   "velocidades": {},
+   "tempos": [
+    "$d0=2"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "20",
+   "rom": "0x29D1E",
+   "nome": "empurrao",
+   "descricao": "Empurra com a barriga (0A), som 214.",
+   "comum": false,
+   "quadros_vistos": 40,
+   "duracao_mediana": 33,
+   "transicoes_vistas": {
+    "2C": 2,
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "0A"
+   ],
+   "animacoes_no_codigo": [
+    "02"
+   ],
+   "sons": [
+    "214"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "22",
+   "rom": "0x29D46",
+   "nome": "enche_o_peito",
+   "descricao": "Prepara o fogo (4C) e marca 120 quadros.",
+   "comum": false,
+   "quadros_vistos": 46,
+   "duracao_mediana": 24,
+   "transicoes_vistas": {
+    "24": 5
+   },
+   "transicoes_no_codigo": [
+    "24"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "4C"
+   ],
+   "animacoes_no_codigo": [
+    "4E"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=120"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "24",
+   "rom": "0x29D7A",
+   "nome": "cospe_fogo",
+   "descricao": "Cospe fogo andando (4E); cada labareda e um objeto separado (26).",
+   "comum": false,
+   "quadros_vistos": 71,
+   "duracao_mediana": 34,
+   "transicoes_vistas": {
+    "06": 2,
+    "0C": 1,
+    "0A": 1,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "4E"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "26",
+   "rom": "0x29E7A",
+   "nome": "labareda",
+   "descricao": "Nao e o Big Ben: e a chama (1A), que anda e some.",
+   "comum": false,
+   "quadros_vistos": 256,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": true,
+   "animacoes_vistas": [
+    "1A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "28",
+   "rom": "0x29F90",
+   "nome": "rola_como_bola",
+   "descricao": "Novidade do SOR3: vira bola (50) e rola $D0 quadros (som 351).",
+   "comum": false,
+   "quadros_vistos": 283,
+   "duracao_mediana": 101,
+   "transicoes_vistas": {
+    "2A": 8
+   },
+   "transicoes_no_codigo": [
+    "2A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "50",
+    "54"
+   ],
+   "animacoes_no_codigo": [
+    "50",
+    "52"
+   ],
+   "sons": [
+    "351"
+   ],
+   "velocidades": {},
+   "tempos": [
+    "$d0=50"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "2A",
+   "rom": "0x2A05C",
+   "nome": "tonto",
+   "descricao": "Agachado com estrelas (52) depois do rolamento: a melhor hora de bater.",
+   "comum": false,
+   "quadros_vistos": 272,
+   "duracao_mediana": 97,
+   "transicoes_vistas": {
+    "04": 3,
+    "02": 3,
+    "38": 2
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "52"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "2C",
+   "rom": "0x2A08C",
+   "nome": "tapa_andando",
+   "descricao": "Aproxima; a menos de 50 px e na mesma linha da o tapa (4A), com 3 chances em 4.",
+   "comum": false,
+   "quadros_vistos": 1545,
+   "duracao_mediana": 31,
+   "transicoes_vistas": {
+    "04": 43,
+    "02": 22,
+    "06": 11,
+    "38": 8,
+    "0A": 8
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "02",
+    "4A"
+   ],
+   "animacoes_no_codigo": [
+    "4A",
+    "02"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "2E",
+   "rom": "0x23FE6",
+   "nome": "espera_o_jogador",
+   "descricao": "Parado, sem poder ser atingido, ate um jogador chegar a 96 px ou ate levar a camera; ai passa a 02. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 381,
+   "duracao_mediana": 102,
+   "transicoes_vistas": {
+    "02": 14
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "04"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "30",
+   "rom": "0x29EB2",
+   "nome": "despenca",
+   "descricao": "Cai de 256 px de altura na cena (som 35D) e abre o chao (som 346).",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "32",
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [
+    "35D",
+    "346"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "32",
+   "rom": "0x29F0C",
+   "nome": "despenca_no_chao",
+   "descricao": "Segunda parte da queda.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [
+    "346"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "34",
+   "rom": "0x27036",
+   "nome": "entra_pela_porta",
+   "descricao": "Espera a camera mostrar a porta, abre-a (0x24DEE) e desce 1 px por quadro ate o chao da cena. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 944,
+   "duracao_mediana": 38,
+   "transicoes_vistas": {
+    "02": 54,
+    "2C": 2,
+    "0A": 2,
+    "38": 1,
+    "04": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "02"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "36",
+   "rom": "0x24E54",
+   "nome": "cai_no_buraco",
+   "descricao": "Cai no vazio e some.",
+   "comum": true,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {
+    "$4c +16": 16.0
+   },
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "38",
+   "rom": "0x29F7A",
+   "nome": "ri",
+   "descricao": "Ri do jogador (04), som 250, quando acerta um golpe.",
+   "comum": false,
+   "quadros_vistos": 1920,
+   "duracao_mediana": 127,
+   "transicoes_vistas": {
+    "02": 19,
+    "04": 15,
+    "0A": 4,
+    "2C": 3,
+    "0E": 2
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "04"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

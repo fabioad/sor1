@@ -1,0 +1,643 @@
+{
+ "id": "36",
+ "nome": "Break",
+ "rotina": "0x18D2A",
+ "tabela": "0x18D42",
+ "estados": [
+  {
+   "estado": "02",
+   "rom": "0x18F98",
+   "nome": "decide_e_anda",
+   "descricao": "Break. Usa varios golpes do Axel: chutes (16), salto (18), golpe com o ombro (20), agarrao (1A).",
+   "comum": false,
+   "quadros_vistos": 3402,
+   "duracao_mediana": 80,
+   "transicoes_vistas": {
+    "04": 33,
+    "16": 21,
+    "18": 20,
+    "28": 18,
+    "20": 7,
+    "0A": 6,
+    "0C": 2,
+    "26": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "B6",
+    "02",
+    "38",
+    "B8",
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "38"
+   ],
+   "sons": [],
+   "velocidades": {
+    "$50 +0": 0.0,
+    "$54 +0": 0.0
+   },
+   "tempos": [
+    "$d0=2"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x198D0",
+   "nome": "estado_04",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 310,
+   "duracao_mediana": 14,
+   "transicoes_vistas": {
+    "02": 27,
+    "0A": 13,
+    "06": 4,
+    "20": 1,
+    "18": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "B4"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x19838",
+   "nome": "estado_06",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 413,
+   "duracao_mediana": 244,
+   "transicoes_vistas": {
+    "08": 4
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "14",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x1985E",
+   "nome": "estado_08",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 628,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "B0",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x19630",
+   "nome": "derrubado",
+   "descricao": "Levanta ja com o gancho (BE).",
+   "comum": false,
+   "quadros_vistos": 2156,
+   "duracao_mediana": 124,
+   "transicoes_vistas": {
+    "02": 27,
+    "20": 14,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "20"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "14",
+    "16",
+    "18"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "BE"
+   ],
+   "sons": [
+    "223"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x19528",
+   "nome": "agarrado_de_frente",
+   "descricao": "Nao aceita: solta-se com o especial (24), grito 224.",
+   "comum": false,
+   "quadros_vistos": 5,
+   "duracao_mediana": 10,
+   "transicoes_vistas": {
+    "24": 1,
+    "10": 1
+   },
+   "transicoes_no_codigo": [
+    "24"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "0C"
+   ],
+   "animacoes_no_codigo": [
+    "5E"
+   ],
+   "sons": [
+    "224"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x19538",
+   "nome": "agarrado_por_tras",
+   "descricao": "Idem.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "24"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "5E"
+   ],
+   "sons": [
+    "224"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x2496A",
+   "nome": "arremessado_a",
+   "descricao": "Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 11,
+   "duracao_mediana": 24,
+   "transicoes_vistas": {
+    "0A": 1
+   },
+   "transicoes_no_codigo": [
+    "0A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "2A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x24C28",
+   "nome": "arremessado_b",
+   "descricao": "Segunda forma do arremesso (para tras). Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "14",
+   "rom": "0x18DBA",
+   "nome": "entrada",
+   "descricao": "Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "30"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "38"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$30=4"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "16",
+   "rom": "0x193B2",
+   "nome": "chute",
+   "descricao": "(BC) Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.",
+   "comum": false,
+   "quadros_vistos": 180,
+   "duracao_mediana": 23,
+   "transicoes_vistas": {
+    "02": 19,
+    "04": 2
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "BC"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "18",
+   "rom": "0x193D0",
+   "nome": "salto",
+   "descricao": "Salta (04) e bate no ar (50).",
+   "comum": false,
+   "quadros_vistos": 162,
+   "duracao_mediana": 17,
+   "transicoes_vistas": {
+    "0A": 17,
+    "1A": 3,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "04",
+    "50"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "50"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1A",
+   "rom": "0x194BE",
+   "nome": "agarra_de_frente",
+   "descricao": "Agarra (08) e vira o jogador para tras (1E), grito 224.",
+   "comum": false,
+   "quadros_vistos": 20,
+   "duracao_mediana": 21,
+   "transicoes_vistas": {
+    "1E": 2,
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "1E"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "08"
+   ],
+   "animacoes_no_codigo": [
+    "48"
+   ],
+   "sons": [
+    "224"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1C",
+   "rom": "0x194BE",
+   "nome": "agarra_por_tras",
+   "descricao": "Mesma rotina de 1A.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "1E"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "48"
+   ],
+   "sons": [
+    "224"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1E",
+   "rom": "0x1951C",
+   "nome": "arremessa_para_tras",
+   "descricao": "Ponte (48).",
+   "comum": false,
+   "quadros_vistos": 40,
+   "duracao_mediana": 50,
+   "transicoes_vistas": {
+    "02": 2
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "48"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "20",
+   "rom": "0x195AA",
+   "nome": "gancho",
+   "descricao": "Sobe com o punho em chamas (BE).",
+   "comum": false,
+   "quadros_vistos": 633,
+   "duracao_mediana": 45,
+   "transicoes_vistas": {
+    "22": 28,
+    "04": 7,
+    "0A": 2
+   },
+   "transicoes_no_codigo": [
+    "22"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "BE"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "22",
+   "rom": "0x1961A",
+   "nome": "recupera",
+   "descricao": "Parado depois do gancho: hora de bater.",
+   "comum": false,
+   "quadros_vistos": 335,
+   "duracao_mediana": 31,
+   "transicoes_vistas": {
+    "02": 26,
+    "0A": 2
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "24",
+   "rom": "0x19598",
+   "nome": "golpe_em_quem_agarra",
+   "descricao": "Especial giratorio (5E) quando e agarrado.",
+   "comum": false,
+   "quadros_vistos": 13,
+   "duracao_mediana": 33,
+   "transicoes_vistas": {
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "5E"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "26",
+   "rom": "0x1968A",
+   "nome": "rola_para_longe",
+   "descricao": "Rolamento (AC).",
+   "comum": false,
+   "quadros_vistos": 24,
+   "duracao_mediana": 57,
+   "transicoes_vistas": {
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "AC"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "28",
+   "rom": "0x1970C",
+   "nome": "chama",
+   "descricao": "Provoca (AA) e corre (2A).",
+   "comum": false,
+   "quadros_vistos": 217,
+   "duracao_mediana": 30,
+   "transicoes_vistas": {
+    "2A": 16,
+    "0A": 1,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "2A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "AA"
+   ],
+   "animacoes_no_codigo": [
+    "36"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "2A",
+   "rom": "0x1976C",
+   "nome": "corre",
+   "descricao": "Corrida (36) que termina no gancho (BE) ou no golpe de avanco (AE).",
+   "comum": false,
+   "quadros_vistos": 27,
+   "duracao_mediana": 4,
+   "transicoes_vistas": {
+    "20": 15,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "20",
+    "2C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "36"
+   ],
+   "animacoes_no_codigo": [
+    "BE",
+    "AE"
+   ],
+   "sons": [
+    "223"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "2C",
+   "rom": "0x197FC",
+   "nome": "golpe_de_avanco",
+   "descricao": "Grito 223.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "2E"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "2E",
+   "rom": "0x1982C",
+   "nome": "fim_do_avanco",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "30",
+   "rom": "0x18F7A",
+   "nome": "pose",
+   "descricao": "Em guarda (38) no comeco.",
+   "comum": false,
+   "quadros_vistos": 45,
+   "duracao_mediana": 28,
+   "transicoes_vistas": {
+    "02": 4
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "38"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

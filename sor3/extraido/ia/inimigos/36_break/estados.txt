@@ -1,0 +1,311 @@
+Break (tipo 36) - maquina de estados
+Rotina: 0x18D2A (ponteiro em 0x22EFE); tabela de estados: 0x18D42, 24 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DECIDE E ANDA  (0x18F98)
+    Break. Usa varios golpes do Axel: chutes (16), salto (18), golpe com o ombro (20), agarrao (1A).
+    quadros vistos: 3402; duracao mediana 80 quadros; animacoes: B6 02 38 B8 00
+    vai para: 04 (33x), 16 (21x), 18 (20x), 28 (18x), 20 (7x), 0A (6x), 0C (2x), 26 (1x)
+    tempos (quadros): $d0=2
+
+04  ESTADO 04  (0x198D0)
+    Rotina curta de apoio.
+    quadros vistos: 310; duracao mediana 14 quadros; animacoes: B4
+    vai para: 02 (27x), 0A (13x), 06 (4x), 20 (1x), 18 (1x)
+
+06  ESTADO 06  (0x19838)
+    Rotina curta de apoio.
+    quadros vistos: 413; duracao mediana 244 quadros; animacoes: 14 16
+    vai para: 08 (4x)
+
+08  ESTADO 08  (0x1985E)
+    Rotina curta de apoio.
+    quadros vistos: 628; animacoes: B0 16
+
+0A  DERRUBADO  (0x19630)
+    Levanta ja com o gancho (BE).
+    quadros vistos: 2156; duracao mediana 124 quadros; animacoes: 14 16 18
+    vai para: 02 (27x), 20 (14x), 04 (1x)
+    codigo: 02 20
+    sons: 223
+
+0C  AGARRADO DE FRENTE  (0x19528)
+    Nao aceita: solta-se com o especial (24), grito 224.
+    quadros vistos: 5; duracao mediana 10 quadros; animacoes: 0C
+    vai para: 24 (1x), 10 (1x)
+    codigo: 24
+    sons: 224
+
+0E  AGARRADO POR TRAS  (0x19538)
+    Idem.
+    codigo: 24
+    sons: 224
+
+10  ARREMESSADO A  (0x2496A)
+    Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.
+    quadros vistos: 11; duracao mediana 24 quadros; animacoes: 2A
+    vai para: 0A (1x)
+    codigo: 0A
+
+12  ARREMESSADO B  (0x24C28)
+    Segunda forma do arremesso (para tras). Rotina comum.
+    codigo: 0A
+
+14  ENTRADA  (0x18DBA)
+    Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.
+    codigo: 30
+    tempos (quadros): $30=4
+
+16  CHUTE  (0x193B2)
+    (BC) Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    quadros vistos: 180; duracao mediana 23 quadros; animacoes: BC
+    vai para: 02 (19x), 04 (2x)
+    codigo: 02
+
+18  SALTO  (0x193D0)
+    Salta (04) e bate no ar (50).
+    quadros vistos: 162; duracao mediana 17 quadros; animacoes: 04 50
+    vai para: 0A (17x), 1A (3x), 04 (1x)
+    codigo: 02
+
+1A  AGARRA DE FRENTE  (0x194BE)
+    Agarra (08) e vira o jogador para tras (1E), grito 224.
+    quadros vistos: 20; duracao mediana 21 quadros; animacoes: 08
+    vai para: 1E (2x), 02 (1x)
+    codigo: 1E
+    sons: 224
+
+1C  AGARRA POR TRAS  (0x194BE)
+    Mesma rotina de 1A.
+    codigo: 1E
+    sons: 224
+
+1E  ARREMESSA PARA TRAS  (0x1951C)
+    Ponte (48).
+    quadros vistos: 40; duracao mediana 50 quadros; animacoes: 48
+    vai para: 02 (2x)
+    codigo: 02
+
+20  GANCHO  (0x195AA)
+    Sobe com o punho em chamas (BE).
+    quadros vistos: 633; duracao mediana 45 quadros; animacoes: BE
+    vai para: 22 (28x), 04 (7x), 0A (2x)
+    codigo: 22
+
+22  RECUPERA  (0x1961A)
+    Parado depois do gancho: hora de bater.
+    quadros vistos: 335; duracao mediana 31 quadros; animacoes: 00
+    vai para: 02 (26x), 0A (2x)
+    codigo: 02
+
+24  GOLPE EM QUEM AGARRA  (0x19598)
+    Especial giratorio (5E) quando e agarrado.
+    quadros vistos: 13; duracao mediana 33 quadros; animacoes: 5E
+    vai para: 02 (1x)
+    codigo: 02
+
+26  ROLA PARA LONGE  (0x1968A)
+    Rolamento (AC).
+    quadros vistos: 24; duracao mediana 57 quadros; animacoes: AC
+    vai para: 02 (1x)
+    codigo: 02
+
+28  CHAMA  (0x1970C)
+    Provoca (AA) e corre (2A).
+    quadros vistos: 217; duracao mediana 30 quadros; animacoes: AA
+    vai para: 2A (16x), 0A (1x), 04 (1x)
+    codigo: 2A
+
+2A  CORRE  (0x1976C)
+    Corrida (36) que termina no gancho (BE) ou no golpe de avanco (AE).
+    quadros vistos: 27; duracao mediana 4 quadros; animacoes: 36
+    vai para: 20 (15x), 04 (1x)
+    codigo: 20 2C
+    sons: 223
+
+2C  GOLPE DE AVANCO  (0x197FC)
+    Grito 223.
+    codigo: 2E
+    tempos (quadros): $d0=20
+
+2E  FIM DO AVANCO  (0x1982C)
+    Rotina curta de apoio.
+    codigo: 02
+
+30  POSE  (0x18F7A)
+    Em guarda (38) no comeco.
+    quadros vistos: 45; duracao mediana 28 quadros; animacoes: 38
+    vai para: 02 (4x)
+    codigo: 02
+
+Parametros por nivel de IA: 0x18E8A, 32 bytes por nivel, niveis 0 a 5 (ver ../../parametros.txt).
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    4C.1: caixa 01 ( -40, 32, -52, 16)  dano 4
+    4C.2: caixa 02 ( -56, 32, -96, 64)  dano 4 derruba
+    4C.3: caixa 01 ( -40, 32, -52, 16)  dano 6 derruba
+    4E.1: caixa 03 ( -56, 32, -52, 56)  dano 6 derruba
+    50.0: caixa 04 ( -16, 32, -40, 32)  dano 4
+    52.1: caixa 05 ( -48, 48, -68, 16)  dano 2
+    54.2: caixa 06 ( -64, 64, -68, 16)  dano 6
+    56.2: caixa 07 ( -64, 64, -56, 24)  dano 4 derruba
+    58.2: caixa 07 ( -64, 64, -56, 24)  dano 3
+    58.4: caixa 08 ( -64, 64, -72, 48)  dano 3 derruba
+    5A.0: caixa 09 ( -51, 32, -56, 28)  dano 2
+    5C.2: caixa 0A ( -44, 32, -72, 24)  dano 8 derruba
+    5E.1: caixa 0B ( -72, 56, -72, 40)  dano 8 derruba
+    5E.2: caixa 0C ( -44, 72,-104, 48)  dano 8 derruba
+    5E.3: caixa 0D (   0, 56,-104, 48)  dano 8 derruba
+    5E.4: caixa 0E ( -48, 88, -64, 48)  dano 8 derruba
+    5E.5: caixa 0F ( -84, 72, -44, 28)  dano 8 derruba
+    5E.6: caixa 0F ( -84, 72, -44, 28)  dano 8 derruba
+    60.0: caixa 10 ( -48, 48, -60, 16)  dano 2
+    60.2: caixa 11 ( -48, 48, -68, 28)  dano 2
+    60.4: caixa 12 ( -48, 48, -72, 40)  dano 2
+    60.7: caixa 13 ( -48, 48, -60, 28)  dano 2
+    60.10: caixa 10 ( -48, 48, -60, 16)  dano 2
+    60.12: caixa 11 ( -48, 48, -68, 28)  dano 3
+    60.14: caixa 12 ( -48, 48, -72, 40)  dano 3
+    60.17: caixa 13 ( -48, 48, -60, 28)  dano 4 derruba
+    62.1: caixa 14 ( -48, 48, -24, 24)  dano 1
+    62.2: caixa 14 ( -48, 48, -24, 24)  dano 2
+    62.3: caixa 14 ( -48, 48, -24, 24)  dano 2
+    62.4: caixa 14 ( -48, 48, -24, 24)  dano 2
+    62.5: caixa 15 ( -48, 48, -60, 36)  dano 2
+    62.6: caixa 16 ( -56, 48, -80, 48)  dano 2 derruba
+    62.7: caixa 17 ( -24, 24,-112, 56)  dano 4 derruba
+    62.8: caixa 17 ( -24, 24,-112, 56)  dano 6 derruba
+    64.1: caixa 18 (   0, 44, -72, 28)  dano 2 bit6
+    64.2: caixa 19 (  24, 48, -72, 28)  dano 4 derruba bit6
+    66.0: caixa 09 ( -51, 32, -56, 28)  dano 4
+    66.2: caixa 1A ( -43, 37, -56, 32)  dano 4 derruba
+    6C.1: caixa 1B ( -72, 48, -72, 32)  dano 4 derruba
+    72.1: caixa 1C ( -16, 32, -56, 24)  dano 10 derruba
+    72.2: caixa 1D ( -92, 92, -72, 32)  dano 12 derruba
+    7C.7: caixa 1E ( -24, 48, -28, 48)  dano 16 derruba
+    7C.8: caixa 1E ( -24, 48, -28, 48)  dano 16 derruba
+    7C.9: caixa 1E ( -24, 48, -28, 48)  dano 16 derruba
+    7C.10: caixa 1E ( -24, 48, -28, 48)  dano 16 derruba
+    7C.11: caixa 1F ( -40, 40, -32, 64)  dano 16 derruba
+    7E.6: caixa 21 ( -48, 80, -56, 32)  dano 4
+    7E.7: caixa 20 (-104, 96, -80, 56)  dano 12 derruba
+    82.1: caixa 24 ( -88, 72, -56, 56)  dano 16 derruba
+    82.2: caixa 22 (-120, 64, -80, 56)  dano 16 derruba
+    82.3: caixa 23 ( -56, 56,-127, 56)  dano 16 derruba
+    84.8: caixa 25 (-112, 96, -80, 64)  dano 14 derruba
+    84.9: caixa 25 (-112, 96, -80, 64)  dano 14 derruba
+    84.10: caixa 26 (-127,111, -80, 64)  dano 14 derruba
+    8A.1: caixa 14 ( -48, 48, -24, 24)  dano 1
+    8A.2: caixa 14 ( -48, 48, -24, 24)  dano 2
+    8A.3: caixa 14 ( -48, 48, -24, 24)  dano 2
+    8A.4: caixa 14 ( -48, 48, -24, 24)  dano 2
+    8A.5: caixa 15 ( -48, 48, -60, 36)  dano 2
+    8A.6: caixa 16 ( -56, 48, -80, 48)  dano 2 derruba
+    8A.7: caixa 17 ( -24, 24,-112, 56)  dano 4 derruba
+    8A.8: caixa 17 ( -24, 24,-112, 56)  dano 6 derruba
+    8C.0: caixa 14 ( -48, 48, -24, 24)  dano 1
+    8C.1: caixa 14 ( -48, 48, -24, 24)  dano 1
+    8C.2: caixa 14 ( -48, 48, -24, 24)  dano 1
+    8C.3: caixa 14 ( -48, 48, -24, 24)  dano 1
+    8C.4: caixa 27 (   0, 40, -48, 40)  dano 1
+    8C.5: caixa 28 ( -60, 52, -48, 40)  dano 3
+    8C.6: caixa 29 ( -48, 56, -68, 20)  dano 8 derruba
+    8C.7: caixa 2A (   0, 40, -64, 40)  dano 12 derruba
+    8C.8: caixa 27 (   0, 40, -48, 40)  dano 12 derruba
+    8C.9: caixa 28 ( -60, 52, -48, 40)  dano 14 derruba
+    8E.0: caixa 14 ( -48, 48, -24, 24)  dano 1
+    8E.1: caixa 14 ( -48, 48, -24, 24)  dano 1
+    8E.2: caixa 14 ( -48, 48, -24, 24)  dano 1
+    8E.3: caixa 14 ( -48, 48, -24, 24)  dano 1
+    8E.4: caixa 27 (   0, 40, -48, 40)  dano 1
+    8E.5: caixa 28 ( -60, 52, -48, 40)  dano 3
+    8E.6: caixa 29 ( -48, 56, -68, 20)  dano 8 derruba
+    8E.7: caixa 2A (   0, 40, -64, 40)  dano 14 derruba
+    8E.8: caixa 27 (   0, 40, -48, 40)  dano 14 derruba
+    8E.9: caixa 2B ( -48, 56, -64, 48)  dano 14 derruba
+    8E.10: caixa 2C ( -40, 40, -92, 48)  dano 12 derruba
+    90.4: caixa 1E ( -24, 48, -28, 48)  dano 16 derruba
+    90.5: caixa 1E ( -24, 48, -28, 48)  dano 16 derruba
+    90.6: caixa 1E ( -24, 48, -28, 48)  dano 16 derruba
+    90.7: caixa 1E ( -24, 48, -28, 48)  dano 16 derruba
+    90.8: caixa 1F ( -40, 40, -32, 64)  dano 16 derruba
+    98.0: caixa 2D ( -48, 32, -48, 48)  dano 2
+    98.1: caixa 2D ( -48, 32, -48, 48)  dano 2
+    98.2: caixa 2D ( -48, 32, -48, 48)  dano 2
+    98.3: caixa 2D ( -48, 32, -48, 48)  dano 2
+    9A.0: caixa 2E (   8, 32, -48, 48)  dano 2
+    9A.1: caixa 2E (   8, 32, -48, 48)  dano 2
+    9A.2: caixa 2E (   8, 32, -48, 48)  dano 2
+    9A.3: caixa 2E (   8, 32, -48, 48)  dano 2
+    9C.0: caixa 2F ( -56,104, -48, 48)  dano 2
+    9C.1: caixa 2F ( -56,104, -48, 48)  dano 2
+    9C.2: caixa 2F ( -56,104, -48, 48)  dano 2
+    9C.3: caixa 2F ( -56,104, -48, 48)  dano 2
+    9E.0: caixa 2F ( -56,104, -48, 48)  dano 2
+    9E.1: caixa 2F ( -56,104, -48, 48)  dano 2
+    9E.2: caixa 2F ( -56,104, -48, 48)  dano 2
+    9E.3: caixa 2F ( -56,104, -48, 48)  dano 2
+    A0.2: caixa 07 ( -64, 64, -56, 24)  dano 8
+    A0.3: caixa 08 ( -64, 64, -72, 48)  dano 8
+    A0.4: caixa 07 ( -64, 64, -56, 24)  dano 8
+    A0.5: caixa 08 ( -64, 64, -72, 48)  dano 8
+    A0.6: caixa 07 ( -64, 64, -56, 24)  dano 8
+    A0.7: caixa 08 ( -64, 64, -72, 48)  dano 8
+    A0.8: caixa 07 ( -64, 64, -56, 24)  dano 8
+    A0.9: caixa 08 ( -64, 64, -72, 48)  dano 8
+    A0.10: caixa 07 ( -64, 64, -56, 24)  dano 8
+    A0.11: caixa 08 ( -64, 64, -72, 48)  dano 16 derruba
+    A2.1: caixa 06 ( -64, 64, -68, 16)  dano 10
+    A2.3: caixa 06 ( -64, 64, -68, 16)  dano 10
+    A2.5: caixa 06 ( -64, 64, -68, 16)  dano 10
+    A4.0: caixa 10 ( -48, 48, -60, 16)  dano 6
+    A4.2: caixa 11 ( -48, 48, -68, 28)  dano 6
+    A4.4: caixa 12 ( -48, 48, -72, 40)  dano 6
+    A4.7: caixa 13 ( -48, 48, -60, 28)  dano 6
+    A4.10: caixa 10 ( -48, 48, -60, 16)  dano 6
+    A4.12: caixa 11 ( -48, 48, -68, 28)  dano 6
+    A4.14: caixa 12 ( -48, 48, -72, 40)  dano 6
+    A4.17: caixa 13 ( -48, 48, -60, 28)  dano 12
+    A6.0: caixa 27 (   0, 40, -48, 40)  dano 8
+    A6.1: caixa 28 ( -60, 52, -48, 40)  dano 8
+    A6.2: caixa 29 ( -48, 56, -68, 20)  dano 8
+    A6.3: caixa 2A (   0, 40, -64, 40)  dano 8
+    A6.4: caixa 27 (   0, 40, -48, 40)  dano 8
+    A6.5: caixa 28 ( -60, 52, -48, 40)  dano 8
+    A6.6: caixa 29 ( -48, 56, -68, 20)  dano 8
+    A6.7: caixa 2A (   0, 40, -64, 40)  dano 8
+    A6.8: caixa 27 (   0, 40, -48, 40)  dano 8
+    A6.9: caixa 28 ( -60, 52, -48, 40)  dano 8
+    A6.10: caixa 29 ( -48, 56, -68, 20)  dano 8
+    A6.11: caixa 2A (   0, 40, -64, 40)  dano 8
+    A6.12: caixa 27 (   0, 40, -48, 40)  dano 8
+    A6.13: caixa 28 ( -60, 52, -48, 40)  dano 8
+    A6.14: caixa 29 ( -48, 56, -68, 20)  dano 8
+    A6.15: caixa 2A (   0, 40, -64, 40)  dano 8
+    A6.16: caixa 27 (   0, 40, -48, 40)  dano 8
+    A6.17: caixa 28 ( -60, 52, -48, 40)  dano 8
+    A6.18: caixa 29 ( -48, 56, -68, 20)  dano 8
+    A6.19: caixa 2A (   0, 40, -64, 40)  dano 8
+    A6.20: caixa 0B ( -72, 56, -72, 40)  dano 14
+    A6.21: caixa 0C ( -44, 72,-104, 48)  dano 14
+    A6.22: caixa 0D (   0, 56,-104, 48)  dano 14
+    A6.23: caixa 0E ( -48, 88, -64, 48)  dano 14
+    A6.24: caixa 0F ( -84, 72, -44, 28)  dano 14
+    A6.25: caixa 0F ( -84, 72, -44, 28)  dano 20 derruba
+    AC.6: caixa 1E ( -24, 48, -28, 48)  dano 4 derruba
+    AC.7: caixa 1E ( -24, 48, -28, 48)  dano 4 derruba
+    AC.8: caixa 1E ( -24, 48, -28, 48)  dano 8 derruba
+    AC.9: caixa 1E ( -24, 48, -28, 48)  dano 8 derruba
+    AC.10: caixa 1F ( -40, 40, -32, 64)  dano 8 derruba
+    BC.2: caixa 07 ( -64, 64, -56, 24)  dano 4
+    BC.4: caixa 08 ( -64, 64, -72, 48)  dano 4 derruba
+    BE.1: caixa 14 ( -48, 48, -24, 24)  dano 1
+    BE.2: caixa 14 ( -48, 48, -24, 24)  dano 1
+    BE.3: caixa 14 ( -48, 48, -24, 24)  dano 1
+    BE.4: caixa 14 ( -48, 48, -24, 24)  dano 1
+    BE.5: caixa 15 ( -48, 48, -60, 36)  dano 1
+    BE.6: caixa 16 ( -56, 48, -80, 48)  dano 2 derruba
+    BE.7: caixa 17 ( -24, 24,-112, 56)  dano 2 derruba
+    BE.8: caixa 17 ( -24, 24,-112, 56)  dano 4 derruba

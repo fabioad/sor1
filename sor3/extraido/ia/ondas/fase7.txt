@@ -1,0 +1,184 @@
+FASE 7: posicao dos inimigos, por onda
+
+Cabecalho da cena na tabela 0x22A800; leitor 0x498FC (um registro de 0x1A bytes por inimigo).
+x,y = posicao no mapa; "cam" = relativo a camera quando o bit 0 dos sinais esta ligado. Vida em pontos (52 = uma barra). Nivel = agressividade inicial ($DF).
+
+== cena 7.0 (cabecalho 0x22AE84) ==
+  tiles: 0x20B56A -> VRAM 3000, 0x20C652 -> VRAM 4C00
+  onda 1 (0x22FBE6, 40 itens):
+    22FBE8 1A STORM      cam+352,176  vida  52           nivel 1 IA 0C  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FC02 1A STORM      cam+352,184  vida  52           nivel 1 IA 0C  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FC1C 1A STORM      cam+352,192  vida  52           nivel 1 IA 0C  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FC36 1A STORM      cam+352,200  vida  52           nivel 1 IA 0C  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FC50 1A STORM      cam+352,176  vida   4           nivel 1 IA 0A  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FC6A 1A STORM       cam-32,184  vida   4           nivel 1 IA 0B  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FC84 1A STORM      cam+352,192  vida   4           nivel 1 IA 0A  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FC9E 1A STORM       cam-32,200  vida   4           nivel 1 IA 0B  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FCB8 1A STORM       cam-32,176  vida   4           nivel 1 IA 02  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FCD2 1A STORM       cam-32,184  vida   4           nivel 1 IA 03  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FCEC 1A STORM       cam-32,192  vida   4           nivel 1 IA 04  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FD06 1A STORM      cam+352,200  vida   4           nivel 1 IA 05  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FD20 1A STORM       cam-32,208  vida   4           nivel 1 IA 06  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FD3A 1A STORM      cam+352,176  vida   4           nivel 1 IA 07  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FD54 1A STORM       cam-32,184  vida   4           nivel 1 IA 08  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FD6E 1A STORM      cam+352,192  vida   4           nivel 1 IA 09  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FD88 1A STORM       cam-32,200  vida   4           nivel 1 IA 02  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FDA2 1A STORM       cam-32,208  vida   4           nivel 1 IA 03  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FDBC 1A STORM       cam-32,176  vida   4           nivel 1 IA 04  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FDD6 1A STORM      cam+352,184  vida   4           nivel 1 IA 05  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FDF0 1A STORM       cam-32,192  vida   4           nivel 1 IA 06  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FE0A 1A STORM      cam+352,200  vida   4           nivel 1 IA 07  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FE24 1A STORM       cam-32,208  vida   4           nivel 1 IA 08  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FE3E 1A STORM      cam+352,176  vida   4           nivel 1 IA 09  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FE58 1A STORM       cam-32,184  vida   4           nivel 1 IA 02  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FE72 1A STORM       cam-32,192  vida   4           nivel 1 IA 03  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FE8C 1A STORM       cam-32,200  vida   4           nivel 1 IA 04  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FEA6 1A STORM      cam+352,208  vida   4           nivel 1 IA 05  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FEC0 1A STORM       cam-32,176  vida   4           nivel 1 IA 06  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FEDA 1A STORM      cam+352,184  vida   4           nivel 1 IA 07  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FEF4 1A STORM       cam-32,192  vida   4           nivel 1 IA 08  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FF0E 1A STORM       cam+32,200  vida   4           nivel 1 IA 09  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FF28 1A STORM       cam-32,208  vida   4           nivel 1 IA 02  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FF42 1A STORM       cam-32,176  vida   4           nivel 1 IA 03  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FF5C 1A STORM       cam-32,184  vida   4           nivel 1 IA 04  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FF76 1A STORM      cam+352,192  vida   4           nivel 1 IA 05  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FF90 1A STORM       cam-32,200  vida   4           nivel 1 IA 06  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FFAA 1A STORM      cam+352,208  vida   4           nivel 1 IA 07  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FFC4 1A STORM       cam-32,176  vida   4           nivel 1 IA 08  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    22FFDE 1A STORM       cam+32,184  vida   4           nivel 1 IA 09  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+
+== cena 7.1 (cabecalho 0x22AEAC) ==
+  tiles: 0x206B4C -> VRAM 3000, 0x20740E -> VRAM 4000, 0x204306 -> VRAM 64E0, 0x26E576 -> VRAM F800; paleta 0x231C70 na linha 1
+  onda 1 (0x230008, 28 itens):
+    23000A 26 KOSUGI     cam+160,192  vida   4+1 barras  nivel 7 IA 03  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    230024 22 MIFUNE     cam+192,184  vida  12           nivel 4 IA 03  entra quando restam no maximo 1 inimigos; depois de 20 quadros
+    23003E 22 MIFUNE     cam+144,208  vida  24           nivel 4 IA 03  entra quando restam no maximo 2 inimigos; depois de 20 quadros; dificuldade minima 2 (NORMAL)
+    230058 22 MIFUNE             0,0  vida  24           nivel 2 IA 05  entra quando restam no maximo 2 inimigos; depois de 20 quadros; so com dois jogadores
+    230072 22 MIFUNE     cam+280,216  vida  40           nivel 2 IA 03  entra quando restam no maximo 2 inimigos; depois de 20 quadros; so com dois jogadores; dificuldade minima 3 (HARD)
+    23008C 22 MIFUNE     cam+320,168  vida  40           nivel 2 IA 03  entra quando restam no maximo 1 inimigos; depois de 20 quadros; dificuldade minima 4 (VERY HARD)
+    2300A6 14 STORM      cam+352,200  vida   4           nivel 4 IA 00  entra quando a camera chega perto do X; depois de 230 quadros
+    2300C0 14 STORM      cam+352,216  vida   4           nivel 5 IA 00  entra quando restam no maximo 1 inimigos; depois de 60 quadros
+    2300DA 14 STORM      cam+352,200  vida   4           nivel 4 IA 00  entra quando restam no maximo 1 inimigos; depois de 10 quadros; dificuldade minima 3 (HARD)
+    2300F4 14 STORM      cam+352,216  vida   4           nivel 5 IA 00  entra quando restam no maximo 1 inimigos; depois de 90 quadros; dificuldade minima 2 (NORMAL)
+    23010E 14 CYCLONE    cam+352,200  vida  24           nivel 3 IA 01  entra quando restam no maximo 0 inimigos; depois de 90 quadros
+    230128 14 STORM      cam+352,216  vida   4           nivel 5 IA 00  entra quando restam no maximo 1 inimigos; depois de 60 quadros; dificuldade minima 4 (VERY HARD)
+    230142 14 STORM      cam+352,200  vida   4           nivel 4 IA 00  entra quando restam no maximo 1 inimigos; depois de 10 quadros
+    23015C 14 STORM      cam+352,216  vida   4           nivel 4 IA 00  entra quando restam no maximo 1 inimigos; depois de 90 quadros; dificuldade minima 2 (NORMAL)
+    230176 14 STORM      cam+352,200  vida   4           nivel 4 IA 00  entra quando restam no maximo 1 inimigos; depois de 30 quadros
+    230190 14 STORM      cam+352,216  vida   4           nivel 3 IA 00  entra quando restam no maximo 1 inimigos; depois de 10 quadros; dificuldade minima 2 (NORMAL)
+    2301AA 14 CYCLONE    cam+352,200  vida  24           nivel 3 IA 01  entra quando restam no maximo 0 inimigos; depois de 20 quadros; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    2301C4 14 CYCLONE    cam+352,200  vida  24           nivel 3 IA 01  entra quando restam no maximo 0 inimigos; depois de 20 quadros
+    2301DE 14 CYCLONE    cam+352,216  vida  24           nivel 4 IA 01  entra quando restam no maximo 1 inimigos; depois de 60 quadros; dificuldade minima 2 (NORMAL)
+    2301F8 26 CHIBA      cam+112,216  vida   4+1 barras  nivel 8 IA 03  entra quando a camera chega perto do X; depois de 60 quadros
+    230212 24 KOSUGI         640,152  vida  40           nivel 6 IA 05  entra quando restam no maximo 0 inimigos; dificuldade minima 2 (NORMAL)
+    23022C 22 MIFUNE     cam+192,280  vida  12           nivel 2 IA 03  entra quando restam no maximo 1 inimigos; depois de 20 quadros
+    230246 22 MIFUNE     cam+192,280  vida  12           nivel 2 IA 03  entra quando restam no maximo 2 inimigos; depois de 20 quadros; dificuldade minima 2 (NORMAL)
+    230260 22 MIFUNE      cam+192,80  vida  16           nivel 2 IA 03  entra quando restam no maximo 3 inimigos; depois de 20 quadros; dificuldade minima 3 (HARD)
+    23027A 22 MIFUNE     cam+192,184  vida  20           nivel 2 IA 03  entra quando restam no maximo 3 inimigos; depois de 20 quadros; dificuldade minima 4 (VERY HARD)
+    230294 comando: quando restarem 0 inimigos: tiles 0x2151EE -> VRAM 3000
+    23029C comando: quando nao restar inimigo: paleta 0x231CAC na linha 1
+    2302A2 comando: fim da onda: libera a camera quando nao restar inimigo
+  onda 2 (0x2302A4, 21 itens):
+    2302A6 18 P-1        cam+368,160  vida  24           nivel 4 IA 00  entra quando restam no maximo 1 inimigos; depois de 20 quadros
+    2302C0 18 P-1        cam+400,160  vida  24           nivel 4 IA 00  entra quando restam no maximo 2 inimigos; depois de 20 quadros
+    2302DA 18 P-2        cam+432,200  vida  28           nivel 3 IA 03  entra quando restam no maximo 3 inimigos; depois de 20 quadros; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    2302F4 22 MIFUNE         768,152  vida  28           nivel 3 IA 05  entra quando a camera chega perto do X; depois de 100 quadros
+    23030E 22 MIFUNE         864,152  vida  28           nivel 4 IA 05  entra quando a camera chega perto do X; depois de 120 quadros; so com dois jogadores
+    230328 18 P-1         cam-32,200  vida   8           nivel 1 IA 00  entra quando restam no maximo 3 inimigos; depois de 120 quadros
+    230342 18 P-2        cam+384,216  vida  12           nivel 2 IA 03  entra quando restam no maximo 3 inimigos
+    23035C 18 P-2         cam-32,216  vida  12           nivel 2 IA 03  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 2 (NORMAL)
+    230376 18 P-2         cam-32,216  vida  12           nivel 2 IA 03  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 4 (VERY HARD)
+    230390 18 P-1        cam+384,216  vida  12           nivel 1 IA 03  entra quando restam no maximo 3 inimigos; depois de 90 quadros; so com dois jogadores
+    2303AA 18 P-1         cam-32,200  vida  12           nivel 1 IA 03  entra quando restam no maximo 3 inimigos; depois de 10 quadros; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    2303C4 22 MIFUNE        1168,192  vida  32           nivel 4 IA 03  entra quando restam no maximo 0 inimigos; depois de 120 quadros; dificuldade minima 2 (NORMAL)
+    2303DE 22 MIFUNE        1168,152  vida  32           nivel 4 IA 05  entra quando a camera chega perto do X; depois de 120 quadros; dificuldade minima 4 (VERY HARD)
+    2303F8 26 CHIBA         1344,152  vida   8+1 barras  nivel 8 IA 05  entra quando a camera chega perto do X; depois de 60 quadros
+    230412 22 MIFUNE        1408,152  vida  32           nivel 4 IA 05  entra quando a camera chega perto do X; depois de 120 quadros; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    23042C 22 MIFUNE        1408,152  vida  32           nivel 4 IA 05  entra quando a camera chega perto do X; depois de 120 quadros; so com dois jogadores; dificuldade minima 3 (HARD)
+    230446 18 P-3         cam-32,200  vida  20           nivel 3 IA 04  entra quando a camera chega perto do X; depois de 60 quadros
+    230460 18 P-1        cam+344,216  vida  16           nivel 2 IA 04  entra quando a camera chega perto do X; depois de 90 quadros; dificuldade minima 2 (NORMAL)
+    23047A 18 P-1           1488,208  vida  16           nivel 2 IA 04  entra quando restam no maximo 3 inimigos; depois de 90 quadros; dificuldade minima 2 (NORMAL)
+    230494 18 P-1           1488,192  vida  16           nivel 2 IA 04  entra quando restam no maximo 3 inimigos; depois de 90 quadros; dificuldade minima 3 (HARD)
+    2304AE 18 P-1           1488,208  vida  16           nivel 2 IA 04  entra quando restam no maximo 3 inimigos; depois de 90 quadros; dificuldade minima 4 (VERY HARD)
+
+== cena 7.2 (cabecalho 0x22AEE8) ==
+  tiles: 0x19FDB0 -> VRAM 3000, 0x17EBC6 -> VRAM 3460, 0x26F6CC -> VRAM F800; paleta 0x231C16 na linha 1
+  onda 1 (0x2304DC, 24 itens):
+    2304DE 32 MR.A-Z     cam+392,176  vida   8           nivel 2 IA 05  entra quando restam no maximo 0 inimigos; depois de 20 quadros
+    2304F8 32 MR.A-Z     cam+392,216  vida   8           nivel 2 IA 05  entra quando restam no maximo 1 inimigos; depois de 10 quadros
+    230512 32 MR.A-Z     cam+392,192  vida   8           nivel 3 IA 05  entra quando restam no maximo 1 inimigos; depois de 60 quadros; dificuldade minima 2 (NORMAL)
+    23052C 32 MR.A-Z     cam+392,232  vida   8           nivel 2 IA 05  entra quando restam no maximo 1 inimigos; depois de 10 quadros
+    230546 32 MR.A-Z     cam+392,168  vida   8           nivel 3 IA 05  entra quando restam no maximo 1 inimigos; depois de 20 quadros; dificuldade minima 2 (NORMAL)
+    230560 32 MR.A-Z     cam+392,208  vida   8           nivel 2 IA 05  entra quando restam no maximo 1 inimigos; depois de 80 quadros
+    23057A 32 MR.A-Z     cam+392,200  vida   8           nivel 2 IA 05  entra quando restam no maximo 1 inimigos; depois de 10 quadros
+    230594 32 MR.A-Z     cam+392,240  vida   8           nivel 1 IA 05  entra quando restam no maximo 1 inimigos; depois de 40 quadros; dificuldade minima 2 (NORMAL)
+    2305AE 32 MR.A-Z     cam+392,176  vida   8           nivel 2 IA 05  entra quando restam no maximo 1 inimigos; depois de 30 quadros
+    2305C8 32 MR.A-Z     cam+392,224  vida   8           nivel 2 IA 05  entra quando restam no maximo 1 inimigos; depois de 50 quadros
+    2305E2 32 MR.A-Z     cam+392,192  vida   8           nivel 3 IA 05  entra quando restam no maximo 1 inimigos; depois de 10 quadros; dificuldade minima 2 (NORMAL)
+    2305FC 32 MR.A-Z     cam+392,248  vida   8           nivel 4 IA 05  entra quando restam no maximo 1 inimigos; depois de 20 quadros
+    230616 32 MR.A-Z     cam+392,168  vida   8           nivel 2 IA 05  entra quando restam no maximo 1 inimigos; depois de 20 quadros
+    230630 32 MR.A-Z     cam+392,208  vida   8           nivel 2 IA 05  entra quando restam no maximo 1 inimigos; depois de 30 quadros; dificuldade minima 2 (NORMAL)
+    23064A 32 MR.A-Z     cam+392,184  vida   8           nivel 3 IA 05  entra quando restam no maximo 1 inimigos; depois de 20 quadros
+    230664 32 MR.A-Z     cam+392,232  vida   8           nivel 1 IA 05  entra quando restam no maximo 1 inimigos; depois de 10 quadros
+    23067E 32 MR.A-Z     cam+392,200  vida   8           nivel 1 IA 05  entra quando restam no maximo 1 inimigos; depois de 60 quadros
+    230698 32 MR.A-Z     cam+392,216  vida   8           nivel 3 IA 05  entra quando restam no maximo 1 inimigos; depois de 20 quadros; dificuldade minima 2 (NORMAL)
+    2306B2 32 MR.A-Z     cam+392,176  vida   8           nivel 4 IA 05  entra quando restam no maximo 1 inimigos; depois de 20 quadros
+    2306CC 32 MR.A-Z     cam+392,240  vida   8           nivel 5 IA 05  entra quando restam no maximo 1 inimigos; depois de 10 quadros
+    2306E6 comando: quando restarem 0 inimigos: tiles 0x2151EE -> VRAM 3000
+    2306EE comando: quando restarem 0 inimigos: tiles 0x2117E4 -> VRAM 64E0
+    2306F6 comando: quando nao restar inimigo: paleta 0x231C70 na linha 1
+    2306FC comando: fim da onda: libera a camera quando nao restar inimigo
+  onda 2 (0x2306FE, 19 itens):
+    230700 18 P-1        cam+352,208  vida  16           nivel 5 IA 04  entra quando restam no maximo 0 inimigos; depois de 60 quadros
+    23071A 18 P-1         cam-32,192  vida  16           nivel 5 IA 04  entra quando restam no maximo 1 inimigos; depois de 30 quadros
+    230734 18 P-3        cam+352,208  vida  48           nivel 7 IA 04  entra quando restam no maximo 2 inimigos; depois de 30 quadros; dificuldade minima 2 (NORMAL)
+    23074E 18 P-1        cam+352,184  vida  24           nivel 1 IA 04  entra quando a camera chega perto do X; depois de 30 quadros; dificuldade minima 3 (HARD)
+    230768 18 P-1        cam+352,192  vida  24           nivel 1 IA 04  entra quando restam no maximo 2 inimigos; depois de 30 quadros; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    230782 18 P-2         cam-32,184  vida  24           nivel 2 IA 04  entra quando restam no maximo 2 inimigos; depois de 30 quadros; dificuldade minima 2 (NORMAL)
+    23079C 18 P-2         cam-32,192  vida  24           nivel 2 IA 04  entra quando restam no maximo 2 inimigos; depois de 30 quadros; dificuldade minima 3 (HARD)
+    2307B6 18 P-1        cam+352,176  vida  12           nivel 1 IA 01  entra quando restam no maximo 2 inimigos; depois de 30 quadros; dificuldade minima 4 (VERY HARD)
+    2307D0 18 P-2         cam-32,192  vida  12           nivel 2 IA 04  entra quando restam no maximo 3 inimigos; depois de 30 quadros; dificuldade minima 4 (VERY HARD)
+    2307EA 2A SILVER      cam-32,200  vida  40           nivel 4 IA 01  entra quando a camera chega perto do X; depois de 60 quadros
+    230804 28 BRONZ       cam-32,176  vida  40           nivel 3 IA 01  entra quando a camera chega perto do X; depois de 60 quadros; so com dois jogadores
+    23081E 28 BRONZ      cam+352,208  vida  40           nivel 3 IA 01  entra quando a camera chega perto do X; depois de 60 quadros; dificuldade minima 2 (NORMAL)
+    230838 18 P-1        cam+352,184  vida  16           nivel 1 IA 04  entra quando restam no maximo 2 inimigos; depois de 60 quadros
+    230852 18 P-1         cam-32,208  vida  16           nivel 1 IA 01  entra quando restam no maximo 2 inimigos; depois de 60 quadros; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    23086C 18 P-1        cam+352,216  vida  16           nivel 1 IA 04  entra quando restam no maximo 2 inimigos; depois de 60 quadros; dificuldade minima 2 (NORMAL)
+    230886 18 P-1        cam+352,216  vida  16           nivel 1 IA 01  entra quando restam no maximo 3 inimigos; depois de 60 quadros; dificuldade minima 3 (HARD)
+    2308A0 18 P-1        cam+352,216  vida  16           nivel 1 IA 04  entra quando restam no maximo 3 inimigos; depois de 60 quadros; dificuldade minima 4 (VERY HARD)
+    2308BA comando: quando nao restar inimigo: paleta 0x231F22 na linha 1
+    2308C0 comando: fim da onda: libera a camera quando nao restar inimigo
+  onda 3 (0x2308C2, 15 itens):
+    2308C4 2A SILVER     cam+352,184  vida  52           nivel 6 IA 01  entra quando restam no maximo 0 inimigos; depois de 180 quadros; dificuldade minima 2 (NORMAL)
+    2308DE 2C GOLD       cam+352,192  vida   4+1 barras  nivel 8 IA 01  entra quando restam no maximo 1 inimigos; depois de 30 quadros
+    2308F8 2A SILVER     cam+352,200  vida  52           nivel 6 IA 01  entra quando restam no maximo 2 inimigos; depois de 30 quadros; dificuldade minima 3 (HARD)
+    230912 18 P-3        cam+352,208  vida  28           nivel 4 IA 04  entra quando restam no maximo 2 inimigos; depois de 60 quadros; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    23092C 18 P-3        cam+352,184  vida  28           nivel 4 IA 04  entra quando restam no maximo 2 inimigos; depois de 60 quadros; dificuldade minima 4 (VERY HARD)
+    230946 18 P-2        cam+352,192  vida  16           nivel 2 IA 04  entra quando restam no maximo 2 inimigos; depois de 60 quadros; dificuldade minima 3 (HARD)
+    230960 18 P-1         cam-32,184  vida  12           nivel 2 IA 01  entra quando restam no maximo 2 inimigos; depois de 60 quadros; dificuldade minima 2 (NORMAL)
+    23097A 18 P-1        cam+352,192  vida  12           nivel 1 IA 04  entra quando restam no maximo 2 inimigos; depois de 60 quadros; dificuldade minima 2 (NORMAL)
+    230994 18 P-1         cam-32,184  vida  12           nivel 1 IA 01  entra quando restam no maximo 2 inimigos; depois de 60 quadros; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    2309AE 18 P-1        cam+352,192  vida  12           nivel 1 IA 04  entra quando restam no maximo 3 inimigos; depois de 60 quadros; dificuldade minima 3 (HARD)
+    2309C8 18 P-1         cam-32,184  vida  12           nivel 1 IA 01  entra quando restam no maximo 3 inimigos; depois de 60 quadros; dificuldade minima 4 (VERY HARD)
+    2309E2 comando: quando restarem 0 inimigos: tiles 0x13F400 -> VRAM 64E0
+    2309EA comando: quando restarem 0 inimigos: tiles 0x13FBD6 -> VRAM 74E0
+    2309F2 comando: quando nao restar inimigo: paleta 0x2322E2 na linha 1
+    2309F8 comando: fim da onda: libera a camera quando nao restar inimigo
+  onda 4 (0x2309FA, 9 itens):
+    2309FC 46 ROCKET      cam-32,200  vida  40           nivel 6 IA 02  entra quando restam no maximo 0 inimigos; depois de 90 quadros
+    230A16 46 ROCKET      cam-32,184  vida  40           nivel 6 IA 02  entra quando restam no maximo 1 inimigos; depois de 20 quadros; so com dois jogadores
+    230A30 18 P-3        cam+352,184  vida  16           nivel 1 IA 04  entra quando restam no maximo 2 inimigos; depois de 160 quadros
+    230A4A 18 P-3        cam+352,184  vida  16           nivel 1 IA 04  entra quando restam no maximo 2 inimigos; depois de 160 quadros
+    230A64 18 P-3        cam+352,184  vida  16           nivel 1 IA 04  entra quando restam no maximo 2 inimigos; depois de 160 quadros; dificuldade minima 2 (NORMAL)
+    230A7E 18 P-3        cam+352,184  vida  16           nivel 1 IA 04  entra quando restam no maximo 2 inimigos; depois de 160 quadros; dificuldade minima 2 (NORMAL)
+    230A98 18 P-3        cam+352,184  vida  16           nivel 1 IA 04  entra quando restam no maximo 2 inimigos; depois de 160 quadros; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    230AB2 18 P-3        cam+352,184  vida  36           nivel 1 IA 04  entra quando restam no maximo 3 inimigos; depois de 160 quadros; dificuldade minima 3 (HARD)
+    230ACC 18 P-3        cam+352,184  vida  36           nivel 1 IA 04  entra quando restam no maximo 3 inimigos; depois de 160 quadros; dificuldade minima 4 (VERY HARD)
+
+== cena 7.3 (cabecalho 0x22AF1C) ==
+  tiles: 0x200000 -> VRAM 64E0, 0x26F6CC -> VRAM F800; paleta 0x231C8E na linha 1
+
+== cena 7.4 (cabecalho 0x22AF48) ==
+  tiles: 
+  onda 1 (0x230AF4, 1 itens):
+    230AF6 4A NEO.X          160,176  vida 104+1 barras  nivel 2 IA 00  usa vaga de chefe (0x4A2A8); entra quando a camera chega perto do X; depois de 40 quadros

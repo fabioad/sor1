@@ -1,0 +1,916 @@
+{
+ "id": "3A",
+ "nome": "Onihime",
+ "rotina": "0x1B4BC",
+ "tabela": "0x1B4CE",
+ "estados": [
+  {
+   "estado": "02",
+   "rom": "0x1B890",
+   "nome": "decide_e_anda",
+   "descricao": "Onihime e Yasha dividem o mesmo codigo; $CC guarda a irma. Taticas 11 e 12 sao so delas.",
+   "comum": false,
+   "quadros_vistos": 1956,
+   "duracao_mediana": 25,
+   "transicoes_vistas": {
+    "16": 41,
+    "1E": 22,
+    "2A": 6,
+    "04": 6,
+    "30": 4,
+    "38": 2,
+    "1C": 2,
+    "1A": 2,
+    "42": 1,
+    "06": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "02",
+    "00",
+    "34"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=2"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x1B566",
+   "nome": "atingido",
+   "descricao": "Chama a rotina comum e, antes, limpa o que estava combinado com a irma.",
+   "comum": false,
+   "quadros_vistos": 92,
+   "duracao_mediana": 23,
+   "transicoes_vistas": {
+    "06": 5,
+    "02": 3,
+    "16": 1,
+    "0A": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "12"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x1CB52",
+   "nome": "morrendo",
+   "descricao": "A luta so termina quando a segunda cai: apaga a trava de fim se a irma ainda vive.",
+   "comum": false,
+   "quadros_vistos": 398,
+   "duracao_mediana": 78,
+   "transicoes_vistas": {
+    "08": 7
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "14",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x1B576",
+   "nome": "morta_piscando",
+   "descricao": "Chama a rotina comum e, antes, limpa o que estava combinado com a irma.",
+   "comum": false,
+   "quadros_vistos": 283,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x1B586",
+   "nome": "derrubada",
+   "descricao": "Chama a rotina comum e, antes, limpa o que estava combinado com a irma.",
+   "comum": false,
+   "quadros_vistos": 366,
+   "duracao_mediana": 100,
+   "transicoes_vistas": {
+    "02": 7,
+    "1E": 1,
+    "16": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "14",
+    "18",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x1B596",
+   "nome": "agarrada_de_frente",
+   "descricao": "Chama a rotina comum e, antes, limpa o que estava combinado com a irma.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x1B5A6",
+   "nome": "agarrada_por_tras",
+   "descricao": "Chama a rotina comum e, antes, limpa o que estava combinado com a irma.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x1B5B6",
+   "nome": "arremessada_a",
+   "descricao": "Chama a rotina comum e, antes, limpa o que estava combinado com a irma.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x1B5C6",
+   "nome": "arremessada_b",
+   "descricao": "Chama a rotina comum e, antes, limpa o que estava combinado com a irma.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "14",
+   "rom": "0x1B5D6",
+   "nome": "entrada",
+   "descricao": "Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "22"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "06",
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$30=4"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "16",
+   "rom": "0x1C1C6",
+   "nome": "salto",
+   "descricao": "Salta (04) por cima do alvo.",
+   "comum": false,
+   "quadros_vistos": 490,
+   "duracao_mediana": 20,
+   "transicoes_vistas": {
+    "18": 59,
+    "0A": 2,
+    "04": 2
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "04"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "18",
+   "rom": "0x1C20E",
+   "nome": "giro_no_ar",
+   "descricao": "Bola giratoria (4A); acertou, termina no chute (24).",
+   "comum": false,
+   "quadros_vistos": 721,
+   "duracao_mediana": 32,
+   "transicoes_vistas": {
+    "02": 32,
+    "16": 14,
+    "1E": 6,
+    "24": 4,
+    "1C": 1,
+    "1A": 1,
+    "0A": 1
+   },
+   "transicoes_no_codigo": [
+    "24"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "4A",
+    "62"
+   ],
+   "animacoes_no_codigo": [
+    "4C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1A",
+   "rom": "0x1C374",
+   "nome": "agarra_de_frente",
+   "descricao": "Segura (08), grito 213.",
+   "comum": false,
+   "quadros_vistos": 42,
+   "duracao_mediana": 21,
+   "transicoes_vistas": {
+    "28": 5
+   },
+   "transicoes_no_codigo": [
+    "28"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "08"
+   ],
+   "animacoes_no_codigo": [
+    "50"
+   ],
+   "sons": [
+    "213"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1C",
+   "rom": "0x1C3D8",
+   "nome": "agarra_por_tras",
+   "descricao": "Segura pelas costas (0A).",
+   "comum": false,
+   "quadros_vistos": 25,
+   "duracao_mediana": 21,
+   "transicoes_vistas": {
+    "26": 3
+   },
+   "transicoes_no_codigo": [
+    "26"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "0A"
+   ],
+   "animacoes_no_codigo": [
+    "4E"
+   ],
+   "sons": [
+    "213"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1E",
+   "rom": "0x1C28C",
+   "nome": "mortal_com_chute",
+   "descricao": "Mortal de ataque (48).",
+   "comum": false,
+   "quadros_vistos": 697,
+   "duracao_mediana": 55,
+   "transicoes_vistas": {
+    "20": 31,
+    "0A": 2,
+    "06": 1
+   },
+   "transicoes_no_codigo": [
+    "20"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "48"
+   ],
+   "animacoes_no_codigo": [
+    "06"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "20",
+   "rom": "0x1C314",
+   "nome": "cai_agachada",
+   "descricao": "Pouso (06).",
+   "comum": false,
+   "quadros_vistos": 173,
+   "duracao_mediana": 14,
+   "transicoes_vistas": {
+    "02": 23,
+    "1E": 5,
+    "2A": 1,
+    "16": 1,
+    "0A": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "06"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "22",
+   "rom": "0x1B7B0",
+   "nome": "entrada",
+   "descricao": "Agachada (06) ate a paleta e o nome aparecerem.",
+   "comum": false,
+   "quadros_vistos": 670,
+   "duracao_mediana": 241,
+   "transicoes_vistas": {
+    "16": 4,
+    "1A": 2,
+    "02": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "06"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$5c=60"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "24",
+   "rom": "0x1C32C",
+   "nome": "chute",
+   "descricao": "(4C)",
+   "comum": false,
+   "quadros_vistos": 32,
+   "duracao_mediana": 21,
+   "transicoes_vistas": {
+    "02": 3,
+    "2A": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "4C"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "26",
+   "rom": "0x1C442",
+   "nome": "arremessa_para_tras",
+   "descricao": "Suplex (4E).",
+   "comum": false,
+   "quadros_vistos": 65,
+   "duracao_mediana": 57,
+   "transicoes_vistas": {
+    "02": 3
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "4E"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "28",
+   "rom": "0x1C442",
+   "nome": "arremessa_rolando",
+   "descricao": "Rola com o jogador (50).",
+   "comum": false,
+   "quadros_vistos": 99,
+   "duracao_mediana": 49,
+   "transicoes_vistas": {
+    "02": 5
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "50"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "2A",
+   "rom": "0x1C44E",
+   "nome": "carrega_a_energia",
+   "descricao": "Agacha (52) e, no fim, cria a rajada (objeto 8E, estado 2C), grito 213.",
+   "comum": false,
+   "quadros_vistos": 83,
+   "duracao_mediana": 34,
+   "transicoes_vistas": {
+    "2E": 5,
+    "0A": 2,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "2E"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "52"
+   ],
+   "animacoes_no_codigo": [
+    "58"
+   ],
+   "sons": [
+    "213"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": [
+    "8E"
+   ]
+  },
+  {
+   "estado": "2C",
+   "rom": "0x1C50E",
+   "nome": "rajada",
+   "descricao": "Nao e ela: e a rajada. Sai a 14 px por quadro, freia 0,25 por quadro ate 2 px, e some fora da tela.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "2E",
+   "rom": "0x1C572",
+   "nome": "solta_a_rajada",
+   "descricao": "Pisca (58) enquanto a rajada existir.",
+   "comum": false,
+   "quadros_vistos": 44,
+   "duracao_mediana": 22,
+   "transicoes_vistas": {
+    "02": 4,
+    "16": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "58"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "30",
+   "rom": "0x1C5B4",
+   "nome": "carrega_a_forte",
+   "descricao": "Versao forte (54): a rajada sai a 17,6 px por quadro com 4 bolas girando.",
+   "comum": false,
+   "quadros_vistos": 71,
+   "duracao_mediana": 46,
+   "transicoes_vistas": {
+    "32": 4
+   },
+   "transicoes_no_codigo": [
+    "32"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "54"
+   ],
+   "animacoes_no_codigo": [
+    "5C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": [
+    "8E"
+   ]
+  },
+  {
+   "estado": "32",
+   "rom": "0x1C7A2",
+   "nome": "solta_a_forte",
+   "descricao": "Brilha (5C) ate a rajada sumir.",
+   "comum": false,
+   "quadros_vistos": 16,
+   "duracao_mediana": 10,
+   "transicoes_vistas": {
+    "02": 4
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "5C"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {
+    "$54 -32": -32.0
+   },
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "34",
+   "rom": "0x1C718",
+   "nome": "rajada_forte",
+   "descricao": "A rajada forte: pisca e freia 0,375 por quadro.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "36",
+   "rom": "0x1C81C",
+   "nome": "bolas_da_rajada",
+   "descricao": "As 4 bolas: sobem e descem pela tabela de seno 0x1C872 (64 passos).",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "38",
+   "rom": "0x1C902",
+   "nome": "arremesso_duplo",
+   "descricao": "Uma segura e a outra bate (56).",
+   "comum": false,
+   "quadros_vistos": 46,
+   "duracao_mediana": 64,
+   "transicoes_vistas": {
+    "4C": 1,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "4C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "56"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [
+    "213"
+   ],
+   "velocidades": {},
+   "tempos": [
+    "$d0=60"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "3A",
+   "rom": "0x1C96C",
+   "nome": "lancada_pela_irma",
+   "descricao": "No quadro 3 a irma a joga.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "3C",
+   "rom": "0x1C9AE",
+   "nome": "sobe_na_irma",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "3E"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "08"
+   ],
+   "sons": [],
+   "velocidades": {
+    "$4c +2": 2.0
+   },
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "3E",
+   "rom": "0x1C9F4",
+   "nome": "salta_da_irma",
+   "descricao": "Pega impulso nas maos da irma: X 1,75, Z -8, e entra no salto (16).",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "16"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {
+    "$48 -1.75": -1.75,
+    "$4c -8": -8.0
+   },
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "40",
+   "rom": "0x1C7DC",
+   "nome": "espera_a_irma",
+   "descricao": "Invisivel para a mira ate a irma terminar.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "42",
+   "rom": "0x1CB82",
+   "nome": "segura_a_irma",
+   "descricao": "(60)",
+   "comum": false,
+   "quadros_vistos": 12,
+   "duracao_mediana": 28,
+   "transicoes_vistas": {
+    "02": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "60",
+    "04"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "44",
+   "rom": "0x1CA60",
+   "nome": "vira_bola",
+   "descricao": "Enrola (50) no ar.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "46"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "52"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "46",
+   "rom": "0x1CA98",
+   "nome": "bola_alternada",
+   "descricao": "Alterna 50 e 52 ate parar.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "44"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "50"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "48",
+   "rom": "0x1CB00",
+   "nome": "arremessada_por_ela",
+   "descricao": "Voo com gravidade guardada em $C6.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "4A",
+   "rom": "0x1CBB6",
+   "nome": "nada",
+   "descricao": "Rotina vazia: volta sem fazer nada.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "4C",
+   "rom": "0x1C948",
+   "nome": "pausa",
+   "descricao": "Encara o alvo por 60 quadros.",
+   "comum": false,
+   "quadros_vistos": 23,
+   "duracao_mediana": 59,
+   "transicoes_vistas": {
+    "02": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+efeito 38B  sem uso encontrado
+dados 0x1C7C76  canal FM3  duracao da sequencia 10455 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C7C78  FA 26 C6               registro 26 = C6
+  1C7C7B  F7 00 C8 32 64         canal3_especial 0 200 50 100
+  1C7C80  F1 0D                  volume 13
+  1C7C82  F0 00                  instrumento 0
+  1C7C84  F5 26 00               repete_inicio
+  1C7C87  F3 02                  quantizacao 2
+  1C7C89  03 15                  nota F1 por 3 quadros
+  1C7C8B  02 19                  nota A1 por 2 quadros
+  1C7C8D  01 08                  nota G#0 por 1 quadros
+  1C7C8F  02 17                  nota G1 por 2 quadros
+  1C7C91  03 1B                  nota B1 por 3 quadros
+  1C7C93  03 17                  nota G1 por 3 quadros
+  1C7C95  04 10                  nota C1 por 4 quadros
+  1C7C97  03 16                  nota F#1 por 3 quadros
+  1C7C99  04 14                  nota E1 por 4 quadros
+  1C7C9B  01 08                  nota G#0 por 1 quadros
+  1C7C9D  03 17                  nota G1 por 3 quadros
+  1C7C9F  04 09                  nota A0 por 4 quadros
+  1C7CA1  02 13                  nota D#1 por 2 quadros
+  1C7CA3  02 0B                  nota B0 por 2 quadros
+  1C7CA5  03 17                  nota G1 por 3 quadros
+  1C7CA7  01 10                  nota C1 por 1 quadros
+  1C7CA9  F6 FF FF 25 00         repete_fim 255 vezes
+  1C7CAE  00                     fim
+
+instrumento 0  (0x1C7CAF)  algoritmo 4  realimentacao 6
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  9  0   0  2   0  7  0
+  2   31  0  0  9  0   8  0   0  7  0
+  3   31 31 18  9  0   4  2   0  3  0
+  4   31 14  0  9  0  16  0   1  3  0

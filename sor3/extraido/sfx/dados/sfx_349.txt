@@ -1,0 +1,19 @@
+efeito 349  dinheiro, ouro e estrela ganha
+dados 0x1C6968  canal FM3  duracao da sequencia 64 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C696A  F0 00                  instrumento 0
+  1C696C  F1 13                  volume 19
+  1C696E  F4 00 01 01 28 00 C8   vibrato 0 1 1 40 200
+  1C6975  F5 08 00               repete_inicio
+  1C6978  08 7B                  nota B7 por 8 quadros
+  1C697A  FB FE                  volume_relativo -2
+  1C697C  F6 01 08 07 00         repete_fim 8 vezes
+  1C6981  00                     fim
+
+instrumento 0  (0x1C6982)  algoritmo 4  realimentacao 3
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31 15  8 10  8  40  2  15  6  1
+  2   27  7 10  6  8  20  3   1  3  1
+  3   30  6 11  6 15  42  2   1  3  1
+  4   30  6  0  7 15   0  1   1  3  1

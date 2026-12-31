@@ -1,0 +1,65 @@
+{
+ "nome": "Historia 5: depois da fase 6, general salvo",
+ "codigo": [
+  "0x045B48-0x045BA6",
+  "0x046358-0x046450"
+ ],
+ "arte": [
+  {
+   "rom": "0x252ECE",
+   "fim": "0x253B80",
+   "comprimido": 3250,
+   "tamanho": 5056,
+   "destino": "0x00A2",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x253B80",
+   "fim": "0x254119",
+   "comprimido": 1433,
+   "tamanho": 2688,
+   "destino": "0x0140",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x25411A",
+   "fim": "0x254D65",
+   "comprimido": 3147,
+   "tamanho": 4960,
+   "destino": "0x1440",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x21DC96",
+   "fim": "0x21FDFE",
+   "comprimido": 8552,
+   "tamanho": 13408,
+   "destino": "0x3000",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x2556EC",
+   "fim": "0x255730",
+   "palavras": 216,
+   "base": "2140",
+   "destino": "RAM FF1000",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x2556C0",
+   "fim": "0x2556EC",
+   "palavras": 216,
+   "base": "40A2",
+   "destino": "RAM FF1800",
+   "formato": "enigma"
+  }
+ ],
+ "paletas": [],
+ "sons": [
+  "388"
+ ]
+}

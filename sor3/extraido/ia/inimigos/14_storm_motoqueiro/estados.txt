@@ -1,0 +1,198 @@
+Storm / Cyclone (moto) (tipo 14) - maquina de estados
+Rotina: 0x282D2 (ponteiro em 0x22EBA); tabela de estados: 0x282E4, 17 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Mesmo codigo de: Storm (tipo 1A).
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  LIGA A MOTO  (0x2865C)
+    Escolhe o sentido e parte: 6 px por quadro, som 235.
+    quadros vistos: 198; duracao mediana 2 quadros; animacoes: 00 42
+    vai para: 0C (198x)
+    codigo: 0C
+    sons: 235
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 +6
+
+04  ATINGIDO NA MOTO  (0x2880C)
+    Balanca (12) e volta a acelerar; a moto nao para.
+    quadros vistos: 1731; duracao mediana 24 quadros; animacoes: 12
+    vai para: 0E (178x), 02 (1x)
+    codigo: 0E
+
+06  CAI DA MOTO  (0x288B8)
+    Sem energia: solta a moto (que vira outro objeto, 1C) e voa.
+    quadros vistos: 29; duracao mediana 2 quadros; animacoes: 14
+    vai para: 0A (29x)
+    codigo: 1C 0A
+    sons: 236
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -4
+    tempos (quadros): $68=10, $d0=20
+
+08  MORTO PISCANDO  (0x2402A)
+    Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 1460; animacoes: 16
+    codigo: apaga o objeto
+
+0A  ROLA NO CHAO  (0x28830)
+    Quica no chao depois da queda.
+    quadros vistos: 964; duracao mediana 40 quadros; animacoes: 14
+    vai para: 08 (58x)
+    codigo: 08
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75
+    tempos (quadros): $68=60
+
+0C  MOTO FREIA E VIRA  (0x286B4)
+    Fora da tela: espera $D0 (30) quadros, vira e escolhe a linha (Y) do jogador.
+    quadros vistos: 4894; duracao mediana 25 quadros; animacoes: 40
+    vai para: 0E (469x), 04 (22x), 0A (2x)
+    codigo: 0E
+    tempos (quadros): $d0=30
+
+0E  MOTO ATRAVESSA  (0x28702)
+    Atravessa a tela e atropela quem estiver na linha. A tatica $CE escolhe: direto, zigue-zague ou empinando (30, 32).
+    quadros vistos: 18164; duracao mediana 51 quadros; animacoes: 42 00 40 30 32
+    vai para: 04 (157x), 0C (146x), 02 (103x), 06 (29x), 0A (27x)
+    codigo: 02
+
+10  NADA A  (0x28A80)
+    Rotina curta de apoio.
+
+12  NADA B  (0x28A98)
+    Rotina curta de apoio.
+
+14  ENTRADA  (0x28352)
+    Copia os parametros e escolhe a forma de entrar.
+    codigo: 02 12 10 16 18 1A
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 -1
+    tempos (quadros): $30=8, $30=4
+
+16  MOTO NO AR  (0x28AA8)
+    Salta uma rampa com a moto (30).
+
+18  MOTO CAI  (0x28B06)
+    Amortece a queda.
+
+1A  MOTO JOGA GRANADA  (0x28B5A)
+    Atravessa a tela e solta uma granada.
+
+1C  MOTO SEM PILOTO  (0x289B8)
+    A moto vazia (46, 48): desliza $D0 quadros.
+    quadros vistos: 2301; duracao mediana 102 quadros; animacoes: 48 46
+    vai para: 1E (56x)
+    codigo: 1E e apaga o objeto
+    tempos (quadros): $d0=50, $68=60
+
+1E  MOTO PARADA  (0x28A3E)
+    A moto pisca ate a memoria de efeitos ter vaga, explode e some.
+    quadros vistos: 1325; animacoes: 48
+    codigo: apaga o objeto
+
+20  ANDA ATE A MOTO  (0x28DA4)
+    Vai a pe ate a moto parada.
+
+22  POEIRA  (0x28E96)
+    Nao e o piloto: e a poeira do pneu (26), criada a cada 10 quadros enquanto a velocidade passa de 2 px.
+    quadros vistos: 17598; animacoes: 26
+    codigo: apaga o objeto
+
+Taticas do estado 02 ($CE) vistas, em % do tempo: 2: 31%, C: 50%, 1C: 19%
+
+Parametro por nivel de IA: so um byte ($FF), tabela 0x28434: 60 65 70 75 80 85 90 100 110 120
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    02.0: caixa 01 ( -48, 96, -64, 64)  dano 2
+    02.1: caixa 01 ( -48, 96, -64, 64)  dano 2
+    04.0: caixa 01 ( -48, 96, -64, 64)  dano 2
+    04.1: caixa 01 ( -48, 96, -64, 64)  dano 2
+    04.2: caixa 01 ( -48, 96, -64, 64)  dano 2
+    04.3: caixa 01 ( -48, 96, -64, 64)  dano 2
+    04.4: caixa 01 ( -48, 96, -64, 64)  dano 2
+    04.5: caixa 01 ( -48, 96, -64, 64)  dano 2
+    04.6: caixa 01 ( -48, 96, -64, 64)  dano 2
+    04.7: caixa 01 ( -48, 96, -64, 64)  dano 2
+    04.8: caixa 01 ( -48, 96, -64, 64)  dano 2
+    04.9: caixa 01 ( -48, 96, -64, 64)  dano 2
+    04.10: caixa 01 ( -48, 96, -64, 64)  dano 2
+    04.11: caixa 01 ( -48, 96, -64, 64)  dano 2
+    04.12: caixa 01 ( -48, 96, -64, 64)  dano 2
+    04.13: caixa 01 ( -48, 96, -64, 64)  dano 2
+    04.14: caixa 01 ( -48, 96, -64, 64)  dano 2
+    04.15: caixa 01 ( -48, 96, -64, 64)  dano 2
+    06.0: caixa 01 ( -48, 96, -64, 64)  dano 1 derruba
+    06.1: caixa 01 ( -48, 96, -64, 64)  dano 1 derruba
+    0A.0: caixa 01 ( -48, 96, -64, 64)  dano 1
+    0A.1: caixa 01 ( -48, 96, -64, 64)  dano 1
+    0A.2: caixa 01 ( -48, 96, -64, 64)  dano 1
+    0A.3: caixa 01 ( -48, 96, -64, 64)  dano 1
+    18.0: caixa 01 ( -48, 96, -64, 64)  dano 2
+    18.1: caixa 01 ( -48, 96, -64, 64)  dano 2
+    1A.0: caixa 01 ( -48, 96, -64, 64)  dano 2
+    1A.1: caixa 01 ( -48, 96, -64, 64)  dano 2
+    1C.0: caixa 01 ( -48, 96, -64, 64)  dano 2
+    1C.1: caixa 01 ( -48, 96, -64, 64)  dano 2
+    1E.0: caixa 01 ( -48, 96, -64, 64)  dano 4
+    1E.1: caixa 01 ( -48, 96, -64, 64)  dano 4
+    1E.2: caixa 01 ( -48, 96, -64, 64)  dano 4
+    1E.3: caixa 01 ( -48, 96, -64, 64)  dano 4
+    20.0: caixa 01 ( -48, 96, -64, 64)  dano 4
+    20.1: caixa 01 ( -48, 96, -64, 64)  dano 4
+    20.2: caixa 01 ( -48, 96, -64, 64)  dano 4
+    20.3: caixa 01 ( -48, 96, -64, 64)  dano 4
+    22.0: caixa 01 ( -48, 96, -64, 64)  dano 2
+    22.1: caixa 01 ( -48, 96, -64, 64)  dano 2
+    24.0: caixa 01 ( -48, 96, -64, 64)  dano 4
+    24.1: caixa 01 ( -48, 96, -64, 64)  dano 4
+    28.0: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    28.1: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    28.2: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    28.3: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    2A.0: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    2A.1: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    2A.2: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    2A.3: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    2C.0: caixa 01 ( -48, 96, -64, 64)  dano 4
+    2C.1: caixa 01 ( -48, 96, -64, 64)  dano 4
+    2C.2: caixa 01 ( -48, 96, -64, 64)  dano 4
+    2C.3: caixa 01 ( -48, 96, -64, 64)  dano 4
+    2C.4: caixa 01 ( -48, 96, -64, 64)  dano 4
+    2C.5: caixa 01 ( -48, 96, -64, 64)  dano 4
+    2C.6: caixa 01 ( -48, 96, -64, 64)  dano 4
+    2C.7: caixa 01 ( -48, 96, -64, 64)  dano 4
+    2E.0: caixa 01 ( -48, 96, -64, 64)  dano 1 derruba
+    2E.1: caixa 01 ( -48, 96, -64, 64)  dano 1 derruba
+    2E.2: caixa 01 ( -48, 96, -64, 64)  dano 1 derruba
+    2E.3: caixa 01 ( -48, 96, -64, 64)  dano 1 derruba
+    2E.4: caixa 01 ( -48, 96, -64, 64)  dano 1 derruba
+    2E.5: caixa 01 ( -48, 96, -64, 64)  dano 1 derruba
+    2E.6: caixa 01 ( -48, 96, -64, 64)  dano 1 derruba
+    2E.7: caixa 01 ( -48, 96, -64, 64)  dano 1 derruba
+    2E.8: caixa 04 ( -48,  0, -64, 64)  dano 8 derruba
+    2E.9: caixa 04 ( -48,  0, -64, 64)  dano 8 derruba
+    30.0: caixa 04 ( -48,  0, -64, 64)  dano 8 derruba
+    30.1: caixa 04 ( -48,  0, -64, 64)  dano 8 derruba
+    32.0: caixa 04 ( -48,  0, -64, 64)  dano 8 derruba
+    32.1: caixa 04 ( -48,  0, -64, 64)  dano 8 derruba
+    40.0: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    40.1: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    42.0: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    42.1: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    42.2: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    42.3: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    42.4: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    42.5: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    42.6: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    42.7: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    42.8: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    42.9: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    42.10: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    42.11: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    42.12: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    42.13: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    42.14: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    42.15: caixa 01 ( -48, 96, -64, 64)  dano 4 derruba
+    44.0: caixa 01 ( -48, 96, -64, 64)  dano 1 derruba
+    44.1: caixa 01 ( -48, 96, -64, 64)  dano 1 derruba
+    46.0: caixa 02 ( -48, 96, -48, 32)  dano 2 derruba
+    46.1: caixa 02 ( -48, 96, -48, 32)  dano 2 derruba
+    48.0: caixa 03 ( -24, 48, -48, 80)  dano 1 derruba

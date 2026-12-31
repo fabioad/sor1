@@ -1,0 +1,89 @@
+{
+ "nome": "Historia 7: final com o Mr. X: END...!?",
+ "codigo": [
+  "0x045FBA-0x046020",
+  "0x046AAE-0x046B72"
+ ],
+ "arte": [
+  {
+   "rom": "0x261530",
+   "fim": "0x261BBF",
+   "comprimido": 1679,
+   "tamanho": 3008,
+   "destino": "0x00A2",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x261BC0",
+   "fim": "0x2625A3",
+   "comprimido": 2531,
+   "tamanho": 3904,
+   "destino": "0x0100",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x2625A4",
+   "fim": "0x2629D2",
+   "comprimido": 1070,
+   "tamanho": 4000,
+   "destino": "0x017A",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x2629D2",
+   "fim": "0x2629F9",
+   "comprimido": 39,
+   "tamanho": 64,
+   "destino": "0x01F7",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x254DC2",
+   "fim": "0x255191",
+   "comprimido": 975,
+   "tamanho": 2144,
+   "destino": "0x01F9",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x2841DA",
+   "fim": "0x285522",
+   "comprimido": 4936,
+   "tamanho": 9600,
+   "destino": "0x0020",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x21DC96",
+   "fim": "0x21FDFE",
+   "comprimido": 8552,
+   "tamanho": 13408,
+   "destino": "0x3000",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x269F9C",
+   "fim": "0x269FC8",
+   "palavras": 216,
+   "base": "4100",
+   "destino": "RAM FF1000",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x269F84",
+   "fim": "0x269F9C",
+   "palavras": 144,
+   "base": "20A2",
+   "destino": "RAM FF1800",
+   "formato": "enigma"
+  }
+ ],
+ "paletas": [],
+ "sons": [
+  "11A"
+ ]
+}

@@ -1,0 +1,204 @@
+Bongo / Heart / Big Ben (tipo 16) - maquina de estados
+Rotina: 0x2939C (ponteiro em 0x22EBE); tabela de estados: 0x293B8, 28 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DECIDE E ANDA  (0x29696)
+    Big Ben. Tapa (16), corrida (1A), aviso e fogo (22, 24), rolamento (28), risada (38).
+    quadros vistos: 9031; duracao mediana 25 quadros; animacoes: 02 00 04
+    vai para: 04 (116x), 2C (76x), 0A (55x), 06 (27x), 0C (21x), 38 (19x), 1A (8x), 28 (7x)
+    codigo: 38 22 2C 28 1A
+    sons: 250
+    tempos (quadros): $d0=2, $d2=2, $d2=6
+
+04  ATINGIDO  (0x24208)
+    Levou golpe: toca o dano (10 ou 12), anda para tras e desconta a energia. Golpe que derruba leva a 0A ou 06; se foi agarrado, 0C; senao volta para 02. Rotina comum.
+    quadros vistos: 2737; duracao mediana 30 quadros; animacoes: 12 10
+    vai para: 0A (96x), 06 (75x), 02 (28x), 38 (3x), 0C (3x), 2C (2x), 10 (1x)
+    codigo: 02 0C
+
+06  MORRENDO  (0x24096)
+    Ultimo golpe: voa para tras (14) com gravidade e bate no chao com o som 346, duas vezes (o segundo quique sobe 1,75). Depois vai para 08. Rotina comum.
+    quadros vistos: 3095; duracao mediana 62 quadros; animacoes: 14 16
+    vai para: 08 (126x)
+    codigo: 08
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75
+    tempos (quadros): $68=60, $68=100
+
+08  MORTO PISCANDO  (0x2402A)
+    Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 5067; duracao mediana 100 quadros; animacoes: 16
+    vai para: 34 (2x), 02 (1x)
+    codigo: apaga o objeto
+
+0A  DERRUBADO  (0x24264)
+    Voa, quica, fica deitado e levanta (18). Se a energia acabou vai para 06. Rotina comum.
+    quadros vistos: 15521; duracao mediana 177 quadros; animacoes: 18 14 16 30 2E 24
+    vai para: 02 (149x), 04 (10x), 06 (9x), 38 (7x), 2C (7x), 22 (2x), 1A (2x), 28 (1x)
+    codigo: 06 1E 20 02 3C
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75, $48 -6, $48 +1.5, $4c -3.5, $48 -0.5
+    tempos (quadros): $5c=60, $5c=30
+
+0C  AGARRADO DE FRENTE  (0x2481A)
+    Preso pelo jogador (0C). A posicao vem do jogador; cada joelhada desconta energia. Solta-se se o jogador larga, apanha ou o tempo acaba. Rotina comum.
+    quadros vistos: 139; duracao mediana 10 quadros; animacoes: 0C
+    vai para: 04 (15x), 10 (8x), 0A (1x), 06 (1x), 02 (1x)
+    codigo: 10 02
+
+0E  AGARRADO POR TRAS  (0x248D0)
+    Igual a 0C, com o jogador as costas (0E). Rotina comum.
+    quadros vistos: 31; duracao mediana 10 quadros; animacoes: 0E 0C
+    vai para: 12 (4x), 04 (2x), 0C (1x), 02 (1x)
+    codigo: 02 12 10
+
+10  ARREMESSADO A  (0x2496A)
+    Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.
+    quadros vistos: 61; duracao mediana 23 quadros; animacoes: 2A 24 2E
+    vai para: 0A (9x)
+    codigo: 0A
+
+12  ARREMESSADO B  (0x24C28)
+    Segunda forma do arremesso (para tras). Rotina comum.
+    quadros vistos: 34; duracao mediana 20 quadros; animacoes: 30 26
+    vai para: 0A (4x)
+    codigo: 0A
+
+14  ENTRADA  (0x29428)
+    Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.
+    quadros vistos: 21; duracao mediana 3 quadros; animacoes: 00
+    vai para: 02 (21x)
+    codigo: 02 2E 32 30 34
+    sons: 35D
+    tempos (quadros): $30=12
+
+16  TAPA  (0x24D7C)
+    Tapa (48). Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    quadros vistos: 39; duracao mediana 29 quadros; animacoes: 48
+    vai para: 38 (2x), 04 (2x)
+    codigo: 02
+
+18  TAPA B  (0x24D7C)
+    Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    codigo: 02
+
+1A  CORRE  (0x29A38)
+    Corre para o alvo e comeca a barrigada (1C).
+    quadros vistos: 332; duracao mediana 16 quadros; animacoes: 02
+    vai para: 1C (7x), 02 (2x), 04 (1x)
+    codigo: 02
+
+1C  AMEACA  (0x29AC6)
+    Chama com a mao (06).
+    quadros vistos: 232; duracao mediana 44 quadros; animacoes: 06
+    vai para: 1E (7x), 0A (6x)
+    codigo: 1E
+
+1E  INVESTIDA  (0x29B4A)
+    Corre com os bracos abertos (som 216) e agarra quem encostar.
+    quadros vistos: 666; duracao mediana 118 quadros; animacoes: 02 08 56
+    vai para: 20 (3x), 0A (3x), 06 (1x)
+    codigo: 20
+    sons: 216
+    tempos (quadros): $d0=2
+
+20  EMPURRAO  (0x29D1E)
+    Empurra com a barriga (0A), som 214.
+    quadros vistos: 40; duracao mediana 33 quadros; animacoes: 0A
+    vai para: 2C (2x), 02 (1x)
+    codigo: 02
+    sons: 214
+
+22  ENCHE O PEITO  (0x29D46)
+    Prepara o fogo (4C) e marca 120 quadros.
+    quadros vistos: 46; duracao mediana 24 quadros; animacoes: 4C
+    vai para: 24 (5x)
+    codigo: 24
+    tempos (quadros): $d0=120
+
+24  COSPE FOGO  (0x29D7A)
+    Cospe fogo andando (4E); cada labareda e um objeto separado (26).
+    quadros vistos: 71; duracao mediana 34 quadros; animacoes: 4E
+    vai para: 06 (2x), 0C (1x), 0A (1x), 04 (1x)
+    codigo: 02
+
+26  LABAREDA  (0x29E7A)
+    Nao e o Big Ben: e a chama (1A), que anda e some.
+    quadros vistos: 256; animacoes: 1A
+    codigo: apaga o objeto
+
+28  ROLA COMO BOLA  (0x29F90)
+    Novidade do SOR3: vira bola (50) e rola $D0 quadros (som 351).
+    quadros vistos: 283; duracao mediana 101 quadros; animacoes: 50 54
+    vai para: 2A (8x)
+    codigo: 2A
+    sons: 351
+    tempos (quadros): $d0=50
+
+2A  TONTO  (0x2A05C)
+    Agachado com estrelas (52) depois do rolamento: a melhor hora de bater.
+    quadros vistos: 272; duracao mediana 97 quadros; animacoes: 52
+    vai para: 04 (3x), 02 (3x), 38 (2x)
+    codigo: 02
+
+2C  TAPA ANDANDO  (0x2A08C)
+    Aproxima; a menos de 50 px e na mesma linha da o tapa (4A), com 3 chances em 4.
+    quadros vistos: 1545; duracao mediana 31 quadros; animacoes: 02 4A
+    vai para: 04 (43x), 02 (22x), 06 (11x), 38 (8x), 0A (8x)
+    codigo: 02
+
+2E  ESPERA O JOGADOR  (0x23FE6)
+    Parado, sem poder ser atingido, ate um jogador chegar a 96 px ou ate levar a camera; ai passa a 02. Rotina comum.
+    quadros vistos: 381; duracao mediana 102 quadros; animacoes: 04
+    vai para: 02 (14x)
+    codigo: 02
+    tempos (quadros): $d0=20
+
+30  DESPENCA  (0x29EB2)
+    Cai de 256 px de altura na cena (som 35D) e abre o chao (som 346).
+    codigo: 32 02
+    sons: 35D 346
+
+32  DESPENCA NO CHAO  (0x29F0C)
+    Segunda parte da queda.
+    codigo: 02
+    sons: 346
+
+34  ENTRA PELA PORTA  (0x27036)
+    Espera a camera mostrar a porta, abre-a (0x24DEE) e desce 1 px por quadro ate o chao da cena. Rotina comum.
+    quadros vistos: 944; duracao mediana 38 quadros; animacoes: 02
+    vai para: 02 (54x), 2C (2x), 0A (2x), 38 (1x), 04 (1x)
+
+36  CAI NO BURACO  (0x24E54)
+    Cai no vazio e some.
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c +16
+
+38  RI  (0x29F7A)
+    Ri do jogador (04), som 250, quando acerta um golpe.
+    quadros vistos: 1920; duracao mediana 127 quadros; animacoes: 04
+    vai para: 02 (19x), 04 (15x), 0A (4x), 2C (3x), 0E (2x)
+    codigo: 02
+
+Taticas do estado 02 ($CE) vistas, em % do tempo: 2: 62%, 14: 38%
+
+Parametros por nivel de IA: 0x29574, 32 bytes por nivel, niveis 0 a 9 (ver ../../parametros.txt).
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    1A.3: caixa 03 (  -8, 16, -16, 16)  dano 8 derruba
+    1A.4: caixa 03 (  -8, 16, -16, 16)  dano 8 derruba
+    1A.5: caixa 03 (  -8, 16, -16, 16)  dano 8 derruba
+    1A.6: caixa 03 (  -8, 16, -16, 16)  dano 8 derruba
+    1A.7: caixa 03 (  -8, 16, -16, 16)  dano 8 derruba
+    1A.8: caixa 03 (  -8, 16, -16, 16)  dano 8 derruba
+    1A.9: caixa 03 (  -8, 16, -16, 16)  dano 8 derruba
+    48.2: caixa 01 ( -48, 32, -68, 24)  dano 2 derruba
+    4A.2: caixa 01 ( -48, 32, -68, 24)  dano 2
+    4A.4: caixa 01 ( -48, 32, -68, 24)  dano 2
+    4A.8: caixa 01 ( -48, 32, -68, 24)  dano 2 derruba
+    50.0: caixa 02 ( -24, 48, -52, 52)  dano 8 derruba
+    50.1: caixa 02 ( -24, 48, -52, 52)  dano 8 derruba
+    50.2: caixa 02 ( -24, 48, -52, 52)  dano 8 derruba
+    50.3: caixa 02 ( -24, 48, -52, 52)  dano 8 derruba
+    54.2: caixa 02 ( -24, 48, -52, 52)  dano 8 derruba

@@ -1,0 +1,29 @@
+MENU PRINCIPAL (MODOS 18 E 1A)
+==============================
+
+ENTRADA   titulo com START
+SAIDA     tabela 0x14C54, por $F61E: 1 PLAYER e 2 PLAYERS -> 14, OPTION -> 1C, BATTLE -> 14
+SONS      357 mover, 358 confirmar, 349 segredo
+FUNDO     pedra com sangue: tiles 0x26B32C, mapa 0x26C886; e o mesmo da selecao e do resultado do BATTLE
+SEGREDOS
+ 0x14C6A  OPTION com CIMA + B seguros no controle 1: liga $F525 e aparece ROUND SELECT nas opcoes
+ 0x14C94  1 PLAYER ou 2 PLAYERS com BAIXO + C seguros no controle 2: liga $FF88F0 e os dois
+          jogadores podem escolher o mesmo personagem
+
+MEDIDO NO EMULADOR   168 quadros gravados em tela.gif
+
+TILES (origem na ROM)
+  0x26CDB8  1142 -> 2144 bytes, 67 tiles, nemesis, destino 0xD6A0
+  0x26B32C  4861 -> 8288 bytes, 259 tiles, nemesis, destino 0x3000
+  0x2F2276  2444 -> 4544 bytes, 142 tiles, nemesis, destino 0x4C00
+
+MAPAS
+  0x014B58  9x1  word por bloco, destino VRAM 0x0000
+  0x26C886  1280 blocos, base 6180  enigma, destino RAM FF0000
+
+PALETAS
+  0x014BE6  4 cores
+  0x000846  15 cores
+
+SONS CITADOS NO CODIGO
+  358 349 357 200

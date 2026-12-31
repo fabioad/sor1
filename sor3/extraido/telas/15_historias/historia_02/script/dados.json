@@ -1,0 +1,47 @@
+{
+ "nome": "Historia 2: depois da fase 3",
+ "codigo": [
+  "0x045B48-0x045BA6",
+  "0x046334-0x046358"
+ ],
+ "arte": [
+  {
+   "rom": "0x2504F4",
+   "fim": "0x25100B",
+   "comprimido": 2839,
+   "tamanho": 3968,
+   "destino": "0x00A2",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x25100C",
+   "fim": "0x2515E6",
+   "comprimido": 1498,
+   "tamanho": 1984,
+   "destino": "0x011E",
+   "formato": "nemesis"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x255650",
+   "fim": "0x255670",
+   "palavras": 216,
+   "base": "211E",
+   "destino": "RAM FF1000",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x25563A",
+   "fim": "0x255650",
+   "palavras": 216,
+   "base": "40A2",
+   "destino": "RAM FF1800",
+   "formato": "enigma"
+  }
+ ],
+ "paletas": [],
+ "sons": [
+  "38D"
+ ]
+}

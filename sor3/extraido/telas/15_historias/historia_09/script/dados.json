@@ -1,0 +1,65 @@
+{
+ "nome": "Historia 9: antes do round 1: a bomba",
+ "codigo": [
+  "0x045D90-0x045E1C",
+  "0x04679C-0x046882"
+ ],
+ "arte": [
+  {
+   "rom": "0x25732A",
+   "fim": "0x257A09",
+   "comprimido": 1759,
+   "tamanho": 2432,
+   "destino": "0x00A2",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x257A0A",
+   "fim": "0x257D2B",
+   "comprimido": 801,
+   "tamanho": 1952,
+   "destino": "0x00EE",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x2841DA",
+   "fim": "0x285522",
+   "comprimido": 4936,
+   "tamanho": 9600,
+   "destino": "0x0020",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x285522",
+   "fim": "0x285A98",
+   "comprimido": 1398,
+   "tamanho": 2528,
+   "destino": "0x25A0",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x2582F2",
+   "fim": "0x258310",
+   "palavras": 216,
+   "base": "20A2",
+   "destino": "RAM FF1000",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x258310",
+   "fim": "0x25837C",
+   "palavras": 216,
+   "base": "40EE",
+   "destino": "RAM FF1800",
+   "formato": "enigma"
+  }
+ ],
+ "paletas": [],
+ "sons": [
+  "4A4"
+ ]
+}

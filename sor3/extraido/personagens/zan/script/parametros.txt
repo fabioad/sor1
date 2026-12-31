@@ -1,0 +1,128 @@
+PARAMETROS: DR. ZAN
+
+andar X (0x914C)              1.500
+andar Y                       0.750
+correr X (0x946A)             3.00
+rolamento (0x945C)            1.75
+impulso do pulo (0x9780)      -5.00
+moto X (0x111D8)              1.500
+som do golpe de avanco        241
+som do golpe no ar            241
+som do A parado (0xC9AA)      241
+som do A + direcao (0xCA4E)   241
+som da corrida (0x1054C)      389
+
+GOLPES (caixa: X inicial, largura, Z inicial, altura, virado para a direita da tabela; * derruba)
+
+anim  quadro  caixa                      dano  nome / estados
+4C     1      14 ( -56, 40, -56, 44)     6*  golpe_aereo_neutro / 18
+4E     0      02 ( -16, 32, -68, 40)      1  voadora / 18
+4E     1      02 ( -16, 32, -68, 40)     5*  voadora / 18
+4E     2      02 ( -16, 32, -68, 40)     6*  voadora / 18
+4E     3      02 ( -16, 32, -68, 40)      2  voadora / 18
+4E     4      03 ( -28, 32, -64, 48)     4*  voadora / 18
+50     3      04 ( -72, 56, -72, 32)      2  golpe_aereo_para_baixo / 18
+50     4      05 ( -48, 32, -56, 68)      2  golpe_aereo_para_baixo / 18
+50     5      04 ( -72, 56, -72, 32)      2  golpe_aereo_para_baixo / 18
+52     1      06 ( -76, 64, -72, 28)      2  combo_1 / 14
+54     2      07 ( -76, 64, -72, 28)      3  combo_2 / 14
+54     3      08 ( -92, 72, -72, 28)     3*  combo_2 / 14
+56     2      07 ( -76, 64, -72, 28)      3  combo_3
+56     3      08 ( -92, 72, -72, 28)     3*  combo_3
+58     2      07 ( -76, 64, -72, 28)      3  combo_final / 02, 14
+58     3      08 ( -92, 72, -72, 28)     3*  combo_final / 02, 14
+5A     3      01 ( -44, 32, -80, 48)      4  golpe_agarrado / 16
+5C     2      09 ( -56, 48, -80, 56)     6*  golpe_agarrado_final / 1A
+5E     1      0A ( -40, 80, -80, 80)      2  especial_defensivo / 1A, 1C, 24, 48, 52
+5E     3      0A ( -40, 80, -80, 80)      2  especial_defensivo / 1A, 1C, 24, 48, 52
+5E     4      0A ( -40, 80, -80, 80)      2  especial_defensivo / 1A, 1C, 24, 48, 52
+5E     6      0A ( -40, 80, -80, 80)     2*  especial_defensivo / 1A, 1C, 24, 48, 52
+5E     7      0A ( -40, 80, -80, 80)      2  especial_defensivo / 1A, 1C, 24, 48, 52
+5E     9      0A ( -40, 80, -80, 80)      2  especial_defensivo / 1A, 1C, 24, 48, 52
+5E    10      0A ( -40, 80, -80, 80)      2  especial_defensivo / 1A, 1C, 24, 48, 52
+5E    12      0A ( -40, 80, -80, 80)     2*  especial_defensivo / 1A, 1C, 24, 48, 52
+5E    13      0A ( -40, 80, -80, 80)      2  especial_defensivo / 1A, 1C, 24, 48, 52
+5E    15      0A ( -40, 80, -80, 80)      2  especial_defensivo / 1A, 1C, 24, 48, 52
+5E    16      0A ( -40, 80, -80, 80)      2  especial_defensivo / 1A, 1C, 24, 48, 52
+5E    17      0A ( -40, 80, -80, 80)     2*  especial_defensivo / 1A, 1C, 24, 48, 52
+60     5      0B (-120, 96, -72, 40)      3  especial_ofensivo / 1A, 1C, 26, 52
+60     7      0B (-120, 96, -72, 40)      3  especial_ofensivo / 1A, 1C, 26, 52
+60     9      0B (-120, 96, -72, 40)      4  especial_ofensivo / 1A, 1C, 26, 52
+60    11      0B (-120, 96, -72, 40)     6*  especial_ofensivo / 1A, 1C, 26, 52
+62     1      0C ( -56, 48, -72, 72)     8*  golpe_de_avanco_sem_estrela / 02, 28
+62     2      0C ( -56, 48, -72, 72)     8*  golpe_de_avanco_sem_estrela / 02, 28
+64     2      0D (   4, 72, -72, 32)     4*  golpe_para_tras / 02, 14
+66     0      0E ( -44, 40, -64, 64)     6*  golpe_agarrado_c / 16
+6C     1      0F ( -79, 64, -84, 48)     4*   / 0E, 30
+6C     2      10 ( -88, 72, -84, 48)     8*   / 0E, 30
+7C     3      02 ( -16, 32, -68, 40)    16*  
+7C     4      02 ( -16, 32, -68, 40)    16*  
+7C     5      02 ( -16, 32, -68, 40)    16*  
+7C     6      06 ( -76, 64, -72, 28)    16*  
+7C     7      03 ( -28, 32, -64, 48)    16*  
+8A     1      0C ( -56, 48, -72, 72)      2  golpe_de_avanco_estrela_1
+8A     2      0C ( -56, 48, -72, 72)     8*  golpe_de_avanco_estrela_1
+8A     3      0C ( -56, 48, -72, 72)     8*  golpe_de_avanco_estrela_1
+8A     4      0C ( -56, 48, -72, 72)     8*  golpe_de_avanco_estrela_1
+8C     0      0C ( -56, 48, -72, 72)     8*  golpe_de_avanco_estrela_2
+8C     1      0C ( -56, 48, -72, 72)     8*  golpe_de_avanco_estrela_2
+8C     2      0C ( -56, 48, -72, 72)     8*  golpe_de_avanco_estrela_2
+8C     3      0C ( -56, 48, -72, 72)     8*  golpe_de_avanco_estrela_2
+8C     4      0C ( -56, 48, -72, 72)     8*  golpe_de_avanco_estrela_2
+8C     5      0C ( -56, 48, -72, 72)     8*  golpe_de_avanco_estrela_2
+8C     6      0C ( -56, 48, -72, 72)     8*  golpe_de_avanco_estrela_2
+8E     0      0C ( -56, 48, -72, 72)      2  golpe_de_avanco_estrela_3
+8E     1      0C ( -56, 48, -72, 72)      2  golpe_de_avanco_estrela_3
+8E     2      0C ( -56, 48, -72, 72)      2  golpe_de_avanco_estrela_3
+8E     3      0C ( -56, 48, -72, 72)     8*  golpe_de_avanco_estrela_3
+8E     4      0C ( -56, 48, -72, 72)      2  golpe_de_avanco_estrela_3
+8E     5      0C ( -56, 48, -72, 72)      2  golpe_de_avanco_estrela_3
+8E     6      0C ( -56, 48, -72, 72)     6*  golpe_de_avanco_estrela_3
+8E     7      0C ( -56, 48, -72, 72)      2  golpe_de_avanco_estrela_3
+8E     8      0C ( -56, 48, -72, 72)      2  golpe_de_avanco_estrela_3
+8E     9      0C ( -56, 48, -72, 72)     6*  golpe_de_avanco_estrela_3
+90     0      02 ( -16, 32, -68, 40)    16*   / 12
+90     1      02 ( -16, 32, -68, 40)    16*   / 12
+90     2      02 ( -16, 32, -68, 40)    16*   / 12
+90     3      02 ( -16, 32, -68, 40)    16*   / 12
+90     4      03 ( -28, 32, -64, 48)    16*   / 12
+98     0      11 ( -48, 32, -48, 48)      2  na_moto_f
+98     1      11 ( -48, 32, -48, 48)      2  na_moto_f
+98     2      11 ( -48, 32, -48, 48)      2  na_moto_f
+98     3      11 ( -48, 32, -48, 48)      2  na_moto_f
+9A     0      12 (   8, 32, -48, 48)      2  na_moto_g
+9A     1      12 (   8, 32, -48, 48)      2  na_moto_g
+9A     2      12 (   8, 32, -48, 48)      2  na_moto_g
+9A     3      12 (   8, 32, -48, 48)      2  na_moto_g
+9C     0      13 ( -56,104, -48, 48)      2  na_moto_h
+9C     1      13 ( -56,104, -48, 48)      2  na_moto_h
+9C     2      13 ( -56,104, -48, 48)      2  na_moto_h
+9C     3      13 ( -56,104, -48, 48)      2  na_moto_h
+9E     0      13 ( -56,104, -48, 48)      2  na_moto_i
+9E     1      13 ( -56,104, -48, 48)      2  na_moto_i
+9E     2      13 ( -56,104, -48, 48)      2  na_moto_i
+9E     3      13 ( -56,104, -48, 48)      2  na_moto_i
+A0     1      07 ( -76, 64, -72, 28)      8  
+A0     2      08 ( -92, 72, -72, 28)      8  
+A0     3      07 ( -76, 64, -72, 28)      8  
+A0     4      08 ( -92, 72, -72, 28)      8  
+A0     5      07 ( -76, 64, -72, 28)      8  
+A0     6      08 ( -92, 72, -72, 28)      8  
+A0     7      07 ( -76, 64, -72, 28)      8  
+A0     8      08 ( -92, 72, -72, 28)    16*  
+
+Comandos (0xC8E0, 0x10498, 0x10598; $98 guarda os dois toques, com janela de 16 quadros):
+  B                      combo (52, 52, 54, 56 ou 58)
+  segurar B e soltar     58, depois de 40 quadros (28 hexa); 0x1056C
+  B+C                    golpe para tras (64)
+  dois toques em frente  corre (36); com B, golpe de avanco
+  dois toques cima/baixo rola (3A, 3C)
+  A / A + direcao        especial 5E / 60; custo = 14 - barra/8, sem gasto com a barra cheia
+Controle de 6 botoes (0x105A4): Z = B+C; Y = golpe 58 sem segurar, com espera propria de cada personagem; X e direcoes = golpes de estrela sem precisar das estrelas (ate 20 quadros entre um toque e outro).
+Com X (controle de 6 botoes): frente, frente = estrela 1 (8A); tras, cima = estrela 2 (8C); cima, tras, frente = estrela 3 (8E).
+
+Estrelas (0xF24A): uma a cada 40.000 pontos na mesma vida, ate tres; o som 349 avisa. No modo Battle: a cada 2.000 pontos. Trocam o golpe de avanco: 62, 8A, 8C, 8E (0x92F4). Ash, Shiva e Victy nao tem.
+
+Segredo: Escolher Zan e entrar na fase 1 com C apertado nos dois controles ($FF1E): o B parado vira a animacao A0.
+
+Estados com rotina propria (ou dividida com poucos): 1E arremesso 0x0AB24, 26 especial_ofensivo 0x0D204, 28 golpe_de_avanco 0x0D25C, 38 estrela_3 0x0D984, 3A golpe_de_arma_b 0x0F3FA, 40 estrela_2 0x0D984

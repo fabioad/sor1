@@ -1,0 +1,35 @@
+RESULTADO DO BATTLE (MODOS 40 E 42)
+===================================
+
+ENTRADA   BATTLE
+SAIDA     modo 14 (nova escolha) ou modo 18 (menu)
+ - Retratos, WIN/LOSE, total de vitorias e uma frase para cada um.
+ - A frase sai de uma tabela [personagem][adversario]: falas 171 a 220, pares vitoria/derrota,
+   e um byte aleatorio (0x8268) escolhe uma das tres variantes de 4 linhas (0x7BB2).
+   Todas as frases estao em ../../../motor/dados/falas.txt.
+
+MEDIDO NO EMULADOR   1701 quadros gravados em tela.gif
+OBJETOS ANIMADOS     axel_04CE, blaze_2519
+
+TILES (origem na ROM)
+  0x26B32C  4861 -> 8288 bytes, 259 tiles, nemesis, destino 0x7480
+  0x0078C8  232 -> 608 bytes, 19 tiles, nemesis, destino 0x0920
+  0x006F82  646 -> 1280 bytes, 40 tiles, nemesis, destino 0x6200
+  0x23DD94  82 -> 128 bytes, 4 tiles, nemesis, destino 0x6280
+  0x007208  1581 -> 3456 bytes, 108 tiles, nemesis, destino 0x6700
+  0x23E27A  254 -> 512 bytes, 16 tiles, nemesis, destino 0x6800
+  0x23E190  233 -> 384 bytes, 12 tiles, nemesis, destino 0x7000
+  0x23C69E  161 -> 256 bytes, 8 tiles, nemesis, destino 0x7080
+  0x23A8B8  360 -> 928 bytes, 29 tiles, nemesis, destino 0x9320
+  0x26CDB8  1142 -> 2144 bytes, 67 tiles, nemesis, destino 0xD6A0
+
+MAPAS
+  0x26C886  1280 blocos, base 03A4  enigma, destino RAM FF0000
+
+PALETAS
+  0x23E93C  16 cores
+  0x26D22E  16 cores
+  0x23E95C  8 cores
+
+SONS CITADOS NO CODIGO
+  358 362

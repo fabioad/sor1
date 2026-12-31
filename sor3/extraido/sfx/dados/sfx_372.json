@@ -1,0 +1,147 @@
+{
+ "id": "372",
+ "dados": "0x1C757C",
+ "tipo": "FM",
+ "sequencia": [
+  {
+   "rom": "0x1C757E",
+   "bytes": "FA 26 C6",
+   "comando": "registro",
+   "args": [
+    38,
+    198
+   ]
+  },
+  {
+   "rom": "0x1C7581",
+   "bytes": "F0 00",
+   "comando": "instrumento",
+   "args": [
+    0
+   ]
+  },
+  {
+   "rom": "0x1C7583",
+   "bytes": "F1 11",
+   "comando": "volume",
+   "args": [
+    17
+   ]
+  },
+  {
+   "rom": "0x1C7585",
+   "bytes": "F7 00 14 00 00",
+   "comando": "canal3_especial",
+   "args": [
+    0,
+    20,
+    0,
+    0
+   ]
+  },
+  {
+   "rom": "0x1C758A",
+   "bytes": "F4 00 01 01 E2 FF FA",
+   "comando": "vibrato",
+   "args": [
+    0,
+    1,
+    1,
+    -30,
+    250
+   ]
+  },
+  {
+   "rom": "0x1C7591",
+   "bytes": "F5 06 00",
+   "comando": "repete_inicio",
+   "args": []
+  },
+  {
+   "rom": "0x1C7594",
+   "bytes": "10 55",
+   "comando": "nota",
+   "args": [
+    16,
+    5,
+    5
+   ]
+  },
+  {
+   "rom": "0x1C7596",
+   "bytes": "F6 FF FF 05 00",
+   "comando": "repete_fim",
+   "args": [
+    255
+   ]
+  },
+  {
+   "rom": "0x1C759B",
+   "bytes": "00",
+   "comando": "fim",
+   "args": []
+  }
+ ],
+ "instrumentos": {
+  "0": {
+   "rom": "0x1C759C",
+   "algoritmo": 4,
+   "realimentacao": 3,
+   "operadores": [
+    {
+     "operador": 1,
+     "DT": 4,
+     "MUL": 4,
+     "TL": 38,
+     "KS": 2,
+     "AR": 18,
+     "AM": 0,
+     "DR": 10,
+     "SR": 2,
+     "SL": 4,
+     "RR": 7
+    },
+    {
+     "operador": 2,
+     "DT": 4,
+     "MUL": 2,
+     "TL": 25,
+     "KS": 0,
+     "AR": 18,
+     "AM": 0,
+     "DR": 4,
+     "SR": 0,
+     "SL": 0,
+     "RR": 8
+    },
+    {
+     "operador": 3,
+     "DT": 3,
+     "MUL": 12,
+     "TL": 38,
+     "KS": 1,
+     "AR": 30,
+     "AM": 0,
+     "DR": 6,
+     "SR": 2,
+     "SL": 1,
+     "RR": 9
+    },
+    {
+     "operador": 4,
+     "DT": 3,
+     "MUL": 6,
+     "TL": 0,
+     "KS": 1,
+     "AR": 25,
+     "AM": 0,
+     "DR": 5,
+     "SR": 0,
+     "SL": 0,
+     "RR": 9
+    }
+   ],
+   "bytes": "44 3C 42 36 26 26 19 00 92 5E 12 59 0A 06 04 05 02 02 00 00 47 19 08 09 1C"
+  }
+ }
+}

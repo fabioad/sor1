@@ -1,0 +1,24 @@
+efeito 360  sem uso encontrado
+dados 0x1C6FF3  canal FM3  duracao da sequencia 63 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C6FF5  FA 26 C6               registro 26 = C6
+  1C6FF8  F0 00                  instrumento 0
+  1C6FFA  F1 13                  volume 19
+  1C6FFC  F7 64 32 00 50         canal3_especial 100 50 0 80
+  1C7001  F4 00 01 01 8C 00 02   vibrato 0 1 1 140 2
+  1C7008  03 20                  nota C2 por 3 quadros
+  1C700A  F4 01                  vibrato 1
+  1C700C  F5 09 00               repete_inicio
+  1C700F  06 30                  nota C3 por 6 quadros
+  1C7011  FD                     ligadura
+  1C7012  FB FF                  volume_relativo -1
+  1C7014  F6 01 0A 08 00         repete_fim 10 vezes
+  1C7019  00                     fim
+
+instrumento 0  (0x1C701A)  algoritmo 2  realimentacao 6
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   28 15  0  6 15  26  1   2  3  1
+  2   24 16  0  7 15  32  0   8  7  1
+  3   26 11  0  7 15  29  1   5  3  1
+  4   24  7  0  6 15   0  2   2  7  1

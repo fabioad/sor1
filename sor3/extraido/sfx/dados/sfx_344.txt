@@ -1,0 +1,27 @@
+efeito 344  sem uso encontrado
+dados 0x1C6811  canal FM3  duracao da sequencia 9 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C6813  F0 00                  instrumento 0
+  1C6815  FA 6E 00               registro 6E = 00
+  1C6818  FA 8E 0F               registro 8E = 0F
+  1C681B  F4 00 01 01 D8 FF FA   vibrato 0 1 1 -40 250
+  1C6822  F1 10                  volume 16
+  1C6824  F5 09 00               repete_inicio
+  1C6827  01 5B                  nota B5 por 1 quadros
+  1C6829  FD                     ligadura
+  1C682A  FB 01                  volume_relativo 1
+  1C682C  F6 01 02 08 00         repete_fim 2 vezes
+  1C6831  F5 09 00               repete_inicio
+  1C6834  01 5B                  nota B5 por 1 quadros
+  1C6836  FD                     ligadura
+  1C6837  FB FE                  volume_relativo -2
+  1C6839  F6 01 07 08 00         repete_fim 7 vezes
+  1C683E  00                     fim
+
+instrumento 0  (0x1C683F)  algoritmo 0  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  0  0   0  0  15  0  1
+  2   31  0  0  0  0   0  0  13  0  1
+  3   31  0  0  0  0   0  0  10  0  1
+  4   31 18 15  7 10  16  0   1  0  1

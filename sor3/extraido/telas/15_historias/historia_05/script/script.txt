@@ -1,0 +1,32 @@
+HISTORIA 5: DEPOIS DA FASE 6, GENERAL SALVO
+===========================================
+
+REGISTRO 0  0x24F29E: script 0x24F48C, tiles 0x24F396, mapas 0x24F3A8, paleta 0x24F3BE, tipo 13 (monta 0x45B48, anda 0x46358)
+   retrato 010  fala  89: Adam, have you found the / syndicate's hidden base?
+   retrato 180  fala  90: We've detected Rakushin emissions / in the Green Leaf district.
+   retrato 180  fala  91: There's an old factory there that / went under a number of years ago.
+   retrato 010  fala  92: I see...
+   retrato 010  fala  93: Please protect the general, / and apprehend the impostor.
+   retrato 170  fala  94: Roger that. I'll leave the rest / up to you.
+   retrato 170  fala  95: Just remember, I'll never forgive / you if you don't come back alive!
+
+MEDIDO NO EMULADOR   1524 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  24 A 0 0
+       17  24 A 0 D
+       49  26 A 0 D
+     1317  26 A 1 D
+     1401  20 A 1 D
+
+TILES (origem na ROM)
+  0x252ECE  3250 -> 5056 bytes, 158 tiles, nemesis, destino 0x00A2
+  0x253B80  1433 -> 2688 bytes, 84 tiles, nemesis, destino 0x0140
+  0x25411A  3147 -> 4960 bytes, 155 tiles, nemesis, destino 0x1440
+  0x21DC96  8552 -> 13408 bytes, 419 tiles, nemesis, destino 0x3000
+
+MAPAS
+  0x2556EC  216 blocos, base 2140  enigma, destino RAM FF1000
+  0x2556C0  216 blocos, base 40A2  enigma, destino RAM FF1800
+
+SONS CITADOS NO CODIGO
+  388

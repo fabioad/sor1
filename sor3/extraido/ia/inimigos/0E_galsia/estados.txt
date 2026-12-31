@@ -1,0 +1,203 @@
+Galsia / Carlos / Julio (tipo 0E) - maquina de estados
+Rotina: 0x262DC (ponteiro em 0x22EAE); tabela de estados: 0x262FE, 30 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Mesmo codigo de: Donovan / Fernand / Z.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DECIDE E ANDA  (0x26850)
+    Coracao da IA. Vira para o alvo, sorteia a tatica $CE (parado, sem rumo, aproxima, mantem distancia, circunda...) e, perto e na mesma linha, ataca. Pega armas e frutas do chao.
+    quadros vistos: 57265; duracao mediana 77 quadros; animacoes: 02 00 54
+    vai para: 04 (406x), 1A (172x), 0A (100x), 06 (96x), 0C (66x), 2E (52x), 0E (42x), 32 (13x)
+    codigo: 24 20 2E 3A
+    sons: 343
+    tempos (quadros): $d0=2
+
+04  ATINGIDO  (0x24208)
+    Levou golpe: toca o dano (10 ou 12), anda para tras e desconta a energia. Golpe que derruba leva a 0A ou 06; se foi agarrado, 0C; senao volta para 02. Rotina comum.
+    quadros vistos: 7050; duracao mediana 30 quadros; animacoes: 12 10
+    vai para: 0A (200x), 06 (200x), 02 (128x), 0C (8x), 24 (4x), 3A (1x)
+    codigo: 02 0C
+
+06  MORRENDO  (0x24096)
+    Ultimo golpe: voa para tras (14) com gravidade e bate no chao com o som 346, duas vezes (o segundo quique sobe 1,75). Depois vai para 08. Rotina comum.
+    quadros vistos: 8544; duracao mediana 62 quadros; animacoes: 14 16
+    vai para: 08 (345x)
+    codigo: 08
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75
+    tempos (quadros): $68=60, $68=100
+
+08  MORTO PISCANDO  (0x2402A)
+    Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 13735; duracao mediana 101 quadros; animacoes: 16
+    vai para: 02 (1x)
+    codigo: apaga o objeto
+
+0A  DERRUBADO  (0x24264)
+    Voa, quica, fica deitado e levanta (18). Se a energia acabou vai para 06. Rotina comum.
+    quadros vistos: 17256; duracao mediana 112 quadros; animacoes: 18 14 16 2C 30 26
+    vai para: 02 (349x), 06 (16x), 04 (15x), 3A (2x), 2E (1x)
+    codigo: 06 1E 20 02 3C
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75, $48 -6, $48 +1.5, $4c -3.5, $48 -0.5
+    tempos (quadros): $5c=60, $5c=30
+
+0C  AGARRADO DE FRENTE  (0x2481A)
+    Preso pelo jogador (0C). A posicao vem do jogador; cada joelhada desconta energia. Solta-se se o jogador larga, apanha ou o tempo acaba. Rotina comum.
+    quadros vistos: 474; duracao mediana 13 quadros; animacoes: 0C
+    vai para: 04 (42x), 10 (16x), 0A (6x), 06 (6x), 02 (4x), 0E (1x)
+    codigo: 10 02
+
+0E  AGARRADO POR TRAS  (0x248D0)
+    Igual a 0C, com o jogador as costas (0E). Rotina comum.
+    quadros vistos: 139; duracao mediana 7 quadros; animacoes: 0E 0C
+    vai para: 12 (26x), 02 (9x), 04 (8x), 0C (1x)
+    codigo: 02 12 10
+
+10  ARREMESSADO A  (0x2496A)
+    Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.
+    quadros vistos: 166; duracao mediana 25 quadros; animacoes: 2A 2E
+    vai para: 0A (9x), 06 (7x)
+    codigo: 0A
+
+12  ARREMESSADO B  (0x24C28)
+    Segunda forma do arremesso (para tras). Rotina comum.
+    quadros vistos: 270; duracao mediana 28 quadros; animacoes: 26 28 2C 30
+    vai para: 0A (24x), 06 (2x)
+    codigo: 0A
+
+14  ENTRADA  (0x2637E)
+    Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.
+    quadros vistos: 3411; duracao mediana 2 quadros; animacoes: 00
+    vai para: 16 (14x), 38 (9x), 02 (7x)
+    codigo: 02 16 22 24 2C 28 2A 36 3C
+    sons: 35D
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 +1, $4c -4, $4c -5
+    tempos (quadros): $30=8
+    cria objetos: 58 5A
+
+16  ESPERA O JOGADOR  (0x23FE6)
+    Parado, sem poder ser atingido, ate um jogador chegar a 96 px ou ate levar a camera; ai passa a 02. Rotina comum.
+    quadros vistos: 1573; duracao mediana 53 quadros; animacoes: 00 54
+    vai para: 02 (39x)
+    codigo: 02
+    tempos (quadros): $d0=20
+
+18  LEVANTA DA ESPERA  (0x26F2C)
+    Levanta e comeca a lutar.
+    codigo: 02
+
+1A  SOCO  (0x24D7C)
+    Soco (48). Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    quadros vistos: 930; duracao mediana 15 quadros; animacoes: 48
+    vai para: 02 (135x), 04 (25x), 06 (6x), 0A (4x)
+    codigo: 02
+
+1C  SOCO 2  (0x24D7C)
+    Segundo ataque (4A), usado por Donovan. Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    codigo: 02
+
+1E  VAI PARA 02  (0x26376)
+    Rotina de 2 instrucoes: manda para 02.
+    codigo: 02
+
+20  GOLPE DE CIMA  (0x24D7C)
+    Junta as maos no alto e desce (4E): e o golpe do Donovan contra quem pula. Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    codigo: 02
+
+22  ENTRA PELA PORTA  (0x27036)
+    Espera a camera mostrar a porta, abre-a (0x24DEE) e desce 1 px por quadro ate o chao da cena. Rotina comum.
+    quadros vistos: 698; duracao mediana 39 quadros; animacoes: 02
+    vai para: 02 (35x)
+
+24  ATAQUE COM ARMA  (0x26DBC)
+    Com faca, garrafa, cano ou pa: mira $D4 quadros andando devagar (4A) e corre em linha reta para o alvo (4C). Para quando acerta, erra ou apanha. Quem foi desarmado volta para 02.
+    quadros vistos: 6713; duracao mediana 142 quadros; animacoes: 4C 4A 00
+    vai para: 04 (50x), 06 (15x), 0A (9x), 0E (1x)
+    codigo: 02
+
+26  DEITADO ESPERANDO  (0x26EE6)
+    Finge estar caido e levanta quando o jogador chega.
+    codigo: 18
+    tempos (quadros): $d0=20
+
+28  SALTA PARA A CENA  (0x272E4)
+    Comeca o salto de entrada (som 35D).
+    codigo: 2A 02
+    sons: 35D 342
+
+2A  SALTO  (0x2733E)
+    No ar (04) com gravidade; ao tocar o chao volta para 02 (som 342).
+    quadros vistos: 498; duracao mediana 45 quadros; animacoes: 04
+    vai para: 02 (23x), 0A (4x)
+    codigo: 02
+    sons: 342
+
+2C  SALTO COM ARMA  (0x273A4)
+    Entra pulando com a arma na mao (5C); ao cair vai para 24.
+    quadros vistos: 804; duracao mediana 45 quadros; animacoes: 5C
+    vai para: 24 (45x)
+    codigo: 24
+    sons: 342
+
+2E  CAMBALHOTA DE ATAQUE  (0x26C74)
+    Salta para tras ou por cima do alvo (50, 52) e chuta na descida. Novidade do SOR3: o Galsia tambem se esquiva.
+    quadros vistos: 876; duracao mediana 46 quadros; animacoes: 52 50
+    vai para: 0A (24x), 02 (21x), 06 (7x)
+    codigo: 02
+    sons: 341 214 342
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -5
+
+30  GOLPE DE CIMA B  (0x24D7C)
+    Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    codigo: 02
+
+32  EMPURRADO  (0x26F7E)
+    Desequilibrado (5A) por um golpe que joga longe; cai em 0A.
+    quadros vistos: 898; duracao mediana 58 quadros; animacoes: 5A
+    vai para: 0A (10x), 34 (3x)
+    codigo: 0A
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -2
+
+34  CAI EM PE  (0x26FC8)
+    Termina a cambalhota (58) e volta para 02.
+    quadros vistos: 53; duracao mediana 43 quadros; animacoes: 58
+    vai para: 02 (3x)
+    codigo: 02
+    sons: 342
+
+36  OPERARIO ESPERA  (0x2707A)
+    Agachado trabalhando no cenario (54). Quando o jogador chega, levanta e salta (52).
+    quadros vistos: 2377; duracao mediana 209 quadros; animacoes: 54 52
+    vai para: 02 (18x), 0A (1x)
+    codigo: 02
+    sons: 35D 342
+
+38  OPERARIO NO VAGAO  (0x27186)
+    Agachado (54) preso a um objeto do cenario; pula para fora quando ele chega ao ponto certo.
+    quadros vistos: 32913; animacoes: 54
+    codigo: 02
+    sons: 216 342
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -6, $54 +0.625
+
+3A  PEGA DO CHAO  (0x2727E)
+    Abaixa (1C) para pegar arma ou fruta. Fruta recupera a energia do inimigo (0x23E52).
+    quadros vistos: 110; duracao mediana 23 quadros; animacoes: 1C
+    vai para: 24 (11x), 02 (1x)
+    codigo: 02 24
+
+3C  ENTRA PELO FUNDO  (0x23FA0)
+    Anda 1 px por quadro para o fundo do cenario ate Y = D8 e comeca. Rotina comum.
+    codigo: 02
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $54 -1
+
+Taticas do estado 02 ($CE) vistas, em % do tempo: 2: 76%, 14: 14%, 16: 10%
+
+Parametros por nivel de IA: 0x2642A, 32 bytes por nivel, niveis 0 a 10 (ver ../../parametros.txt).
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    48.2: caixa 01 ( -52, 60, -56, 24)  dano 1
+    52.2: caixa 02 ( -32, 16, -56, 24)  dano 4 derruba
+    58.2: caixa 02 ( -32, 16, -56, 24)  dano 4 derruba
+    5C.0: caixa 02 ( -32, 16, -56, 24)  dano 4 derruba

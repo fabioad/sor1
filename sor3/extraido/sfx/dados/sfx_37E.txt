@@ -1,0 +1,25 @@
+efeito 37E  laser do teto
+dados 0x1C78B2  canal FM3  duracao da sequencia 50 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C78B4  FA 26 C6               registro 26 = C6
+  1C78B7  F0 00                  instrumento 0
+  1C78B9  F1 11                  volume 17
+  1C78BB  F7 C8 33 96 00         canal3_especial 200 51 150 0
+  1C78C0  F5 08 00               repete_inicio
+  1C78C3  01 14                  nota E1 por 1 quadros
+  1C78C5  01 54                  nota E5 por 1 quadros
+  1C78C7  F6 0A 0A 07 00         repete_fim 10 vezes
+  1C78CC  F5 0A 00               repete_inicio
+  1C78CF  01 14                  nota E1 por 1 quadros
+  1C78D1  01 54                  nota E5 por 1 quadros
+  1C78D3  FB FF                  volume_relativo -1
+  1C78D5  F6 0F 0F 09 00         repete_fim 15 vezes
+  1C78DA  00                     fim
+
+instrumento 0  (0x1C78DB)  algoritmo 3  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  4  4  7 15  33  3  12  6  0
+  2   31  5  4  7  0  34  0   9  6  0
+  3   31  4  4  7  1   7  0   0  6  0
+  4   31  1  2 12 10   0  3   1  6  0

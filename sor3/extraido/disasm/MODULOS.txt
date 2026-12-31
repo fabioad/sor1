@@ -1,0 +1,62 @@
+MODULOS DO CODIGO
+
+arquivo                                   faixa             conteudo
+
+00_vetores_e_inicializacao                000200-0003FF     Vetores, trava regional, conferencia da soma da ROM, inicializacao e laco principal (0x3DA)
+01_tabela_de_modos_opcoes                 000400-00180B     Tabela dos 38 modos, tela de opcoes e SOUND TEST
+02_ranking_e_vblank                       00180C-00210F     Ranking, VBlank, HBlank, controles, mapas de texto
+03_utilidades_e_descompressores           002110-002945     Copias, sorteio, paletas, mapas, Nemesis, Enigma, Kosinski
+04_sprites_e_animacao                     002946-002D1B     Desenho dos objetos, montagem dos sprites, avanco da animacao
+04b_profundidade                          002F80-00317F     Ordena os objetos por profundidade (Y)
+05_sega_jogo_proxima_cena                 003180-0045FF     SEGA, montagem da fase, laco do jogo, proxima cena, battle, fila de sons
+05b_barras_e_mapas_do_painel              004A40-005395     Painel do jogo: barras de energia, nomes, pontos e vidas
+06_round_bonus_resultado                  005396-008B07     Pontos, inicio de round, bonus, resultado do battle, paletas
+07_jogadores_basico                       008B08-00C9CF     Jogadores: despacho, andar, correr, pular, combos, agarrar
+08_jogadores_especiais_moto_entrada       00C9D0-011817     Jogadores: especiais, estrelas, moto, continuar, iniciais, entrada
+09_objetos_armas_itens                    011818-013535     Objetos: armas, itens, caixas e sorteio do conteudo
+10_abertura_titulo                        013536-014AC3     Abertura e titulo
+11_menu_painel                            014AC4-014DD7     Menu principal e painel
+12_ia_yamato_40                           014DD8-018D29     IA: Yamato e copia
+13_ia_break_36                            018D2A-019C23     IA: Break
+14_ia_shiva_42                            019C24-01B4BB     IA: Shiva
+15_ia_onihime_yasha_3A                    01B4BC-01CE85     IA: Onihime e Yasha
+16_ia_ash_3E                              01CE86-01DAD5     IA: Ash
+17_ia_mr_a_z_robo_x_32                    01DAD6-01F07D     IA: Mr. A-Z e Robo X
+18_ia_jet_rocket_44                       01F07E-020BA7     IA: Jet e Rocket
+19_ia_neo_x_4A                            020BA8-022369     IA: Neo X
+20_ia_comum                               02236A-024FDF     Laco dos inimigos, tabela por tipo, alvo, direcoes, taticas, estados comuns
+21_colisao_e_golpes                       024FE0-0262DB     Caixas, golpe, dano, agarrao, projeteis
+22_ia_galsia_donovan_0E                   0262DC-0273FF     IA: Galsia e Donovan
+23_ia_trator_34                           027400-0279D7     IA: tipo 34 (trator)
+24_ia_signal_12                           0279D8-0282D1     IA: Signal
+25_ia_storm_14                            0282D2-02939B     IA: Storm (moto e a pe)
+26_ia_bongo_16                            02939C-02A3C9     IA: Bongo
+27_ia_p1_18                               02A3CA-02AF2D     IA: P-1
+28_ia_electra_1C                          02AF2E-02B86B     IA: Electra
+29_ia_vice_slum_1E                        02B86C-02CAD3     IA: Vice e Slum
+30_ia_ninjas_22                           02CAD4-02E6F3     IA: Mifune e ninjas
+31_ia_bronz_28                            02E6F4-02EFFF     IA: Bronz, Silver, Gold
+32_ia_garnet_2E                           02F000-02FA59     IA: Garnet
+33_ia_tiger_30                            02FA5A-030597     IA: Tiger
+34_ia_danch_4C                            030598-031033     IA: Danch
+35_ia_victy_48                            031034-0320F7     IA: Victy inimigo
+36_transicoes_e_rolagem                   0320F8-033F29     Listas de tiles e mapas, fila de DMA, fades, montagem da cena, laco da cena, rolagem e camera
+37_dialogos_e_cutscenes                   033F2A-035BD7     Interpretador de dialogos, retratos, texto e cutscenes entre rounds
+38_fase1                                  035BD8-036E47     Fase 1: montagem, laco das cenas e objetos proprios do cenario
+39_fase2                                  036E48-0385F1     Fase 2: montagem, laco das cenas e objetos proprios do cenario
+40_fase3                                  0385F2-039E0D     Fase 3: montagem, laco das cenas e objetos proprios do cenario
+41_fase4                                  039E0E-03B8BF     Fase 4: montagem, laco das cenas e objetos proprios do cenario
+42_fase5                                  03B8C0-03D11D     Fase 5: montagem, laco das cenas e objetos proprios do cenario
+43_fase6                                  03D11E-040297     Fase 6: montagem, laco das cenas e objetos proprios do cenario
+44_fase7                                  040298-042E43     Fase 7: montagem, laco das cenas e objetos proprios do cenario
+45_fase8                                  042E44-044FCF     Fase 8: montagem, laco das cenas e objetos proprios do cenario
+46_selecao_de_cena_e_historia             044FD0-04802F     Selecao de cena (escondida), interpretador das historias e finais
+47_selecao_de_personagem                  048030-049655     Selecao de personagem, dos dois jogadores e do battle
+48_ondas_de_inimigos                      049656-04A33F     Interpretador das ondas: posicao, momento e condicoes dos inimigos
+49_terminal_carta_epilogos_perfis         04A340-04B643     Terminal, carta, epilogos, texto rolante, perfis, demonstracao
+50_fonte                                  24B6B2-24B79F     Rotinas da fonte (4 bits por ponto)
+51_driver_de_som                          1A8000-1A9F1D     Ancient Music Driver: FM, PSG e DAC
+52_driver_z80                             1A9FAE-1AA6E3     Z80: amostras digitais e copia de comandos ao YM2612
+
+O que nao aparece aqui sao dados: mapas, paletas, tabelas, textos, arte, musicas e amostras.
+c/  versao em C de cada modulo, feita pelo Ghidra. Serve de apoio; a referencia e o .asm.

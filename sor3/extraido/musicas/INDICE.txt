@@ -1,0 +1,53 @@
+MUSICAS
+
+*.ogg         gravacao do emulador: introducao, uma volta completa e mais 8 segundos com fade
+*.mid         partitura tirada do driver (60 ticks por segundo; loopStart marca a volta)
+dados/        sequencia de cada canal: .bin, .txt e .json
+instrumentos/ timbres FM de cada musica (25 bytes cada um)
+
+ID   SOUND TEST  segundos  volta em  canais  onde toca
+
+100  BGM 25        143.5      0.0    5      sem uso encontrado
+101  BGM 02         76.9      0.0    9      cenas 1.1 6.1 6.2 6.3 6.4 6.5 6.6 6.7; chefe Shiva no navio (0x19FE8); cutscenes entre rounds (0x35A98)
+102  BGM 07         70.5      0.0    9      cenas 3.2
+103  BGM 05         76.9      0.0    9      cenas 2.3; luta com o Break (0x18F82)
+104  BGM 06         76.9      0.0    8      cenas 3.1
+105  BGM 0D        117.5      0.0    9      cenas 5.7
+106  BGM 14         94.0      0.0    9      cenas 8.2 8.3
+107  BGM 16        102.5      0.0    9      cenas 2.1 5.8
+108  BGM 13        149.5      0.0    9      cenas 1.3 7.1 7.2 8.1
+109  BGM 00         91.3      0.0    7      cenas 1.2
+10A  BGM 18         89.7      0.0    9      cenas 7.3
+10B  BGM 0A        231.3      0.0    9      cenas 7.4
+10C  BGM 09         90.1      0.0    8      cenas 4.1
+10D  BGM 0C        308.1      0.0    5      cenas 4.2
+10E  BGM 04        400.5      0.0    7      cenas 2.2
+10F  BGM 1A         25.6      0.0    6      luta com o Ash (0x1D12C)
+110  BGM 08         75.5      0.0    6      cenas 3.3
+111  BGM 0B        102.8      0.0    6      cenas 4.3
+112  BGM 10        307.6      0.0    6      Robo X / Mr. A-Z: a luta comeca (0x1E158)
+113  BGM 0E         42.8      0.0    6      cenas 6.8
+114  BGM 01         25.9      0.0    8      selecao de personagem e perfis
+115  BGM 19          7.8      7.4    8      inicio de round e ranking
+116  BGM 1C         25.6        -    6      GAME OVER
+117  BGM 12        190.5     19.2    6      cenas 5.1 5.2 5.3 5.4 5.5 5.6; carta
+118  BGM 03        115.8      0.0    9      epilogos 1 e 2
+119  BGM 0F        820.3      0.0    3      Robo X / Mr. A-Z no trono (0x1E114)
+11A  BGM 15       4921.8      0.0    4      historia e epilogo 1
+11B  -            4921.8      0.0    4      sem uso encontrado
+11C  BGM 1D          4.3        -    4      sem uso encontrado
+11D  BGM 1E          6.1        -    5      abertura
+11E  BGM 1F        834.1        -    5      sem uso encontrado
+11F  BGM 20          7.1        -    4      historia (tremor)
+120  BGM 21         27.0        -    4      cutscenes entre rounds
+121  BGM 22         17.1        -    2      terminal
+122  BGM 23        820.3      0.0    4      sem uso encontrado
+123  BGM 24         11.0        -    5      historia
+
+A musica de cada cena vem das tabelas 0x34A4 (inicio por fase) e 0x34AC (ID da cena, FF = continua a anterior).
+Chefes trocam a musica por $F674 (byte alto = ID, byte baixo = quadros de silencio antes), rotina 0x22D1A.
+Musicas com mais de 5 minutos (10D, 10E, 112, 119, 11A, 11B, 11E, 122) foram cortadas em 5 minutos no .ogg; o .mid e os dados estao completos.
+Nelas os canais tem lacos de tamanho diferente ou repeticoes longas; "segundos" e o do canal mais longo.
+Codigos de controle do driver (d0 menor que 10): 0 para, 1 fade, 2 retoma, 3 abaixa, 4 volta ao volume, 5 nao repete, 6 devolve os canais ativos.
+
+O MIDI guarda notas, tempos e volumes; o canal 10 tem as batidas (amostras 2xx). Vibrato, desafinacao e eco ficam em dados/.

@@ -1,0 +1,126 @@
+{
+ "nome": "TOP 10 PLAYERS (modos 34 e 36)",
+ "codigo": [
+  "0x00180C-0x001BE0"
+ ],
+ "arte": [
+  {
+   "rom": "0x23E4B8",
+   "fim": "0x23E93B",
+   "comprimido": 1155,
+   "tamanho": 2528,
+   "destino": "0x0000",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x23C69E",
+   "fim": "0x23C73F",
+   "comprimido": 161,
+   "tamanho": 256,
+   "destino": "0x09E0",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x26CDB8",
+   "fim": "0x26D22E",
+   "comprimido": 1142,
+   "tamanho": 2144,
+   "destino": "0xD6A0",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x270D3C",
+   "fim": "0x275A5C",
+   "comprimido": 19744,
+   "tamanho": 32288,
+   "destino": "0x0020",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x27088A",
+   "fim": "0x270BEF",
+   "comprimido": 869,
+   "tamanho": 2016,
+   "destino": "0xF800",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x23C4FA",
+   "largura": 26,
+   "altura": 2,
+   "destino": "VRAM 0xC090",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x23C562",
+   "largura": 6,
+   "altura": 2,
+   "destino": "VRAM 0xC306",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x23C59A",
+   "largura": 2,
+   "altura": 16,
+   "destino": "VRAM 0xC40A",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x23C57A",
+   "largura": 4,
+   "altura": 2,
+   "destino": "VRAM 0xCC06",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x23C5DA",
+   "largura": 31,
+   "altura": 1,
+   "destino": "VRAM 0xC208",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x23C618",
+   "largura": 7,
+   "altura": 1,
+   "destino": "VRAM 0xC394",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x23C65E",
+   "largura": 2,
+   "altura": 2,
+   "destino": "VRAM 0xC394",
+   "formato": "word por bloco"
+  }
+ ],
+ "paletas": [
+  {
+   "rom": "0x0088C6",
+   "cores": {
+    "1": "EEE",
+    "2": "222",
+    "3": "6AE",
+    "4": "26A",
+    "5": "026",
+    "6": "02E",
+    "7": "008",
+    "8": "EAA",
+    "9": "C66",
+    "10": "842",
+    "11": "AAA",
+    "12": "666",
+    "13": "0EE",
+    "14": "08E",
+    "15": "000"
+   }
+  }
+ ],
+ "sons": [
+  "115"
+ ]
+}

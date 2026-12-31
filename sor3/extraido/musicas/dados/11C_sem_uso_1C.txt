@@ -1,0 +1,72 @@
+musica 11C  sem uso 1C
+cabecalho 0x1C562E   instrumentos 0x1C56D7
+
+===== FM1  inicio 0x1C5662  volta nenhuma  256 quadros  1 notas
+  1C5662  FA 26 C6               registro 26 = C6
+  1C5665  F0 00                  instrumento 0
+  1C5667  F1 11                  volume 17
+  1C5669  F0 01                  instrumento 1
+  1C566B  F4 00 01 01 64 00 02   vibrato 0 1 1 100 2
+  1C5672  7F 00                  nota C0 por 127 quadros
+  1C5674  FD                     ligadura
+  1C5675  7F 00                  nota C0 por 127 quadros
+  1C5677  FD                     ligadura
+  1C5678  02 00                  nota C0 por 2 quadros
+  1C567A  00                     fim
+
+===== FM2  inicio 0x1C567B  volta nenhuma  256 quadros  1 notas
+  1C567B  F0 00                  instrumento 0
+  1C567D  F1 11                  volume 17
+  1C567F  F0 01                  instrumento 1
+  1C5681  F4 00 01 01 64 00 02   vibrato 0 1 1 100 2
+  1C5688  F2 32 00 00            desafinacao 50 0
+  1C568C  7F 00                  nota C0 por 127 quadros
+  1C568E  FD                     ligadura
+  1C568F  7F 00                  nota C0 por 127 quadros
+  1C5691  FD                     ligadura
+  1C5692  02 00                  nota C0 por 2 quadros
+  1C5694  00                     fim
+
+===== FM3  inicio 0x1C5695  volta nenhuma  256 quadros  1 notas
+  1C5695  F7 01 64 32 C8         canal3_especial 1 100 50 200
+  1C569A  F1 11                  volume 17
+  1C569C  F0 01                  instrumento 1
+  1C569E  F4 00 01 01 64 00 02   vibrato 0 1 1 100 2
+  1C56A5  F2 CE FF 00            desafinacao -50 0
+  1C56A9  7F 00                  nota C0 por 127 quadros
+  1C56AB  FD                     ligadura
+  1C56AC  7F 00                  nota C0 por 127 quadros
+  1C56AE  FD                     ligadura
+  1C56AF  02 00                  nota C0 por 2 quadros
+  1C56B1  00                     fim
+
+===== PSG1  inicio 0x1C56B2  volta nenhuma  0 quadros  0 notas
+  1C56B2  00                     fim
+
+===== PSG2  inicio 0x1C56B3  volta nenhuma  0 quadros  0 notas
+  1C56B3  00                     fim
+
+===== PSG3  inicio 0x1C56B4  volta nenhuma  0 quadros  0 notas
+  1C56B4  00                     fim
+
+===== FM4  inicio 0x1C56B6  volta nenhuma  256 quadros  1 notas
+  1C56B6  F0 02                  instrumento 2
+  1C56B8  F1 11                  volume 17
+  1C56BA  F0 01                  instrumento 1
+  1C56BC  F4 00 01 01 64 00 02   vibrato 0 1 1 100 2
+  1C56C3  F2 56 FF 00            desafinacao -170 0
+  1C56C7  7F 00                  nota C0 por 127 quadros
+  1C56C9  FD                     ligadura
+  1C56CA  7F 00                  nota C0 por 127 quadros
+  1C56CC  FD                     ligadura
+  1C56CD  02 00                  nota C0 por 2 quadros
+  1C56CF  00                     fim
+
+===== FM5  inicio 0x1C56D0  volta nenhuma  128 quadros  0 notas
+  1C56D0  F0 02                  instrumento 2
+  1C56D2  EF                     pausa de 111 quadros
+  1C56D3  91                     pausa de 17 quadros
+  1C56D4  00                     fim
+
+===== DAC  inicio 0x1C56D6  volta nenhuma  0 quadros  0 notas
+  1C56D6  00                     fim

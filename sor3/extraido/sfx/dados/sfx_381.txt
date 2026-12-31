@@ -1,0 +1,25 @@
+efeito 381  letra do dialogo
+dados 0x1C7985  canal FM3  duracao da sequencia 66 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C7987  FA 26 C6               registro 26 = C6
+  1C798A  F1 11                  volume 17
+  1C798C  F4 00 01 01 28 00 02   vibrato 0 1 1 40 2
+  1C7993  F0 00                  instrumento 0
+  1C7995  F7 28 64 C8 32         canal3_especial 40 100 200 50
+  1C799A  03 20                  nota C2 por 3 quadros
+  1C799C  83                     pausa de 3 quadros
+  1C799D  F5 0D 00               repete_inicio
+  1C79A0  02 69                  nota A6 por 2 quadros
+  1C79A2  82                     pausa de 2 quadros
+  1C79A3  F2 64 00 01            desafinacao 100 1
+  1C79A7  FB FF                  volume_relativo -1
+  1C79A9  F6 0F 0F 0C 00         repete_fim 15 vezes
+  1C79AE  00                     fim
+
+instrumento 0  (0x1C79AF)  algoritmo 1  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31 14  0 10  5  28  0   0  0  0
+  2   31 14  0 10  5  40  0   0  6  0
+  3   31  9  0 10 10  17  0   0  0  0
+  4   31 31  0 10  0   0  0   0  3  0

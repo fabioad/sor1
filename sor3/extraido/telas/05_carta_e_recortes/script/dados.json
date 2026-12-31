@@ -1,0 +1,38 @@
+{
+ "nome": "Carta da Blaze e recortes de jornal (modo 3A)",
+ "codigo": [
+  "0x04A570-0x04A754",
+  "0x04AB38-0x04AE3C"
+ ],
+ "arte": [
+  {
+   "rom": "0x27AE9A",
+   "fim": "0x27C0C6",
+   "comprimido": 4652,
+   "tamanho": 10080,
+   "destino": "0x0000",
+   "formato": "nemesis"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x27AE04",
+   "fim": "0x27AE52",
+   "palavras": 360,
+   "base": "0000",
+   "destino": "RAM 00AA00",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x00AA00",
+   "largura": 20,
+   "altura": 18,
+   "destino": "VRAM 0xE314",
+   "formato": "word por bloco"
+  }
+ ],
+ "paletas": [],
+ "sons": [
+  "117"
+ ]
+}

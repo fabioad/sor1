@@ -1,0 +1,31 @@
+efeito 341  golpe no vazio
+dados 0x1C6768  canal FM3  duracao da sequencia 17 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C676A  F0 00                  instrumento 0
+  1C676C  F1 09                  volume 9
+  1C676E  F7 64 00 00 64         canal3_especial 100 0 0 100
+  1C6773  FA 46 0A               registro 46 = 0A
+  1C6776  F4 00 01 01 3C 00 50   vibrato 0 1 1 60 80
+  1C677D  F1 11                  volume 17
+  1C677F  01 40                  nota C4 por 1 quadros
+  1C6781  81                     pausa de 1 quadros
+  1C6782  F1 09                  volume 9
+  1C6784  F5 09 00               repete_inicio
+  1C6787  03 5B                  nota B5 por 3 quadros
+  1C6789  FD                     ligadura
+  1C678A  FB 04                  volume_relativo 4
+  1C678C  F6 01 02 08 00         repete_fim 2 vezes
+  1C6791  F5 09 00               repete_inicio
+  1C6794  03 5B                  nota B5 por 3 quadros
+  1C6796  FD                     ligadura
+  1C6797  FB FB                  volume_relativo -5
+  1C6799  F6 01 03 08 00         repete_fim 3 vezes
+  1C679E  00                     fim
+
+instrumento 0  (0x1C679F)  algoritmo 0  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   16 14  0  3  3  26  0   3  6  1
+  2   19  0  0  5  0  25  0   1  3  1
+  3   26  0  0  3  0  26  0   1  3  1
+  4   27  0  0 11  0   0  0   1  3  1

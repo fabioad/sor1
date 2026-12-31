@@ -1,0 +1,876 @@
+{
+ "id": "32",
+ "nome": "Mr. A-Z",
+ "rotina": "0x1DAD6",
+ "tabela": "0x1DAEC",
+ "estados": [
+  {
+   "estado": "02",
+   "rom": "0x1DDA2",
+   "nome": "decide_e_anda",
+   "descricao": "Mr. A-Z e Robo X (os falsos Mr. X). Socam (20), atiram (24, 28) e investem (38). Riem com o som 250.",
+   "comum": false,
+   "quadros_vistos": 112,
+   "duracao_mediana": 2,
+   "transicoes_vistas": {
+    "3A": 90,
+    "38": 17,
+    "20": 2,
+    "24": 1,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "38",
+    "20"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "5C",
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "02",
+    "06",
+    "00",
+    "4A"
+   ],
+   "sons": [
+    "250"
+   ],
+   "velocidades": {},
+   "tempos": [
+    "$d0=2",
+    "$d0=60"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x1DB7C",
+   "nome": "atingido",
+   "descricao": "Usa o dano comum.",
+   "comum": false,
+   "quadros_vistos": 357,
+   "duracao_mediana": 19,
+   "transicoes_vistas": {
+    "06": 17,
+    "38": 10,
+    "02": 7,
+    "3A": 1,
+    "24": 1,
+    "20": 1,
+    "0C": 1,
+    "0A": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "12",
+    "10"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x1DB80",
+   "nome": "morrendo",
+   "descricao": "Usa a morte comum.",
+   "comum": false,
+   "quadros_vistos": 970,
+   "duracao_mediana": 61,
+   "transicoes_vistas": {
+    "08": 18
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "14",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x1E710",
+   "nome": "quebra",
+   "descricao": "Sem a pele: some em pedacos.",
+   "comum": false,
+   "quadros_vistos": 18,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x1DB84",
+   "nome": "derrubado",
+   "descricao": "Usa a queda comum.",
+   "comum": false,
+   "quadros_vistos": 190,
+   "duracao_mediana": 95,
+   "transicoes_vistas": {
+    "02": 2,
+    "3A": 1,
+    "38": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "14",
+    "18",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x1E382",
+   "nome": "agarrado",
+   "descricao": "Preso: descarrega (4E) em quem segura.",
+   "comum": false,
+   "quadros_vistos": 9,
+   "duracao_mediana": 6,
+   "transicoes_vistas": {
+    "10": 1,
+    "06": 1,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "22"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "0C"
+   ],
+   "animacoes_no_codigo": [
+    "4E"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$5c=25"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x1E3E8",
+   "nome": "agarrado_por_tras",
+   "descricao": "Descarga pelas costas.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "22"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "4E"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$5c=25"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x1DB88",
+   "nome": "arremessado_a",
+   "descricao": "Rotina comum.",
+   "comum": false,
+   "quadros_vistos": 9,
+   "duracao_mediana": 24,
+   "transicoes_vistas": {
+    "06": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "2A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x1DB8C",
+   "nome": "arremessado_b",
+   "descricao": "Rotina comum.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "14",
+   "rom": "0x1DB90",
+   "nome": "entrada",
+   "descricao": "Se a fase e a 5 (round do palacio) comeca sentado (42); nas outras ja investe (38). Tabelas em 0x1DCBE e 0x1DD7E.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "38",
+    "42"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "02",
+    "38"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d2=2",
+    "$d2=6",
+    "$d0=20",
+    "$30=4"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "16",
+   "rom": "0x1E258",
+   "nome": "levanta_do_trono",
+   "descricao": "Espera 30 quadros de terno (34).",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "18"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "34"
+   ],
+   "sons": [
+    "220"
+   ],
+   "velocidades": {},
+   "tempos": [
+    "$d0=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "18",
+   "rom": "0x1E28A",
+   "nome": "ri",
+   "descricao": "Risada 220 a cada 70 quadros.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "1A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "220"
+   ],
+   "velocidades": {},
+   "tempos": [
+    "$d0=144"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "1A",
+   "rom": "0x1E2C0",
+   "nome": "derrete_a_pele",
+   "descricao": "O disfarce some em fileiras de pixels (0x1E9F8) durante 144 quadros, rindo.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "1C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "06",
+    "34"
+   ],
+   "sons": [
+    "220"
+   ],
+   "velocidades": {},
+   "tempos": [
+    "$d0=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "1C",
+   "rom": "0x1E356",
+   "nome": "robo_revelado",
+   "descricao": "Termina a troca e comeca a luta.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00",
+    "5C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1E",
+   "rom": "0x1E372",
+   "nome": "auxiliar",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "20",
+   "rom": "0x1E416",
+   "nome": "soco_de_mola",
+   "descricao": "Soco (4A); sai do lugar 1C a cada acerto.",
+   "comum": false,
+   "quadros_vistos": 6655,
+   "duracao_mediana": 62,
+   "transicoes_vistas": {
+    "38": 123,
+    "02": 93,
+    "3A": 44,
+    "04": 8,
+    "06": 3,
+    "0A": 2
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "4A"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "5C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "22",
+   "rom": "0x1E3EE",
+   "nome": "descarga",
+   "descricao": "Fim da descarga contra quem segura.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00",
+    "5C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "24",
+   "rom": "0x1E45C",
+   "nome": "atira_mao",
+   "descricao": "Dispara a mao (48): cria o objeto do punho.",
+   "comum": false,
+   "quadros_vistos": 336,
+   "duracao_mediana": 41,
+   "transicoes_vistas": {
+    "02": 10,
+    "38": 6,
+    "06": 5,
+    "04": 3,
+    "3A": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "48"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "5C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "26",
+   "rom": "0x1E490",
+   "nome": "mao_voando",
+   "descricao": "O punho: anda reto e some ao acertar.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "28",
+   "rom": "0x1E4DE",
+   "nome": "metralha",
+   "descricao": "No quadro 7 atira (som 366), alternando a mira entre os dois jogadores.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "2A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "2A",
+   "rom": "0x1E6B8",
+   "nome": "prepara_as_garras",
+   "descricao": "Animacao 22, cria as garras.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "2E"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "22"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "2C",
+   "rom": "0x1E558",
+   "nome": "garra_desce",
+   "descricao": "A garra: cai pelo cabo (som 230 se destruida).",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "44"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "230"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "2E",
+   "rom": "0x1E6E2",
+   "nome": "controla_as_garras",
+   "descricao": "Fica parado enquanto as garras lutam.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "30",
+   "rom": "0x1E6FE",
+   "nome": "efeito_a",
+   "descricao": "Some no fim da animacao.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "32",
+   "rom": "0x1E67E",
+   "nome": "ponta_da_garra",
+   "descricao": "Copia a posicao da garra e escolhe a figura pela direcao.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "34",
+   "rom": "0x1E5C0",
+   "nome": "garra_persegue",
+   "descricao": "Voa atras do jogador (som 35B a cada 30 quadros) e o agarra.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "230"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "36",
+   "rom": "0x1E70E",
+   "nome": "nada",
+   "descricao": "Rotina vazia: volta sem fazer nada.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "38",
+   "rom": "0x1E7F0",
+   "nome": "corre",
+   "descricao": "Avanca com faiscas nos pes (02) e escolhe: soco, tiro, descanso.",
+   "comum": false,
+   "quadros_vistos": 7808,
+   "duracao_mediana": 3,
+   "transicoes_vistas": {
+    "3A": 181,
+    "20": 133,
+    "24": 17,
+    "04": 8,
+    "06": 3
+   },
+   "transicoes_no_codigo": [
+    "3A",
+    "20",
+    "24"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "02",
+    "06"
+   ],
+   "animacoes_no_codigo": [
+    "06",
+    "5C",
+    "4A",
+    "48",
+    "02"
+   ],
+   "sons": [
+    "250"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "3A",
+   "rom": "0x1E93E",
+   "nome": "freia",
+   "descricao": "Para a corrida (5C) por 40 quadros.",
+   "comum": false,
+   "quadros_vistos": 8013,
+   "duracao_mediana": 66,
+   "transicoes_vistas": {
+    "3C": 292,
+    "04": 17,
+    "06": 4,
+    "0A": 2,
+    "0C": 1
+   },
+   "transicoes_no_codigo": [
+    "3C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "5C"
+   ],
+   "animacoes_no_codigo": [
+    "42"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$68=40"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "3C",
+   "rom": "0x1E976",
+   "nome": "retoma",
+   "descricao": "Vira (42) e volta a correr.",
+   "comum": false,
+   "quadros_vistos": 4723,
+   "duracao_mediana": 41,
+   "transicoes_vistas": {
+    "20": 140,
+    "38": 138,
+    "24": 6,
+    "06": 5,
+    "0C": 1,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "38"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "42"
+   ],
+   "animacoes_no_codigo": [
+    "02"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "3E",
+   "rom": "0x1E9B6",
+   "nome": "retoma_b",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "38"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "02"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "40",
+   "rom": "0x1E9EA",
+   "nome": "auxiliar_b",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "42",
+   "rom": "0x1E0A0",
+   "nome": "no_trono",
+   "descricao": "Cena do trono em 6 passos ($CE): entra a musica, a cadeira gira, ha um dialogo (roteiro 4) e ele levanta.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "44",
+   "rom": "0x1E5A4",
+   "nome": "garra_abre",
+   "descricao": "Estica o cabo ate 44 px.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "34"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "230"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "46",
+   "rom": "0x1E7EE",
+   "nome": "nada_b",
+   "descricao": "Rotina vazia: volta sem fazer nada.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "48",
+   "rom": "0x1E1B0",
+   "nome": "mexe_no_charuto",
+   "descricao": "Sentado (38, 3A) e, no sinal, levanta (3C). Nesta hora os tiles do robo sao descomprimidos na RAM.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "16"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "38",
+    "3C",
+    "3A"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=40"
+   ],
+   "cria": []
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+efeito 35C  fogo e disparo
+dados 0x1C6ED5  canal FM3  duracao da sequencia 58 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C6ED7  FA 26 C6               registro 26 = C6
+  1C6EDA  F0 00                  instrumento 0
+  1C6EDC  F1 0B                  volume 11
+  1C6EDE  F7 96 C8 00 5A         canal3_especial 150 200 0 90
+  1C6EE3  F3 00                  quantizacao 0
+  1C6EE5  FA 66 00               registro 66 = 00
+  1C6EE8  F4 00 96 01 FC FF FA   vibrato 0 150 1 -4 250
+  1C6EEF  F2 CA FE 00            desafinacao -310 0
+  1C6EF3  F1 0F                  volume 15
+  1C6EF5  F5 09 00               repete_inicio
+  1C6EF8  01 01                  nota C#0 por 1 quadros
+  1C6EFA  FD                     ligadura
+  1C6EFB  FB 01                  volume_relativo 1
+  1C6EFD  F6 01 04 08 00         repete_fim 4 vezes
+  1C6F02  0C 01                  nota C#0 por 12 quadros
+  1C6F04  FD                     ligadura
+  1C6F05  F5 09 00               repete_inicio
+  1C6F08  03 01                  nota C#0 por 3 quadros
+  1C6F0A  FD                     ligadura
+  1C6F0B  FB FF                  volume_relativo -1
+  1C6F0D  F6 01 0E 08 00         repete_fim 14 vezes
+  1C6F12  00                     fim
+
+instrumento 0  (0x1C6F13)  algoritmo 2  realimentacao 4
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  7  0  17  3   2  6  1
+  2   31  5  4  7  0  27  0   4  6  1
+  3   31  4  4  7  1   7  0   0  6  1
+  4   31  1  2 12 10   0  3   1  6  1

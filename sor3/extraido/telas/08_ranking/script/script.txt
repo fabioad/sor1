@@ -1,0 +1,39 @@
+TOP 10 PLAYERS (MODOS 34 E 36)
+==============================
+
+ENTRADA   perfis ou GAME OVER
+SAIDA     modo 00 (SEGA) depois de 600 quadros ($F666 = 258); START vai ao titulo
+MUSICA    115
+ - 10 registros de 16 bytes em $FF30: pontos (long), +4 round, +5 personagem, +6..8 iniciais,
+   +9 dificuldade, +C marca de entrada nova (sai com outra paleta).
+ - O numero e convertido por subtracoes sucessivas de 100000, 10000... (0x1B70), sem divisao.
+ - Colunas RANK, SCORE, RD, LEVEL e PLAYER; rostos 0x23C65E, nomes das dificuldades 0x23C618.
+
+MEDIDO NO EMULADOR   656 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  34 8 0 0
+        1  34 0 0 0
+       11  36 0 0 0
+OBJETOS ANIMADOS     tipo_136_0564
+
+TILES (origem na ROM)
+  0x23E4B8  1155 -> 2528 bytes, 79 tiles, nemesis, destino 0x0000
+  0x23C69E  161 -> 256 bytes, 8 tiles, nemesis, destino 0x09E0
+  0x26CDB8  1142 -> 2144 bytes, 67 tiles, nemesis, destino 0xD6A0
+  0x270D3C  19744 -> 32288 bytes, 1009 tiles, nemesis, destino 0x0020
+  0x27088A  869 -> 2016 bytes, 63 tiles, nemesis, destino 0xF800
+
+MAPAS
+  0x23C4FA  26x2  word por bloco, destino VRAM 0xC090
+  0x23C562  6x2  word por bloco, destino VRAM 0xC306
+  0x23C59A  2x16  word por bloco, destino VRAM 0xC40A
+  0x23C57A  4x2  word por bloco, destino VRAM 0xCC06
+  0x23C5DA  31x1  word por bloco, destino VRAM 0xC208
+  0x23C618  7x1  word por bloco, destino VRAM 0xC394
+  0x23C65E  2x2  word por bloco, destino VRAM 0xC394
+
+PALETAS
+  0x0088C6  15 cores
+
+SONS CITADOS NO CODIGO
+  115

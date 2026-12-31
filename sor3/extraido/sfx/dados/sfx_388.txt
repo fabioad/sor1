@@ -1,0 +1,29 @@
+efeito 388  sem uso encontrado
+dados 0x1C7BA4  canal FM3  duracao da sequencia sem fim (laco de 255 voltas ou mais)
+
+sequencia (endereco, bytes, comando)
+  1C7BA6  FA 26 C6               registro 26 = C6
+  1C7BA9  F0 00                  instrumento 0
+  1C7BAB  F7 28 64 C8 32         canal3_especial 40 100 200 50
+  1C7BB0  F1 0F                  volume 15
+  1C7BB2  F4 00 01 01 D8 FF FA   vibrato 0 1 1 -40 250
+  1C7BB9  F2 2C 01 00            desafinacao 300 0
+  1C7BBD  F5 1D 00               repete_inicio
+  1C7BC0  F5 15 00               repete_inicio
+  1C7BC3  F5 09 00               repete_inicio
+  1C7BC6  02 07                  nota G0 por 2 quadros
+  1C7BC8  FD                     ligadura
+  1C7BC9  FB FE                  volume_relativo -2
+  1C7BCB  F6 02 02 08 00         repete_fim 2 vezes
+  1C7BD0  02 07                  nota G0 por 2 quadros
+  1C7BD2  FB 04                  volume_relativo 4
+  1C7BD4  F6 FF FF 14 00         repete_fim 255 vezes
+  1C7BD9  F6 FF FF 1C 00         repete_fim 255 vezes
+  1C7BDE  00                     fim
+
+instrumento 0  (0x1C7BDF)  algoritmo 0  realimentacao 5
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  4  1  0  1  10  0   3  4  0
+  2   18  1  1  8  1  28  0  15  4  0
+  3   31  4  1  0  1  23  0   7  7  0
+  4   31 12  4  8  1   8  0   1  7  0

@@ -1,0 +1,168 @@
+OBJETOS, ARMAS, ITENS, EFEITOS E PECAS DE CENARIO DO SOR3
+
+tipo  pasta  | descricao | tile base (atributo) e origem dos tiles | rotina | listas das fases | visto em jogo | criado pelo codigo em
+
+04E  item_frango  | Frango (recupera energia) | 0794, VRAM F280-F380 <- Nemesis 0x23A60C em F280 | 0x11B48 | 2.2 4.0 4.1 6.7 8.3 | 1.2 2.1 2.2 3.0 3.2 4.2 5.4 5.6 5.7 6.1 6.7 8.2 8.3 | 0x11878
+050  item_dinheiro  | Saco de dinheiro | 0680, VRAM D000-D080 <- Nemesis 0x23A75A em D000 | 0x11B48 | 5.1 | 1.2 2.0 5.1 5.2 | -
+052  item_ouro  | Barra de ouro | 0680, VRAM D080-D100 <- Nemesis 0x23A75A em D000 | 0x11B48 | 1.0 8.3 | 1.0 5.1 5.4 5.5 8.3 | -
+054  item_1up  | Vida extra | 0680, VRAM D100-D1C0 <- Nemesis 0x23A75A em D000 | 0x11B48 | 1.0 3.0 5.2 8.2 | 1.0 3.0 5.2 5.4 5.5 8.2 | -
+056  item_maca  | Maca (recupera energia) | 0794, VRAM F380-F400 <- Nemesis 0x23A60C em F280 | 0x11B48 | 4.0 4.1 8.3 | 1.0 1.1 2.0 2.1 4.0 4.1 5.5 6.2 6.3 8.1 8.3 | -
+058  arma_faca  | Faca | 0564, VRAM AC80-AE00 <- Nemesis 0x23AF1C em AC80 | 0x11B88 | - | 1.0 1.1 2.1 3.0 3.2 4.0 5.6 5.7 8.1 | 0x26608 0x266A4
+05A  arma_cano  | Cano | 0570, VRAM AE00-B160 <- Nemesis 0x23AA20 em AE00 | 0x11B88 | - | 3.2 8.2 | 0x26668
+05C  arma_katana  | Katana | 0570, VRAM AE00-B1A0 <- Nemesis 0x23A8B8 em AE00 | 0x11B88 | - | 1.1 4.1 5.0 5.5 6.2 7.1 | 0x2CF00
+05E  arma_kunai  | Kunai | 0564, VRAM AC80-ADC0 <- Nemesis 0x23ABA2 em AC80 | 0x11B88 | - | 5.0 5.5 6.2 7.1 | 0x2CEBA
+060  arma_marreta  | Marreta | 05AB, VRAM BAA0-BBA0 <- Nemesis 0x23BEA2 em B560 | 0x11B80 | - | 3.0 6.5 7.1 | -
+062  arma_taco  | Taco de beisebol | 0570, VRAM AE00-B1C0 <- Nemesis 0x23AC48 em AE00 | 0x11B88 | 5.7 | 1.0 5.7 8.1 | -
+064  arma_bastao  | Bastao comprido (nao apareceu nas partidas; tiles 0x23ADD8) | 0570, VRAM AE00-B100 <- Nemesis 0x23ADD8 em AE00 | 0x11B88 | - | - | -
+068  moto_jogador  | Moto (fases de moto: pecas da moto guiada) | 0180, VRAM 3000-4760 <- Nemesis 0x20B56A em 3000 | 0x10BB0 | - | 7.0 8.0 | 0x08802
+06A  caixote  | Caixote de madeira | 47C0, VRAM F800-FF80 <- Nemesis 0x26D24E em F800 | 0x12178 | 1.0 | 1.0 | -
+06C  pneus  | Pilha de pneus | 67C0, VRAM F800-FCE0 <- Nemesis 0x26D72E em F800 | 0x12078 | 1.1 | 1.1 | -
+06E  tambor  | Tambor de metal | 07C0, VRAM F800-FF00 <- Nemesis 0x26DA80 em F800 | 0x12178 | 1.2 3.2 | 1.2 3.2 | -
+070  cavalete  | Cavalete de obra | 07C0, VRAM F800-FCE0 <- Nemesis 0x26DF4A em F800 | 0x12178 | 2.0 3.0 | 2.0 3.0 | -
+072  mesa  | Mesa redonda | 47C0, VRAM F800-FD80 <- Nemesis 0x26E2AE em F800 | 0x12178 | 2.1 | 2.1 | -
+074  caixa_de_madeira  | Caixa/armario de madeira com etiqueta | 07C0, VRAM F800-10000 <- Nemesis 0x26E576 em F800 | 0x12178 | 5.7 6.1 6.2 6.3 6.4 6.5 6.6 7.1 7.2 | 5.7 6.1 6.2 6.3 6.4 6.5 6.6 7.1 7.2 | -
+076  lanterna_de_pedra  | Lanterna de pedra | 67C0, VRAM F800-FF40 <- Nemesis 0x26E9E2 em F800 | 0x12256 | 4.2 | 4.2 | -
+078  gaveteiro  | Gaveteiro/arquivo | 67C0, VRAM F800-10000 <- Nemesis 0x26EE16 em F800 | 0x12178 | 5.1 5.2 5.4 5.5 | 5.1 5.2 5.4 5.5 | -
+07A  busto_dourado  | Busto dourado | 07C0, VRAM F800-FE60 <- Nemesis 0x26F2BE em F800 | 0x12274 | 5.6 | 5.6 | -
+07C  armario  | Armario de madeira | 07C0, VRAM F800-10000 <- Nemesis 0x26F6CC em F800 | 0x12178 | 6.0 | 6.0 | -
+07E  maquina  | Maquina do laboratorio (sem uso nas listas das fases) | 416B, VRAM 2D60-36E0 <- Nemesis 0x2CB1B6 em 2D60 | 0x12256 | - | - | -
+080  maquina_azul  | Maquina/armario azul | 67C0, VRAM F800-10000 <- Nemesis 0x26FF34 em F800 | 0x12178 | 8.1 | 8.1 | -
+082  estatua  | Estatua | 47C0, VRAM F820-FEA0 <- Nemesis 0x26FAC6 em F800 | 0x12256 | 8.2 | 8.2 | -
+084  impacto  | Clarao de impacto | 058E, VRAM B1C0-B400 <- Nemesis 0x23BBB6 em B1C0 | 0x11B88 | - | 3.2 4.1 5.0 5.5 5.7 6.2 7.1 8.1 | 0x0C844 0x11A66 0x11D46
+086  explosao_86  | Explosao | 05AB, VRAM B560-BA80 <- Nemesis 0x23BEA2 em B560 | 0x33DFA | - | 6.5 7.4 | 0x19904 0x42C76
+088  ninja_shuriken  | Shuriken e ninja (mesma tabela dos ninjas) | 0180, VRAM 3000-6500 <- Nemesis 0x204306 em 3000, Nemesis 0x220748 em 64E0 | 0x2CB92 | - | 4.1 5.0 5.5 6.2 7.1 | 0x2DE52 0x2E150
+08A  moto_inimiga  | Moto dos inimigos Storm | 0180, VRAM 3000-6FA0 <- Nemesis 0x20B56A em 3000, Nemesis 0x20C652 em 4C00, Nemesis 0x220748 em 64E0 | 0x28328 | - | 7.0 | 0x28D32
+08E  sombra_onihime  | Copia de Onihime | 24A5, DMA direto da ROM 0x191BF0-0x1A5EB8 | 0x1B4BC | - | 2.2 | 0x1C46E 0x1C5CE
+090  sombra_yasha  | Copia de Yasha | 2187, VRAM 30E0-8E20 <- Nemesis 0x18E446 em 30E0 | 0x1B4BC | - | 2.2 | 0x1C67A
+092  copia_yamato  | Yamato: shurikens, imagens da investida e bolas de fogo do fim | 0187, DMA direto da ROM 0x151DA6-0x154E46 | 0x14DD8 | - | 4.2 | 0x1735A 0x1765E
+094  boneco_94  | Boneco do Robo X/Mr. A-Z | 0180, VRAM 3000-9900 <- Nemesis 0x17EBC6 em 3460 | 0x1DAD6 | - | 7.2 | 0x1E142 0x1EA44
+09C  boneco_9C  | Boneco do Robo X/Mr. A-Z | 2180, VRAM 3000-9900 <- Nemesis 0x17EBC6 em 3460 | 0x1DAD6 | - | 7.2 | 0x1EC46 0x1EDE2
+09E  explosao_9E  | Explosao com fogo | 05AB, VRAM B560-BA80 <- Nemesis 0x23BEA2 em B560 | 0x2236A | - | 3.0 5.5 5.7 6.2 6.5 7.1 7.2 7.4 | 0x1999A 0x19A58 0x19ABE 0x1EE76 0x22398 0x22410
+0A2  coluna_A2  | Coluna de cenario | 616A, VRAM 2D40-2F40 <- Nemesis 0x29EBE6 em 2D40 | 0x3B6E2 | - | 4.0 | 0x3B6B0
+0A4  painel_A4  | Painel de circuitos | 4140, VRAM 2800-2C00 <- Nemesis 0x29D536 em 0FA0 | 0x3B77A | - | - | 0x3B754
+0A6  painel_A6  | Painel de circuitos | 4140, VRAM 2C00-3000 <- Nemesis 0x29D536 em 0FA0, Nemesis 0x29EBE6 em 2D40 | 0x3B800 | - | - | 0x3B7DA
+0A8  coluna_A8  | Coluna de cenario | 611A, VRAM 2340-2940 <- Nemesis 0x2904FC em 2340 | 0x3834E | - | 2.2 | 0x38322
+0AA  lixo_AA  | Papel amassado | 013B, VRAM 2760-2780 (tiles do cenario da cena) | 0x39934 | - | 3.0 | 0x39908
+0AC  lata_AC  | Lata | 0139, VRAM 2720-2760 (tiles do cenario da cena) | 0x39794 | - | 3.0 | 0x39768
+0AE  papel_AE  | Folha de papel ao vento | 013C, VRAM 2780-27C0 (tiles do cenario da cena) | 0x39ADC | - | 3.0 | 0x39AA8
+0B0  coluna_B0  | Coluna de tijolos | 61CD, VRAM 39A0-3DA0 <- Nemesis 0x296DDE em 39A0 | 0x39D70 | - | - | 0x39D3E
+0B2  poeira_B2  | Nuvem de poeira/fumaca | 61ED, VRAM 3DA0-3F40 <- Nemesis 0x296F3A em 3DA0 | 0x39DE2 | - | 3.1 | 0x39DBC
+0B4  trilho_B4  | Peca metalica do elevador | 40D4, VRAM 1A80-1BC0 <- Nemesis 0x2D4C6A em 1A80 | 0x444DC | - | 8.0 | 0x444B0
+0B6  caminhao_B6  | Parte de veiculo vermelho | 2170, VRAM 2E00-3000 <- Nemesis 0x2D6370 em 2E00 | 0x4454A | - | 8.0 | 0x4451E
+0B8  capanga_B8  | Capanga na carroceria | 02EC, VRAM 5D80-7D80 <- Nemesis 0x2D6B84 em 5D80 | 0x44940 | - | 8.0 | 0x44900
+0BA  cortina_BA  | Cortina | 418F, VRAM 31E0-3D60 <- Nemesis 0x21DC96 em 3000, Nemesis 0x2DDD16 em 31E0 | 0x445CC | - | 8.3 | 0x44574
+0BC  peixe_BC  | Peixe | 60EC, VRAM 1D80-2340 <- Nemesis 0x29032E em 1D80 | 0x38386 | - | 2.2 | 0x38366
+0BE  garrafa_BE  | Garrafas | 6155, VRAM 2AA0-2C80 <- Nemesis 0x29073C em 2AA0 | 0x38502 | - | 2.2 | 0x38486
+0C0  folhagem_C0  | Folhagem | 410E, VRAM 21C0-27C0 <- Nemesis 0x2C391A em 21C0, Nemesis 0x285522 em 25A0 | 0x41742 | - | 7.1 | 0x4171C
+0C2  poste_C2  | Poste em primeiro plano | 415A, VRAM 2C80-2CE0 <- Nemesis 0x2C257C em 2B40 | 0x41940 | - | 7.0 | 0x4190E
+0C4  objeto_C4  | Peca pequena da cena 1.1 | 6001, VRAM 0C40-0C80 <- Nemesis 0x285A9A em 0020 | 0x36CC4 | - | 1.1 | 0x33DAA 0x36C92 0x3ACB2 0x3B0BE 0x3B4A6 0x3B5AA
+0C6  ash_no_barco  | Ash na chegada (cena 1.1) | 212C, VRAM 2580-2860 <- Nemesis 0x286D6A em 2580, Nemesis 0x285522 em 25A0 | 0x36D34 | - | 1.1 | 0x36CEE
+0C8  hud_seta  | Seta que manda seguir | 069E, VRAM D3C0-D460 <- Nemesis 0x23EBE4 em D3C0 | 0x33BFA | - | 1.0 1.1 1.2 2.0 2.1 3.0 4.0 5.6 7.2 8.1 8.2 | 0x33BA8
+0CA  coluna_CA  | Coluna de cenario | 616A, VRAM 2D40-2F40 <- Nemesis 0x29EBE6 em 2D40 | 0x3B8AE | - | - | 0x3B85A
+0CC  faiscas_CC  | Faiscas | 0180, VRAM 3000-3A20 <- Nemesis 0x2151EE em 3000 | 0x3F1DA | - | - | 0x3F1AE
+0CE  energia_CE  | Bola de energia | 607F, VRAM 0FE0-10C0 <- Nemesis 0x2841DA em 0020, Nemesis 0x2BAB36 em 1000 | 0x3F250 | - | 6.1 | 0x3F210
+0D0  luz_D0  | Aparelho luminoso | 6087, VRAM 10E0-1200 <- Nemesis 0x2841DA em 0020, Nemesis 0x2BAF74 em 1100 | 0x3F5B2 | - | 6.4 | 0x3F580
+0D4  peca_D4  | Peca azul-clara | 6104, VRAM 20A0-20C0 <- Nemesis 0x2841DA em 0020 | 0x3FB2E | - | - | 0x3FA6C
+0D8  luz_D8  | Ponto de luz | 607D, VRAM 0FA0-1800 <- Nemesis 0x2BABBA em 1020 | 0x3F41A | - | 6.3 | 0x3F3E4
+0DA  laser_DA  | Canhoes de laser do teto | 607D, VRAM 0FA0-17E0 <- Nemesis 0x2BABBA em 1020 | 0x3F48E | - | 6.3 | 0x3F452
+0DC  peca_DC  | Peca da cena 6.5 | 010A, VRAM 2140-2160 (tiles do cenario da cena) | 0x3F73E | - | 6.5 | 0x3F6B6
+0DE  projetil_DE  | Projetil | 417C, VRAM 2F80-2FC0 <- Nemesis 0x2C983E em 2F80 | 0x41B6E | - | 7.2 | 0x41B2C
+0E0  doutor_E0  | Homem de jaleco | 06A3, VRAM D460-D620 <- Nemesis 0x2C96D8 em D460 | 0x41A44 | - | 7.2 | 0x41ACE
+0E2  arvore_E2  | Arvores | 415A, VRAM 2B40-2C80 <- Nemesis 0x2C257C em 2B40 | 0x4199E | - | 7.0 | 0x41972
+0E4  destrocos_E4  | Destrocos | 4131, VRAM 2620-28A0 <- Nemesis 0x285522 em 25A0, Nemesis 0x2AD4CE em 2620 | 0x3FB2E | - | 5.0 5.1 5.2 | 0x3D048
+0E6  linha_E6  | Linha verde | 428C, VRAM 5180-5200 (tiles do cenario da cena) | 0x41C74 | - | 7.3 | 0x41C48
+0E8  sombra_E8  | Sombra/buraco | 416B, VRAM 49C0-4A40 <- Nemesis 0x2CB1B6 em 2D60 | 0x4239A | - | 7.3 | 0x42374
+0EA  tubo_EA  | Tubo | 416B, VRAM 2F40-3080 <- Nemesis 0x2CB1B6 em 2D60 | 0x4246E | - | 7.3 | 0x42448
+0EC  maquina_EC  | Peca da maquina do chefe | 416B, VRAM 2D60-2F40 <- Nemesis 0x2CB1B6 em 2D60 | 0x42404 | - | 7.3 | 0x423DE
+0EE  explosao_EE  | Explosao | 016B, VRAM 4A40-4DE0 <- Nemesis 0x2CB1B6 em 2D60 | 0x42636 | - | - | 0x42610
+0F0  respingo_F0  | Respingo de agua | 616B, VRAM 4DE0-5180 <- Nemesis 0x2CB1B6 em 2D60 | 0x424E4 | - | - | 0x424BE
+0F4  robo_caido_F4  | Robo caido | 416B, VRAM 4820-49C0 <- Nemesis 0x2CB1B6 em 2D60 | 0x3FB2E | - | - | 0x426D2
+0F6  robo_F6  | Corpo do robo da cena 7.3 | 416B, VRAM 3080-45E0 <- Nemesis 0x2CB1B6 em 2D60 | 0x41D2E | - | 7.3 | 0x41C9E
+0F8  cabeca_F8  | Homem de cabelo espetado (cena 7.3) | 011B, VRAM 2360-2D60 <- Nemesis 0x2CAAE0 em 2360 | 0x42550 | - | 7.3 | 0x4252A
+0FA  energia_FA  | Energia verde | 62A7, VRAM 54E0-5520 <- Nemesis 0x2D042E em 5500 | 0x42814 | - | 7.4 | 0x409BC
+0FC  energia_FC  | Energia verde | 62A7, VRAM 54E0-5540 <- Nemesis 0x2D042E em 5500 | 0x42814 | - | 7.4 | 0x409DE
+0FE  porta_FE  | Porta/coluna azul | 4140, VRAM 2800-2900 <- Nemesis 0x285522 em 25A0, Nemesis 0x2A527C em 2800 | 0x3D0D6 | - | 5.6 | 0x3D09A
+100  barril_100  | Barris que rolam | 00F2, VRAM 1E40-27C0 <- Nemesis 0x2D6414 em 1E40 | 0x446DA | - | 8.0 | 0x44A24 0x44A96
+102  roda_102  | Roda do veiculo | 213E, VRAM 27C0-2E00 <- Nemesis 0x2D68E8 em 27C0 | 0x4469C | - | 8.0 | 0x44658
+104  placa_104  | Placas com seta | 01D1, VRAM 3A20-3E60 <- Nemesis 0x21DC96 em 3000, Nemesis 0x2B3BAA em 3A20 | 0x3FC3C | - | 6.0 | 0x3FBFE
+106  gigante_106  | Figura grande da cena 6.0 | 01F3, VRAM 3E60-5280 <- Nemesis 0x21DC96 em 3000 | 0x3FE88 | - | - | 0x3FE32
+108  corda_108  | Corda | 413E, VRAM 27C0-2900 <- Nemesis 0x285522 em 25A0, Nemesis 0x2C3BE4 em 27C0 | 0x41756 | 7.1 | 7.1 | 0x418B6
+10A  peca_10A  | Peca de cenario | 0032, VRAM 0640-1040 <- Nemesis 0x2BA796 em 0020, Nemesis 0x2BAFF6 em 08A0 | 0x4707C | - | - | 0x47050
+10C  helicoptero_10C  | Helicoptero | 031A, VRAM 6340-72A0 <- Nemesis 0x14FFB6 em 6340, Nemesis 0x2BDD7C em 6340 | 0x40256 | - | 6.7 | 0x4021E
+10E  tiros_10E  | Tiros/capsulas | 031A, VRAM 72A0-73C0 <- Nemesis 0x14FFB6 em 6340, Nemesis 0x2BDD7C em 6340 | 0x401D2 | - | 6.7 | 0x400E6
+110  gosma_110  | Gosma verde | 22AA, VRAM 5540-76C0 <- Nemesis 0x2D046A em 5540 | 0x428AC | - | 7.4 | 0x42882
+112  faixa_112  | Faixas vermelhas/azuis | 034C, VRAM 6980-7C80 <- Nemesis 0x2D1940 em 6980 | 0x429B6 | - | 7.4 | 0x4298C
+114  destrocos_114  | Destrocos | 43E4, VRAM 7C80-7F00 <- Nemesis 0x2D178C em 7C80 | 0x42B86 | - | 7.4 | 0x42B56 0x42D30
+116  vidro_116  | Cacos de vidro | 644D, VRAM 89A0-8A80 <- Nemesis 0x2D370A em 89A0 | 0x42B86 | - | 7.4 | 0x42DB4
+118  facas_118  | Facas em voo | 0564, VRAM AC80-AE00 <- Nemesis 0x23AF1C em AC80 | 0x44F80 | - | 8.0 | 0x44F40
+122  papeis_122  | Papeis ao vento | 0180, VRAM 3000-3220 <- Nemesis 0x290816 em 3000, Nemesis 0x18E446 em 30E0 | 0x385DE | - | 2.2 | 0x385B8
+126  muro_126  | Muro quebravel | 032E, VRAM 65C0-8F40 <- Nemesis 0x223E40 em 65C0 | 0x31E72 | 3.1 | 3.1 | -
+128  tambor_128  | Tambor que rola | 07C0, VRAM F800-FFE0 <- Nemesis 0x223896 em F800 | 0x31BE8 | 3.0 | 3.0 | -
+12A  capsula_12A  | Capsula de bala | 0327, VRAM 9820-9840 <- Nemesis 0x2117E4 em 64E0 | 0x2E752 | - | 7.2 8.1 8.2 | 0x2EF5A
+12C  tiro_12C  | Rastro de tiro | 2180, VRAM 44A0-6100 <- Nemesis 0x2151EE em 3000 | 0x2A428 | - | 6.0 6.1 7.2 | 0x2ACD2
+12E  bomba_12E  | Bombas/granadas | 2180, VRAM 5CC0-6100 <- Nemesis 0x2151EE em 3000 | 0x2AE50 | - | 6.0 6.1 7.2 | 0x2A8FE
+130  hud_round  | Letras ROUND n / ROUND CLEAR | 031C, VRAM 6380-6880 <- Nemesis 0x23E028 em 6380, Nemesis 0x20E8AC em 64E0, Nemesis 0x23DD94 em 6600, Nemesis 0x23E27A em 6680 | 0x05ABC | - | 1.2 2.2 6.7 7.4 8.3 | 0x05796
+
+Tipos sem folha: 066 08C 096 098 09A 0A0 0D2 0D6 0F2 11A 11C 11E 120 124
+  66 = placa do jogador no HUD (0xFDB0); 96, 98 e 9A usam a tabela do Robo X; A0 = efeito da selecao (0x1442A); os outros nao apareceram em jogo.
+
+CONTEUDO DOS QUEBRAVEIS
+Byte 6 do registro do objeto -> $72 do objeto; ao quebrar, rotina 0x123DC. Bit 7 = tem conteudo; 7 bits baixos = indice:
+  01-32: tabela 0x1252E (tipo do item) e, nas armas (06 em diante), tabela 0x11F78 (usos ate quebrar)
+  34: arma preferida de quem quebrou: tabela 0x1247E por personagem e 0x1248C/0x124A4 por fase e cena
+  outros: sorteio de 1 em 16 pela tabela 0x12426 (no modo invertido, 1 em 32 pela tabela 0x12576)
+Sinais: bit 7 = objeto quebravel; bit 0 = item solto so existe com dois jogadores, e quebravel so tem conteudo com dois jogadores.
+
+  01: tipo 4E Frango (recupera energia)
+  02: tipo 50 Saco de dinheiro
+  03: tipo 52 Barra de ouro
+  04: tipo 54 Vida extra
+  05: tipo 56 Maca (recupera energia)
+  06: tipo 58 Faca; 4 usos (0x04)
+  07: tipo 58 Faca; 8 usos (0x08)
+  08: tipo 58 Faca; 12 usos (0x0C)
+  09: tipo 58 Faca; 16 usos (0x10)
+  0A: tipo 58 Faca; 20 usos (0x14)
+  0B: tipo 58 Faca; 32 usos (0x20)
+  0C: tipo 58 Faca; 40 usos (0x28)
+  0D: tipo 58 Faca; 52 usos (0x34)
+  0E: tipo 5A Cano; 4 usos (0x04)
+  0F: tipo 5A Cano; 12 usos (0x0C)
+  10: tipo 5A Cano; 16 usos (0x10)
+  11: tipo 5A Cano; 24 usos (0x18)
+  12: tipo 5A Cano; 32 usos (0x20)
+  13: tipo 5A Cano; 40 usos (0x28)
+  14: tipo 5A Cano; 52 usos (0x34)
+  15: tipo 5A Cano; 104 usos (0x68)
+  16: tipo 5C Katana; 4 usos (0x04)
+  17: tipo 5C Katana; 12 usos (0x0C)
+  18: tipo 5C Katana; 24 usos (0x18)
+  19: tipo 5C Katana; 36 usos (0x24)
+  1A: tipo 5C Katana; 44 usos (0x2C)
+  1B: tipo 5C Katana; 52 usos (0x34)
+  1C: tipo 5C Katana; 60 usos (0x3C)
+  1D: tipo 5C Katana; 80 usos (0x50)
+  1E: tipo 5C Katana; 92 usos (0x5C)
+  1F: tipo 5C Katana; 104 usos (0x68)
+  20: tipo 5E Kunai; 4 usos (0x04)
+  21: tipo 5E Kunai; 8 usos (0x08)
+  22: tipo 5E Kunai; 16 usos (0x10)
+  23: tipo 5E Kunai; 24 usos (0x18)
+  24: tipo 60 Marreta; 10 usos (0x0A)
+  25: tipo 62 Taco de beisebol; 4 usos (0x04)
+  26: tipo 62 Taco de beisebol; 8 usos (0x08)
+  27: tipo 62 Taco de beisebol; 20 usos (0x14)
+  28: tipo 62 Taco de beisebol; 24 usos (0x18)
+  29: tipo 62 Taco de beisebol; 32 usos (0x20)
+  2A: tipo 62 Taco de beisebol; 40 usos (0x28)
+  2B: tipo 62 Taco de beisebol; 52 usos (0x34)
+  2C: tipo 62 Taco de beisebol; 104 usos (0x68)
+  2D: tipo 64 Bastao comprido (nao apareceu nas partidas; tiles 0x23ADD8); 4 usos (0x04)
+  2E: tipo 64 Bastao comprido (nao apareceu nas partidas; tiles 0x23ADD8); 12 usos (0x0C)
+  2F: tipo 64 Bastao comprido (nao apareceu nas partidas; tiles 0x23ADD8); 16 usos (0x10)
+  30: tipo 64 Bastao comprido (nao apareceu nas partidas; tiles 0x23ADD8); 28 usos (0x1C)
+  31: tipo 64 Bastao comprido (nao apareceu nas partidas; tiles 0x23ADD8); 32 usos (0x20)
+  32: tipo 64 Bastao comprido (nao apareceu nas partidas; tiles 0x23ADD8); 44 usos (0x2C)
+  sorteio normal: nada item_maca nada item_frango item_dinheiro item_ouro item_maca nada item_1up item_dinheiro nada item_maca item_frango item_ouro nada item_maca
+  sorteio invertido: nada item_maca arma_katana item_frango item_dinheiro item_ouro arma_faca nada arma_cano arma_faca arma_katana item_maca arma_faca arma_taco arma_faca item_maca item_dinheiro nada item_frango item_dinheiro item_ouro arma_faca arma_bastao arma_katana arma_taco arma_faca arma_katana arma_cano arma_bastao nada item_dinheiro item_maca
+  arma preferida: Ash Katana, Shiva Katana, Dr. Zan Katana, Axel Stone Katana, Blaze Fielding Faca, Sammy (Eddie "Skate" Hunter) Cano, Victy (o canguru; "Roo" na versao ocidental) Katana

@@ -1,0 +1,23 @@
+efeito 37C  P-1 zumbindo
+dados 0x1C7832  canal FM3  duracao da sequencia 4800 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C7834  FA 26 C6               registro 26 = C6
+  1C7837  F0 00                  instrumento 0
+  1C7839  F1 11                  volume 17
+  1C783B  F5 17 00               repete_inicio
+  1C783E  F2 88 FF 00            desafinacao -120 0
+  1C7842  F5 0B 00               repete_inicio
+  1C7845  F2 14 00 01            desafinacao 20 1
+  1C7849  02 64                  nota E6 por 2 quadros
+  1C784B  82                     pausa de 2 quadros
+  1C784C  F6 3C 3C 0A 00         repete_fim 60 vezes
+  1C7851  F6 14 14 16 00         repete_fim 20 vezes
+  1C7856  00                     fim
+
+instrumento 0  (0x1C7857)  algoritmo 3  realimentacao 5
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   23  0  1 10 10  25  0   1  0  0
+  2   24  0 23 15 10  18  1   2  0  0
+  3   24  0 18  9 15  28  2   8  0  0
+  4   26 11  0 12  1   5  1   1  0  0

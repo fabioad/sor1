@@ -1,0 +1,35 @@
+{
+ "nome": "Logotipo SEGA (modos 00 e 02)",
+ "codigo": [
+  "0x003180-0x003346"
+ ],
+ "arte": [
+  {
+   "rom": "0x23A000",
+   "fim": "0x23A350",
+   "comprimido": 848,
+   "tamanho": 1568,
+   "destino": "0x0020",
+   "formato": "nemesis"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x23A350",
+   "largura": 12,
+   "altura": 4,
+   "destino": "VRAM 0xC61C",
+   "formato": "word por bloco"
+  }
+ ],
+ "paletas": [
+  {
+   "rom": "0x23A3EE",
+   "cores": {
+    "0": "000",
+    "1": "EEE"
+   }
+  }
+ ],
+ "sons": []
+}

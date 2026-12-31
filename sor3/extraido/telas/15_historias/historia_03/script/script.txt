@@ -1,0 +1,44 @@
+HISTORIA 3: DEPOIS DA FASE 4: A VERDADE DO DR. ZAN
+==================================================
+
+REGISTRO 0  0x24F260: script 0x24F43A, tiles 0x24F35A, mapas 0x24F364, paleta 0x24F370, tipo 12 (monta 0x4621A, anda 0x46F52)
+   retrato 020  fala  44: Zan, you know why they took / the general, don't you?
+   retrato 020  fala  45: How are they planning to use him / to bring harm to Wood Oak City?
+   retrato 120  fala  46: I don't know anything for certain.
+   retrato 020  fala  47: Is that really the truth?
+
+REGISTRO 1  0x24F272: script 0x24F44C, tiles 0x255A86, mapas 0x255AA0, paleta 0x255ACA, tipo 6 (monta 0x45E1C, anda 0x46882)
+   retrato 020  fala  48: Can you imagine another beam of / light engulfing Wood Oak City?
+   retrato 020  fala  49: A terrible radioactive beam!
+   retrato 040  fala  50: One which will cause the deaths / of untold thousands of people?
+   retrato 040  fala  51: Well? Is that the sort of truth / you would prefer to hear?!
+   retrato 150  fala  52: Well then... it's a war they want. 
+   retrato 150  fala  53: They are trying to start a war / between the Lima Nations,
+   retrato 150  fala  54: so that they can supply them / with Rakushin.
+   retrato 150  fala  55: Therefore, the general's opposition / to the war made him an obstacle.
+
+MEDIDO NO EMULADOR   3324 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  24 3 0 0
+        9  24 3 0 C
+       41  26 3 0 C
+     1056  26 3 1 C
+     1127  26 3 1 6
+     3198  20 3 1 6
+OBJETOS ANIMADOS     peca_10A_6185
+
+TILES (origem na ROM)
+  0x2515E8  2484 -> 3616 bytes, 113 tiles, nemesis, destino 0x00A2
+  0x255B18  3902 -> 7264 bytes, 227 tiles, nemesis, destino 0x00A2
+  0x256A56  607 -> 2560 bytes, 80 tiles, nemesis, destino 0x0185
+  0x256CB6  1651 -> 5856 bytes, 183 tiles, nemesis, destino 0x01D5
+
+MAPAS
+  0x255670  216 blocos, base 20A2  enigma, destino RAM FF1000
+  0x2580AC  304 blocos, base 20A2  enigma, destino RAM FF1000
+  0x258150  288 blocos, base 40A2  enigma, destino RAM FF1800
+  0x2581C6  336 blocos, base 21D5  enigma, destino RAM FF2000
+  0x2582A8  336 blocos, base 41D5  enigma, destino RAM FF2800
+
+SONS CITADOS NO CODIGO
+  379

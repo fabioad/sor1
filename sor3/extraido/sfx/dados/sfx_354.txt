@@ -1,0 +1,36 @@
+efeito 354  Signal: ataque
+dados 0x1C6C9B  canal FM3  duracao da sequencia 68 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C6C9D  F0 00                  instrumento 0
+  1C6C9F  FA 6E 00               registro 6E = 00
+  1C6CA2  FA 7E 00               registro 7E = 00
+  1C6CA5  FA 8E 0F               registro 8E = 0F
+  1C6CA8  F1 0F                  volume 15
+  1C6CAA  03 10                  nota C1 por 3 quadros
+  1C6CAC  83                     pausa de 3 quadros
+  1C6CAD  F5 09 00               repete_inicio
+  1C6CB0  03 10                  nota C1 por 3 quadros
+  1C6CB2  FD                     ligadura
+  1C6CB3  FB 01                  volume_relativo 1
+  1C6CB5  F6 01 04 08 00         repete_fim 4 vezes
+  1C6CBA  F5 09 00               repete_inicio
+  1C6CBD  01 10                  nota C1 por 1 quadros
+  1C6CBF  FD                     ligadura
+  1C6CC0  FB FF                  volume_relativo -1
+  1C6CC2  F6 01 04 08 00         repete_fim 4 vezes
+  1C6CC7  06 10                  nota C1 por 6 quadros
+  1C6CC9  FD                     ligadura
+  1C6CCA  F5 09 00               repete_inicio
+  1C6CCD  02 10                  nota C1 por 2 quadros
+  1C6CCF  82                     pausa de 2 quadros
+  1C6CD0  FB FF                  volume_relativo -1
+  1C6CD2  F6 01 0A 08 00         repete_fim 10 vezes
+  1C6CD7  00                     fim
+
+instrumento 0  (0x1C6CD8)  algoritmo 0  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  0  0   0  0  15  0  1
+  2   31  0  0  0  0   0  0  13  0  1
+  3   31  0  0  0  0   0  0  10  0  1
+  4   31 18 15  7 10  16  0   1  0  1

@@ -1,0 +1,24 @@
+BONUS DE FIM DE FASE (MODOS 2C E 2E)
+====================================
+
+ENTRADA   fim da ultima cena da fase (0x3826)
+SAIDA     modo 24, com a historia da fase (tabela 0x383E)
+ CLEAR BONUS, LEVEL BONUS e LIFE BONUS; com dois jogadores ha uma linha a mais.
+ $F516: bit 0 jogador 1 vivo, bit 1 jogador 2 vivo; decide o desenho de uma ou duas colunas.
+ Os bonus passam para o placar aos poucos, com o som 364; botao acelera.
+
+MEDIDO NO EMULADOR   318 quadros gravados em tela.gif
+
+TILES (origem na ROM)
+  0x23E4B8  1155 -> 2528 bytes, 79 tiles, nemesis, destino 0x3000
+  0x2841DA  4936 -> 9600 bytes, 300 tiles, nemesis, destino 0x0020
+  0x21DC96  8552 -> 13408 bytes, 419 tiles, nemesis, destino 0x3000
+  0x26CDB8  1142 -> 2144 bytes, 67 tiles, nemesis, destino 0xD6A0
+
+PALETAS
+  0x23E93C  16 cores
+  0x26D22E  16 cores
+  0x23E95C  8 cores
+
+SONS CITADOS NO CODIGO
+  364

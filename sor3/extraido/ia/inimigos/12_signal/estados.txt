@@ -1,0 +1,135 @@
+Signal / Ice / Angle (tipo 12) - maquina de estados
+Rotina: 0x279D8 (ponteiro em 0x22EB6); tabela de estados: 0x279EA, 20 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DECIDE E ANDA  (0x27C56)
+    Signal. Aproxima, agarra (1A) ou da carrinho (1E).
+    quadros vistos: 43754; duracao mediana 147 quadros; animacoes: 04 00 02
+    vai para: 04 (154x), 1E (43x), 06 (40x), 0A (33x), 0C (15x), 0E (12x), 1A (5x)
+    codigo: 1E 0C
+    sons: 354
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 +4, $4c -0.125
+    tempos (quadros): $d0=2, $d0=14
+
+04  ATINGIDO  (0x24208)
+    Levou golpe: toca o dano (10 ou 12), anda para tras e desconta a energia. Golpe que derruba leva a 0A ou 06; se foi agarrado, 0C; senao volta para 02. Rotina comum.
+    quadros vistos: 2468; duracao mediana 30 quadros; animacoes: 12 10
+    vai para: 06 (85x), 0A (55x), 02 (37x), 0C (6x), 1E (2x), 1A (1x)
+    codigo: 02 0C
+
+06  MORRENDO  (0x24096)
+    Ultimo golpe: voa para tras (14) com gravidade e bate no chao com o som 346, duas vezes (o segundo quique sobe 1,75). Depois vai para 08. Rotina comum.
+    quadros vistos: 3282; duracao mediana 62 quadros; animacoes: 14 16
+    vai para: 08 (131x)
+    codigo: 08
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75
+    tempos (quadros): $68=60, $68=100
+
+08  MORTO PISCANDO  (0x2402A)
+    Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 5263; duracao mediana 101 quadros; animacoes: 16
+    vai para: 02 (7x)
+    codigo: apaga o objeto
+
+0A  DERRUBADO  (0x24264)
+    Voa, quica, fica deitado e levanta (18). Se a energia acabou vai para 06. Rotina comum.
+    quadros vistos: 4399; duracao mediana 113 quadros; animacoes: 18 14 16 2C 26 2E
+    vai para: 02 (92x), 06 (7x), 0C (1x), 04 (1x)
+    codigo: 06 1E 20 02 3C
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75, $48 -6, $48 +1.5, $4c -3.5, $48 -0.5
+    tempos (quadros): $5c=60, $5c=30
+
+0C  AGARRADO DE FRENTE  (0x2481A)
+    Preso pelo jogador (0C). A posicao vem do jogador; cada joelhada desconta energia. Solta-se se o jogador larga, apanha ou o tempo acaba. Rotina comum.
+    quadros vistos: 179; duracao mediana 12 quadros; animacoes: 0C
+    vai para: 04 (15x), 10 (4x), 06 (2x), 02 (2x)
+    codigo: 10 02
+
+0E  AGARRADO POR TRAS  (0x248D0)
+    Igual a 0C, com o jogador as costas (0E). Rotina comum.
+    quadros vistos: 46; duracao mediana 6 quadros; animacoes: 0E 0C
+    vai para: 12 (9x), 04 (2x), 0C (1x), 02 (1x)
+    codigo: 02 12 10
+
+10  ARREMESSADO A  (0x2496A)
+    Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.
+    quadros vistos: 50; duracao mediana 31 quadros; animacoes: 2E
+    vai para: 0A (4x)
+    codigo: 0A
+
+12  ARREMESSADO B  (0x24C28)
+    Segunda forma do arremesso (para tras). Rotina comum.
+    quadros vistos: 98; duracao mediana 28 quadros; animacoes: 26 28 2C
+    vai para: 0A (8x), 06 (1x)
+    codigo: 0A
+
+14  ENTRADA  (0x27A3A)
+    Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.
+    codigo: 02 24 26
+    tempos (quadros): $30=8
+
+16  DESCE DE CIMA  (0x28238)
+    Entra pulando do alto (06).
+    codigo: 22
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -4
+
+18  SOCO  (0x24D7C)
+    Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    codigo: 02
+
+1A  AGARRA DE FRENTE  (0x28070)
+    Tenta segurar o jogador (08); se consegue, arremessa (20) com o grito 216.
+    quadros vistos: 32; duracao mediana 14 quadros; animacoes: 48 08
+    vai para: 20 (5x), 02 (1x)
+    codigo: 20 02
+    sons: 216
+
+1C  AGARRA POR TRAS  (0x28042)
+    Mesma ideia de 1A, pelas costas.
+    codigo: 10
+
+1E  CARRINHO  (0x28118)
+    Escorrega deitado (4C), som 354, derrubando.
+    quadros vistos: 920; duracao mediana 69 quadros; animacoes: 4C
+    vai para: 02 (27x), 04 (14x), 0A (3x), 0E (1x)
+    codigo: 28 02
+
+20  ARREMESSA  (0x280C8)
+    Joga o jogador por cima (48) e fica 30 quadros invencivel.
+    quadros vistos: 75; duracao mediana 37 quadros; animacoes: 48
+    vai para: 02 (5x)
+    codigo: 02
+    tempos (quadros): $5c=30
+
+22  CAI NO CHAO  (0x28290)
+    Termina o salto de entrada.
+    codigo: 02
+
+24  ESPERA O JOGADOR  (0x23FE6)
+    Parado, sem poder ser atingido, ate um jogador chegar a 96 px ou ate levar a camera; ai passa a 02. Rotina comum.
+    quadros vistos: 83; duracao mediana 38 quadros; animacoes: 00
+    vai para: 02 (7x)
+    codigo: 02
+    tempos (quadros): $d0=20
+
+26  ESPERA AGACHADO  (0x281C8)
+    Agachado (1C) ate o jogador chegar.
+    codigo: 02
+    tempos (quadros): $d0=20
+
+28  CAI NO BURACO  (0x24E54)
+    Cai no vazio: gravidade 0,25 ate 16 px por quadro, perde 1 de energia por quadro e some 64 px abaixo do chao. Rotina comum.
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c +16
+
+Taticas do estado 02 ($CE) vistas, em % do tempo: 2: 100%
+
+Parametros por nivel de IA: 0x27A9A, 32 bytes por nivel, niveis 0 a 10 (ver ../../parametros.txt).
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    4A.3: caixa 01 (   8, 40, -64, 32)  dano 4 derruba bit6
+    4C.2: caixa 02 ( -40, 40, -16, 16)  dano 4 derruba
+    4E.2: caixa 03 ( -48, 48, -68, 16)  dano 2

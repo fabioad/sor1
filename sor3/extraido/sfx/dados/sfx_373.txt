@@ -1,0 +1,24 @@
+efeito 373  sem uso encontrado
+dados 0x1C75B5  canal FM3  duracao da sequencia 4320 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C75B7  FA 26 C6               registro 26 = C6
+  1C75BA  F0 00                  instrumento 0
+  1C75BC  F1 02                  volume 2
+  1C75BE  F7 00 14 00 00         canal3_especial 0 20 0 0
+  1C75C3  F4 00 01 01 E2 FF FA   vibrato 0 1 1 -30 250
+  1C75CA  F5 08 00               repete_inicio
+  1C75CD  10 55                  nota F5 por 16 quadros
+  1C75CF  FB 01                  volume_relativo 1
+  1C75D1  F6 0F 0F 07 00         repete_fim 15 vezes
+  1C75D6  F5 06 00               repete_inicio
+  1C75D9  10 55                  nota F5 por 16 quadros
+  1C75DB  F6 FF FF 05 00         repete_fim 255 vezes
+  1C75E0  00                     fim
+
+instrumento 0  (0x1C75E1)  algoritmo 4  realimentacao 3
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   18 10  2  7  4  38  2   4  4  0
+  2   18  4  0  8  0  25  0   2  4  0
+  3   30  6  2  9  1  38  1  12  3  0
+  4   25  5  0  9  0   0  1   6  3  0

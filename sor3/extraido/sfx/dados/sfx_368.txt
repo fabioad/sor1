@@ -1,0 +1,28 @@
+efeito 368  elevador para
+dados 0x1C7211  canal FM3  duracao da sequencia 52 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C7213  F0 00                  instrumento 0
+  1C7215  F1 0F                  volume 15
+  1C7217  FA 5A 1F               registro 5A = 1F
+  1C721A  FA 5E 1F               registro 5E = 1F
+  1C721D  FA 8A 0F               registro 8A = 0F
+  1C7220  FA 8E 0F               registro 8E = 0F
+  1C7223  F4 00 01 01 18 00 04   vibrato 0 1 1 24 4
+  1C722A  F7 64 00 08 C8         canal3_especial 100 0 8 200
+  1C722F  F1 12                  volume 18
+  1C7231  F2 08 02 2B            desafinacao 520 43
+  1C7235  F5 0D 00               repete_inicio
+  1C7238  04 25                  nota F2 por 4 quadros
+  1C723A  FD                     ligadura
+  1C723B  FB FF                  volume_relativo -1
+  1C723D  F2 B0 FF 2B            desafinacao -80 43
+  1C7241  F6 01 0D 0C 00         repete_fim 13 vezes
+  1C7246  00                     fim
+
+instrumento 0  (0x1C7247)  algoritmo 7  realimentacao 0
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0 15  1   0  0   1  3  1
+  2   31  0  0 15  1   0  0   2  3  1
+  3   31  0  0 15  1   0  0   3  3  1
+  4   31  0  0 15  1   0  0   4  3  1

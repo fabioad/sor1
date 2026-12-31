@@ -1,0 +1,559 @@
+{
+ "id": "4C",
+ "nome": "Danch",
+ "rotina": "0x30598",
+ "tabela": "0x305AA",
+ "estados": [
+  {
+   "estado": "02",
+   "rom": "0x3075C",
+   "nome": "decide_e_anda",
+   "descricao": "Danch, o palhaco. Escolhe salto (1E), saltitos (20, 22), chicotada (16, 18) ou vai mandar na Victy (24).",
+   "comum": false,
+   "quadros_vistos": 1591,
+   "duracao_mediana": 8,
+   "transicoes_vistas": {
+    "20": 37,
+    "1E": 37,
+    "18": 6,
+    "16": 3,
+    "0A": 2,
+    "04": 2,
+    "24": 1
+   },
+   "transicoes_no_codigo": [
+    "16",
+    "18",
+    "24",
+    "1E"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "02",
+    "00",
+    "46",
+    "4A"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "48",
+    "4A",
+    "02",
+    "04"
+   ],
+   "sons": [],
+   "velocidades": {
+    "$54 +0": 0.0,
+    "$50 +0": 0.0,
+    "$48 -2.5": -2.5,
+    "$4c -5.5": -5.5
+   },
+   "tempos": [
+    "$d0=2",
+    "$d0=4",
+    "$d0=1"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x24208",
+   "nome": "atingido",
+   "descricao": "Levou golpe: toca o dano (10 ou 12), anda para tras e desconta a energia. Golpe que derruba leva a 0A ou 06; se foi agarrado, 0C; senao volta para 02. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 105,
+   "duracao_mediana": 21,
+   "transicoes_vistas": {
+    "0A": 4,
+    "02": 4,
+    "06": 1
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "0C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "12"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "0C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x30DD0",
+   "nome": "morrendo",
+   "descricao": "Avisa a Victy (byte $A9 do lugar $E100) que o dono caiu e segue a rotina comum.",
+   "comum": false,
+   "quadros_vistos": 97,
+   "duracao_mediana": 63,
+   "transicoes_vistas": {
+    "08": 4
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "14",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x2402A",
+   "nome": "morto_piscando",
+   "descricao": "Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 159,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": true,
+   "animacoes_vistas": [
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x24264",
+   "nome": "derrubado",
+   "descricao": "Voa, quica, fica deitado e levanta (18). Se a energia acabou vai para 06. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 1722,
+   "duracao_mediana": 167,
+   "transicoes_vistas": {
+    "02": 20,
+    "1E": 4,
+    "20": 1,
+    "16": 1
+   },
+   "transicoes_no_codigo": [
+    "06",
+    "1E",
+    "20",
+    "02",
+    "3C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "18",
+    "14",
+    "16"
+   ],
+   "animacoes_no_codigo": [
+    "16",
+    "1E",
+    "06",
+    "18",
+    "00",
+    "3A",
+    "50"
+   ],
+   "sons": [
+    "346"
+   ],
+   "velocidades": {
+    "$4c -1.75": -1.75,
+    "$48 -6": -6.0,
+    "$48 +1.5": 1.5,
+    "$4c -3.5": -3.5,
+    "$48 -0.5": -0.5
+   },
+   "tempos": [
+    "$5c=60",
+    "$5c=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x30DB4",
+   "nome": "agarrado_de_frente",
+   "descricao": "Zera a espera da Victy, que vem ajudar, e segue a rotina comum.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x30DC2",
+   "nome": "agarrado_por_tras",
+   "descricao": "Igual a 0C, pelas costas.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x2496A",
+   "nome": "arremessado_a",
+   "descricao": "Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x24C28",
+   "nome": "arremessado_b",
+   "descricao": "Segunda forma do arremesso (para tras). Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "14",
+   "rom": "0x305FA",
+   "nome": "entrada",
+   "descricao": "Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "02",
+    "26"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00",
+    "02"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$30=5"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "16",
+   "rom": "0x30BF2",
+   "nome": "chicotada",
+   "descricao": "Chicote esticado (48), dano 3 e 4.",
+   "comum": false,
+   "quadros_vistos": 87,
+   "duracao_mediana": 36,
+   "transicoes_vistas": {
+    "02": 4,
+    "04": 2,
+    "0A": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "48"
+   ],
+   "animacoes_no_codigo": [
+    "02"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "18",
+   "rom": "0x30ECE",
+   "nome": "chicotada_no_chao",
+   "descricao": "(4A) No fim cria outro objeto 4C no estado 28: o chicote estendido no chao, que derruba.",
+   "comum": false,
+   "quadros_vistos": 89,
+   "duracao_mediana": 40,
+   "transicoes_vistas": {
+    "02": 6
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "4A"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=70"
+   ],
+   "cria": [
+    "4C"
+   ]
+  },
+  {
+   "estado": "1A",
+   "rom": "0x30C2C",
+   "nome": "manda_na_victy",
+   "descricao": "Estala o chicote uma vez (4C, som 226): zera a espera da Victy, que ataca na hora.",
+   "comum": false,
+   "quadros_vistos": 1,
+   "duracao_mediana": 3,
+   "transicoes_vistas": {
+    "0A": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "4C"
+   ],
+   "animacoes_no_codigo": [
+    "02"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=60"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "1C",
+   "rom": "0x30C2C",
+   "nome": "manda_na_victy_duas_vezes",
+   "descricao": "Dois estalos (4E, som 226 em cada um).",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "02"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=60"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "1E",
+   "rom": "0x30D2E",
+   "nome": "salto",
+   "descricao": "(04) X 2,5 Z -5,5; na descida usa 1E.",
+   "comum": false,
+   "quadros_vistos": 852,
+   "duracao_mediana": 54,
+   "transicoes_vistas": {
+    "02": 20,
+    "0A": 17,
+    "06": 2,
+    "20": 1,
+    "16": 1,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "04",
+    "1E"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "1E"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "20",
+   "rom": "0x30B48",
+   "nome": "saltito_a",
+   "descricao": "Primeiro pulinho de danca (42), avancando.",
+   "comum": false,
+   "quadros_vistos": 360,
+   "duracao_mediana": 23,
+   "transicoes_vistas": {
+    "22": 37,
+    "04": 4,
+    "0A": 1,
+    "06": 1
+   },
+   "transicoes_no_codigo": [
+    "22"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "42"
+   ],
+   "animacoes_no_codigo": [
+    "44"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "22",
+   "rom": "0x30BA4",
+   "nome": "saltito_b",
+   "descricao": "Segundo pulinho (44); ao tocar o chao volta a decidir.",
+   "comum": false,
+   "quadros_vistos": 318,
+   "duracao_mediana": 21,
+   "transicoes_vistas": {
+    "02": 30,
+    "20": 4,
+    "16": 2,
+    "1E": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "44"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "24",
+   "rom": "0x30CBC",
+   "nome": "vai_ate_a_victy",
+   "descricao": "Corre ate ficar a 32 px da canguru e escolhe 1A ou 1C pela chance $FF.",
+   "comum": false,
+   "quadros_vistos": 5,
+   "duracao_mediana": 12,
+   "transicoes_vistas": {
+    "1A": 1
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "1A",
+    "1C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "02"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "4C",
+    "4E"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "26",
+   "rom": "0x23FE6",
+   "nome": "espera_o_jogador",
+   "descricao": "Parado, sem poder ser atingido, ate um jogador chegar a 96 px ou ate levar a camera; ai passa a 02. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "28",
+   "rom": "0x30FB8",
+   "nome": "chicote_no_chao",
+   "descricao": "Nao e o Danch: e o chicote (64), 14 quadros, dano 6, derruba.",
+   "comum": false,
+   "quadros_vistos": 33,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": true,
+   "animacoes_vistas": [
+    "64"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

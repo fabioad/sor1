@@ -1,0 +1,149 @@
+{
+ "id": "38E",
+ "dados": "0x1C7DAC",
+ "tipo": "FM",
+ "sequencia": [
+  {
+   "rom": "0x1C7DAE",
+   "bytes": "FA 26 C6",
+   "comando": "registro",
+   "args": [
+    38,
+    198
+   ]
+  },
+  {
+   "rom": "0x1C7DB1",
+   "bytes": "F7 00 64 C8 32",
+   "comando": "canal3_especial",
+   "args": [
+    0,
+    100,
+    200,
+    50
+   ]
+  },
+  {
+   "rom": "0x1C7DB6",
+   "bytes": "F0 00",
+   "comando": "instrumento",
+   "args": [
+    0
+   ]
+  },
+  {
+   "rom": "0x1C7DB8",
+   "bytes": "F1 10",
+   "comando": "volume",
+   "args": [
+    16
+   ]
+  },
+  {
+   "rom": "0x1C7DBA",
+   "bytes": "FA 6E 0F",
+   "comando": "registro",
+   "args": [
+    110,
+    15
+   ]
+  },
+  {
+   "rom": "0x1C7DBD",
+   "bytes": "FA 7E 0F",
+   "comando": "registro",
+   "args": [
+    126,
+    15
+   ]
+  },
+  {
+   "rom": "0x1C7DC0",
+   "bytes": "02 62",
+   "comando": "nota",
+   "args": [
+    2,
+    6,
+    2
+   ]
+  },
+  {
+   "rom": "0x1C7DC2",
+   "bytes": "24 5B",
+   "comando": "nota",
+   "args": [
+    36,
+    5,
+    11
+   ]
+  },
+  {
+   "rom": "0x1C7DC4",
+   "bytes": "00",
+   "comando": "fim",
+   "args": []
+  }
+ ],
+ "instrumentos": {
+  "0": {
+   "rom": "0x1C7DC5",
+   "algoritmo": 2,
+   "realimentacao": 4,
+   "operadores": [
+    {
+     "operador": 1,
+     "DT": 6,
+     "MUL": 0,
+     "TL": 48,
+     "KS": 0,
+     "AR": 31,
+     "AM": 0,
+     "DR": 18,
+     "SR": 4,
+     "SL": 2,
+     "RR": 8
+    },
+    {
+     "operador": 2,
+     "DT": 6,
+     "MUL": 6,
+     "TL": 10,
+     "KS": 2,
+     "AR": 31,
+     "AM": 0,
+     "DR": 18,
+     "SR": 7,
+     "SL": 4,
+     "RR": 7
+    },
+    {
+     "operador": 3,
+     "DT": 6,
+     "MUL": 0,
+     "TL": 48,
+     "KS": 0,
+     "AR": 31,
+     "AM": 0,
+     "DR": 5,
+     "SR": 6,
+     "SL": 1,
+     "RR": 7
+    },
+    {
+     "operador": 4,
+     "DT": 6,
+     "MUL": 1,
+     "TL": 4,
+     "KS": 0,
+     "AR": 31,
+     "AM": 0,
+     "DR": 13,
+     "SR": 7,
+     "SL": 5,
+     "RR": 7
+    }
+   ],
+   "bytes": "60 60 66 61 30 30 0A 04 1F 1F 9F 1F 12 05 12 0D 04 06 07 07 28 17 47 57 22"
+  }
+ }
+}

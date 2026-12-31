@@ -1,0 +1,24 @@
+efeito 382  alarme
+dados 0x1C79C8  canal FM3  duracao da sequencia sem fim (laco de 255 voltas ou mais)
+
+sequencia (endereco, bytes, comando)
+  1C79CA  FA 26 C6               registro 26 = C6
+  1C79CD  F0 00                  instrumento 0
+  1C79CF  F7 28 64 C8 32         canal3_especial 40 100 200 50
+  1C79D4  F5 15 00               repete_inicio
+  1C79D7  F5 0D 00               repete_inicio
+  1C79DA  F1 11                  volume 17
+  1C79DC  18 40                  nota C4 por 24 quadros
+  1C79DE  FB F6                  volume_relativo -10
+  1C79E0  18 40                  nota C4 por 24 quadros
+  1C79E2  8C                     pausa de 12 quadros
+  1C79E3  F6 FF FF 0C 00         repete_fim 255 vezes
+  1C79E8  F6 FF FF 14 00         repete_fim 255 vezes
+  1C79ED  00                     fim
+
+instrumento 0  (0x1C79EE)  algoritmo 0  realimentacao 0
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   20  5  0  9  0  40  0  10  7  0
+  2   20  8  0  9  0  55  0  10  0  0
+  3   13  2  0  9  0  20  0   1  3  0
+  4   14  8  0  9  0   0  0   1  3  0

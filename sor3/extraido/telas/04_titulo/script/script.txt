@@ -1,0 +1,31 @@
+TITULO BARE KNUCKLE III (MODOS 08 E 0A)
+=======================================
+
+ENTRADA   abertura, ou START durante o ciclo de atracao
+SAIDA     modo 18 (menu) com START; modo 3A (carta) depois de 300 quadros parado
+ESTADO    $F672, 4 passos, tabela em 0x13CB0
+ 13CB8 monta: tiles 22, 23 e 24 da tabela 0x22AC, mapa 0x2F7C4A (31x15, plano A) e 0x2F7C80
+       (19x32, plano B), paletas 0x2F8234 e 0x49134.
+ 13DB8 vozes do titulo em horas marcadas: tempos em 0x13DA4, numeros 200+n em 0x13DAE.
+       PRESS START BUTTON pisca pela linha 3 da paleta (contador $F6AA, 0x0C apaga e 0x18 acende).
+ 13ED0 e 13EEA fazem o reflexo correr pelo logotipo.
+SEGREDO   0x13C68: apertar START segurando CIMA + B no controle 1 liga $FF88EF e libera a
+          Victy (canguru) na selecao. Quem termina a luta contra ela tambem ganha (0x319A0).
+
+MEDIDO NO EMULADOR   344 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  A 8 0 4
+OBJETOS ANIMADOS     tipo_A0_0260
+
+TILES (origem na ROM)
+  0x2F0000  6360 -> 9152 bytes, 286 tiles, nemesis, destino 0x0020
+  0x2F18D8  1717 -> 7072 bytes, 221 tiles, nemesis, destino 0x3000
+  0x2F2276  2444 -> 4544 bytes, 142 tiles, nemesis, destino 0x4C00
+  0x2F2C02  6858 -> 12992 bytes, 406 tiles, nemesis, destino 0x0040
+  0x2F1F8E  744 -> 3296 bytes, 103 tiles, nemesis, destino 0x6000
+  0x26CDB8  1142 -> 2144 bytes, 67 tiles, nemesis, destino 0xD6A0
+  0x254D66  91 -> 128 bytes, 4 tiles, nemesis, destino 0x2800
+
+MAPAS
+  0x2F7C4A  465 blocos, base 0001  enigma, destino RAM FF0000
+  0x2F7C80  608 blocos, base 2180  enigma, destino RAM FF2000

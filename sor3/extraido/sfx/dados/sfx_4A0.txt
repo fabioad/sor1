@@ -1,0 +1,17 @@
+efeito 4A0  golpe comum no vazio
+dados 0x1C800D  canal PSG3 + ruido  duracao da sequencia 9 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C800D  F0 00                  envelope 0
+  1C800F  F7 01                  modo_ruido 1
+  1C8011  F8 00                  frequencia_ruido 0
+  1C8013  F1 0D                  volume 13
+  1C8015  F5 08 00               repete_inicio
+  1C8018  01 30                  nota C3 por 1 quadros
+  1C801A  FB 01                  volume_relativo 1
+  1C801C  F6 02 02 07 00         repete_fim 2 vezes
+  1C8021  F5 08 00               repete_inicio
+  1C8024  01 30                  nota C3 por 1 quadros
+  1C8026  FB FE                  volume_relativo -2
+  1C8028  F6 07 07 07 00         repete_fim 7 vezes
+  1C802D  00                     fim

@@ -1,0 +1,18 @@
+CODIGO DE CADA INTERPRETADOR
+
+Trechos copiados de ../../disasm/asm (la esta o programa inteiro). Os .md explicam o formato que cada um le.
+
+01_transicao_de_telas.asm     laco de modos, proxima cena, rotas          00364, 00400, 02202, 03810, 0392E
+02_cenas.asm                  carga e laco das cenas, camera              03346, 034D2, 320F8, 327CE, 32D0E, 32D58
+03_ondas_de_inimigos.asm      posicao e momento dos inimigos              49656
+04_objetos_e_estados.asm      lacos, despacho por tipo e estado           08B08, 11818, 22DF0, 22E92
+05_animacao_e_sprites.asm     relogio da animacao e sprites               22D5A, 02946, 02F80
+06_ia_da_cpu.asm              alvo, taticas, estados comuns               233D8, 23FE6, 49DDE
+07_som.asm                    fila e driver                               04184, 1A8000
+08_textos.asm                 dialogos e fonte                            33F2A, 24B6B2
+09_historias.asm              historias entre fases e finais              456BA
+10_colisao.asm                golpes                                      24FE0
+11_paletas_e_fades.asm        fades                                       021CA, 32512
+12_descompressores.asm        compressao                                  02424
+13_mapas_e_dma.asm            mapas e DMA                                 01EFA, 02212, 3220E
+14_jogadores.asm              comandos dos jogadores                      08B08, 08F32

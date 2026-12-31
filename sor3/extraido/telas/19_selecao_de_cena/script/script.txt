@@ -1,0 +1,24 @@
+SELECAO DE CENA ESCONDIDA (MODOS 10 E 12)
+=========================================
+
+ENTRADA   nenhuma: nenhuma instrucao da ROM grava 10 em $FB00. Foi aberta aqui escrevendo na RAM.
+SAIDA     modo 1C (opcoes) ou o jogo
+Tela de teste dos programadores: lista todas as cenas de cada round (tabela 0x4526E, registros de
+8 bytes) e entra na escolhida. E util para ver a estrutura do jogo: 8 rounds, com 3, 3, 3, 3, 8, 8, 5 e 4 cenas.
+
+MEDIDO NO EMULADOR   762 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  10
+       30  12
+
+TILES (origem na ROM)
+  0x26CDB8  1142 -> 2144 bytes, 67 tiles, nemesis, destino 0x0000
+  0x26B32C  4861 -> 8288 bytes, 259 tiles, nemesis, destino 0x0100
+  0x2841DA  4936 -> 9600 bytes, 300 tiles, nemesis, destino 0x0020
+  0x21DC96  8552 -> 13408 bytes, 419 tiles, nemesis, destino 0x3000
+
+MAPAS
+  0x26C886  1280 blocos, base 6100  enigma, destino RAM FF0000
+
+SONS CITADOS NO CODIGO
+  358 357

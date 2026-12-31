@@ -1,0 +1,125 @@
+Ash (tipo 3E) - maquina de estados
+Rotina: 0x1CE86 (ponteiro em 0x22F0E); tabela de estados: 0x1CE9E, 22 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DECIDE E ANDA  (0x1D13C)
+    Ash. Salta sobre o jogador (16, 1E) e agarra (1A). Sons 217.
+    quadros vistos: 928; duracao mediana 10 quadros; animacoes: 02 00 06 1A
+    vai para: 04 (22x), 1E (17x), 16 (13x), 1A (5x), 0A (4x), 06 (2x), 1C (1x)
+    sons: 217
+    tempos (quadros): $d0=4, $d0=40
+
+04  ATINGIDO  (0x21E70)
+    Dano com rotina propria (21E70).
+    quadros vistos: 242; duracao mediana 19 quadros; animacoes: 12
+    vai para: 02 (18x), 0A (8x), 06 (2x)
+    codigo: 02 0C
+
+06  MORRENDO  (0x1D6DC)
+    Rotina comum, com outra paleta.
+    quadros vistos: 109; duracao mediana 63 quadros; animacoes: 14 16
+    vai para: 08 (4x)
+
+08  CHORA E SOME  (0x1D96C)
+    Nao fica deitado: senta chorando (34, 36) e sai.
+    quadros vistos: 720; animacoes: 36 16 34
+
+0A  DERRUBADO  (0x24264)
+    Voa, quica, fica deitado e levanta (18). Se a energia acabou vai para 06. Rotina comum.
+    quadros vistos: 775; duracao mediana 105 quadros; animacoes: 14 18 16
+    vai para: 02 (11x), 1E (5x), 16 (1x), 04 (1x)
+    codigo: 06 1E 20 02 3C
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75, $48 -6, $48 +1.5, $4c -3.5, $48 -0.5
+    tempos (quadros): $5c=60, $5c=30
+
+0C  AGARRADO DE FRENTE  (0x2481A)
+    Preso pelo jogador (0C). A posicao vem do jogador; cada joelhada desconta energia. Solta-se se o jogador larga, apanha ou o tempo acaba. Rotina comum.
+    codigo: 10 02
+
+0E  AGARRADO POR TRAS  (0x248D0)
+    Igual a 0C, com o jogador as costas (0E). Rotina comum.
+    codigo: 02 12 10
+
+10  ARREMESSADO A  (0x2496A)
+    Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.
+    codigo: 0A
+
+12  ARREMESSADO B  (0x24C28)
+    Segunda forma do arremesso (para tras). Rotina comum.
+    codigo: 0A
+
+14  ENTRADA  (0x1CEF6)
+    Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.
+    codigo: 24
+    tempos (quadros): $30=4
+
+16  SALTO  (0x1D418)
+    Salta (04) Z -6.
+    quadros vistos: 939; duracao mediana 78 quadros; animacoes: 04
+    vai para: 18 (27x), 04 (5x), 0A (3x)
+    codigo: 18
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -6
+
+18  CAI DO SALTO  (0x1D5AE)
+    Pouso (3A), 4 quadros; emenda outro salto em mais da metade das vezes.
+    quadros vistos: 71; duracao mediana 4 quadros; animacoes: 3A
+    vai para: 02 (29x), 16 (17x), 0A (1x)
+    codigo: 02
+
+1A  AGARRA DE FRENTE  (0x1D5D0)
+    Segura (08) e bate (20).
+    quadros vistos: 41; duracao mediana 21 quadros; animacoes: 08
+    vai para: 20 (4x), 02 (1x)
+    codigo: 20 22
+
+1C  AGARRA POR TRAS  (0x1D5D0)
+    Segura (0A) e arremessa (22).
+    quadros vistos: 8; duracao mediana 21 quadros; animacoes: 0A
+    vai para: 22 (1x)
+    codigo: 20 22
+
+1E  SALTO COM ATAQUE  (0x1D506)
+    Salto X 3,5, Z -6,1 (38), com a caixa de golpe ligada.
+    quadros vistos: 785; duracao mediana 96 quadros; animacoes: 38
+    vai para: 18 (20x), 0A (2x)
+    codigo: 18
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -6.125, $48 +3.5
+
+20  BATE NO AGARRADO  (0x1D660)
+    Palmadas (4A).
+    quadros vistos: 113; duracao mediana 73 quadros; animacoes: 4A
+    vai para: 02 (4x)
+    codigo: 02
+
+22  ARREMESSA  (0x1D64A)
+    (48)
+    quadros vistos: 17; duracao mediana 41 quadros; animacoes: 48
+    vai para: 02 (1x)
+    codigo: 02
+
+24  FAZ POSE  (0x1D0E0)
+    Dancando (00) ate o jogador chegar.
+    quadros vistos: 1092; duracao mediana 904 quadros; animacoes: 00
+    vai para: 16 (4x)
+    tempos (quadros): $d2=4
+
+26  PAUSA  (0x1D6F4)
+    Rotina curta de apoio.
+
+28  PERSEGUE NA MOTO  (0x1D7DE)
+    Sobe na garupa e foge ou persegue.
+    codigo: 02 26 2C
+    tempos (quadros): $d0=60
+
+2A  NA MOTO  (0x1D90A)
+    Rotina curta de apoio.
+    codigo: 28
+
+2C  DESCE DA MOTO  (0x1D94A)
+    Rotina curta de apoio.
+    codigo: 02
+
+Parametros por nivel de IA: 0x1CF80, 32 bytes por nivel, niveis 0 a 5 (ver ../../parametros.txt).

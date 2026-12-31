@@ -1,0 +1,23 @@
+HISTORIAS (modos 24 e 26)
+
+Todas usam o mesmo interpretador (0x456BA monta, 0x4597C anda). $FF88EC escolhe a historia;
+a tabela de ponteiros esta em 0x24F13E e cada historia e uma lista de registros de 18 bytes:
+  script.l  tiles.l  mapas.l  paleta.l  tipo.w      fim da lista: FFFFFFFF
+O script e uma lista de pares (retrato e janela, numero da fala) ate FFFF. A fala troca com botao
+ou sozinha depois de 240 quadros; START pula a historia inteira.
+
+indice  registros  o que e
+   0     1          depois da fase 1 e historia comum
+   1     -          vazia: vai direto ao fim (a fase 2 usa este indice)
+   2     1          depois da fase 3
+   3     2          depois da fase 4: a verdade do Dr. Zan
+   4     1          depois da fase 5: o general
+   5     1          depois da fase 6, general salvo
+   6     1          fuga da base (final)
+   7     1          final com o Mr. X: END...!?
+   8     1          abertura: a cidade e o Rakushin
+   9     1          antes do round 1: a bomba
+  10     1          depois da fase 6, general nao salvo
+  11     1          abertura: Wood Oak City
+  12     4          creditos (STAFF)
+  13     1          THE END

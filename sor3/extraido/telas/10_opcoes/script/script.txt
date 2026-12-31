@@ -1,0 +1,48 @@
+OPCOES (MODOS 1C E 1E)
+======================
+
+ENTRADA   menu
+SAIDA     menu, por EXIT ou START
+ linha         variavel  valores
+ LEVEL         $FF08     2 EASY, 4 NORMAL, 6 HARD, 8 VERY HARD (0 VERY EASY existe na tabela 0xAA6, sem acesso)
+ PLAYERS       $FF0A     1 a 5 vidas; ate 9 com o segredo
+ BGM           $FF0C     0 a 36, toca 100 + tabela 0xC14
+ SE            $FF0E     0 a 103, toca 300 + tabela 0x17A4
+ VOICE         $FF10     0 a 41, toca 200 + tabela 0xE24 (os tres ultimos, 400 + n)
+ CONTROL       $FF12     desenho dos botoes A, B e C
+ ROUND SELECT  $FF2C     so com o segredo do menu
+INTERPRETADOR  $F620 e a linha atual; a tabela 0x962 da a rotina. Cada linha le o direcional por 0x1756
+               e salta por uma tabela propria: cima, baixo, esquerda, direita.
+SEGREDO        0xB00: na linha PLAYERS, segurar CIMA + A + B + C no controle 2 libera ate 9 vidas ($FF22).
+
+MEDIDO NO EMULADOR   396 quadros gravados em tela.gif
+
+TILES (origem na ROM)
+  0x26CDB8  1142 -> 2144 bytes, 67 tiles, nemesis, destino 0xD6A0
+  0x26B32C  4861 -> 8288 bytes, 259 tiles, nemesis, destino 0x3000
+  0x2F2276  2444 -> 4544 bytes, 142 tiles, nemesis, destino 0x4C00
+
+MAPAS
+  0x000864  8x1  word por bloco, destino VRAM 0x0000
+  0x00087A  9x1  word por bloco, destino VRAM 0xC428
+  0x000D06  3x1  word por bloco, destino VRAM 0xC62C
+  0x000DD6  2x1  word por bloco, destino VRAM 0xC72C
+  0x000ED2  5x1  word por bloco, destino VRAM 0xC82C
+  0x001198  7x1  word por bloco, destino VRAM 0xC192
+  0x001198  9x1  word por bloco, destino VRAM 0xC292
+  0x001198  9x1  word por bloco, destino VRAM 0xC392
+  0x001198  9x1  word por bloco, destino VRAM 0xC492
+  0x001312  7x1  word por bloco, destino VRAM 0xC1AC
+  0x001312  9x1  word por bloco, destino VRAM 0xC2AC
+  0x001312  9x1  word por bloco, destino VRAM 0xC3AC
+  0x001312  9x1  word por bloco, destino VRAM 0xC4AC
+  0x001312  9x1  word por bloco, destino VRAM 0xC5AC
+  0x001312  9x1  word por bloco, destino VRAM 0xC6AC
+  0x001312  9x1  word por bloco, destino VRAM 0xC7AC
+  0x001744  9x1  word por bloco, destino VRAM 0xC1B4
+
+PALETAS
+  0x000846  15 cores
+
+SONS CITADOS NO CODIGO
+  358 357

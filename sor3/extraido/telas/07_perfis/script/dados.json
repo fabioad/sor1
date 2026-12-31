@@ -1,0 +1,85 @@
+{
+ "nome": "Perfis dos personagens (modos 44 e 46)",
+ "codigo": [
+  "0x04AE3C-0x04B324"
+ ],
+ "arte": [
+  {
+   "rom": "0x275D50",
+   "fim": "0x27A7D9",
+   "comprimido": 19081,
+   "tamanho": 32096,
+   "destino": "0x0020",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x27088A",
+   "fim": "0x270BEF",
+   "comprimido": 869,
+   "tamanho": 2016,
+   "destino": "0xF800",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x270D3C",
+   "fim": "0x275A5C",
+   "comprimido": 19744,
+   "tamanho": 32288,
+   "destino": "0x0020",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x270BF0",
+   "fim": "0x270CFC",
+   "palavras": 1120,
+   "base": "87C0",
+   "destino": "RAM FF1000",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x270BF0",
+   "fim": "0x270CFC",
+   "palavras": 1120,
+   "base": "0114",
+   "destino": "RAM FF16C0",
+   "formato": "enigma"
+  }
+ ],
+ "paletas": [
+  {
+   "rom": "0x270D1C",
+   "cores": {
+    "0": "000",
+    "1": "EEE",
+    "2": "0A8",
+    "3": "C80",
+    "4": "AAA",
+    "5": "666",
+    "6": "00E",
+    "7": "EEE",
+    "8": "CC0",
+    "9": "6C8",
+    "10": "4A6",
+    "11": "860",
+    "12": "062",
+    "13": "040",
+    "14": "020",
+    "15": "284"
+   }
+  },
+  {
+   "rom": "0x27AA82",
+   "cores": {
+    "0": "026"
+   }
+  }
+ ],
+ "sons": [
+  "114",
+  "358",
+  "357"
+ ]
+}

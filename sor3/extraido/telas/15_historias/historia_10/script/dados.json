@@ -1,0 +1,56 @@
+{
+ "nome": "Historia 10: depois da fase 6, general nao salvo",
+ "codigo": [
+  "0x045B48-0x045BA6",
+  "0x046358-0x046450"
+ ],
+ "arte": [
+  {
+   "rom": "0x25411A",
+   "fim": "0x254D65",
+   "comprimido": 3147,
+   "tamanho": 4960,
+   "destino": "0x00A2",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x253B80",
+   "fim": "0x254119",
+   "comprimido": 1433,
+   "tamanho": 2688,
+   "destino": "0x013D",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x21DC96",
+   "fim": "0x21FDFE",
+   "comprimido": 8552,
+   "tamanho": 13408,
+   "destino": "0x3000",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x2556EC",
+   "fim": "0x255730",
+   "palavras": 216,
+   "base": "213D",
+   "destino": "RAM FF1000",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x255730",
+   "fim": "0x255754",
+   "palavras": 216,
+   "base": "40A2",
+   "destino": "RAM FF1800",
+   "formato": "enigma"
+  }
+ ],
+ "paletas": [],
+ "sons": [
+  "388"
+ ]
+}

@@ -1,0 +1,30 @@
+efeito 38A  patins do Sammy; Victy
+dados 0x1C7C2D  canal FM3  duracao da sequencia 48 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C7C2F  FA 26 C6               registro 26 = C6
+  1C7C32  F7 00 C8 32 64         canal3_especial 0 200 50 100
+  1C7C37  F1 0D                  volume 13
+  1C7C39  F3 25                  quantizacao 37
+  1C7C3B  F0 00                  instrumento 0
+  1C7C3D  F1 09                  volume 9
+  1C7C3F  F5 09 00               repete_inicio
+  1C7C42  01 20                  nota C2 por 1 quadros
+  1C7C44  FD                     ligadura
+  1C7C45  FB 01                  volume_relativo 1
+  1C7C47  F6 06 06 08 00         repete_fim 6 vezes
+  1C7C4C  0C 20                  nota C2 por 12 quadros
+  1C7C4E  FD                     ligadura
+  1C7C4F  F5 09 00               repete_inicio
+  1C7C52  02 20                  nota C2 por 2 quadros
+  1C7C54  FD                     ligadura
+  1C7C55  FB FF                  volume_relativo -1
+  1C7C57  F6 0F 0F 08 00         repete_fim 15 vezes
+  1C7C5C  00                     fim
+
+instrumento 0  (0x1C7C5D)  algoritmo 3  realimentacao 6
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   23  0  1 10 10   7  0   1  0  0
+  2   24  0 23 15 10  18  1   2  0  0
+  3   24  0 18  9 15  36  2   2  0  0
+  4   26 11  0 12  1   5  1   1  0  0

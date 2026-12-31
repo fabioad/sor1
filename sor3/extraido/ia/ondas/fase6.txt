@@ -1,0 +1,99 @@
+FASE 6: posicao dos inimigos, por onda
+
+Cabecalho da cena na tabela 0x22A800; leitor 0x498FC (um registro de 0x1A bytes por inimigo).
+x,y = posicao no mapa; "cam" = relativo a camera quando o bit 0 dos sinais esta ligado. Vida em pontos (52 = uma barra). Nivel = agressividade inicial ($DF).
+
+== cena 6.0 (cabecalho 0x22ACFC) ==
+  tiles: 0x26F6CC -> VRAM F800; paleta 0x231D7E na linha 1
+  quatro areas, com listas em 0x22B014 (rotina 0x4A06C); a area atual esta em $FF8894
+  onda 1 (0x0505E0, 7 itens):
+    0505E2 FE -             30511,11  vida   5           nivel 5 IA 05  entra quando restam no maximo 67 inimigos; depois de 17461 quadros; dificuldade minima 5 (acima de VERY HARD, nunca acontece)
+    0505FC 00 -              0,21572  vida   0           nivel 0 IA 43  entra quando a camera chega perto do X; dificuldade minima 68 (acima de VERY HARD, nunca acontece)
+    050616 00 -         cam+23323,-17476  vida -69+60 barras nivel 0 IA 1B  usa vaga de chefe (0x4A2A8); entra quando a camera chega perto do X; depois de 48060 quadros
+    050630 198 ????????  cam-13381,17490  vida -69+204 barras nivel 2 IA B1  usa vaga de chefe (0x4A2A8); entra quando restam no maximo 85 inimigos; depois de 21538 quadros; so com dois jogadores; dificuldade minima 177 (acima de VERY HARD, nunca acontece)
+    05064A 58 -           8908,24405  vida  82+68 barras nivel 2 IA 45  entra quando a camera chega perto do X; depois de 8194 quadros; dificuldade minima 69 (acima de VERY HARD, nunca acontece)
+    050664 00 -              20992,0  vida -86           nivel 0 IA 0A  entra quando a camera chega perto do X; dificuldade minima 10 (acima de VERY HARD, nunca acontece)
+    05067E B6 ????????  cam-17204,-13385  vida -52+187 barras nivel 11 IA 22  usa vaga de chefe (0x4A2A8); entra sem esperar; depois de 11451 quadros; dificuldade minima 245 (acima de VERY HARD, nunca acontece)
+
+== cena 6.1 (cabecalho 0x22AD20) ==
+  tiles: 0x2151EE -> VRAM 3000, 0x26E576 -> VRAM F800; paleta 0x231E6E na linha 1
+  presentes no inicio (0x22F62E):
+    22F630 18 P-1            128,192  vida  40           nivel 2 IA 02  entra quando a camera chega perto do X
+    22F64A 18 P-1            192,192  vida  40           nivel 3 IA 02  entra quando a camera chega perto do X
+    22F664 18 P-3            256,160  vida  32+1 barras  nivel 4 IA 05  entra quando a camera chega perto do X
+
+== cena 6.2 (cabecalho 0x22AD4C) ==
+  tiles: 0x204306 -> VRAM 3000, 0x26E576 -> VRAM F800; paleta 0x232120 na linha 1
+  presentes no inicio (0x22F682):
+    22F684 22 MIFUNE          64,160  vida  12           nivel 2 IA 01  entra quando a camera chega perto do X
+    22F69E 22 MIFUNE         128,192  vida  12           nivel 2 IA 01  entra quando a camera chega perto do X; dificuldade minima 2 (NORMAL)
+    22F6B8 26 CHIBA          192,192  vida  52           nivel 7 IA 01  entra quando a camera chega perto do X
+    22F6D2 24 KOSUGI         160,176  vida  40           nivel 5 IA 01  entra quando a camera chega perto do X; dificuldade minima 2 (NORMAL)
+
+== cena 6.3 (cabecalho 0x22AD78) ==
+  tiles: 0x200000 -> VRAM 3000, 0x26E576 -> VRAM F800; paleta 0x231D42 na linha 1
+  presentes no inicio (0x22F6F0):
+    22F6F2 10 DONOVAN         96,128  vida  40           nivel 4 IA 0C  usa vaga de chefe (0x4A2A8); entra quando a camera chega perto do X
+    22F70C 0E GALSIA         128,160  vida  40           nivel 4 IA 0C  entra quando a camera chega perto do X
+    22F726 10 DONOVAN        160,160  vida  40           nivel 4 IA 0C  entra quando a camera chega perto do X
+    22F740 0E GALSIA         192,128  vida  40           nivel 4 IA 0C  entra quando a camera chega perto do X
+    22F75A 10 DONOVAN        224,128  vida  40           nivel 4 IA 0C  entra quando a camera chega perto do X
+    22F774 0E GALSIA         256,160  vida  40           nivel 4 IA 0C  entra quando a camera chega perto do X
+
+== cena 6.4 (cabecalho 0x22ADA4) ==
+  tiles: 0x200000 -> VRAM 3000, 0x21ADB0 -> VRAM 64E0, 0x26E576 -> VRAM F800; paleta 0x231D06 na linha 1
+  presentes no inicio (0x22F834):
+    22F836 16 HEART           96,128  vida   4+1 barras  nivel 5 IA 00  entra quando a camera chega perto do X
+    22F850 16 BIG BEN        128,160  vida  16+1 barras  nivel 8 IA 00  entra quando a camera chega perto do X
+    22F86A 16 HEART          160,160  vida   4+1 barras  nivel 5 IA 00  entra quando a camera chega perto do X; dificuldade minima 4 (VERY HARD)
+  onda 1 (0x22F796, 6 itens):
+    22F798 10 FERNAND     cam+80,224  vida  32           nivel 4 IA 08  entra quando restam no maximo 2 inimigos
+    22F7B2 10 FERNAND    cam+240,224  vida  32           nivel 4 IA 08  entra quando restam no maximo 2 inimigos; dificuldade minima 2 (NORMAL)
+    22F7CC 0E CARLOS      cam+80,224  vida  32           nivel 5 IA 08  entra quando restam no maximo 2 inimigos; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    22F7E6 0E CARLOS     cam+240,224  vida  32           nivel 5 IA 08  entra quando restam no maximo 2 inimigos
+    22F800 10 Z           cam+80,224  vida   4+1 barras  nivel 8 IA 08  entra quando restam no maximo 2 inimigos; dificuldade minima 3 (HARD)
+    22F81A 16 HEART      cam+240,224  vida  44           nivel 5 IA 03  entra quando restam no maximo 2 inimigos; dificuldade minima 4 (VERY HARD)
+
+== cena 6.5 (cabecalho 0x22ADD8) ==
+  tiles: 0x20E8AC -> VRAM 3000, 0x225996 -> VRAM 64E0, 0x26E576 -> VRAM F800; paleta 0x23226A na linha 1
+  presentes no inicio (0x22F910):
+    22F912 30 DRAGON          96,128  vida  32           nivel 6 IA 00  entra quando a camera chega perto do X
+    22F92C 1C ELECTRA        128,160  vida  32           nivel 2 IA 00  entra quando a camera chega perto do X; dificuldade minima 2 (NORMAL)
+    22F946 1C ELECTRA        160,160  vida  32           nivel 2 IA 00  entra quando a camera chega perto do X; dificuldade minima 2 (NORMAL)
+    22F960 1C THUNDRA        192,128  vida  52           nivel 5 IA 00  entra quando a camera chega perto do X
+  onda 1 (0x22F88C, 5 itens):
+    22F88E 30 DRAGON      cam-32,216  vida  24           nivel 4 IA 01  entra quando restam no maximo 2 inimigos
+    22F8A8 30 DRAGON      cam-32,160  vida  24           nivel 5 IA 01  entra quando restam no maximo 2 inimigos; dificuldade minima 3 (HARD)
+    22F8C2 30 DRAGON      cam-32,216  vida  24           nivel 5 IA 01  entra quando restam no maximo 2 inimigos; so com dois jogadores
+    22F8DC 30 DRAGON      cam-32,200  vida  24           nivel 6 IA 01  entra quando restam no maximo 2 inimigos
+    22F8F6 1C GLORIA      cam-32,216  vida  12+1 barras  nivel 6 IA 01  entra quando restam no maximo 2 inimigos; dificuldade minima 4 (VERY HARD)
+
+== cena 6.6 (cabecalho 0x22AE0C) ==
+  tiles: 0x200000 -> VRAM 3000, 0x21ADB0 -> VRAM 64E0, 0x26F6CC -> VRAM F800; paleta 0x231C8E na linha 1
+
+== cena 6.7 (cabecalho 0x22AE40) ==
+  tiles: 0x13F400 -> VRAM 3000, 0x14FFB6 -> VRAM 6340, 0x13FBD6 -> VRAM 4000, 0x14806C -> VRAM 9460, 0x26F6CC -> VRAM F800; paleta 0x231C34 na linha 1
+  onda 1 (0x22F986, 23 itens):
+    22F988 44 JET            600,184  vida  48+1 barras  nivel 5 IA 00  usa vaga de chefe (0x4A2A8); entra quando a camera chega perto do X; depois de 40 quadros
+    22F9A2 46 ROCKET         600,160  vida  28           nivel 7 IA 00  entra quando a camera chega perto do X; depois de 40 quadros
+    22F9BC 46 ROCKET         600,208  vida  28           nivel 7 IA 00  entra quando a camera chega perto do X; depois de 40 quadros
+    22F9D6 46 ROCKET         480,176  vida  16           nivel 2 IA 01  entra quando restam no maximo 3 inimigos; depois de 60 quadros
+    22F9F0 46 ROCKET         512,208  vida  16           nivel 2 IA 02  entra quando restam no maximo 4 inimigos; depois de 60 quadros; so com dois jogadores
+    22FA0A 46 ROCKET         480,176  vida  16           nivel 2 IA 01  entra quando restam no maximo 3 inimigos; depois de 60 quadros; so com dois jogadores
+    22FA24 46 ROCKET         512,208  vida  16           nivel 2 IA 02  entra quando restam no maximo 4 inimigos; depois de 60 quadros
+    22FA3E 46 ROCKET         480,176  vida  16           nivel 2 IA 01  entra quando restam no maximo 3 inimigos; depois de 60 quadros
+    22FA58 46 ROCKET         512,208  vida  16           nivel 2 IA 02  entra quando restam no maximo 4 inimigos; depois de 60 quadros; so com dois jogadores
+    22FA72 46 ROCKET         480,176  vida  16           nivel 2 IA 01  entra quando restam no maximo 3 inimigos; depois de 60 quadros; so com dois jogadores
+    22FA8C 46 ROCKET         512,208  vida  16           nivel 2 IA 02  entra quando restam no maximo 4 inimigos; depois de 60 quadros
+    22FAA6 46 ROCKET         480,176  vida  16           nivel 2 IA 01  entra quando restam no maximo 3 inimigos; depois de 60 quadros
+    22FAC0 46 ROCKET         512,208  vida  16           nivel 2 IA 02  entra quando restam no maximo 4 inimigos; depois de 60 quadros; so com dois jogadores
+    22FADA 46 ROCKET         480,176  vida  16           nivel 2 IA 01  entra quando restam no maximo 3 inimigos; depois de 60 quadros; so com dois jogadores
+    22FAF4 46 ROCKET         512,208  vida  16           nivel 2 IA 02  entra quando restam no maximo 4 inimigos; depois de 60 quadros
+    22FB0E 46 ROCKET         480,176  vida  16           nivel 2 IA 01  entra quando restam no maximo 3 inimigos; depois de 60 quadros
+    22FB28 46 ROCKET         512,208  vida  16           nivel 2 IA 02  entra quando restam no maximo 4 inimigos; depois de 60 quadros; so com dois jogadores
+    22FB42 46 ROCKET         480,176  vida  16           nivel 2 IA 01  entra quando restam no maximo 3 inimigos; depois de 60 quadros; so com dois jogadores
+    22FB5C 46 ROCKET         512,208  vida  16           nivel 2 IA 02  entra quando restam no maximo 4 inimigos; depois de 60 quadros
+    22FB76 46 ROCKET         480,176  vida  16           nivel 2 IA 01  entra quando restam no maximo 3 inimigos; depois de 60 quadros
+    22FB90 46 ROCKET         512,208  vida  16           nivel 2 IA 02  entra quando restam no maximo 4 inimigos; depois de 60 quadros; so com dois jogadores
+    22FBAA 46 ROCKET         480,176  vida  16           nivel 2 IA 01  entra quando restam no maximo 3 inimigos; depois de 60 quadros; so com dois jogadores
+    22FBC4 46 ROCKET         512,208  vida  16           nivel 2 IA 02  entra quando restam no maximo 4 inimigos; depois de 60 quadros

@@ -1,0 +1,248 @@
+Mifune / Kosugi / Chiba (tipo 22) - maquina de estados
+Rotina: 0x2CAD4 (ponteiro em 0x22ED6); tabela de estados: 0x2CAF6, 39 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Mesmo codigo de: ninja, tipo 24, ninja, tipo 26.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DECIDE E ANDA  (0x2CF76)
+    Ninja. O mais usado e o salto mortal (2A): em cada partida medida ele saltou mais do que andou.
+    quadros vistos: 44302; duracao mediana 50 quadros; animacoes: 04 00 02 62
+    vai para: 2A (1161x), 04 (180x), 4E (63x), 06 (53x), 0A (42x), 34 (29x), 1A (20x), 0C (20x)
+
+04  ATINGIDO  (0x24208)
+    Levou golpe: toca o dano (10 ou 12), anda para tras e desconta a energia. Golpe que derruba leva a 0A ou 06; se foi agarrado, 0C; senao volta para 02. Rotina comum.
+    quadros vistos: 3003; duracao mediana 30 quadros; animacoes: 12 10
+    vai para: 06 (98x), 0A (78x), 02 (44x), 0C (5x), 4E (2x), 34 (2x), 1A (1x)
+    codigo: 02 0C
+
+06  MORRENDO  (0x24096)
+    Ultimo golpe: voa para tras (14) com gravidade e bate no chao com o som 346, duas vezes (o segundo quique sobe 1,75). Depois vai para 08. Rotina comum.
+    quadros vistos: 4722; duracao mediana 62 quadros; animacoes: 14 16
+    vai para: 08 (198x)
+    codigo: 08
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75
+    tempos (quadros): $68=60, $68=100
+
+08  MORTO PISCANDO  (0x2402A)
+    Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 7920; duracao mediana 100 quadros; animacoes: 16
+    vai para: 02 (1x)
+    codigo: apaga o objeto
+
+0A  DERRUBADO  (0x24264)
+    Voa, quica, fica deitado e levanta (18). Se a energia acabou vai para 06. Rotina comum.
+    quadros vistos: 7578; duracao mediana 83 quadros; animacoes: 14 16 18 30 2C 2A
+    vai para: 02 (186x), 2A (13x), 06 (12x), 34 (7x), 1A (6x), 04 (5x), 4E (1x), 0E (1x)
+    codigo: 06 1E 20 02 3C
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75, $48 -6, $48 +1.5, $4c -3.5, $48 -0.5
+    tempos (quadros): $5c=60, $5c=30
+
+0C  AGARRADO DE FRENTE  (0x2481A)
+    Preso pelo jogador (0C). A posicao vem do jogador; cada joelhada desconta energia. Solta-se se o jogador larga, apanha ou o tempo acaba. Rotina comum.
+    quadros vistos: 179; duracao mediana 12 quadros; animacoes: 0C
+    vai para: 04 (11x), 10 (10x), 06 (5x), 0E (1x), 0A (1x), 02 (1x)
+    codigo: 10 02
+
+0E  AGARRADO POR TRAS  (0x248D0)
+    Igual a 0C, com o jogador as costas (0E). Rotina comum.
+    quadros vistos: 76; duracao mediana 6 quadros; animacoes: 0E 0C
+    vai para: 12 (13x), 02 (3x), 0C (2x), 04 (2x), 06 (1x)
+    codigo: 02 12 10
+
+10  ARREMESSADO A  (0x2496A)
+    Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.
+    quadros vistos: 102; duracao mediana 24 quadros; animacoes: 2A 2E
+    vai para: 0A (5x), 06 (5x)
+    codigo: 0A
+
+12  ARREMESSADO B  (0x24C28)
+    Segunda forma do arremesso (para tras). Rotina comum.
+    quadros vistos: 114; duracao mediana 20 quadros; animacoes: 30 28 2C 26
+    vai para: 0A (12x), 06 (1x)
+    codigo: 0A
+
+14  ENTRADA  (0x2CBB4)
+    Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.
+    quadros vistos: 36; duracao mediana 2 quadros; animacoes: 00
+    vai para: 22 (22x), 02 (14x)
+    codigo: 02 46 48 4C 22 24
+    tempos (quadros): $30=8
+
+16  SOCO  (0x24D7C)
+    Soco (52). Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    quadros vistos: 84; duracao mediana 13 quadros; animacoes: 52
+    vai para: 02 (12x), 04 (4x), 0A (2x)
+    codigo: 02
+
+18  GOLPE GIRATORIO  (0x24D7C)
+    Golpe com rastro em lua (54). Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    quadros vistos: 48; duracao mediana 16 quadros; animacoes: 54
+    vai para: 04 (4x), 02 (2x)
+    codigo: 02
+
+1A  AGARRA DE FRENTE  (0x2DD2A)
+    Segura (08) e arremessa (1E), som 214.
+    quadros vistos: 146; duracao mediana 14 quadros; animacoes: 08
+    vai para: 1E (24x), 02 (4x)
+    codigo: 1E 02
+    sons: 214
+
+1C  AGARRA POR TRAS  (0x2DCFC)
+    Agarra pelas costas.
+    codigo: 10
+
+1E  ARREMESSA  (0x2DDC4)
+    Joga o jogador (48), 30 quadros invencivel.
+    quadros vistos: 735; duracao mediana 76 quadros; animacoes: 48
+    vai para: 02 (23x), 4E (1x)
+    codigo: 02
+    tempos (quadros): $5c=30
+
+20  ARREMESSA KUNAI  (0x2DE16)
+    Kunai (4C): cria o objeto 88, grito 216.
+    quadros vistos: 16; duracao mediana 42 quadros; animacoes: 4C
+    vai para: 02 (1x)
+    codigo: 02
+    sons: 216
+    cria objetos: 88
+
+22  PENDURADO  (0x2E612)
+    Preso no teto ou na corda (46) ate o jogador passar.
+    quadros vistos: 1333; duracao mediana 152 quadros; animacoes: 46
+    vai para: 2E (22x)
+    codigo: 2E
+
+24  ESCORREGA DA CORDA  (0x2E64A)
+    Entra em salto X 0,75, Z -8.
+    codigo: 2E
+    sons: 214
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 +0.75, $4c -8
+
+26  PENDURADO B  (0x2E612)
+    Mesma rotina de 22.
+    codigo: 2E
+
+28  PENDURADO C  (0x2E612)
+    Mesma rotina de 22.
+    codigo: 2E
+
+2A  PREPARA O SALTO  (0x2DF16)
+    Agacha (06) e dispara: X 3, Z -7 (som 341).
+    quadros vistos: 2764; duracao mediana 5 quadros; animacoes: 06
+    vai para: 2C (1382x), 30 (3x), 04 (1x)
+    codigo: 2C
+    sons: 341
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 +3, $4c -7
+
+2C  GIRANDO NO AR  (0x2DF74)
+    Gira em bola (66). Perto do alvo abre a voadora (30).
+    quadros vistos: 21351; duracao mediana 39 quadros; animacoes: 66
+    vai para: 2E (1241x), 30 (145x), 0A (35x), 06 (7x), 04 (1x)
+    codigo: 2E 30
+    sons: 342 214
+
+2E  CAI EM PE  (0x2E00C)
+    Agacha ao cair (06), 5 quadros; 1 vez em 8 salta de novo.
+    quadros vistos: 2977; duracao mediana 5 quadros; animacoes: 06
+    vai para: 02 (1261x), 2A (165x), 4E (30x), 04 (10x), 0A (6x), 34 (5x), 0E (2x), 0C (2x)
+    codigo: 02
+
+30  VOADORA  (0x2E024)
+    Chute no ar (56).
+    quadros vistos: 718; duracao mediana 7 quadros; animacoes: 56
+    vai para: 2E (124x), 0A (27x), 06 (6x)
+    codigo: 2E
+
+32  RASTEIRA  (0x24D7C)
+    Rasteira agachado (4E). Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    quadros vistos: 200; duracao mediana 36 quadros; animacoes: 4E
+    vai para: 02 (12x), 04 (3x), 06 (1x)
+    codigo: 02
+
+34  SALTA E JOGA KUNAIS  (0x2E072)
+    Salta Z -9 (50) soltando kunais para baixo.
+    quadros vistos: 894; duracao mediana 54 quadros; animacoes: 50
+    vai para: 0A (19x), 02 (13x), 06 (7x), 04 (5x), 2A (2x)
+    codigo: 02
+    sons: 216
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -9
+
+36  SOMBRA  (0x2E1D8)
+    Copia atrasada do ninja (62): segue as posicoes antigas.
+    quadros vistos: 1846; animacoes: 62
+    codigo: apaga o objeto
+
+38  GOLPE COM KATANA  (0x24D7C)
+    Corte (5A). Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    codigo: 02
+
+3A  PREPARA GIRO  (0x2E23A)
+    Agacha (1C).
+    codigo: 3C
+    sons: 216
+
+3C  GIRO COM KATANA  (0x2E274)
+    Investida girando em bola (4A), som 340.
+    codigo: 3E
+    sons: 340
+
+3E  PARA O GIRO  (0x2E2EA)
+    Volta a ficar em pe (1C).
+    codigo: 02
+
+40  GOLPE COM KUNAI A  (0x24D7C)
+    (5C) Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    codigo: 02
+
+42  GOLPE COM KUNAI B  (0x24D7C)
+    (5E) Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    codigo: 02
+
+44  GOLPE COM KUNAI C  (0x24D7C)
+    (60) Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    codigo: 02
+
+46  ESPERA O JOGADOR  (0x23FE6)
+    Parado, sem poder ser atingido, ate um jogador chegar a 96 px ou ate levar a camera; ai passa a 02. Rotina comum.
+    codigo: 02
+    tempos (quadros): $d0=20
+
+48  PRESO NA CORDA  (0x2E302)
+    Rotina curta de apoio.
+
+4A  LEVANTA DO GIRO  (0x2E350)
+    Animacao curta (18) antes de decidir.
+    codigo: 02
+
+4C  SOLTA SE  (0x2E322)
+    Larga o teto e cai girando (2C).
+    codigo: 2C
+
+4E  SOBE NA CORDA  (0x2E49A)
+    Agarra a corda (46), some para cima e volta caindo sobre o jogador.
+    quadros vistos: 3416; duracao mediana 82 quadros; animacoes: 46 66 06
+    vai para: 2E (102x)
+
+Taticas do estado 02 ($CE) vistas, em % do tempo: 2: 67%, 4: 3%, A: 4%, 14: 26%, 1A: 1%
+
+Parametros por nivel de IA: 0x2CC42, 32 bytes por nivel, niveis 0 a 10 (ver ../../parametros.txt).
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    4A.0: caixa 01 ( -20, 40, -28, 28)  dano 8 derruba
+    4A.1: caixa 01 ( -20, 40, -28, 28)  dano 8 derruba
+    4A.2: caixa 01 ( -20, 40, -28, 28)  dano 8 derruba
+    4A.3: caixa 01 ( -20, 40, -28, 28)  dano 8 derruba
+    4E.2: caixa 04 ( -64, 56, -16, 16)  dano 4 derruba
+    52.1: caixa 02 ( -48, 32, -64, 16)  dano 2
+    54.3: caixa 03 ( -48, 24, -56, 24)  dano 2 derruba
+    56.1: caixa 05 ( -40, 16, -36, 24)  dano 2 derruba
+    58.0: caixa 01 ( -20, 40, -28, 28)  dano 4 derruba
+    58.1: caixa 01 ( -20, 40, -28, 28)  dano 4 derruba
+    60.2: caixa 04 ( -64, 56, -16, 16)  dano 4 derruba
+    66.0: caixa 01 ( -20, 40, -28, 28)  dano 4
+    66.1: caixa 01 ( -20, 40, -28, 28)  dano 4
+    66.2: caixa 01 ( -20, 40, -28, 28)  dano 4
+    66.3: caixa 01 ( -20, 40, -28, 28)  dano 4

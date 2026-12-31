@@ -1,0 +1,147 @@
+{
+ "id": "342",
+ "dados": "0x1C67B9",
+ "tipo": "FM",
+ "sequencia": [
+  {
+   "rom": "0x1C67BB",
+   "bytes": "F0 00",
+   "comando": "instrumento",
+   "args": [
+    0
+   ]
+  },
+  {
+   "rom": "0x1C67BD",
+   "bytes": "F7 64 00 00 64",
+   "comando": "canal3_especial",
+   "args": [
+    100,
+    0,
+    0,
+    100
+   ]
+  },
+  {
+   "rom": "0x1C67C2",
+   "bytes": "FA 46 0A",
+   "comando": "registro",
+   "args": [
+    70,
+    10
+   ]
+  },
+  {
+   "rom": "0x1C67C5",
+   "bytes": "F1 11",
+   "comando": "volume",
+   "args": [
+    17
+   ]
+  },
+  {
+   "rom": "0x1C67C7",
+   "bytes": "01 20",
+   "comando": "nota",
+   "args": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "rom": "0x1C67C9",
+   "bytes": "81",
+   "comando": "pausa",
+   "args": [
+    1
+   ]
+  },
+  {
+   "rom": "0x1C67CA",
+   "bytes": "01 3B",
+   "comando": "nota",
+   "args": [
+    1,
+    3,
+    11
+   ]
+  },
+  {
+   "rom": "0x1C67CC",
+   "bytes": "81",
+   "comando": "pausa",
+   "args": [
+    1
+   ]
+  },
+  {
+   "rom": "0x1C67CD",
+   "bytes": "00",
+   "comando": "fim",
+   "args": []
+  }
+ ],
+ "instrumentos": {
+  "0": {
+   "rom": "0x1C67CE",
+   "algoritmo": 4,
+   "realimentacao": 7,
+   "operadores": [
+    {
+     "operador": 1,
+     "DT": 4,
+     "MUL": 15,
+     "TL": 0,
+     "KS": 0,
+     "AR": 31,
+     "AM": 1,
+     "DR": 0,
+     "SR": 0,
+     "SL": 0,
+     "RR": 15
+    },
+    {
+     "operador": 2,
+     "DT": 4,
+     "MUL": 10,
+     "TL": 0,
+     "KS": 0,
+     "AR": 31,
+     "AM": 1,
+     "DR": 19,
+     "SR": 14,
+     "SL": 3,
+     "RR": 15
+    },
+    {
+     "operador": 3,
+     "DT": 1,
+     "MUL": 2,
+     "TL": 0,
+     "KS": 0,
+     "AR": 31,
+     "AM": 1,
+     "DR": 21,
+     "SR": 0,
+     "SL": 11,
+     "RR": 15
+    },
+    {
+     "operador": 4,
+     "DT": 7,
+     "MUL": 0,
+     "TL": 0,
+     "KS": 0,
+     "AR": 31,
+     "AM": 1,
+     "DR": 17,
+     "SR": 17,
+     "SL": 2,
+     "RR": 15
+    }
+   ],
+   "bytes": "4F 12 4A 70 00 00 00 00 1F 1F 1F 1F 80 95 93 91 00 00 0E 11 0F BF 3F 2F 3C"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+efeito 34E  vidro quebrando
+dados 0x1C6AB5  canal FM3  duracao da sequencia 78 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C6AB7  FA 26 C6               registro 26 = C6
+  1C6ABA  F0 00                  instrumento 0
+  1C6ABC  F1 13                  volume 19
+  1C6ABE  F4 00 01 01 9C FF FE   vibrato 0 1 1 -100 254
+  1C6AC5  F1 13                  volume 19
+  1C6AC7  F5 09 00               repete_inicio
+  1C6ACA  06 7B                  nota B7 por 6 quadros
+  1C6ACC  FD                     ligadura
+  1C6ACD  FB FF                  volume_relativo -1
+  1C6ACF  F6 01 08 08 00         repete_fim 8 vezes
+  1C6AD4  F5 0F 00               repete_inicio
+  1C6AD7  01 74                  nota E7 por 1 quadros
+  1C6AD9  81                     pausa de 1 quadros
+  1C6ADA  01 7B                  nota B7 por 1 quadros
+  1C6ADC  FB FF                  volume_relativo -1
+  1C6ADE  F2 38 FF 2B            desafinacao -200 43
+  1C6AE2  F6 01 0A 0E 00         repete_fim 10 vezes
+  1C6AE7  00                     fim
+
+instrumento 0  (0x1C6AE8)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0 15  3   0  0   2  3  1
+  2   31  8  4 15  2   0  0   2  3  1
+  3   31  0 31 15  2   0  0   3  7  1
+  4   31  8  4 15  4   0  0   3  7  1

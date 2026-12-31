@@ -1,0 +1,34 @@
+efeito 367  tremor / elevador
+dados 0x1C71B6  canal FM3  duracao da sequencia 240 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C71B8  F0 00                  instrumento 0
+  1C71BA  FA 5A 1F               registro 5A = 1F
+  1C71BD  FA 5E 1F               registro 5E = 1F
+  1C71C0  FA 8A 0F               registro 8A = 0F
+  1C71C3  FA 8E 0F               registro 8E = 0F
+  1C71C6  F4 00 01 01 18 00 04   vibrato 0 1 1 24 4
+  1C71CD  F7 64 00 08 C8         canal3_especial 100 0 8 200
+  1C71D2  F1 08                  volume 8
+  1C71D4  F5 0D 00               repete_inicio
+  1C71D7  03 22                  nota D2 por 3 quadros
+  1C71D9  FD                     ligadura
+  1C71DA  FB 01                  volume_relativo 1
+  1C71DC  F2 3C 00 2B            desafinacao 60 43
+  1C71E0  F6 01 08 0C 00         repete_fim 8 vezes
+  1C71E5  7F 25                  nota F2 por 127 quadros
+  1C71E7  FD                     ligadura
+  1C71E8  11 25                  nota F2 por 17 quadros
+  1C71EA  F5 09 00               repete_inicio
+  1C71ED  06 25                  nota F2 por 6 quadros
+  1C71EF  FD                     ligadura
+  1C71F0  FB FF                  volume_relativo -1
+  1C71F2  F6 01 0C 08 00         repete_fim 12 vezes
+  1C71F7  00                     fim
+
+instrumento 0  (0x1C71F8)  algoritmo 7  realimentacao 0
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0 15  1   0  0   1  3  1
+  2   31  0  0 15  1   0  0   2  3  1
+  3   31  0  0 15  1   0  0   3  3  1
+  4   31  0  0 15  1   0  0   4  3  1

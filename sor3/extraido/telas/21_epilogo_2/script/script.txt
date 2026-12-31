@@ -1,0 +1,35 @@
+EPILOGO 2 (MODO 3E)
+===================
+
+ENTRADA   fim da historia 6 (outro caminho)
+SAIDA     modo 24 com a historia C (creditos)
+MUSICA    118
+Fundo 0x27EADE / mapa 0x27E934 (40x28) e a fala 221 em texto rolante. A imagem escurece em
+passos de cor ($FF886A) antes de o texto subir.
+
+TEXTO
+  fala 221 (0x249916)
+    The Rakushin calamity, born of
+    both wisdom and ignorance, has come to
+    an end. The bustle of daily
+    life has wiped the event
+    from everyone's minds...
+
+MEDIDO NO EMULADOR   2370 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  3E
+     2306  24
+
+TILES (origem na ROM)
+  0x27EADE  8061 -> 14624 bytes, 457 tiles, nemesis, destino 0x0000
+  0x220748  8615 -> 13536 bytes, 423 tiles, nemesis, destino 0x64E0
+  0x23AF1C  166 -> 384 bytes, 12 tiles, nemesis, destino 0xAC80
+  0x23AC48  399 -> 960 bytes, 30 tiles, nemesis, destino 0xAE00
+  0x26D24E  1171 -> 1920 bytes, 60 tiles, nemesis, destino 0xF800
+
+MAPAS
+  0x27E934  1120 blocos, base 0000  enigma, destino RAM 00AA00
+  0x00AA00  40x28  word por bloco, destino VRAM 0xE000
+
+SONS CITADOS NO CODIGO
+  118

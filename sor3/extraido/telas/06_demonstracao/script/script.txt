@@ -1,0 +1,42 @@
+DEMONSTRACAO (MODOS 48 E 4A)
+============================
+
+ENTRADA   fim da carta
+SAIDA     modo 44 (perfis); START volta ao titulo
+DURACAO   1200 quadros ($F67E = 4B0)
+
+O jogo de verdade roda com os controles trocados por uma gravacao. $FF23 escolhe uma de seis:
+  0  round 2 cena 3  Axel e Blaze  NORMAL  gravacao 0x2F8D00
+  1  round 3 cena 2  Sammy e Zan  NORMAL  gravacao 0x2FA020
+  2  round 5 cena 1  Axel e -  NORMAL  gravacao 0x2FB350
+  3  round 2 cena 2  Sammy e -  VERY HARD  gravacao 0x2FD8E0
+  4  round 1 cena 3  Blaze e -  VERY HARD  gravacao 0x2FC618
+  5  round 1 cena 1  Zan e -  VERY HARD  gravacao 0x2FEBA8
+Cada linha tem 14 bytes a partir de 0x4B4C0: cena, fase, personagem 1, personagem 2 (FFFF = ninguem),
+dificuldade x 2 e endereco da gravacao, copiado para $F7B0.
+A letra PRESS START e o objeto tipo 136 em $EB00.
+No fim, o bit 0 de $FF23 vai para $F502 e escolhe quem aparece nos perfis.
+
+MEDIDO NO EMULADOR   1304 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  48 8 0 4
+        1  48 8 0 0
+       93  4A 8 0 0
+OBJETOS ANIMADOS     axel_04CE, blaze_0519, chefe_onihime_247E, chefe_yasha_2187, item_frango_0794, sombra_onihime_24A5, coluna_A8_611A, peixe_BC_60EC, garrafa_BE_614A, garrafa_BE_6155, tipo_136_0564
+
+TILES (origem na ROM)
+  0x23A60C  334 -> 384 bytes, 12 tiles, nemesis, destino 0xF280
+  0x23A75A  350 -> 448 bytes, 14 tiles, nemesis, destino 0xD000
+  0x23BD16  200 -> 320 bytes, 10 tiles, nemesis, destino 0xBEC0
+  0x23BC78  157 -> 416 bytes, 13 tiles, nemesis, destino 0xBBA0
+  0x23BDDE  195 -> 384 bytes, 12 tiles, nemesis, destino 0xBD40
+  0x23BBB6  194 -> 576 bytes, 18 tiles, nemesis, destino 0xB1C0
+  0x23BEA2  884 -> 1600 bytes, 50 tiles, nemesis, destino 0xB560
+  0x28F3F6  3895 -> 7520 bytes, 235 tiles, nemesis, destino 0x0020
+  0x29032E  460 -> 1472 bytes, 46 tiles, nemesis, destino 0x1D80
+  0x2904FC  380 -> 1536 bytes, 48 tiles, nemesis, destino 0x2340
+  0x29067A  193 -> 352 bytes, 11 tiles, nemesis, destino 0x2940
+  0x29073C  218 -> 480 bytes, 15 tiles, nemesis, destino 0x2AA0
+  0x18E446  14250 -> 23872 bytes, 746 tiles, nemesis, destino 0x30E0
+  0x2FFEB4  257 -> 480 bytes, 15 tiles, nemesis, destino 0xAC80
+  0x26CDB8  1142 -> 2144 bytes, 67 tiles, nemesis, destino 0xD6A0

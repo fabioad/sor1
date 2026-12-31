@@ -1,0 +1,351 @@
+EFEITOS SONOROS E VOZES
+
+wav/    som gravado no emulador (YM2612, SN76489 e PCM), um arquivo por ID, 44100 Hz
+pcm/    amostras digitais decodificadas direto dos bytes da ROM (8 bits, na taxa do Z80)
+dados/  sequencia do driver de cada efeito: .bin (bytes da ROM), .txt (comentada) e .json
+
+O jogo pede um som com d0 e JSR $4184 (fila $F790, um por quadro) ou JSR $1A8004 (na hora). Partes de d0:
+  bits 0-11   ID: 2xx voz (DAC, canal 6 do YM2612); 3xx efeito FM (canal FM3); 4xx efeito PSG (canal 3 e ruido)
+  bits 16-23  prioridade: um efeito so entra se ela for igual ou maior que a do que esta tocando
+  bits 24-31  ajuste de volume, so em 3xx e 4xx (ex.: $10600346 = efeito 346, prioridade 60, ajuste 10)
+Tabela de ponteiros: 0x1AA6E4 (a mesma das musicas; 32 bits, relativos a ela mesma).
+
+Efeitos longos (motor, vento, elevador) nao terminam sozinhos cedo: a gravacao para em 43 segundos.
+"pedido por" foi deduzido da rotina que pede o som. Os nomes nao sao oficiais.
+"sem uso encontrado": nenhuma rotina da desmontagem pede esse ID; so toca no SOUND TEST, se estiver la.
+
+EFEITOS (FM e PSG)
+
+340  SE 2F        240 ms  FM   katana girando / folhagem
+       pedido por: Mifune / Kosugi / Chiba, ninja, tipo 24, ninja, tipo 26: giro_com_katana; Folhagem: estado 04
+       codigo: 2E2E2 41800
+341  SE 37        341 ms  FM   golpe no vazio
+       pedido por: jogadores: livre; jogadores: pulo; Ash: passa_por_cima; Ash, Shiva: golpe_de_arma_b ...; Axel, Blaze, Dr. Zan, Sammy, Victy: segurando_de_frente; Shiva: segurando_de_frente; Axel, Blaze, Dr. Zan, Sammy, Victy: segurando_por_tras; Shiva: segurando_por_tras; perto de Copia de Yamato: estado 02; Yamato: decide_e_anda; Copia de Yamato: estado 02; Yamato: decide_e_anda; Copia de Yamato: estado 5A; Yamato: corpos_descem; perto de Break: decide_e_anda; Shiva: pendurado_no_navio; Shiva: salta_para_a_luta; perto de Shiva: decide_e_anda; Shiva: decide_e_anda; Shiva: salto; perto de Copia de Onihime, Copia de Yasha: estado 02; Onihime, Yasha: decide_e_anda; Copia de Onihime, Copia de Yasha: estado 02; Onihime, Yasha: decide_e_anda; Ash: salto; Ash: salto_com_ataque; Donovan / Fernand / Z, Galsia / Carlos / Julio: cambalhota_de_ataque; Mifune / Kosugi / Chiba, ninja, tipo 24, ninja, tipo 26: prepara_o_salto; Garnet / Rubby / Diamond: salto_de_quadril; perto de Garnet / Rubby / Diamond: salta_por_cima; Victy: decide_e_anda; Sammy: corrida
+       codigo: 0975E 0A422 0A6BC 0A7B6 0AA88 15364 153AC 153FE 16D06 191A4 19F4A 1A358 1A668 1A89E ...
+342  SE 38        110 ms  FM   pes tocando o chao
+       pedido por: jogadores: pulo; Ash, Shiva: rolamento; Ash, Shiva: caiu_de_pe; Axel, Blaze, Dr. Zan, Sammy, Victy: caiu_de_pe_b; Ash, Shiva: caiu_de_pe_b; jogadores: combo; jogadores: levanta_e_solta; jogadores: livre_do_arremesso; Axel, Blaze, Victy: arremesso; Ash: arremesso; Shiva: arremesso; Shiva: arremesso_por_tras; Ash, Axel, Blaze, Dr. Zan, Victy: arremesso_por_tras; Axel, Blaze, Dr. Zan, Sammy, Shiva, Victy: passa_por_cima; jogadores: derrubado; Ash, Axel: especial_ofensivo; Sammy: golpe_de_avanco; Blaze: golpe_de_avanco; Blaze: especial_defensivo; Victy: especial_defensivo; Ash, Axel, Dr. Zan, Sammy, Shiva, Victy: golpe_de_arma_a; Ash, Axel, Shiva: estrela_3; Blaze: golpe_de_arma_b; Sammy: golpe_de_arma_b; Shiva: especial_ofensivo; jogadores: entra_em_cena; Copia de Yamato: estado 1A; Yamato: no_ar; Copia de Yamato: estado 24; Yamato: puxa_a_espada; Copia de Yamato: estado 5C; Yamato: corpo_no_ar; Break: salto; Shiva: termina_o_mortal; Shiva: salto; Shiva: chute_no_ar; Copia de Onihime, Copia de Yasha: estado 1E; Onihime, Yasha: mortal_com_chute; Ash: salto; Ash: salto_com_ataque; 20 tipos de inimigo ou objeto: derrubado; Donovan / Fernand / Z, Galsia / Carlos / Julio: cambalhota_de_ataque; Donovan / Fernand / Z, Galsia / Carlos / Julio: cai_em_pe; Donovan / Fernand / Z, Galsia / Carlos / Julio: operario_espera; Donovan / Fernand / Z, Galsia / Carlos / Julio: entrada; Donovan / Fernand / Z, Galsia / Carlos / Julio: operario_no_vagao; Donovan / Fernand / Z, Galsia / Carlos / Julio: salta_para_a_cena; Donovan / Fernand / Z, Galsia / Carlos / Julio: salto; Donovan / Fernand / Z, Galsia / Carlos / Julio: salto_com_arma; Mifune / Kosugi / Chiba, ninja, tipo 24, ninja, tipo 26: girando_no_ar; Garnet / Rubby / Diamond: salto_de_quadril; Garnet / Rubby / Diamond: salto_de_entrada; perto de Garnet / Rubby / Diamond: salta_por_cima; Victy: salto_simples; Victy: salto_com_soco; Victy: pausa
+       codigo: 09964 09B08 09BE0 09C60 09F50 0A0BC 0A19A 0AC7A 0ACFC 0AD6C 0AE5C 0B084 0C2AE 0CD60 ...
+343  SE 2D        362 ms  FM   arma cortando o ar
+       pedido por: Donovan / Fernand / Z, Galsia / Carlos / Julio: decide_e_anda; Corpo do robo da cena 7.3: estado 04; Corpo do robo da cena 7.3: estado 0C; jogadores: golpe com arma
+       codigo: 26BEA 41DB8 41F9C 0969E 0969E 0969E 0969E 0969E 0969E
+344  -            207 ms  FM   sem uso encontrado
+345  SE 20        460 ms  FM   golpe pesado no chao
+       pedido por: 8 tipos de inimigo ou objeto: estado 0E; perto de Victy: chute_duplo; cenario da fase 5; Peca da cena 6.5; Corpo do robo da cena 7.3: estado 08; Corpo do robo da cena 7.3: estado 0A; Corpo do robo da cena 7.3: estado 10; Corpo do robo da cena 7.3: estado 14; cenario da fase 8
+       codigo: 11C8A 31F78 31F86 3CBF2 3CC44 3CCAE 3CCF8 3F774 41E72 41F20 420F8 422B6 43CBC
+346  SE 39        685 ms  FM   corpo caindo
+       pedido por: jogadores: eletrocutado; jogadores: derrubado; Jet, Rocket / Jet (tipo 46): derrubado_no_ar; 18 tipos de inimigo ou objeto: morrendo; 20 tipos de inimigo ou objeto: derrubado; sem nome (tipo 34): atirado_do_trator; Storm (tipo 1A), Storm / Cyclone (moto): rola_no_chao; Bongo / Heart / Big Ben: despenca; Bongo / Heart / Big Ben: despenca_no_chao
+       codigo: 0C096 0C2D6 0C364 1FA00 24126 24338 2438E 243BE 278E6 28866 29F40
+347  SE 05        357 ms  FM   comida (maca, frango)
+       pedido por: pega item
+       codigo: 11B12
+348  SE 08       1659 ms  FM   vida extra
+       pedido por: pega item
+       codigo: 11ACE
+349  SE 04       1127 ms  FM   dinheiro, ouro e estrela ganha
+       pedido por: perto de jogadores: entrada_guiada; perto de jogadores: fim_de_jogo; pega item; painel (HUD)
+       codigo: 0F2A8 0FF78 11A92 11AA6 14C86 14CB2
+34A  SE 27        329 ms  FM   peca do cenario quebrando
+       pedido por: cenario da fase 6; Lanterna de pedra: quebra; Busto dourado: quebra; Estatua: quebra
+       codigo: 3FC98 3FCEC 3FD40 3FD96 121D4 121D4 121D4
+34B  SE 4E        422 ms  FM   sem uso encontrado
+34C  SE 2C       1632 ms  FM   choque eletrico
+       pedido por: Electra / Thundra / Gloria: chicote_eletrico; Bola de energia; Canhoes de laser do teto; Aparelho luminoso; Projetil; Corpo do robo da cena 7.3: estado 0E; Corpo do robo da cena 7.3: estado 12
+       codigo: 2B654 3F350 3F382 3F50A 3F53C 3F616 3F648 41BCC 41BFE 4202A 4205C 42202 42234
+34D  SE 53        324 ms  FM   chicote da Electra
+       pedido por: Electra / Thundra / Gloria: chicotada_curta; Electra / Thundra / Gloria: chicotada_longa
+       codigo: 2B554 2B6C0
+34E  SE 16       1361 ms  FM   vidro quebrando
+       pedido por: cutscenes entre rounds; Garrafas; Peca da cena 6.5; historia e finais
+       codigo: 35076 38574 3F916 3F93E 3F95E 474A6
+34F  SE 3D        223 ms  FM   lamina acertando
+       pedido por: arma (faca, espada, cano, taco) acertando
+       codigo: 25EC8
+350  SE 4A       1597 ms  FM   especiais do Axel
+       pedido por: Axel: segurando_por_tras; Axel: especial parado (botao A); Axel: especial com direcao
+       codigo: 0A4DE 0C9A0 0CA44
+351  SE 58       1005 ms  FM   Bongo rola como bola
+       pedido por: Bongo / Heart / Big Ben: rola_como_bola
+       codigo: 29FD2
+352  SE 4B        743 ms  FM   especial da Blaze
+       pedido por: Blaze: segurando_por_tras; Blaze: especial parado (botao A)
+       codigo: 0A4DE 0C9A0
+353  SE 4C        959 ms  FM   especial de Sammy e Victy; Yamato some
+       pedido por: Copia de Yamato: estado 30; Yamato: escurece_e_corre; Copia de Yamato: estado 3A; Yamato: troca_de_lugar; Copia de Yamato: estado 52; Yamato: entrada_divide; Sammy: segurando_por_tras; Victy: segurando_por_tras; Sammy: especial parado (botao A); Victy: especial parado (botao A)
+       codigo: 15E2C 1634C 16B36 0A4DE 0A4DE 0C9A0 0C9A0
+354  SE 66       1160 ms  FM   Signal: ataque
+       pedido por: Signal / Ice / Angle: decide_e_anda
+       codigo: 27F04
+355  -            959 ms  FM   sem uso encontrado
+356  SE 19        643 ms  FM   sem uso encontrado
+       pedido por: cutscenes entre rounds
+       codigo: 35124
+357  SE 01        133 ms  FM   cursor dos menus
+       pedido por: modo1E opcoes laco; opcoes / sound test; jogadores: aperte_start; perto de jogadores: digita_iniciais; perto de jogadores: continuar; painel (HUD); cenario da fase 7; modo12 selecao de cena laco; telas de selecao; modo38 terminal; modo46 perfis laco
+       codigo: 00A1A 00B26 00B3A 00BF2 00D26 00DF4 00F00 00F1E 00F82 01040 01074 010FE 01254 016F8 ...
+358  SE 02       1190 ms  FM   confirma
+       pedido por: modo1E opcoes laco; opcoes / sound test; modo42 resultado laco; jogadores: fora_do_jogo; jogadores: aperte_start; perto de jogadores: digita_iniciais; perto de jogadores: continuar; painel (HUD); modo12 selecao de cena laco; modo16 selecao laco; telas de selecao; modo46 perfis laco
+       codigo: 00930 00F5E 0109E 07D08 0F6D2 0F88A 0FC50 0FD54 14C00 454AE 485E0 48ADA 48B80 48D12 ...
+359  -            511 ms  FM   sem uso encontrado
+35A  SE 1F       1102 ms  FM   explosao
+       pedido por: Jet, Rocket / Jet (tipo 46): bomba_a; Jet, Rocket / Jet (tipo 46): bomba_b; Jet, Rocket / Jet (tipo 46): bomba_c; Jet, Rocket / Jet (tipo 46): bomba_some; Neo X: bala; Neo X: morrendo; Neo X: troca_de_forma; sem nome (tipo 34): dirige_ate_o_jogador; historia e finais; telas de selecao
+       codigo: 208FA 219B0 21CF2 27656 45D4A 45FB2 4646C 46482 4777E
+35B  SE 47       1399 ms  FM   mochila a jato / garra mecanica
+       pedido por: Boneco do Robo X/Mr. A-Z, tipo 96, tipo 98, tipo 9A: estado 34; Boneco do Robo X/Mr. A-Z, tipo 96, tipo 98, tipo 9A: estado 44; Mr. A-Z, Robo X: garra_persegue; Mr. A-Z, Robo X: garra_abre; Jet, Rocket / Jet (tipo 46): entrada; perto de Jet, Rocket / Jet (tipo 46): decide_e_voa; Jet, Rocket / Jet (tipo 46): impulso; Jet, Rocket / Jet (tipo 46): para_e_vira; perto de Jet, Rocket / Jet (tipo 46): rocket_na_esteira
+       codigo: 1E5E8 1F3AE 1F5F0 1FE74 20596 20ADE
+35C  SE 1D       1025 ms  FM   fogo e disparo
+       pedido por: Jet, Rocket / Jet (tipo 46): dispara; sem nome (tipo 34): vira_o_rosto; sem nome (tipo 34): dirige_ate_o_jogador; sem nome (tipo 34): espera_jogador_vivo; sem nome (tipo 34): atingido; Bongo / Heart / Big Ben: cospe_fogo
+       codigo: 206B0 278A8 29E72
+35D  SE 67        569 ms  FM   inimigo entrando ou despencando
+       pedido por: Donovan / Fernand / Z, Galsia / Carlos / Julio: entrada; Donovan / Fernand / Z, Galsia / Carlos / Julio: operario_espera; Donovan / Fernand / Z, Galsia / Carlos / Julio: salta_para_a_cena; Bongo / Heart / Big Ben: entrada; Bongo / Heart / Big Ben: despenca; Garnet / Rubby / Diamond: entrada; Garnet / Rubby / Diamond: entra_saltando_a; Garnet / Rubby / Diamond: entra_saltando_b
+       codigo: 26702 26786 270B0 2730A 2950C 29ED8 2F29A 2F770
+35E  SE 0E        478 ms  FM   cano ou taco acertando; objeto quebrando
+       pedido por: arma (faca, espada, cano, taco) acertando; Caixote de madeira: quebra; Pilha de pneus: quebra; Cavalete de obra: quebra; Mesa redonda: quebra; Caixa/armario de madeira com etiqueta: quebra; Gaveteiro/arquivo: quebra; Armario de madeira: quebra; Maquina do laboratorio (sem uso nas listas das fases): quebra; Maquina/armario azul: quebra
+       codigo: 25ED4 121D4 121D4 121D4 121D4 121D4 121D4 121D4 121D4 121D4
+35F  SE 50        366 ms  FM   Neo X / robos: impulso
+       pedido por: Neo X: salto_de_ataque; Neo X: voo_baixo; Neo X: salto_alto; Neo X: levanta_da_pisada_a; perto de P-1 / P-2 / P-3: decide_e_anda; P-1 / P-2 / P-3: decide_b; perto de Victy: chute_duplo
+       codigo: 212FA 213B2 21690 2178A 2A808 2A866 31D24
+360  SE 63       1110 ms  FM   sem uso encontrado
+361  SE 40       1091 ms  FM   sem uso encontrado
+362  SE 03       1009 ms  FM   letra do ranking / cursor da selecao
+       pedido por: modo42 resultado laco; perto de jogadores: digita_iniciais; cenario da fase 7; modo16 selecao laco; telas de selecao
+       codigo: 07D48 0FC34 4161C 42AB8 4862E 48A26 48C1A 48C54 48DD6
+363  SE 12        570 ms  FM   passo do robo
+       pedido por: perto de Boneco do Robo X/Mr. A-Z, tipo 96, tipo 98, tipo 9A: estado 02; Mr. A-Z, Robo X: decide_e_anda; Boneco do Robo X/Mr. A-Z, tipo 96, tipo 98, tipo 9A: estado 38; Mr. A-Z, Robo X: corre; cutscenes entre rounds
+       codigo: 1DF7C 1E918 34F3E
+364  SE 09        161 ms  FM   contagem dos bonus
+       pedido por: modo2E bonus laco
+       codigo: 06040 0607A 060D8 06106 06160
+365  SE 07        977 ms  FM   sem uso encontrado
+366  SE 64        860 ms  FM   metralhadora
+       pedido por: Boneco do Robo X/Mr. A-Z, tipo 96, tipo 98, tipo 9A: estado 28; Mr. A-Z, Robo X: metralha; Jet, Rocket / Jet (tipo 46): solta_bombas; Neo X: atira; Bronz, Gold, Silver: atira
+       codigo: 1E524 207B0 21946 2EF54
+367  SE 1B       4069 ms  FM   tremor / elevador
+       pedido por: cenario da fase 3; cenario da fase 6; cenario da fase 7
+       codigo: 32FE8 394FE 3E078 41532 41546
+368  SE 1C        934 ms  FM   elevador para
+       pedido por: cenario da fase 3; cenario da fase 5; cenario da fase 6
+       codigo: 3953C 3C89A 3DE66
+369  SE 26       2551 ms  FM   sem uso encontrado
+       pedido por: cenario da fase 4
+       codigo: 3A808
+36A  -           2280 ms  FM   sem uso encontrado
+36B  -            936 ms  FM   sem uso encontrado
+36C  SE 14       1009 ms  FM   batida do trator
+       pedido por: sem nome (tipo 34): dirige_ate_o_jogador; perto de Victy: chute_duplo; cenario da fase 8; Tambor de metal: quebra
+       codigo: 276CA 31C88 31E34 44750 121D4
+36D  -            664 ms  FM   sem uso encontrado
+36E  SE 62        861 ms  FM   laser dos P-1
+       pedido por: P-1 / P-2 / P-3: atira_laser
+       codigo: 2AD36
+36F  -            787 ms  FM   sem uso encontrado
+370  -          35989 ms  FM   sem uso encontrado
+371  SE 5A        459 ms  FM   sem uso encontrado
+372  SE 0F      43371 ms  FM   sem uso encontrado
+373  SE 10      43371 ms  FM   sem uso encontrado
+374  -           1433 ms  FM   sem uso encontrado
+375  -            373 ms  FM   sem uso encontrado
+376  SE 23      22609 ms  FM   motor do cenario (fase 4)
+       pedido por: cenario da fase 4
+       codigo: 3A9E0 3ADEE
+377  SE 24      42635 ms  FM   motor (caminhao, cenario)
+       pedido por: Ash na chegada (cena 1.1); cenario da fase 4
+       codigo: 36DA2 36DCC 3AA84 3AE92 3B272
+378  SE 25       2565 ms  FM   explosao grande
+       pedido por: cutscenes entre rounds; cenario da fase 4
+       codigo: 35084 3AC7A 3B086 3B468 3B56C
+379  SE 31       6366 ms  FM   sem uso encontrado
+       pedido por: historia e finais
+       codigo: 46930
+37A  SE 1A       3872 ms  FM   sem uso encontrado
+       pedido por: historia e finais
+       codigo: 46D52
+37B  -           2069 ms  FM   sem uso encontrado
+37C  SE 61      43372 ms  FM   P-1 zumbindo
+       pedido por: perto de P-1 / P-2 / P-3: decide_e_anda; P-1 / P-2 / P-3: decide_b
+       codigo: 2A8EC
+37D  SE 65        850 ms  FM   sem uso encontrado
+37E  SE 2A        894 ms  FM   laser do teto
+       pedido por: cenario da fase 6
+       codigo: 3E208 3E260
+37F  SE 2B       1728 ms  FM   laser do teto (carga)
+       pedido por: cenario da fase 6; Canhoes de laser do teto
+       codigo: 3E1D2 3F4AE
+380  SE 00        815 ms  FM   cenario da fase 8
+       pedido por: cenario da fase 8
+       codigo: 44298 4430A 4448A
+381  SE 06       1156 ms  FM   letra do dialogo
+       codigo: 34D1A
+382  SE 0A      43365 ms  FM   alarme
+       pedido por: cutscenes entre rounds; cenario da fase 6
+       codigo: 355E0 3571E 3F0F8
+383  SE 0C       2070 ms  FM   cenario da fase 3
+       pedido por: cenario da fase 3
+       codigo: 39158
+384  SE 0B       1251 ms  FM   cenario da fase 3
+       pedido por: cenario da fase 3
+       codigo: 39134 39146
+385  -           2566 ms  FM   sem uso encontrado
+386  SE 11      43371 ms  FM   porta ou trava
+       pedido por: cutscenes entre rounds; cenario da fase 6; historia e finais
+       codigo: 35226 4024E 475E2
+387  -          43371 ms  FM   sem uso encontrado
+388  SE 13      43371 ms  FM   sem uso encontrado
+       pedido por: historia e finais
+       codigo: 46368
+389  SE 44       2058 ms  FM   corrida do Zan; P-1 abaixa
+       pedido por: P-1 / P-2 / P-3: abaixa_para_o_choque; Dr. Zan: corrida / passo
+       codigo: 2AAFA 10542
+38A  SE 43        854 ms  FM   patins do Sammy; Victy
+       pedido por: perto de Victy: decide_e_anda; Victy: decide_e_anda; Sammy: corrida / passo
+       codigo: 3146A 3148A 10542
+38B  -          43371 ms  FM   sem uso encontrado
+38C  SE 33      43369 ms  FM   sem uso encontrado
+       pedido por: cutscenes entre rounds
+       codigo: 3523A 35256
+38D  SE 29        927 ms  FM   sem uso encontrado
+       pedido por: cenario da fase 7; historia e finais
+       codigo: 42858 4296E 46350
+38E  SE 2E        687 ms  FM   sem uso encontrado
+38F  SE 34      34008 ms  FM   sem uso encontrado
+390  SE 32        159 ms  FM   dialogo abre
+       codigo: 3437C
+391  SE 42       1226 ms  FM   sem uso encontrado
+392  SE 45        912 ms  FM   Shiva tira o disfarce
+       pedido por: Shiva: tira_o_disfarce_a; Shiva: tira_o_disfarce_b; Shiva: tira_o_disfarce_c
+       codigo: 1A3C4
+393  SE 41       1162 ms  FM   sem uso encontrado
+394  SE 48       2065 ms  FM   sem uso encontrado
+395  SE 49       1143 ms  FM   sem uso encontrado
+4A0  VOICE 27     208 ms  PSG  golpe comum no vazio
+       pedido por: jogadores: livre; Ash: passa_por_cima; Ash, Shiva: golpe_de_arma_b; Ash, Shiva: golpe_de_arma_c ...
+       codigo: 094A2 094E8 09620 09670
+4A1  VOICE 28     204 ms  PSG  sem uso encontrado
+4A2  -            297 ms  PSG  sem uso encontrado
+4A3  -           4657 ms  PSG  sem uso encontrado
+4A4  -           2957 ms  PSG  ruido na historia
+       pedido por: historia e finais
+       codigo: 4632C 467C2
+4A5  VOICE 29     718 ms  PSG  sem uso encontrado
+
+VOZES E BATIDAS (amostras digitais)
+
+200  -            362 ms  0x1D0040  bumbo das musicas
+201  -            256 ms  0x1D0510  caixa das musicas
+202  VOICE 00    1354 ms  0x1D0904  Blaze: golpe de avanco
+       pedido por: Blaze: golpe de avanco (B correndo); Blaze: golpe_de_arma_c ...
+       codigo: 0934C 0CB80
+203  VOICE 01     845 ms  0x1D2215  sem uso encontrado
+204  VOICE 02    1513 ms  0x1D310E  Ash e Break: morte
+       pedido por: Break: morte; Ash: morte
+       codigo: 247E2 247E2
+205  VOICE 03     344 ms  0x1D4D2F  Ash e Blaze: esforco
+       pedido por: Ash: golpe no ar; Blaze: golpe no ar; Ash: pulo com o inimigo agarrado / arremesso; Blaze: pulo com o inimigo agarrado / arremesso; Ash: golpe no agarrado; Blaze: golpe no agarrado; Ash: segurando_por_tras; Blaze: segurando_por_tras; Ash: agarrado_por_tras; Blaze: agarrado_por_tras; Ash: chute_preso; Blaze: chute_preso; Ash: solta_arma; Blaze: solta_arma; Ash: golpe_de_arma_c ...; Blaze: golpe_de_arma_c ...; Ash: atingido; Blaze: atingido; Ash: especial parado (botao A); Ash: especial com direcao
+       codigo: 0989A 0989A 0A2CC 0A2CC 0A588 0A588 0A702 0A702 0A90A 0A90A 0AA0A 0AA0A 0B356 0B356 ...
+206  VOICE 04     596 ms  0x1D52A9  chefe Shiva: agarra e salta
+       pedido por: perto de Shiva: decide_e_anda; Shiva: agarra_de_frente; Shiva: agarra_por_tras; Shiva: agarrado_de_frente; Shiva: agarrado_por_tras; Shiva: salto; Shiva: chute_no_ar; Shiva: salto_b; perto de Shiva: vai_embora; Tiger / Dragon / Phenix: decide_e_anda
+       codigo: 1A6A8 1AA10 1AC14 1B080 1B336 1B432 2FEAE 2FF3A 2FFC8
+207  VOICE 05    1007 ms  0x1D5CB8  chefe Shiva: deslizada e salto
+       pedido por: Shiva: entrada_cai; Shiva: salta_para_a_luta; perto de Shiva: decide_e_anda; Shiva: deslizada; Shiva: salto; Shiva: chute_no_ar; Tiger / Dragon / Phenix: decide_e_anda
+       codigo: 1A0BE 1A364 1A600 1AE14 1B0B2 2FEE4 3000E
+208  VOICE 06     912 ms  0x1D6ECE  Zan: morte
+       pedido por: Dr. Zan: derrubado; Dr. Zan: especial_ofensivo; Dr. Zan: na_moto; Dr. Zan: morte
+       codigo: 0C318 0DFAE 11454 247E2
+210  VOICE 07    1613 ms  0x1D8040  Shiva, Yamato, Neo X: morte
+       pedido por: Shiva: derrubado; Shiva: especial_ofensivo; Shiva: na_moto; Shiva: morte; Robo X: morte; Yamato: morte; Jet: morte; Rocket / Jet (tipo 46): morte; Neo X: morte; Danch: morte
+       codigo: 0C318 0DFAE 11454 247E2 247E2 247E2 247E2 247E2 247E2 247E2 247E2
+211  VOICE 08    1009 ms  0x1D9E3A  Blaze: especial com direcao
+       pedido por: Blaze: especial com direcao
+       codigo: 0CA44
+212  VOICE 09    1192 ms  0x1DB024  morte de inimigo comum
+       pedido por: sem nome (tipo 34): trator_bate; Galsia / Carlos / Julio: morte; Donovan / Fernand / Z: morte; Signal / Ice / Angle: morte; Storm / Cyclone (moto): morte; Bongo / Heart / Big Ben: morte; P-1 / P-2 / P-3: morte; Storm (tipo 1A): morte; Vice / Nasty / Sway: morte; Slum / Harlem / Casino: morte; Mifune / Kosugi / Chiba: morte; ninja, tipo 24: morte; ninja, tipo 26: morte; Bronz: morte; Silver: morte; Gold: morte; Tiger / Dragon / Phenix: morte; Mr. A-Z: morte; sem nome (tipo 34): morte
+       codigo: 2770C 247E2 247E2 247E2 247E2 247E2 247E2 247E2 247E2 247E2 247E2 247E2 247E2 247E2 ...
+213  VOICE 0A     353 ms  0x1DC5F4  Onihime e Yasha
+       pedido por: perto de Copia de Onihime, Copia de Yasha: estado 02; Onihime, Yasha: decide_e_anda; Copia de Onihime, Copia de Yasha: estado 1A; Onihime, Yasha: agarra_de_frente; Copia de Onihime, Copia de Yasha: estado 1C; Onihime, Yasha: agarra_por_tras; Copia de Onihime, Copia de Yasha: estado 2A; Onihime, Yasha: carrega_a_energia; Copia de Onihime, Copia de Yasha: estado 38; Onihime, Yasha: arremesso_duplo
+       codigo: 1BB02 1BC5A 1C3AC 1C416 1C4F4 1C928
+214  VOICE 0B     617 ms  0x1DCBA0  inimigos comuns: ataque
+       pedido por: perto de Donovan / Fernand / Z, Galsia / Carlos / Julio: decide_e_anda; Donovan / Fernand / Z, Galsia / Carlos / Julio: cambalhota_de_ataque; Bongo / Heart / Big Ben: empurrao; Slum / Harlem / Casino: decide_e_anda; Slum / Harlem / Casino: joelhada_voadora; Mifune / Kosugi / Chiba, ninja, tipo 24, ninja, tipo 26: agarra_de_frente; Mifune / Kosugi / Chiba, ninja, tipo 24, ninja, tipo 26: girando_no_ar; Mifune / Kosugi / Chiba, ninja, tipo 24, ninja, tipo 26: entrada; Mifune / Kosugi / Chiba, ninja, tipo 24, ninja, tipo 26: escorrega_da_corda; Shiva: pulo com o inimigo agarrado / arremesso
+       codigo: 26AC8 26CB4 29D3E 2BF3A 2CA6C 2DD9E 2E004 2E684 0A2CC
+215  VOICE 0C     310 ms  0x1DD62B  Ash: golpe de avanco
+       pedido por: perto de Garnet / Rubby / Diamond: salta_por_cima; Ash: golpe de avanco (B correndo); Blaze: golpe de avanco com arma na mao
+       codigo: 2F94C 0934C 09234 09234
+216  VOICE 0D     248 ms  0x1DDAE3  inimigo agarra
+       pedido por: Jet, Rocket / Jet (tipo 46): desce_e_solta; perto de Donovan / Fernand / Z, Galsia / Carlos / Julio: decide_e_anda; Donovan / Fernand / Z, Galsia / Carlos / Julio: entrada; Donovan / Fernand / Z, Galsia / Carlos / Julio: operario_no_vagao; perto de Signal / Ice / Angle: decide_e_anda; Signal / Ice / Angle: agarra_de_frente; Bongo / Heart / Big Ben: investida; perto de Slum / Harlem / Casino: decide_e_anda; perto de Vice / Nasty / Sway: decide_e_anda; Vice / Nasty / Sway: agarra_de_frente; Vice / Nasty / Sway: bate_no_agarrado; perto de Mifune / Kosugi / Chiba, ninja, tipo 24, ninja, tipo 26: decide_e_anda; ninjas; Mifune / Kosugi / Chiba, ninja, tipo 24, ninja, tipo 26: arremessa_kunai; Mifune / Kosugi / Chiba, ninja, tipo 24, ninja, tipo 26: salta_e_joga_kunais; Mifune / Kosugi / Chiba, ninja, tipo 24, ninja, tipo 26: prepara_giro; Mifune / Kosugi / Chiba, ninja, tipo 24, ninja, tipo 26: decide_e_anda; Shiva: golpe de avanco (B correndo); Shiva: golpe no ar; Shiva: golpe no agarrado; Shiva: segurando_por_tras; Shiva: agarrado_por_tras; Shiva: chute_preso; Shiva: solta_arma; Shiva: golpe_de_arma_c ...; Shiva: atingido; Shiva: especial parado (botao A)
+       codigo: 20100 269E8 26A1E 26A8E 271CC 27DCA 280C0 29CB8 2BD50 2BD8C 2C4AA 2C4E2 2C878 2C94E ...
+217  VOICE 0E    1188 ms  0x1DDE92  Ash: agarrado
+       pedido por: Ash: segurando_de_frente; Ash: decide_e_anda
+       codigo: 0A5E2 1D1C6
+218  VOICE 0F     345 ms  0x1DF3A6  soco leve acertando
+       pedido por: perto de Garnet / Rubby / Diamond, Slum / Harlem / Casino, Vice / Nasty / Sway: levanta_e_comeca; titulo: gritos da abertura; golpe acertando: dano 1-2
+       codigo: 25224 13DD8 26210
+219  -            295 ms  0x1DF930  sem uso encontrado
+220  VOICE 10    1246 ms  0x1E0040  Robo X: risada
+       pedido por: Boneco do Robo X/Mr. A-Z, tipo 96, tipo 98, tipo 9A: estado 16; Mr. A-Z, Robo X: levanta_do_trono; Boneco do Robo X/Mr. A-Z, tipo 96, tipo 98, tipo 9A: estado 18; Mr. A-Z, Robo X: ri; Boneco do Robo X/Mr. A-Z, tipo 96, tipo 98, tipo 9A: estado 1A; Mr. A-Z, Robo X: derrete_a_pele; sem nome (tipo 34): dirige_ate_o_jogador
+       codigo: 1E276 1E29C 1E2D2 2762C
+221  VOICE 12     439 ms  0x1E1731  soco forte acertando
+       pedido por: arma (faca, espada, cano, taco) acertando; golpe acertando: dano 5-6
+       codigo: 25EB0 26210
+222  VOICE 13    1249 ms  0x1E1E8D  chute no agarrado
+       pedido por: jogadores: agarrado; jogadores: agarrado_por_tras; jogadores: segurando_de_frente; jogadores: segurando_por_tras; Shiva: deslizada; Shiva: especial com direcao
+       codigo: 0A48C 1AE4C 0CA44
+223  VOICE 14    1529 ms  0x1E3523  Break; Axel: golpe de avanco
+       pedido por: perto de Break: decide_e_anda; Break: derrubado; Break: corre; Axel: golpe de avanco (B correndo); Axel: golpe_de_arma_c ...
+       codigo: 191EC 1966A 19796 0934C 0CB80
+224  VOICE 15    1001 ms  0x1E51BF  Axel, Shiva e Break: esforco
+       pedido por: Shiva: segurando_de_frente; jogadores: livre; jogadores: pulo; Ash: passa_por_cima; jogadores: atingido ...; modo06 abertura laco; perto de Break: decide_e_anda; Break: agarra_de_frente; Break: agarra_por_tras; Break: agarrado_de_frente; Break: agarrado_por_tras; Axel: golpe no ar; Axel: pulo com o inimigo agarrado / arremesso; Axel: golpe no agarrado; Axel: segurando_por_tras; Axel: agarrado_por_tras; Axel: chute_preso; Axel: solta_arma; Axel: golpe_de_arma_c ...; Axel: atingido; Axel: golpe de avanco com arma na mao; titulo: gritos da abertura
+       codigo: 0A66C 0C93C 13852 1927C 19502 1957E 0989A 0A2CC 0A588 0A702 0A90A 0AA0A 0B356 0B3FA ...
+225  VOICE 16     344 ms  0x1E63D4  Sammy e Victy: esforco
+       pedido por: Axel, Blaze, Dr. Zan, Sammy, Shiva, Victy: passa_por_cima; Sammy: golpe de avanco (B correndo); Victy: golpe de avanco (B correndo); Sammy: golpe no ar; Victy: golpe no ar; Sammy: pulo com o inimigo agarrado / arremesso; Victy: pulo com o inimigo agarrado / arremesso; Sammy: golpe no agarrado; Victy: golpe no agarrado; Sammy: segurando_por_tras; Victy: segurando_por_tras; Sammy: agarrado_por_tras; Victy: agarrado_por_tras; Sammy: chute_preso; Victy: chute_preso; Sammy: solta_arma; Victy: solta_arma; Sammy: golpe_de_arma_c ...; Victy: golpe_de_arma_c ...; Sammy: atingido; Victy: atingido; Victy: especial com direcao; Sammy: golpe de avanco com arma na mao
+       codigo: 0AFDA 0934C 0934C 0989A 0989A 0A2CC 0A2CC 0A588 0A588 0A702 0A702 0A90A 0A90A 0AA0A ...
+226  VOICE 17     403 ms  0x1E6932  soco medio acertando
+       pedido por: Danch: manda_na_victy; Danch: manda_na_victy_duas_vezes; golpe acertando: dano 3-4
+       codigo: 30C5E 26210
+230  VOICE 18     790 ms  0x1E8040  explosao digital
+       pedido por: perto de Copia de Yamato: estado 76; Yamato: fala_final_e_explode; perto de Copia de Yamato: estado 7A; Yamato: corpo_que_some; perto de Break: estado_08; Break: estado_04; Break: estado_06; Boneco do Robo X/Mr. A-Z, tipo 96, tipo 98, tipo 9A: estado 2C; Mr. A-Z, Robo X: garra_desce; Boneco do Robo X/Mr. A-Z, tipo 96, tipo 98, tipo 9A: estado 34; Boneco do Robo X/Mr. A-Z, tipo 96, tipo 98, tipo 9A: estado 44; Mr. A-Z, Robo X: garra_persegue; Mr. A-Z, Robo X: garra_abre; perto de Boneco do Robo X/Mr. A-Z, tipo 96, tipo 98, tipo 9A: estado 08; Mr. A-Z, Robo X: quebra; perto de Explosao com fogo, tipo A0; Corpo do robo da cena 7.3: estado 08; Corpo do robo da cena 7.3: estado 0A; Corpo do robo da cena 7.3: estado 10; Corpo do robo da cena 7.3: estado 14; cenario da fase 7
+       codigo: 16F56 17012 1989E 19A48 19AB2 1E56A 1E646 1E786 22622 226D0 41EA2 41F50 42128 422E6 ...
+231  VOICE 19     558 ms  0x1E8E54  espada (Yamato, ninja)
+       pedido por: Copia de Yamato: estado 24; Yamato: puxa_a_espada; arma (faca, espada, cano, taco) acertando; ninjas; Danch: chicotada_no_chao
+       codigo: 15D24 25EBC 2DAD2 30EF0
+232  VOICE 1A     410 ms  0x1E9837  golpe que derruba; explosao de energia
+       pedido por: modo06 abertura laco; Bola de energia; Canhoes de laser do teto; Aparelho luminoso; Projetil; Corpo do robo da cena 7.3: estado 06; Corpo do robo da cena 7.3: estado 0E; Corpo do robo da cena 7.3: estado 12; titulo: gritos da abertura; golpe acertando: dano 7 ou mais
+       codigo: 138F2 3F39C 3F556 3F662 41C18 41DFA 42076 4224E 13DD8 26210
+233  VOICE 1B    1146 ms  0x1E9EFA  morte feminina
+       pedido por: Ash: derrubado; Blaze: derrubado; Ash: especial_ofensivo; Blaze: especial_ofensivo; Ash: na_moto; Blaze: na_moto; Ash: morte; Blaze: morte; Electra / Thundra / Gloria: morte; Garnet / Rubby / Diamond: morte; Onihime: morte; Yasha: morte
+       codigo: 0C318 0C318 0DFAE 0DFAE 11454 11454 247E2 247E2 247E2 247E2 247E2 247E2
+234  VOICE 1C     847 ms  0x1EB452  Sammy e Victy: morte
+       pedido por: Sammy: derrubado; Victy: derrubado; Sammy: especial_ofensivo; Victy: especial_ofensivo; Sammy: na_moto; Victy: na_moto; Sammy: morte; Victy: morte
+       codigo: 0C318 0C318 0DFAE 0DFAE 11454 11454 247E2 247E2 247E2
+235  VOICE 1D    1302 ms  0x1EC38C  moto liga
+       pedido por: Storm (tipo 1A), Storm / Cyclone (moto): liga_a_moto; cutscenes entre rounds
+       codigo: 286AC 3504A 35060
+236  VOICE 1E    1562 ms  0x1EDBAF  moto cai
+       pedido por: Storm (tipo 1A), Storm / Cyclone (moto): cai_da_moto; Capanga na carroceria: estado 1E; Capanga na carroceria: estado 20
+       codigo: 2894C 44E6C
+240  VOICE 1F     738 ms  0x1F0040  Axel: morte
+       pedido por: Axel: derrubado; Axel: especial_ofensivo; Axel: na_moto; Axel: morte
+       codigo: 0C318 0DFAE 11454 247E2
+241  VOICE 20     714 ms  0x1F0D22  Zan: esforco
+       pedido por: Dr. Zan: golpe de avanco (B correndo); Dr. Zan: golpe no ar; Dr. Zan: pulo com o inimigo agarrado / arremesso; Dr. Zan: golpe no agarrado; Dr. Zan: segurando_por_tras; Dr. Zan: agarrado_por_tras; Dr. Zan: chute_preso; Dr. Zan: solta_arma; Dr. Zan: golpe_de_arma_c ...; Dr. Zan: atingido; Dr. Zan: especial parado (botao A); Dr. Zan: especial com direcao; Dr. Zan: golpe de avanco com arma na mao
+       codigo: 0934C 0989A 0A2CC 0A588 0A702 0A90A 0AA0A 0B356 0B3FA 0CAAA 0CB80 0CBD2 0CC24 21F62 ...
+242  VOICE 21     684 ms  0x1F18FF  Yamato: frase 1
+       pedido por: perto de Copia de Yamato: estado 02; Yamato: decide_e_anda; Copia de Yamato: estado 82; Yamato: decide_sumir; perto de Copia de Yamato: estado 76; Yamato: fala_final_e_explode; ninjas
+       codigo: 155E8 15666 15F7A 16F06 2D4EE 2D8F8 2DC9A
+243  VOICE 22     520 ms  0x1F2479  Yamato: frase 2 (entrada)
+       pedido por: Yamato: segunda voz, 110 quadros depois do som 242 (entrada)
+       codigo: 16F0C
+244  VOICE 23     841 ms  0x1F2D4C  Yamato: frase 2
+       pedido por: Yamato: segunda voz, 110 quadros depois do som 242 (decide)
+       codigo: 155EE
+245  VOICE 24     905 ms  0x1F3C45  Yamato: frase 3
+       pedido por: Yamato: segunda voz, 110 quadros depois do som 242 (decide)
+       codigo: 1566C
+246  VOICE 25     392 ms  0x1F4C6A  golpe com arma pesada
+       pedido por: jogadores: golpe com arma
+       codigo: 0969E
+247  VOICE 26    1226 ms  0x1F52BA  Sammy: especial com direcao
+       pedido por: Sammy: especial com direcao
+       codigo: 0CA44
+248  -           1269 ms  0x1F68FE  sem uso encontrado
+250  VOICE 11    1270 ms  0x1F8040  Robo X e Bongo: risada
+       pedido por: Boneco do Robo X/Mr. A-Z, tipo 96, tipo 98, tipo 9A: estado 02; Mr. A-Z, Robo X: decide_e_anda; Boneco do Robo X/Mr. A-Z, tipo 96, tipo 98, tipo 9A: estado 38; Mr. A-Z, Robo X: corre; Bongo / Heart / Big Ben: decide_e_anda
+       codigo: 1DE76 1E88A 298AE
+251  -           1150 ms  0x1F97CB  sem uso encontrado

@@ -1,0 +1,134 @@
+Slum / Harlem / Casino (tipo 20) - maquina de estados
+Rotina: 0x2B86C (ponteiro em 0x22ED2); tabela de estados: 0x2B87E, 20 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DECIDE E ANDA  (0x2BB94)
+    Slum, chutador. Jab (16, 18) e joelhada voadora (1A).
+    quadros vistos: 35164; duracao mediana 14 quadros; animacoes: 02 04 00 1A
+    vai para: 1A (350x), 04 (295x), 16 (134x), 06 (88x), 0A (56x), 18 (29x), 0C (7x), 1C (4x)
+    codigo: 28
+    tempos (quadros): $d0=2
+
+04  ATINGIDO  (0x24208)
+    Levou golpe: toca o dano (10 ou 12), anda para tras e desconta a energia. Golpe que derruba leva a 0A ou 06; se foi agarrado, 0C; senao volta para 02. Rotina comum.
+    quadros vistos: 1956; duracao mediana 12 quadros; animacoes: 12 10
+    vai para: 02 (215x), 06 (54x), 0A (49x), 1A (18x)
+    codigo: 02 0C
+
+06  MORRENDO  (0x24096)
+    Ultimo golpe: voa para tras (14) com gravidade e bate no chao com o som 346, duas vezes (o segundo quique sobe 1,75). Depois vai para 08. Rotina comum.
+    quadros vistos: 3863; duracao mediana 62 quadros; animacoes: 14 16
+    vai para: 08 (152x)
+    codigo: 08
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75
+    tempos (quadros): $68=60, $68=100
+
+08  MORTO PISCANDO  (0x2402A)
+    Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 6086; animacoes: 16
+    codigo: apaga o objeto
+
+0A  DERRUBADO  (0x24264)
+    Voa, quica, fica deitado e levanta (18). Se a energia acabou vai para 06. Rotina comum.
+    quadros vistos: 7148; duracao mediana 147 quadros; animacoes: 18 14 16 2A 2E
+    vai para: 02 (104x), 06 (5x), 1A (4x), 04 (4x)
+    codigo: 06 1E 20 02 3C
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75, $48 -6, $48 +1.5, $4c -3.5, $48 -0.5
+    tempos (quadros): $5c=60, $5c=30
+
+0C  AGARRADO DE FRENTE  (0x2481A)
+    Preso pelo jogador (0C). A posicao vem do jogador; cada joelhada desconta energia. Solta-se se o jogador larga, apanha ou o tempo acaba. Rotina comum.
+    quadros vistos: 55; duracao mediana 16 quadros; animacoes: 0C
+    vai para: 04 (4x), 10 (3x), 06 (2x), 0A (1x)
+    codigo: 10 02
+
+0E  AGARRADO POR TRAS  (0x248D0)
+    Igual a 0C, com o jogador as costas (0E). Rotina comum.
+    quadros vistos: 17; duracao mediana 9 quadros; animacoes: 0C 0E
+    vai para: 12 (2x), 0C (1x)
+    codigo: 02 12 10
+
+10  ARREMESSADO A  (0x2496A)
+    Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.
+    quadros vistos: 30; duracao mediana 23 quadros; animacoes: 2A 2E
+    vai para: 0A (3x)
+    codigo: 0A
+
+12  ARREMESSADO B  (0x24C28)
+    Segunda forma do arremesso (para tras). Rotina comum.
+    quadros vistos: 24; duracao mediana 35 quadros; animacoes: 28 26
+    vai para: 0A (2x)
+    codigo: 0A
+
+14  ENTRADA  (0x2B934)
+    Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.
+    codigo: 02 20 1E 22 26
+    tempos (quadros): $30=8
+
+16  JAB  (0x24D7C)
+    Jab (48). Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    quadros vistos: 476; duracao mediana 9 quadros; animacoes: 48
+    vai para: 02 (115x), 04 (11x), 0A (3x), 06 (3x), 1A (2x)
+    codigo: 02
+
+18  DIRETO  (0x24D7C)
+    Direto (4A). Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    quadros vistos: 344; duracao mediana 21 quadros; animacoes: 4A
+    vai para: 04 (12x), 02 (12x), 06 (3x), 0A (2x)
+    codigo: 02
+
+1A  JOELHADA VOADORA  (0x2C990)
+    Sobe a perna e avanca a 3 px por quadro (06, som 214); perto emenda o chute alto (1C).
+    quadros vistos: 6437; duracao mediana 32 quadros; animacoes: 06
+    vai para: 02 (367x), 04 (4x), 0C (2x), 0A (2x), 06 (1x)
+    codigo: 24 02 1C
+    sons: 214
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 +3
+
+1C  CHUTE ALTO  (0x2CA84)
+    Chute (4C). Fica na animacao de ataque ate o fim, testando a caixa do golpe a cada quadro (0x25320), e volta para 02.
+    quadros vistos: 51; duracao mediana 31 quadros; animacoes: 4C
+    vai para: 02 (4x)
+    codigo: 02
+
+1E  ENTRA PELA PORTA  (0x27036)
+    Espera a camera mostrar a porta, abre-a (0x24DEE) e desce 1 px por quadro ate o chao da cena. Rotina comum.
+    quadros vistos: 1077; duracao mediana 40 quadros; animacoes: 02
+    vai para: 02 (33x), 04 (6x), 1A (2x), 0A (2x)
+
+20  ESPERA O JOGADOR  (0x23FE6)
+    Parado, sem poder ser atingido, ate um jogador chegar a 96 px ou ate levar a camera; ai passa a 02. Rotina comum.
+    quadros vistos: 94; duracao mediana 43 quadros; animacoes: 1A
+    vai para: 02 (7x)
+    codigo: 02
+    tempos (quadros): $d0=20
+
+22  ENTRA PELO FUNDO  (0x23FA0)
+    Anda 1 px por quadro para o fundo do cenario ate Y = D8 e comeca. Rotina comum.
+    codigo: 02
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $54 -1
+
+24  CAI NO BURACO  (0x24E54)
+    Cai no vazio: gravidade 0,25 ate 16 px por quadro, perde 1 de energia por quadro e some 64 px abaixo do chao. Rotina comum.
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c +16
+
+26  ESPERA O COMPANHEIRO  (0x23F5A)
+    Parado ate o bit 7 de $E1DE ser ligado pelo primeiro inimigo da lista; entao todos do grupo atacam juntos. Rotina comum.
+    codigo: 02
+
+28  LEVANTA E COMECA  (0x24EB2)
+    Toca a animacao de levantar ate o fim e passa a 02. Rotina comum.
+    codigo: 02
+
+Taticas do estado 02 ($CE) vistas, em % do tempo: 2: 72%, 1E: 28%
+
+Parametros por nivel de IA: 0x2B9A2, 32 bytes por nivel, niveis 0 a 10 (ver ../../parametros.txt).
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    48.1: caixa 01 ( -44, 40, -68, 24)  dano 2
+    4A.4: caixa 03 ( -52, 40, -68, 24)  dano 4 derruba
+    4C.0: caixa 02 ( -56, 56, -60, 24)  dano 4 derruba

@@ -1,0 +1,87 @@
+{
+ "nome": "Menu principal (modos 18 e 1A)",
+ "codigo": [
+  "0x014AC4-0x014F00"
+ ],
+ "arte": [
+  {
+   "rom": "0x26CDB8",
+   "fim": "0x26D22E",
+   "comprimido": 1142,
+   "tamanho": 2144,
+   "destino": "0xD6A0",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x26B32C",
+   "fim": "0x26C629",
+   "comprimido": 4861,
+   "tamanho": 8288,
+   "destino": "0x3000",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x2F2276",
+   "fim": "0x2F2C02",
+   "comprimido": 2444,
+   "tamanho": 4544,
+   "destino": "0x4C00",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x014B58",
+   "largura": 9,
+   "altura": 1,
+   "destino": "VRAM 0x0000",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x26C886",
+   "fim": "0x26CD38",
+   "palavras": 1280,
+   "base": "6180",
+   "destino": "RAM FF0000",
+   "formato": "enigma"
+  }
+ ],
+ "paletas": [
+  {
+   "rom": "0x014BE6",
+   "cores": {
+    "50": "222",
+    "54": "02E",
+    "55": "008",
+    "60": "444"
+   }
+  },
+  {
+   "rom": "0x000846",
+   "cores": {
+    "0": "000",
+    "1": "EEE",
+    "3": "6AE",
+    "8": "EAA",
+    "9": "C66",
+    "13": "0EE",
+    "14": "08E",
+    "15": "000",
+    "17": "888",
+    "19": "048",
+    "24": "666",
+    "25": "444",
+    "29": "088",
+    "30": "024",
+    "31": "000"
+   }
+  }
+ ],
+ "sons": [
+  "358",
+  "349",
+  "357",
+  "200"
+ ]
+}

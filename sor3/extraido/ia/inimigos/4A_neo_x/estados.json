@@ -1,0 +1,1031 @@
+{
+ "id": "4A",
+ "nome": "Neo X",
+ "rotina": "0x20BA8",
+ "tabela": "0x20BBA",
+ "estados": [
+  {
+   "estado": "02",
+   "rom": "0x20E14",
+   "nome": "decide_e_anda",
+   "descricao": "Neo X, ultimo chefe (Dr. Zero no comando). Anda pesado e escolhe investida (24, 28), ataque com a mao (18) ou tiro (3A).",
+   "comum": false,
+   "quadros_vistos": 1200,
+   "duracao_mediana": 91,
+   "transicoes_vistas": {
+    "1E": 11,
+    "36": 7,
+    "18": 7,
+    "30": 5,
+    "24": 5,
+    "28": 4,
+    "3A": 2,
+    "06": 1
+   },
+   "transicoes_no_codigo": [
+    "24",
+    "28",
+    "3A",
+    "1E",
+    "36",
+    "18",
+    "30"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "34",
+    "3A",
+    "40",
+    "4E",
+    "4A",
+    "4C",
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=1"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x217BC",
+   "nome": "atingido",
+   "descricao": "Dano comum; se estava segurando alguem, solta com 16.",
+   "comum": false,
+   "quadros_vistos": 48,
+   "duracao_mediana": 23,
+   "transicoes_vistas": {
+    "16": 2,
+    "0A": 2,
+    "30": 1,
+    "1E": 1,
+    "06": 1
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "0C",
+    "16"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "12"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "0C",
+    "48"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$5c=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x21C00",
+   "nome": "morrendo",
+   "descricao": "Na primeira morte so perde a armadura ($95): liga $FF8815 e volta. Na segunda, liga $F60D (fim) e explode.",
+   "comum": false,
+   "quadros_vistos": 2128,
+   "duracao_mediana": 508,
+   "transicoes_vistas": {
+    "08": 14
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "14",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x21C2A",
+   "nome": "cai_a_armadura",
+   "descricao": "Primeira morte: vai para 4A e levanta em outra forma. Segunda: some piscando.",
+   "comum": false,
+   "quadros_vistos": 302,
+   "duracao_mediana": 4,
+   "transicoes_vistas": {
+    "4A": 7
+   },
+   "transicoes_no_codigo": [
+    "4A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "16"
+   ],
+   "animacoes_no_codigo": [
+    "18"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x24264",
+   "nome": "derrubado",
+   "descricao": "Voa, quica, fica deitado e levanta (18). Se a energia acabou vai para 06. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 383,
+   "duracao_mediana": 74,
+   "transicoes_vistas": {
+    "02": 7,
+    "30": 2,
+    "28": 2,
+    "1E": 2
+   },
+   "transicoes_no_codigo": [
+    "06",
+    "1E",
+    "20",
+    "02",
+    "3C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "14",
+    "16",
+    "18"
+   ],
+   "animacoes_no_codigo": [
+    "16",
+    "1E",
+    "06",
+    "18",
+    "00",
+    "3A",
+    "50"
+   ],
+   "sons": [
+    "346"
+   ],
+   "velocidades": {
+    "$4c -1.75": -1.75,
+    "$48 -6": -6.0,
+    "$48 +1.5": 1.5,
+    "$4c -3.5": -3.5,
+    "$48 -0.5": -0.5
+   },
+   "tempos": [
+    "$5c=60",
+    "$5c=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x21486",
+   "nome": "agarrado",
+   "descricao": "Aguenta de 32 a 4 quadros conforme o nivel e se solta.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "0C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x248D0",
+   "nome": "agarrado_por_tras",
+   "descricao": "Igual a 0C, com o jogador as costas (0E). Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "02",
+    "12",
+    "10"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00",
+    "30",
+    "24"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x2496A",
+   "nome": "arremessado_a",
+   "descricao": "Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x24C28",
+   "nome": "arremessado_b",
+   "descricao": "Segunda forma do arremesso (para tras). Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "14",
+   "rom": "0x20C56",
+   "nome": "entrada",
+   "descricao": "120 quadros, espera o dialogo.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "44"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$30=4"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "16",
+   "rom": "0x210BA",
+   "nome": "soco",
+   "descricao": "(48)",
+   "comum": false,
+   "quadros_vistos": 26,
+   "duracao_mediana": 34,
+   "transicoes_vistas": {
+    "02": 2
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "48"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "18",
+   "rom": "0x210D6",
+   "nome": "escolhe_o_golpe",
+   "descricao": "(4A) ou (4C).",
+   "comum": false,
+   "quadros_vistos": 16,
+   "duracao_mediana": 3,
+   "transicoes_vistas": {
+    "36": 8
+   },
+   "transicoes_no_codigo": [
+    "36"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "4A",
+    "4C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1A",
+   "rom": "0x2111E",
+   "nome": "agarra",
+   "descricao": "(38)",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "2A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "38"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1C",
+   "rom": "0x21138",
+   "nome": "pisada",
+   "descricao": "(0A) agacha.",
+   "comum": false,
+   "quadros_vistos": 29,
+   "duracao_mediana": 10,
+   "transicoes_vistas": {
+    "34": 7
+   },
+   "transicoes_no_codigo": [
+    "34"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "0A"
+   ],
+   "animacoes_no_codigo": [
+    "1A"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1E",
+   "rom": "0x211B6",
+   "nome": "soco_longo",
+   "descricao": "(4E)",
+   "comum": false,
+   "quadros_vistos": 137,
+   "duracao_mediana": 29,
+   "transicoes_vistas": {
+    "04": 7,
+    "02": 6,
+    "18": 1,
+    "06": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "4E"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "20",
+   "rom": "0x211E8",
+   "nome": "soco_deslizando",
+   "descricao": "(50) avanca 8 px por quadro, freando 0,25.",
+   "comum": false,
+   "quadros_vistos": 5,
+   "duracao_mediana": 11,
+   "transicoes_vistas": {
+    "06": 1,
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "50"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "22",
+   "rom": "0x21218",
+   "nome": "soco_para_cima",
+   "descricao": "(52)",
+   "comum": false,
+   "quadros_vistos": 8,
+   "duracao_mediana": 22,
+   "transicoes_vistas": {
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "28"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "52"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "3A"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "24",
+   "rom": "0x21270",
+   "nome": "salto_curto",
+   "descricao": "(34) avanca 4 px.",
+   "comum": false,
+   "quadros_vistos": 39,
+   "duracao_mediana": 20,
+   "transicoes_vistas": {
+    "2E": 5
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "2E"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "34"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "3E"
+   ],
+   "sons": [],
+   "velocidades": {
+    "$48 +4": 4.0
+   },
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "26",
+   "rom": "0x2136E",
+   "nome": "voo_baixo",
+   "descricao": "(54) avanca 8 px por quadro; ao cair (som 35F) sorteia: 60% salta de novo (30), senao 20 ou 22 conforme a distancia.",
+   "comum": false,
+   "quadros_vistos": 38,
+   "duracao_mediana": 15,
+   "transicoes_vistas": {
+    "20": 2,
+    "0A": 2,
+    "02": 2
+   },
+   "transicoes_no_codigo": [
+    "36",
+    "18",
+    "02",
+    "30",
+    "20",
+    "22"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "54"
+   ],
+   "animacoes_no_codigo": [
+    "4A",
+    "4C",
+    "00",
+    "34",
+    "50",
+    "52"
+   ],
+   "sons": [],
+   "velocidades": {
+    "$48 +8": 8.0
+   },
+   "tempos": [
+    "$d0=1",
+    "$d0=40"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "28",
+   "rom": "0x2131A",
+   "nome": "prepara_o_voo",
+   "descricao": "(3A) e dispara.",
+   "comum": false,
+   "quadros_vistos": 70,
+   "duracao_mediana": 30,
+   "transicoes_vistas": {
+    "26": 6
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "26"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "3A"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "54"
+   ],
+   "sons": [],
+   "velocidades": {
+    "$48 +8": 8.0
+   },
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "2A",
+   "rom": "0x2151A",
+   "nome": "ergue_o_agarrado",
+   "descricao": "(3C) 30 quadros.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "2C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "3C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "2C",
+   "rom": "0x2154C",
+   "nome": "aperta_o_agarrado",
+   "descricao": "A cada 30 quadros bate; 3 vezes e joga longe.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "16"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$5c=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "2E",
+   "rom": "0x212C0",
+   "nome": "salto_de_ataque",
+   "descricao": "(3E)",
+   "comum": false,
+   "quadros_vistos": 51,
+   "duracao_mediana": 25,
+   "transicoes_vistas": {
+    "0A": 3,
+    "22": 1,
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "22"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "3E"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "52"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "30",
+   "rom": "0x21618",
+   "nome": "prepara_salto_alto",
+   "descricao": "(34) sobe Z -8, X 3.",
+   "comum": false,
+   "quadros_vistos": 74,
+   "duracao_mediana": 20,
+   "transicoes_vistas": {
+    "32": 9
+   },
+   "transicoes_no_codigo": [
+    "32"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "34"
+   ],
+   "animacoes_no_codigo": [
+    "3E"
+   ],
+   "sons": [],
+   "velocidades": {
+    "$4c -8": -8.0,
+    "$48 +3": 3.0
+   },
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "32",
+   "rom": "0x21656",
+   "nome": "salto_alto",
+   "descricao": "(3E) cai com pisada (1C).",
+   "comum": false,
+   "quadros_vistos": 75,
+   "duracao_mediana": 23,
+   "transicoes_vistas": {
+    "1C": 7,
+    "1E": 1,
+    "0A": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "3E"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "34",
+   "rom": "0x2175A",
+   "nome": "levanta_da_pisada_a",
+   "descricao": "(1A)",
+   "comum": false,
+   "quadros_vistos": 82,
+   "duracao_mediana": 30,
+   "transicoes_vistas": {
+    "38": 7
+   },
+   "transicoes_no_codigo": [
+    "38"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "1A"
+   ],
+   "animacoes_no_codigo": [
+    "1C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "36",
+   "rom": "0x21186",
+   "nome": "golpe_com_o_braco",
+   "descricao": "(4A, 4C)",
+   "comum": false,
+   "quadros_vistos": 223,
+   "duracao_mediana": 35,
+   "transicoes_vistas": {
+    "02": 8,
+    "0A": 4,
+    "06": 3
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "4C",
+    "4A"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "38",
+   "rom": "0x217A4",
+   "nome": "levanta_da_pisada_b",
+   "descricao": "(1C)",
+   "comum": false,
+   "quadros_vistos": 171,
+   "duracao_mediana": 60,
+   "transicoes_vistas": {
+    "02": 7
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "1C"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "3A",
+   "rom": "0x21882",
+   "nome": "atira",
+   "descricao": "(40) $D0 tiros; cada um cria a bala (40), o clarao (42) e o rastro (48). Som 366.",
+   "comum": false,
+   "quadros_vistos": 67,
+   "duracao_mediana": 111,
+   "transicoes_vistas": {
+    "0A": 1,
+    "02": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "40"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "3C",
+   "rom": "0x21A70",
+   "nome": "capacete",
+   "descricao": "Nao e ele: a cabeca (5A) desenhada por cima do corpo em quadros alternados.",
+   "comum": false,
+   "quadros_vistos": 12382,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00",
+    "5A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "3E",
+   "rom": "0x21B34",
+   "nome": "desliza_no_ar",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "40",
+   "rom": "0x2194E",
+   "nome": "bala",
+   "descricao": "(5E) sai a 4 vezes a velocidade de mira e cai 1 px por quadro; explode no chao (som 35A).",
+   "comum": false,
+   "quadros_vistos": 115,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "5E"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "42",
+   "rom": "0x21988",
+   "nome": "clarao",
+   "descricao": "(5C)",
+   "comum": false,
+   "quadros_vistos": 42,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": true,
+   "animacoes_vistas": [
+    "5C"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "44",
+   "rom": "0x21B52",
+   "nome": "espera_a_troca_de_cena",
+   "descricao": "Quando o dialogo acaba, carrega os tiles 0x147B32 e 0x14806C e a paleta 0x21BE2 e comeca.",
+   "comum": false,
+   "quadros_vistos": 3836,
+   "duracao_mediana": 1646,
+   "transicoes_vistas": {
+    "02": 6,
+    "30": 1
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "46",
+   "rom": "0x21BC2",
+   "nome": "fim_da_queda",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "48",
+   "rom": "0x21A56",
+   "nome": "rastro",
+   "descricao": "(60) acompanha a bala.",
+   "comum": false,
+   "quadros_vistos": 115,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": true,
+   "animacoes_vistas": [
+    "60"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "4A",
+   "rom": "0x21C4A",
+   "nome": "ajoelha",
+   "descricao": "(18)",
+   "comum": false,
+   "quadros_vistos": 18,
+   "duracao_mediana": 6,
+   "transicoes_vistas": {
+    "4C": 7
+   },
+   "transicoes_no_codigo": [
+    "4C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "18"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "4C",
+   "rom": "0x21C76",
+   "nome": "troca_de_forma",
+   "descricao": "(00) 115 quadros piscando e volta a lutar.",
+   "comum": false,
+   "quadros_vistos": 351,
+   "duracao_mediana": 115,
+   "transicoes_vistas": {
+    "06": 7
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "4E",
+   "rom": "0x21DC6",
+   "nome": "nada",
+   "descricao": "Rotina vazia: volta sem fazer nada.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

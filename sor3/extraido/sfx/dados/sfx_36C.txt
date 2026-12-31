@@ -1,0 +1,29 @@
+efeito 36C  batida do trator
+dados 0x1C736D  canal FM3  duracao da sequencia 57 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C736F  FA 26 C6               registro 26 = C6
+  1C7372  F0 00                  instrumento 0
+  1C7374  F1 13                  volume 19
+  1C7376  F7 64 32 00 50         canal3_especial 100 50 0 80
+  1C737B  F4 00 0C 01 0E 00 03   vibrato 0 12 1 14 3
+  1C7382  03 27                  nota G2 por 3 quadros
+  1C7384  83                     pausa de 3 quadros
+  1C7385  F4 00 01 01 C1 00 FF   vibrato 0 1 1 193 255
+  1C738C  03 1B                  nota B1 por 3 quadros
+  1C738E  F4 00 0C 01 0E 00 03   vibrato 0 12 1 14 3
+  1C7395  FD                     ligadura
+  1C7396  F5 0D 00               repete_inicio
+  1C7399  06 26                  nota F#2 por 6 quadros
+  1C739B  FD                     ligadura
+  1C739C  FB FE                  volume_relativo -2
+  1C739E  F2 08 00 2B            desafinacao 8 43
+  1C73A2  F6 01 08 0C 00         repete_fim 8 vezes
+  1C73A7  00                     fim
+
+instrumento 0  (0x1C73A8)  algoritmo 2  realimentacao 6
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   28 15  0  6 15  26  1   2  3  1
+  2   24 16  0  7 15  32  0   8  7  1
+  3   26 11  0  7 15  29  1   5  3  1
+  4   24  7  0  6 15   0  2   2  7  1

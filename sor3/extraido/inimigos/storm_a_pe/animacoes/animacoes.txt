@@ -1,0 +1,68 @@
+Storm (tipo 1A): animacoes do tipo 1A
+Tabela de animacoes: 0x20DEA8 (19 entradas de 1 word autorrelativa; numero = $E(objeto) & FFFE; bit 0 de $E = espelhado)
+Formato do quadro: duracao.w, mapa.l (bit 0 = quadro espelhado), caixa de ataque.b ($33), efeito.b ($34: bits 0-5 = dano, bit 7 = derruba). A caixa do corpo ($32) vem do 3o byte do mapa de sprite
+Duracao em quadros de video (1/60 s). Depois do ultimo quadro a animacao recomeca. Passo: 0x2C16; desenho: 0x2A6A.
+
+00 parado  (dados em 0x20DEF2, 2 quadros)
+     quadro 0:   3/60 s  mapa 0x20E386 (10 pecas)  corpo 01
+     quadro 1:   3/60 s  mapa 0x20E43A (10 pecas)  corpo 01
+02 andando  (dados em 0x20DF04, 2 quadros)
+     quadro 0:   3/60 s  mapa 0x20E386 (10 pecas)  corpo 01
+     quadro 1:   3/60 s  mapa 0x20E4D8 (10 pecas)  corpo 01
+04 acao_04  (dados em 0x20DF16, 16 quadros)
+     quadro 0:   3/60 s  mapa 0x20E386 (10 pecas)  corpo 01
+     quadro 1:   3/60 s  mapa 0x20E4D8 (10 pecas)  corpo 01
+     quadro 2:   3/60 s  mapa 0x20E386 (10 pecas)  corpo 01
+     quadro 3:   3/60 s  mapa 0x20E4D8 (10 pecas)  corpo 01
+     quadro 4:   3/60 s  mapa 0x20E386 (10 pecas)  corpo 01
+     quadro 5:   3/60 s  mapa 0x20E4D8 (10 pecas)  corpo 01
+     quadro 6:   3/60 s  mapa 0x20E386 (10 pecas)  corpo 01
+     quadro 7:   3/60 s  mapa 0x20E4D8 (10 pecas)  corpo 01
+     quadro 8:   3/60 s  mapa 0x20E386 (10 pecas)  corpo 01
+     quadro 9:   3/60 s  mapa 0x20E4D8 (10 pecas)  corpo 01
+     quadro 10:   3/60 s  mapa 0x20E1DC (11 pecas)  corpo 01
+     quadro 11:   3/60 s  mapa 0x20E24E (11 pecas)  corpo 01
+     quadro 12:   3/60 s  mapa 0x20E386 (10 pecas)  corpo 01
+     quadro 13:   3/60 s  mapa 0x20E4D8 (10 pecas)  corpo 01
+     quadro 14:   3/60 s  mapa 0x20E2BA (10 pecas)  corpo 01
+     quadro 15:   3/60 s  mapa 0x20E320 (10 pecas)  corpo 01
+06 acao_06  (dados em 0x20DF98, 6 quadros)
+     quadro 0:   3/60 s  mapa 0x20E472 (10 pecas)  corpo 00
+     quadro 1:   3/60 s  mapa 0x20E58C (10 pecas)  corpo 00
+     quadro 2:   3/60 s  mapa 0x20E472 (10 pecas)  corpo 00
+     quadro 3:   3/60 s  mapa 0x20E58C (10 pecas)  corpo 00
+     quadro 4:   3/60 s  mapa 0x20E472 (10 pecas)  corpo 00
+     quadro 5:   3/60 s  mapa 0x20E58C (10 pecas)  corpo 00
+08 acao_08  (dados em 0x20E0EC, 2 quadros)
+     quadro 0:   2/60 s  mapa 0x20E73C (1 pecas)  corpo 00
+     quadro 1:   2/60 s  mapa 0x20E748 (1 pecas)  corpo 00
+0A acao_0A  (dados em 0x20E0FE, 4 quadros)
+     quadro 0:   3/60 s  mapa 0x20E7B4 (1 pecas)  corpo 00
+     quadro 1:   3/60 s  mapa 0x20E7C0 (1 pecas)  corpo 00
+     quadro 2:   3/60 s  mapa 0x20E7CC (1 pecas)  corpo 00
+     quadro 3:   3/60 s  mapa 0x20E7D8 (1 pecas)  corpo 00
+0C agarrado_dano  (dados em 0x20E120, 4 quadros)
+     quadro 0:   3/60 s  mapa 0x20E754 (1 pecas)  corpo 00
+     quadro 1:   3/60 s  mapa 0x20E760 (1 pecas)  corpo 00
+     quadro 2:   3/60 s  mapa 0x20E76C (1 pecas)  corpo 00
+     quadro 3:   3/60 s  mapa 0x20E778 (1 pecas)  corpo 00
+0E agarrado_erguido  (dados em 0x20E142, 4 quadros)
+     quadro 0:   3/60 s  mapa 0x20E784 (1 pecas)  corpo 00
+     quadro 1:   3/60 s  mapa 0x20E790 (1 pecas)  corpo 00
+     quadro 2:   3/60 s  mapa 0x20E79C (1 pecas)  corpo 00
+     quadro 3:   3/60 s  mapa 0x20E7A8 (1 pecas)  corpo 00
+10 igual_a_06  (dados em 0x20DF98, 6 quadros)
+12 igual_a_06  (dados em 0x20DF98, 6 quadros)
+14 queda  (dados em 0x20DFCA, 1 quadros)
+     quadro 0:   2/60 s  mapa 0x20E718 (6 pecas)  corpo 00
+16 caido  (dados em 0x20DFD4, 1 quadros)
+     quadro 0:   2/60 s  mapa 0x20E6FE (4 pecas)  corpo 00
+18 igual_a_02  (dados em 0x20DF04, 2 quadros)
+1A igual_a_02  (dados em 0x20DF04, 2 quadros)
+1C igual_a_02  (dados em 0x20DF04, 2 quadros)
+1E acao_1E  (dados em 0x20DFDE, 2 quadros)
+     quadro 0:   3/60 s  mapa 0x20E3FC (11 pecas)  corpo 01
+     quadro 1:   3/60 s  mapa 0x20E54E (11 pecas)  corpo 01
+20 igual_a_1E  (dados em 0x20DFDE, 2 quadros)
+22 igual_a_02  (dados em 0x20DF04, 2 quadros)
+24 igual_a_1E  (dados em 0x20DFDE, 2 quadros)

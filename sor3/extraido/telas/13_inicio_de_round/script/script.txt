@@ -1,0 +1,32 @@
+ROUND N START (MODOS 28 E 2A)
+=============================
+
+ENTRADA   historias, terminal ou fim da fase
+SAIDA     modo 0C (jogo)
+ - 11 letras sao objetos em $EB80, 80 bytes cada. A tabela 0x595C da a cada uma o desenho,
+   a posicao final e o atraso; saem do alto (velocidade Z -38) e quicam ate parar.
+ - O numero do round vem da tabela 0x5670, por $FB04.
+ - $F517 = 1 quando a ultima letra para; $F662 conta a espera final.
+
+MEDIDO NO EMULADOR   225 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  28
+       35  2A
+      162  C
+OBJETOS ANIMADOS     hud_round_031C
+
+TILES (origem na ROM)
+  0x23E028  360 -> 640 bytes, 20 tiles, nemesis, destino 0x6380
+  0x23E028  360 -> 640 bytes, 20 tiles, nemesis, destino 0x6600
+  0x23E190  233 -> 384 bytes, 12 tiles, nemesis, destino 0x6680
+  0x23E27A  254 -> 512 bytes, 16 tiles, nemesis, destino 0x6680
+  0x21DC96  8552 -> 13408 bytes, 419 tiles, nemesis, destino 0x3000
+  0x220748  8615 -> 13536 bytes, 423 tiles, nemesis, destino 0x64E0
+  0x23DD94  82 -> 128 bytes, 4 tiles, nemesis, destino 0x6600
+  0x23C69E  161 -> 256 bytes, 8 tiles, nemesis, destino 0x6700
+
+PALETAS
+  0x26D22E  16 cores
+
+SONS CITADOS NO CODIGO
+  115

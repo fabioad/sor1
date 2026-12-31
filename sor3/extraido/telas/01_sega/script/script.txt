@@ -1,0 +1,27 @@
+LOGOTIPO SEGA (MODOS 00 E 02)
+=============================
+
+ENTRADA   ligar o console, RESET ou fim do ranking
+SAIDA     modo 24, historia 11 ($FF88EC = B)
+DURACAO   310 quadros apagada (descompressao) + 186 quadros de logotipo
+
+ 1. Silencia o som, limpa a VRAM e zera as variaveis de partida ($FB02, $FB04, $FB08, $FF1C...).
+ 2. Tiles e mapa por numero: 0x2284 com d0=1 (0x23A000 -> VRAM 0020) e 0x2212 com d0=1 (12x4 blocos).
+ 3. Brilho das letras (0x31C0): a cada 4 quadros $F600 anda 2 bytes para tras na lista de cores
+    0x23A3B0 e 11 cores sao copiadas para $FA04. So muda a paleta; nenhum tile e trocado.
+ 4. $F600 = 0 passa ao estado 2: espera $40 (64) quadros, apaga e troca o modo.
+ESTADO    $F604: 0 brilho (0x3192), 2 espera (0x31A4). Tabela de saltos em 0x318E.
+
+MEDIDO NO EMULADOR   498 quadros gravados em tela.gif
+   quadro  modo ($FB00) e contadores
+        0  0 0 0 0
+      310  2 0 0 0
+
+TILES (origem na ROM)
+  0x23A000  848 -> 1568 bytes, 49 tiles, nemesis, destino 0x0020
+
+MAPAS
+  0x23A350  12x4  word por bloco, destino VRAM 0xC61C
+
+PALETAS
+  0x23A3EE  2 cores

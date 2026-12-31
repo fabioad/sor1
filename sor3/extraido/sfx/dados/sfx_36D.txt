@@ -1,0 +1,30 @@
+efeito 36D  sem uso encontrado
+dados 0x1C73C2  canal FM3  duracao da sequencia 38 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C73C4  F0 00                  instrumento 0
+  1C73C6  F7 32 64 00 C8         canal3_especial 50 100 0 200
+  1C73CB  F1 13                  volume 19
+  1C73CD  FA 8E 0F               registro 8E = 0F
+  1C73D0  FA 8A 0F               registro 8A = 0F
+  1C73D3  F4 00 01 01 50 05 0C   vibrato 0 1 1 1360 12
+  1C73DA  F5 0B 00               repete_inicio
+  1C73DD  02 20                  nota C2 por 2 quadros
+  1C73DF  82                     pausa de 2 quadros
+  1C73E0  F2 98 FE 2B            desafinacao -360 43
+  1C73E4  F6 01 02 0A 00         repete_fim 2 vezes
+  1C73E9  82                     pausa de 2 quadros
+  1C73EA  F5 0D 00               repete_inicio
+  1C73ED  02 24                  nota E2 por 2 quadros
+  1C73EF  82                     pausa de 2 quadros
+  1C73F0  F2 98 FE 2B            desafinacao -360 43
+  1C73F4  FB FE                  volume_relativo -2
+  1C73F6  F6 01 07 0C 00         repete_fim 7 vezes
+  1C73FB  00                     fim
+
+instrumento 0  (0x1C73FC)  algoritmo 4  realimentacao 0
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0 15  3   0  0   2  3  1
+  2   31  8  4 15  2   0  0   2  3  1
+  3   31  0 31 15  2   0  0   2  7  1
+  4   31  8  4 15  4   0  0   2  7  1

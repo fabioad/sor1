@@ -1,0 +1,17 @@
+efeito 4A1  sem uso encontrado
+dados 0x1C804E  canal PSG3 + ruido  duracao da sequencia 9 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C804E  F0 00                  envelope 0
+  1C8050  F7 01                  modo_ruido 1
+  1C8052  F8 0F                  frequencia_ruido 15
+  1C8054  F1 0D                  volume 13
+  1C8056  F5 08 00               repete_inicio
+  1C8059  01 30                  nota C3 por 1 quadros
+  1C805B  FB 01                  volume_relativo 1
+  1C805D  F6 02 02 07 00         repete_fim 2 vezes
+  1C8062  F5 08 00               repete_inicio
+  1C8065  01 30                  nota C3 por 1 quadros
+  1C8067  FB FE                  volume_relativo -2
+  1C8069  F6 07 07 07 00         repete_fim 7 vezes
+  1C806E  00                     fim

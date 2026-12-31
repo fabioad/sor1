@@ -1,0 +1,621 @@
+SCRIPT DE ANIMACAO: DR. ZAN  (tipo 04 em $C; tabela 0x1213E4, 89 animacoes)
+
+Interpretador: 0x2C16 (avanca a duracao) e 0x2A6A (desenha). Ver motor/interpretadores.
+dur = quadros de video; dma = origem dos tiles na ROM; ataque e corpo = caixas (motor/dados/caixas_de_colisao.txt).
+golpe = dano (bits 0-5 de $34); * = derruba (bit 7). E = quadro espelhado. "estados" = onde a animacao e usada (medicao e codigo).
+
+animacao 00  parado  em 0x121496  estados: 02 livre, 04 atingido, 0A derrubado, 14 combo, 16 golpe_no_agarrado, 18 pulo, 1A segurando_de_frente, 1C segurando_por_tras, 1E arremesso, 24 especial_defensivo, 26 especial_ofensivo, 28 golpe_de_avanco, 2C pega_item, 2E solta_arma, 32 golpe_com_arma, 34 levanta_e_solta, 36 golpe_de_arma_a, 38 estrela_3, 3A golpe_de_arma_b, 40 estrela_2, 42 rolamento, 46 livre_do_arremesso, 48 parado_para_a_cena, 4A andando_sozinho, 4E caiu_de_pe_b, 52 entrada_guiada, 58 entra_em_cena, 64 troca_de_cena
+   0: mapa 122832   dur  12  dma 0D0500  ataque   0  corpo   1
+   1: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+   2: mapa 1228cc   dur   8  dma 0D1340  ataque   0  corpo   1
+   3: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+
+animacao 02  andando  em 0x1214D0  estados: 02 livre, 14 combo, 48 parado_para_a_cena, 4A andando_sozinho, 52 entrada_guiada, 64 troca_de_cena
+   0: mapa 122918   dur   8  dma 0D1A00  ataque   0  corpo   2
+   1: mapa 12294c   dur   8  dma 0D1F80  ataque   0  corpo   2
+   2: mapa 12297a   dur   8  dma 0D2420  ataque   0  corpo   2
+   3: mapa 12299e   dur   8  dma 0D2840  ataque   0  corpo   2
+   4: mapa 1229d2   dur   8  dma 0D2DA0  ataque   0  corpo   2
+   5: mapa 1229fc   dur   8  dma 0D31E0  ataque   0  corpo   2
+
+animacao 04  pulo  em 0x121526  estados: 18 pulo, 48 parado_para_a_cena
+   0: mapa 123816   dur   4  dma 0E9900  ataque   0  corpo  28
+   1: mapa 12384e   dur   2  dma 0E9F20  ataque   0  corpo  29
+   2: mapa 123886   dur   2  dma 0EA5E0  ataque   0  corpo  29
+   3: mapa 12384e   dur   2  dma 0E9F20  ataque   0  corpo  29
+   4: mapa 123886   dur   2  dma 0EA5E0  ataque   0  corpo  29
+   5: mapa 12384e   dur   2  dma 0E9F20  ataque   0  corpo  29
+   6: mapa 123886   dur   2  dma 0EA5E0  ataque   0  corpo  29
+   7: mapa 12384e   dur   2  dma 0E9F20  ataque   0  corpo  29
+   8: mapa 123886   dur   2  dma 0EA5E0  ataque   0  corpo  29
+   9: mapa 12384e   dur   2  dma 0E9F20  ataque   0  corpo  29
+  10: mapa 123886   dur   2  dma 0EA5E0  ataque   0  corpo  29
+  11: mapa 12384e   dur   2  dma 0E9F20  ataque   0  corpo  29
+  12: mapa 123886   dur   2  dma 0EA5E0  ataque   0  corpo  29
+  13: mapa 1238be   dur  41  dma 0EACA0  ataque   0  corpo  30
+
+animacao 06  giro_por_cima  em 0x121B9A  estados: 22 passa_por_cima
+   0: mapa 1232bc   dur   4  dma 0E1DA0  ataque   0  corpo   0
+   1: mapa 123304   dur   6  dma 0E24E0  ataque   0  corpo   0
+   2: mapa 123332   dur   8  dma 0E2AA0  ataque   0  corpo   0
+   3: mapa 123356   dur   6  dma 0E2FC0  ataque   0  corpo   0
+   4: mapa 12338a   dur   4  dma 0E3500  ataque   0  corpo   0
+
+animacao 08  agarrando  em 0x121A3C  estados: 16 golpe_no_agarrado, 1A segurando_de_frente, 1E arremesso, 22 passa_por_cima
+   0: mapa 12358c   dur  40  dma 0E6A80  ataque   0  corpo  22
+
+animacao 0A  segurando  em 0x121A4C  estados: 1C segurando_por_tras
+   0: mapa 1235d4   dur  40  dma 0E7300  ataque   0  corpo  23
+
+animacao 0C  agarrado_dano  em 0x121CEE  estados: 04 atingido, 0C agarrado
+   0: mapa 1233b8   dur  12  dma 0E39E0  ataque   0  corpo  13
+
+animacao 0E  agarrado_erguido  em 0x121CFE  estados: 0E agarrado_por_tras, 30 chute_preso
+   0: mapa 122dec   dur  12  dma 0D9780  ataque   0  corpo   6
+
+animacao 10  dano_1  em 0x121BE2  estados: 04 atingido
+   0: mapa 1231a4   dur   3  dma 0E08A0  ataque   0  corpo  13
+   1: mapa 1231dc   dur   3  dma 0E08A0  ataque   0  corpo  13
+   2: mapa 1231a4   dur   3  dma 0E08A0  ataque   0  corpo  13
+   3: mapa 1231dc   dur   3  dma 0E08A0  ataque   0  corpo  13
+
+animacao 12  dano_2  em 0x121C1C  estados: 04 atingido
+   0: mapa 1238f2   dur   3  dma 0EB380  ataque   0  corpo  31
+   1: mapa 12393a   dur   3  dma 0EB380  ataque   0  corpo  31
+   2: mapa 1238f2   dur   3  dma 0EB380  ataque   0  corpo  31
+   3: mapa 12393a   dur   3  dma 0EB380  ataque   0  corpo  31
+
+animacao 14  queda  em 0x121C56  estados: 0A derrubado, 16 golpe_no_agarrado, 1E arremesso, 20 arremesso_por_tras
+   0: mapa 123214   dur  12  dma 0E0E40  ataque   0  corpo  14
+
+animacao 16  caido  em 0x121C66  estados: 06 morto_caindo, 0A derrubado, 54 eletrocutado
+   0: mapa 122d70   dur  40  dma 0D87A0  ataque   0  corpo   4
+
+animacao 18  levantando  em 0x121C76  estados: 0A derrubado
+   0: mapa 122d94   dur   8  dma 0D8C80  ataque   0  corpo   4
+   1: mapa 122d70   dur   8  dma 0D87A0  ataque   0  corpo   4
+   2: mapa 122d94   dur  10  dma 0D8C80  ataque   0  corpo   4
+   3: mapa 122dbe   dur  10  dma 0D9200  ataque   0  corpo   5
+
+animacao 1A  eletrocutado  em 0x121CD0  estados: 06 morto_caindo, 0A derrubado
+   0: mapa 123270   dur   4  dma 0E14C0  ataque   0  corpo  14
+   1: mapa 123214   dur   4  dma 0E0E40  ataque   0  corpo  14
+
+animacao 1C  apoiado_no_chao  em 0x121CC0  estados: 02 livre, 2C pega_item
+   0: mapa 122dbe   dur  12  dma 0D9200  ataque   0  corpo   5
+
+animacao 1E  agachado  em 0x1215EC  estados: 18 pulo, 34 levanta_e_solta, 4E caiu_de_pe_b, 58 entra_em_cena, 64 troca_de_cena
+   0: mapa 123816   dur   4  dma 0E9900  ataque   0  corpo  28
+
+animacao 20  dano_e_queda  em 0x122602  estados: -
+   0: mapa 1231a4   dur   6  dma 0E08A0  ataque   0  corpo  13
+   1: mapa 1231a4   dur  12  dma 0E08A0  ataque   0  corpo  13
+   2: mapa 1231a4   dur   4  dma 0E08A0  ataque   0  corpo  13
+   3: mapa 1231a4   dur   2  dma 0E08A0  ataque   0  corpo  13
+   4: mapa 123214   dur  99  dma 0E0E40  ataque   0  corpo  14
+
+animacao 22  no_ar  em 0x121CB0  estados: 4E caiu_de_pe_b, 50 caindo, 58 entra_em_cena
+   0: mapa 1238be   dur  40  dma 0EACA0  ataque   0  corpo  30
+
+animacao 24  arremessado_a  em 0x121D3A  estados: 0A derrubado, 0E agarrado_por_tras, 10 arremessado_a, 1C segurando_por_tras
+   0: mapa 1231a4   dur  16  dma 0E08A0  ataque   0  corpo  13
+   1: mapa 1231a4   dur   4  dma 0E08A0  ataque   0  corpo  13
+   2: mapa 123242   dur   6  dma 0E0E40  ataque   0  corpo  15
+   3: mapa 12348c   dur  20  dma 0E08A0  ataque   0  corpo  19
+   4: mapa 12348c   dur  99  dma 0E08A0  ataque   0  corpo  19
+
+animacao 26  arremessado_b  em 0x121D82  estados: -
+   0: mapa 1231a4   dur  16  dma 0E08A0  ataque   0  corpo  13
+   1: mapa 1231a4   dur   4  dma 0E08A0  ataque   0  corpo  13
+   2: mapa 122d70   dur   6  dma 0D87A0  ataque   0  corpo   4
+   3: mapa 1231a4   dur   3  dma 0E08A0  ataque   0  corpo  13
+   4: mapa 122d70   dur  99  dma 0D87A0  ataque   0  corpo   4
+
+animacao 28  arremessado_c  em 0x121DCA  estados: 12 arremessado_b
+   0: mapa 1231a4   dur  16  dma 0E08A0  ataque   0  corpo  13
+   1: mapa 1231a4   dur   4  dma 0E08A0  ataque   0  corpo  13
+   2: mapa 12348c   dur   6  dma 0E08A0  ataque   0  corpo  19
+   3: mapa 12348c   dur  10  dma 0E08A0  ataque   0  corpo  19
+   4: mapa 12348c   dur  10  dma 0E08A0  ataque   0  corpo  19
+   5: mapa 12348c   dur  99  dma 0E08A0  ataque   0  corpo  19
+
+animacao 2A  arremessado_d  em 0x121E20  estados: -
+   0: mapa 1238f2   dur  16  dma 0EB380  ataque   0  corpo  31
+   1: mapa 123214   dur   8  dma 0E0E40  ataque   0  corpo  14
+   2: mapa 122d70   dur  99  dma 0D87A0  ataque   0  corpo   4
+
+animacao 2C  arremessado_e  em 0x12258E  estados: -
+   0: mapa 12348c   dur   6  dma 0E08A0  ataque   0  corpo  19
+   1: mapa 12348c   dur   9  dma 0E08A0  ataque   0  corpo  19
+   2: mapa 12348c   dur   3  dma 0E08A0  ataque   0  corpo  19
+   3: mapa 12348c   dur  99  dma 0E08A0  ataque   0  corpo  19
+
+animacao 2E  arremessado_f  em 0x1225C8  estados: -
+   0: mapa 1231a4   dur   5  dma 0E08A0  ataque   0  corpo  13
+   1: mapa 1231a4   dur  23  dma 0E08A0  ataque   0  corpo  13
+   2: mapa 123214   dur   4  dma 0E0E40  ataque   0  corpo  14
+   3: mapa 122d70   dur  99  dma 0D87A0  ataque   0  corpo   4
+
+animacao 30  arremessado_g  em 0x12264A  estados: 0E agarrado_por_tras
+   0: mapa 1231a4   dur  16  dma 0E08A0  ataque   0  corpo  13
+   1: mapa 12348c   dur   4  dma 0E08A0  ataque   0  corpo  19
+   2: mapa 12348c   dur   6  dma 0E08A0  ataque   0  corpo  19
+   3: mapa 12348c   dur  20  dma 0E08A0  ataque   0  corpo  19
+   4: mapa 12348c   dur  99  dma 0E08A0  ataque   0  corpo  19
+
+animacao 32  arremessado_h  em 0x122692  estados: -
+   0: mapa 1231a4   dur  16  dma 0E08A0  ataque   0  corpo  13
+   1: mapa 12348c   dur   4  dma 0E08A0  ataque   0  corpo  19
+   2: mapa 12348c   dur   6  dma 0E08A0  ataque   0  corpo  19
+   3: mapa 12348c   dur   4  dma 0E08A0  ataque   0  corpo  19
+   4: mapa 12348c   dur   6  dma 0E08A0  ataque   0  corpo  19
+   5: mapa 12348c   dur   4  dma 0E08A0  ataque   0  corpo  19
+   6: mapa 12348c   dur   6  dma 0E08A0  ataque   0  corpo  19
+   7: mapa 12348c   dur   4  dma 0E08A0  ataque   0  corpo  19
+   8: mapa 122d70   dur  99  dma 0D87A0  ataque   0  corpo   4
+
+animacao 34  na_moto_parado  em 0x122496  estados: -
+   0: mapa 1241ac   dur  12  dma 10D3A0  ataque   0  corpo  42
+
+animacao 36  correndo  em 0x121A1E  estados: 02 livre, 48 parado_para_a_cena
+   0: mapa 1233d8   dur   4  dma 0E3F00  ataque   0  corpo  17
+   1: mapa 12340c   dur   4  dma 0E4540  ataque   0  corpo  17
+
+animacao 38  parado_em_guarda  em 0x121496  estados: 02 livre, 42 rolamento
+   0: mapa 122832   dur  12  dma 0D0500  ataque   0  corpo   1
+   1: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+   2: mapa 1228cc   dur   8  dma 0D1340  ataque   0  corpo   1
+   3: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+
+animacao 3A  rolamento_a  em 0x1220D0  estados: 02 livre, 42 rolamento
+   0: mapa 122dbe   dur   5  dma 0D9200  ataque   0  corpo   5
+   1: mapa 123982   dur   5  dma 0DA200  ataque   0  corpo  32
+   2: mapa 12399c   dur   5  dma 0DA580  ataque   0  corpo  32
+   3: mapa 123816   dur   8  dma 0E9900  ataque   0  corpo  28
+
+animacao 3C  rolamento_b  em 0x12210A  estados: 42 rolamento
+   0: mapa 123816   dur   8  dma 0E9900  ataque   0  corpo  28
+   1: mapa 12399c   dur   5  dma 0DA580  ataque   0  corpo  32
+   2: mapa 123982   dur   5  dma 0DA200  ataque   0  corpo  32
+   3: mapa 122dbe   dur   5  dma 0D9200  ataque   0  corpo   5
+
+animacao 3E  na_moto_a  em 0x122144  estados: 44 na_moto
+   0: mapa 1240d4   dur   3  dma 10CB20  ataque   0  corpo  42
+   1: mapa 1240d4   dur   3  dma 10CB20  ataque   0  corpo  42
+   2: mapa 1240d4   dur   3  dma 10CB20  ataque   0  corpo  42
+   3: mapa 1240d4   dur   3  dma 10CB20  ataque   0  corpo  42
+   4: mapa 1240d4   dur   3  dma 10CB20  ataque   0  corpo  42
+   5: mapa 1240d4   dur   3  dma 10CB20  ataque   0  corpo  42
+   6: mapa 1240d4   dur   3  dma 10CB20  ataque   0  corpo  42
+   7: mapa 1240d4   dur   3  dma 10CB20  ataque   0  corpo  42
+   8: mapa 1240f8   dur   3  dma 10CB20  ataque   0  corpo  42
+   9: mapa 1240f8   dur   3  dma 10CB20  ataque   0  corpo  42
+  10: mapa 12411c   dur   3  dma 10CB20  ataque   0  corpo  42
+  11: mapa 12411c   dur   3  dma 10CB20  ataque   0  corpo  42
+
+animacao 40  na_moto_b  em 0x1221EE  estados: 44 na_moto
+   0: mapa 124140   dur   3  dma 10CF60  ataque   0  corpo  42
+   1: mapa 124140   dur   3  dma 10CF60  ataque   0  corpo  42
+   2: mapa 124140   dur   3  dma 10CF60  ataque   0  corpo  42
+   3: mapa 124140   dur   3  dma 10CF60  ataque   0  corpo  42
+   4: mapa 124140   dur   3  dma 10CF60  ataque   0  corpo  42
+   5: mapa 124140   dur   3  dma 10CF60  ataque   0  corpo  42
+   6: mapa 124140   dur   3  dma 10CF60  ataque   0  corpo  42
+   7: mapa 124140   dur   3  dma 10CF60  ataque   0  corpo  42
+   8: mapa 124164   dur   3  dma 10CF60  ataque   0  corpo  42
+   9: mapa 124164   dur   3  dma 10CF60  ataque   0  corpo  42
+  10: mapa 124188   dur   3  dma 10CF60  ataque   0  corpo  42
+  11: mapa 124188   dur   3  dma 10CF60  ataque   0  corpo  42
+
+animacao 42  na_moto_c  em 0x122298  estados: -
+   0: mapa 123fea   dur   3  dma 10C2E0  ataque   0  corpo  42
+   1: mapa 123fea   dur   3  dma 10C2E0  ataque   0  corpo  42
+   2: mapa 123fea   dur   3  dma 10C2E0  ataque   0  corpo  42
+   3: mapa 123fea   dur   3  dma 10C2E0  ataque   0  corpo  42
+   4: mapa 123fea   dur   3  dma 10C2E0  ataque   0  corpo  42
+   5: mapa 123fea   dur   3  dma 10C2E0  ataque   0  corpo  42
+   6: mapa 123fea   dur   3  dma 10C2E0  ataque   0  corpo  42
+   7: mapa 123fea   dur   3  dma 10C2E0  ataque   0  corpo  42
+   8: mapa 124014   dur   3  dma 10C2E0  ataque   0  corpo  42
+   9: mapa 124014   dur   3  dma 10C2E0  ataque   0  corpo  42
+  10: mapa 12403e   dur   3  dma 10C2E0  ataque   0  corpo  42
+  11: mapa 12403e   dur   3  dma 10C2E0  ataque   0  corpo  42
+
+animacao 44  na_moto_d  em 0x122342  estados: -
+   0: mapa 124068   dur   3  dma 10C700  ataque   0  corpo  42
+   1: mapa 124068   dur   3  dma 10C700  ataque   0  corpo  42
+   2: mapa 124068   dur   3  dma 10C700  ataque   0  corpo  42
+   3: mapa 124068   dur   3  dma 10C700  ataque   0  corpo  42
+   4: mapa 124068   dur   3  dma 10C700  ataque   0  corpo  42
+   5: mapa 124068   dur   3  dma 10C700  ataque   0  corpo  42
+   6: mapa 124068   dur   3  dma 10C700  ataque   0  corpo  42
+   7: mapa 124068   dur   3  dma 10C700  ataque   0  corpo  42
+   8: mapa 12408c   dur   3  dma 10C700  ataque   0  corpo  42
+   9: mapa 12408c   dur   3  dma 10C700  ataque   0  corpo  42
+  10: mapa 1240b0   dur   3  dma 10C700  ataque   0  corpo  42
+  11: mapa 1240b0   dur   3  dma 10C700  ataque   0  corpo  42
+
+animacao 46  na_moto_e  em 0x1223EC  estados: 44 na_moto
+   0: mapa 123f7e   dur   3  dma 10BE80  ataque   0  corpo  42
+   1: mapa 123f7e   dur   3  dma 10BE80  ataque   0  corpo  42
+   2: mapa 123f7e   dur   3  dma 10BE80  ataque   0  corpo  42
+   3: mapa 123f7e   dur   3  dma 10BE80  ataque   0  corpo  42
+   4: mapa 123f7e   dur   3  dma 10BE80  ataque   0  corpo  42
+   5: mapa 123f7e   dur   3  dma 10BE80  ataque   0  corpo  42
+   6: mapa 123f7e   dur   3  dma 10BE80  ataque   0  corpo  42
+   7: mapa 123f7e   dur   3  dma 10BE80  ataque   0  corpo  42
+   8: mapa 123fa2   dur   3  dma 10BE80  ataque   0  corpo  42
+   9: mapa 123fa2   dur   3  dma 10BE80  ataque   0  corpo  42
+  10: mapa 123fc6   dur   3  dma 10BE80  ataque   0  corpo  42
+  11: mapa 123fc6   dur   3  dma 10BE80  ataque   0  corpo  42
+
+animacao 48  arremesso_para_tras  em 0x121AEE  estados: 1A segurando_de_frente
+   0: mapa 123602   dur  16  dma 0F0720  ataque   0  corpo   0
+   1: mapa 12364e   dur   4  dma 0F0F40  ataque   0  corpo   0
+   2: mapa 123696   dur  20  dma 0F1700  ataque   0  corpo   0
+
+animacao 4A  arremesso_por_cima  em 0x121E86  estados: 1C segurando_por_tras, 20 arremesso_por_tras
+   0: mapa 122bb8   dur  16  dma 0D5C80  ataque   0  corpo   0
+   1: mapa 122be2   dur   4  dma 0D6220  ataque   0  corpo   0
+   2: mapa 122c1a   dur   6  dma 0D6780  ataque   0  corpo   0
+   3: mapa 122c4e   dur  20  dma 0D6CA0  ataque   0  corpo   0
+   4: mapa 122c4e   dur   4  dma 0D6CA0  ataque   0  corpo   0
+
+animacao 4C  golpe_aereo_neutro  em 0x1216B6  estados: 18 pulo
+   0: mapa 123eb6   dur   6  dma 0F47E0  ataque   0  corpo  43
+   1: mapa 123ef8   dur  99  dma 0F4DE0  ataque  20  corpo  43  golpe 6*
+
+animacao 4E  voadora  em 0x12166E  estados: 18 pulo
+   0: mapa 122e52   dur   4  dma 0DA200  ataque   2  corpo   8  golpe 1
+   1: mapa 122e6c   dur   4  dma 0DA580  ataque   2  corpo   8  golpe 5*
+   2: mapa 122e86   dur   4  dma 0DA200  ataque   2  corpo   8  golpe 6*
+   3: mapa 122ea0   dur   4  dma 0DA580  ataque   2  corpo   8  golpe 2
+   4: mapa 122e1a   dur  40  dma 0D9BE0  ataque   3  corpo   7  golpe 4*
+
+animacao 50  golpe_aereo_para_baixo  em 0x1215FC  estados: 18 pulo
+   0: mapa 1236e2   dur   1  dma 0E77C0  ataque   0  corpo  24
+   1: mapa 123720   dur   2  dma 0E7F20  ataque   0  corpo  25
+   2: mapa 123762   dur   4  dma 0E8580  ataque   0  corpo  26
+   3: mapa 1237a4   dur   8  dma 0E8C40  ataque   4  corpo  27  golpe 2
+   4: mapa 1237e2   dur  20  dma 0E92A0  ataque   5  corpo  27  golpe 2
+   5: mapa 123762   dur   8  dma 0E8580  ataque   4  corpo  26  golpe 2
+   6: mapa 123720   dur   4  dma 0E7F20  ataque   0  corpo  25
+   7: mapa 1238be   dur  99  dma 0EACA0  ataque   0  corpo  30
+
+animacao 52  combo_1  em 0x1216D4  estados: 14 combo
+   0: mapa 122832   dur   4  dma 0D0500  ataque   0  corpo   1
+   1: mapa 123444   dur   5  dma 0E4C80  ataque   6  corpo  18  golpe 2
+
+animacao 54  combo_2  em 0x1216F2  estados: 14 combo
+   0: mapa 122832   dur   3  dma 0D0500  ataque   0  corpo   1
+   1: mapa 1234c4   dur   5  dma 0E54C0  ataque   0  corpo  20
+   2: mapa 1234fc   dur  10  dma 0E5B80  ataque   7  corpo  21  golpe 3
+   3: mapa 123544   dur  12  dma 0E62C0  ataque   8  corpo  21  golpe 3*
+   4: mapa 1234c4   dur   7  dma 0E54C0  ataque   0  corpo  20
+
+animacao 56  combo_3  em 0x1216F2  estados: -
+   0: mapa 122832   dur   3  dma 0D0500  ataque   0  corpo   1
+   1: mapa 1234c4   dur   5  dma 0E54C0  ataque   0  corpo  20
+   2: mapa 1234fc   dur  10  dma 0E5B80  ataque   7  corpo  21  golpe 3
+   3: mapa 123544   dur  12  dma 0E62C0  ataque   8  corpo  21  golpe 3*
+   4: mapa 1234c4   dur   7  dma 0E54C0  ataque   0  corpo  20
+
+animacao 58  combo_final  em 0x1216F2  estados: 02 livre, 14 combo
+   0: mapa 122832   dur   3  dma 0D0500  ataque   0  corpo   1
+   1: mapa 1234c4   dur   5  dma 0E54C0  ataque   0  corpo  20
+   2: mapa 1234fc   dur  10  dma 0E5B80  ataque   7  corpo  21  golpe 3
+   3: mapa 123544   dur  12  dma 0E62C0  ataque   8  corpo  21  golpe 3*
+   4: mapa 1234c4   dur   7  dma 0E54C0  ataque   0  corpo  20
+
+animacao 5A  golpe_agarrado  em 0x121A96  estados: 16 golpe_no_agarrado
+   0: mapa 122a30   dur   3  dma 0D3620  ataque   0  corpo   3
+   1: mapa 122a7c   dur   3  dma 0D3D20  ataque   0  corpo   3
+   2: mapa 122ace   dur   3  dma 0D44E0  ataque   0  corpo   3
+   3: mapa 122b10   dur   8  dma 0D4C80  ataque   1  corpo   3  golpe 4
+
+animacao 5C  golpe_agarrado_final  em 0x121A5C  estados: 1A segurando_de_frente
+   0: mapa 123a3a   dur   4  dma 0ECAA0  ataque   0  corpo  34
+   1: mapa 123a9a   dur   4  dma 0ED3A0  ataque   0  corpo  34
+   2: mapa 123afa   dur   6  dma 0EDBC0  ataque   9  corpo  35  golpe 6*
+   3: mapa 123b42   dur   4  dma 0EE340  ataque   0  corpo  36
+
+animacao 5E  especial_defensivo  em 0x121802  estados: 1A segurando_de_frente, 1C segurando_por_tras, 24 especial_defensivo, 48 parado_para_a_cena, 52 entrada_guiada
+   0: mapa 1230a2   dur   6  dma 0DE0C0  ataque   0  corpo  12
+   1: mapa 1230ea   dur   3  dma 0DE800  ataque  10  corpo  12  golpe 2
+   2: mapa 123128   dur   3  dma 0DF100  ataque   0  corpo  12
+   3: mapa 1230ea   dur   3  dma 0DE800  ataque  10  corpo  12  golpe 2
+   4: mapa 123128   dur   3  dma 0DF100  ataque  10  corpo  12  golpe 2
+   5: mapa 1230ea   dur   3  dma 0DE800  ataque   0  corpo  12
+   6: mapa 123128   dur   3  dma 0DF100  ataque  10  corpo  12  golpe 2*
+   7: mapa 1230ea   dur   3  dma 0DE800  ataque  10  corpo  12  golpe 2
+   8: mapa 123128   dur   3  dma 0DF100  ataque   0  corpo  12
+   9: mapa 1230ea   dur   3  dma 0DE800  ataque  10  corpo  12  golpe 2
+  10: mapa 123128   dur   3  dma 0DF100  ataque  10  corpo  12  golpe 2
+  11: mapa 1230ea   dur   3  dma 0DE800  ataque   0  corpo  12
+  12: mapa 123128   dur   3  dma 0DF100  ataque  10  corpo  12  golpe 2*
+  13: mapa 1230ea   dur   3  dma 0DE800  ataque  10  corpo  12  golpe 2
+  14: mapa 123128   dur   3  dma 0DF100  ataque   0  corpo  12
+  15: mapa 1230ea   dur   3  dma 0DE800  ataque  10  corpo  12  golpe 2
+  16: mapa 123128   dur   3  dma 0DF100  ataque  10  corpo  12  golpe 2
+  17: mapa 123166   dur   3  dma 0E0000  ataque  10  corpo  12  golpe 2*
+
+animacao 60  especial_ofensivo  em 0x121900  estados: 1A segurando_de_frente, 1C segurando_por_tras, 26 especial_ofensivo, 52 entrada_guiada
+   0: mapa 122f94   dur   3  dma 0DC2E0  ataque   0  corpo   9
+   1: mapa 122fd6   dur   3  dma 0DC9E0  ataque   0  corpo  10
+   2: mapa 12300a   dur   3  dma 0DD000  ataque   0  corpo  11
+   3: mapa 12304c   dur   3  dma 0DD7C0  ataque   0  corpo  11
+   4: mapa 12300a   dur   3  dma 0DD000  ataque   0  corpo  11
+   5: mapa 12304c   dur   3  dma 0DD7C0  ataque  11  corpo  11  golpe 3
+   6: mapa 12300a   dur   3  dma 0DD000  ataque   0  corpo  11
+   7: mapa 12304c   dur   3  dma 0DD7C0  ataque  11  corpo  11  golpe 3
+   8: mapa 12300a   dur   3  dma 0DD000  ataque   0  corpo  11
+   9: mapa 12304c   dur   3  dma 0DD7C0  ataque  11  corpo  11  golpe 4
+  10: mapa 12300a   dur   3  dma 0DD000  ataque   0  corpo  11
+  11: mapa 12304c   dur   3  dma 0DD7C0  ataque  11  corpo  11  golpe 6*
+
+animacao 62  golpe_de_avanco_sem_estrela  em 0x1219AA  estados: 02 livre, 28 golpe_de_avanco
+   0: mapa 1239b6   dur   4  dma 0EBA60  ataque   0  corpo  33
+   1: mapa 1239f8   dur   4  dma 0EC280  ataque  12  corpo  33  golpe 8*
+   2: mapa 1239b6   dur   4  dma 0EBA60  ataque  12  corpo  33  golpe 8*
+
+animacao 64  golpe_para_tras  em 0x1217C8  estados: 02 livre, 14 combo
+   0: mapa 123b80   dur   4  dma 0EE9C0  ataque   0  corpo  37
+   1: mapa 123bbe   dur   4  dma 0EF080  ataque   0  corpo  37
+   2: mapa 123bf6   dur   4  dma 0DF7C0  ataque  13  corpo  37  golpe 4*
+   3: mapa 123c52   dur   6  dma 0EF7A0  ataque   0  corpo  37
+
+animacao 66  golpe_agarrado_c  em 0x121ADE  estados: 16 golpe_no_agarrado
+   0: mapa 123dcc   dur   6  dma 0F3CA0  ataque  14  corpo  39  golpe 6*
+
+animacao 68    em 0x121496  estados: 22 passa_por_cima
+   0: mapa 122832   dur  12  dma 0D0500  ataque   0  corpo   1
+   1: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+   2: mapa 1228cc   dur   8  dma 0D1340  ataque   0  corpo   1
+   3: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+
+animacao 6A    em 0x121496  estados: 1A segurando_de_frente
+   0: mapa 122832   dur  12  dma 0D0500  ataque   0  corpo   1
+   1: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+   2: mapa 1228cc   dur   8  dma 0D1340  ataque   0  corpo   1
+   3: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+
+animacao 6C    em 0x121E4C  estados: 0E agarrado_por_tras, 30 chute_preso
+   0: mapa 122f1c   dur   4  dma 0DB540  ataque   0  corpo   0
+   1: mapa 122f46   dur   6  dma 0DB900  ataque  15  corpo   0  golpe 4*
+   2: mapa 122f6a   dur   8  dma 0DBE60  ataque  16  corpo   0  golpe 8*
+   3: mapa 122f1c   dur   8  dma 0DB540  ataque   0  corpo   0
+
+animacao 6E    em 0x121D0E  estados: 2A golpe_duplo, 30 chute_preso
+   0: mapa 122eba   dur  20  dma 0DA900  ataque   0  corpo   0
+   1: mapa 122ef8   dur  26  dma 0DAEC0  ataque   0  corpo   0
+   2: mapa 122eba   dur   6  dma 0DA900  ataque   0  corpo   0
+
+animacao 70    em 0x121B1A  estados: 1C segurando_por_tras
+   0: mapa 122d00   dur  16  dma 0D7D20  ataque   0  corpo   0
+   1: mapa 122c90   dur   4  dma 0D7200  ataque   0  corpo   0
+   2: mapa 122cc8   dur   6  dma 0D7740  ataque   0  corpo   0
+   3: mapa 122c90   dur   4  dma 0D7200  ataque   0  corpo   0
+   4: mapa 122cc8   dur   6  dma 0D7740  ataque   0  corpo   0
+   5: mapa 122c90   dur   4  dma 0D7200  ataque   0  corpo   0
+   6: mapa 122cc8   dur   6  dma 0D7740  ataque   0  corpo   0
+   7: mapa 122d00   dur   4  dma 0D7D20  ataque   0  corpo   0
+   8: mapa 122d38   dur   6  dma 0D8260  ataque   0  corpo   0
+
+animacao 72  arma_72  em 0x121496  estados: -
+   0: mapa 122832   dur  12  dma 0D0500  ataque   0  corpo   1
+   1: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+   2: mapa 1228cc   dur   8  dma 0D1340  ataque   0  corpo   1
+   3: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+
+animacao 74  arma_74  em 0x121496  estados: -
+   0: mapa 122832   dur  12  dma 0D0500  ataque   0  corpo   1
+   1: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+   2: mapa 1228cc   dur   8  dma 0D1340  ataque   0  corpo   1
+   3: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+
+animacao 76  arma_76  em 0x121496  estados: -
+   0: mapa 122832   dur  12  dma 0D0500  ataque   0  corpo   1
+   1: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+   2: mapa 1228cc   dur   8  dma 0D1340  ataque   0  corpo   1
+   3: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+
+animacao 78  arma_78  em 0x1227B0  estados: -
+   0: mapa 122832   dur   5  dma 0D0500  ataque   0  corpo   1
+   1: mapa 123bbe   dur   2  dma 0EF080  ataque   0  corpo  37
+   2: mapa 123b80   dur   8  dma 0EE9C0  ataque   0  corpo  37
+   3: mapa 123bbe   dur   2  dma 0EF080  ataque   0  corpo  37
+
+animacao 7A  arma_7A  em 0x1227B0  estados: -
+   0: mapa 122832   dur   5  dma 0D0500  ataque   0  corpo   1
+   1: mapa 123bbe   dur   2  dma 0EF080  ataque   0  corpo  37
+   2: mapa 123b80   dur   8  dma 0EE9C0  ataque   0  corpo  37
+   3: mapa 123bbe   dur   2  dma 0EF080  ataque   0  corpo  37
+
+animacao 7C    em 0x121ECE  estados: -
+   0: mapa 1232bc   dur   4  dma 0E1DA0  ataque   0  corpo   0
+   1: mapa 123304   dur   6  dma 0E24E0  ataque   0  corpo   0
+   2: mapa 123332   dur   8  dma 0E2AA0  ataque   0  corpo   0
+   3: mapa 122e52   dur   3  dma 0DA200  ataque   2  corpo   8  golpe 16*
+   4: mapa 122e6c   dur   3  dma 0DA580  ataque   2  corpo   8  golpe 16*
+   5: mapa 122e86   dur   3  dma 0DA200  ataque   2  corpo   8  golpe 16*
+   6: mapa 122ea0   dur   3  dma 0DA580  ataque   6  corpo   8  golpe 16*
+   7: mapa 122e1a   dur  24  dma 0D9BE0  ataque   3  corpo   7  golpe 16*
+   8: mapa 123816   dur  99  dma 0E9900  ataque   0  corpo  28
+
+animacao 7E  golpe_com_arma_7E  em 0x121FA4  estados: 32 golpe_com_arma
+   0: mapa 123ca8   dur  10  dma 0F1E40  ataque   0  corpo  38
+   1: mapa 123ce6   dur   8  dma 0F2520  ataque   0  corpo  38
+   2: mapa 123d42   dur   6  dma 0F2DC0  ataque   0  corpo  38
+   3: mapa 123d84   dur  46  dma 0F34A0  ataque   0  corpo  38
+
+animacao 80  golpe_com_arma_80  em 0x121FA4  estados: 3A golpe_de_arma_b
+   0: mapa 123ca8   dur  10  dma 0F1E40  ataque   0  corpo  38
+   1: mapa 123ce6   dur   8  dma 0F2520  ataque   0  corpo  38
+   2: mapa 123d42   dur   6  dma 0F2DC0  ataque   0  corpo  38
+   3: mapa 123d84   dur  46  dma 0F34A0  ataque   0  corpo  38
+
+animacao 82  golpe_com_arma_82  em 0x121FA4  estados: -
+   0: mapa 123ca8   dur  10  dma 0F1E40  ataque   0  corpo  38
+   1: mapa 123ce6   dur   8  dma 0F2520  ataque   0  corpo  38
+   2: mapa 123d42   dur   6  dma 0F2DC0  ataque   0  corpo  38
+   3: mapa 123d84   dur  46  dma 0F34A0  ataque   0  corpo  38
+
+animacao 84  golpe_com_arma_84  em 0x121FA4  estados: -
+   0: mapa 123ca8   dur  10  dma 0F1E40  ataque   0  corpo  38
+   1: mapa 123ce6   dur   8  dma 0F2520  ataque   0  corpo  38
+   2: mapa 123d42   dur   6  dma 0F2DC0  ataque   0  corpo  38
+   3: mapa 123d84   dur  46  dma 0F34A0  ataque   0  corpo  38
+
+animacao 86  golpe_com_arma_86  em 0x121FA4  estados: -
+   0: mapa 123ca8   dur  10  dma 0F1E40  ataque   0  corpo  38
+   1: mapa 123ce6   dur   8  dma 0F2520  ataque   0  corpo  38
+   2: mapa 123d42   dur   6  dma 0F2DC0  ataque   0  corpo  38
+   3: mapa 123d84   dur  46  dma 0F34A0  ataque   0  corpo  38
+
+animacao 88  golpe_com_arma_88  em 0x121FA4  estados: -
+   0: mapa 123ca8   dur  10  dma 0F1E40  ataque   0  corpo  38
+   1: mapa 123ce6   dur   8  dma 0F2520  ataque   0  corpo  38
+   2: mapa 123d42   dur   6  dma 0F2DC0  ataque   0  corpo  38
+   3: mapa 123d84   dur  46  dma 0F34A0  ataque   0  corpo  38
+
+animacao 8A  golpe_de_avanco_estrela_1  em 0x1219D6  estados: -
+   0: mapa 1239b6   dur   4  dma 0EBA60  ataque   0  corpo  33
+   1: mapa 1239f8   dur   4  dma 0EC280  ataque  12  corpo  33  golpe 2
+   2: mapa 1239b6   dur   4  dma 0EBA60  ataque  12  corpo  33  golpe 8*
+   3: mapa 1239f8   dur   4  dma 0EC280  ataque  12  corpo  33  golpe 8*
+   4: mapa 1239b6   dur   4  dma 0EBA60  ataque  12  corpo  33  golpe 8*
+
+animacao 8C  golpe_de_avanco_estrela_2  em 0x121FDE  estados: -
+   0: mapa 1239b6   dur   4  dma 0EBA60  ataque  12  corpo  33  golpe 8*
+   1: mapa 1239f8   dur   4  dma 0EC280  ataque  12  corpo  33  golpe 8*
+   2: mapa 1239b6   dur   4  dma 0EBA60  ataque  12  corpo  33  golpe 8*
+   3: mapa 1239f8   dur   4  dma 0EC280  ataque  12  corpo  33  golpe 8*
+   4: mapa 1239b6   dur   4  dma 0EBA60  ataque  12  corpo  33  golpe 8*
+   5: mapa 1239f8   dur   4  dma 0EC280  ataque  12  corpo  33  golpe 8*
+   6: mapa 1239b6   dur   4  dma 0EBA60  ataque  12  corpo  33  golpe 8*
+
+animacao 8E  golpe_de_avanco_estrela_3  em 0x122042  estados: -
+   0: mapa 1239b6   dur   4  dma 0EBA60  ataque  12  corpo  33  golpe 2
+   1: mapa 1239f8   dur   4  dma 0EC280  ataque  12  corpo  33  golpe 2
+   2: mapa 1239b6   dur   4  dma 0EBA60  ataque  12  corpo  33  golpe 2
+   3: mapa 1239f8   dur   4  dma 0EC280  ataque  12  corpo  33  golpe 8*
+   4: mapa 1239b6   dur   4  dma 0EBA60  ataque  12  corpo  33  golpe 2
+   5: mapa 1239f8   dur   4  dma 0EC280  ataque  12  corpo  33  golpe 2
+   6: mapa 1239b6   dur   4  dma 0EBA60  ataque  12  corpo  33  golpe 6*
+   7: mapa 1239f8   dur   4  dma 0EC280  ataque  12  corpo  33  golpe 2
+   8: mapa 1239b6   dur   4  dma 0EBA60  ataque  12  corpo  33  golpe 2
+   9: mapa 1239f8   dur   4  dma 0EC280  ataque  12  corpo  33  golpe 6*
+
+animacao 90    em 0x121F4E  estados: 12 arremessado_b
+   0: mapa 122e52   dur   3  dma 0DA200  ataque   2  corpo   8  golpe 16*
+   1: mapa 122e6c   dur   3  dma 0DA580  ataque   2  corpo   8  golpe 16*
+   2: mapa 122e86   dur   3  dma 0DA200  ataque   2  corpo   8  golpe 16*
+   3: mapa 122ea0   dur   3  dma 0DA580  ataque   2  corpo   8  golpe 16*
+   4: mapa 122e1a   dur  18  dma 0D9BE0  ataque   3  corpo   7  golpe 16*
+   5: mapa 123816   dur  10  dma 0E9900  ataque   0  corpo  28
+
+animacao 92    em 0x1227B0  estados: 02 livre
+   0: mapa 122832   dur   5  dma 0D0500  ataque   0  corpo   1
+   1: mapa 123bbe   dur   2  dma 0EF080  ataque   0  corpo  37
+   2: mapa 123b80   dur   8  dma 0EE9C0  ataque   0  corpo  37
+   3: mapa 123bbe   dur   2  dma 0EF080  ataque   0  corpo  37
+
+animacao 94  giro_e_pouso  em 0x122712  estados: 4C caiu_de_pe
+   0: mapa 1232bc   dur   4  dma 0E1DA0  ataque   0  corpo   0
+   1: mapa 123304   dur   6  dma 0E24E0  ataque   0  corpo   0
+   2: mapa 123332   dur   8  dma 0E2AA0  ataque   0  corpo   0
+   3: mapa 123356   dur   6  dma 0E2FC0  ataque   0  corpo   0
+   4: mapa 123816   dur   8  dma 0E9900  ataque   0  corpo  28
+
+animacao 96    em 0x12275A  estados: 54 eletrocutado
+   0: mapa 1231a4   dur   8  dma 0E08A0  ataque   0  corpo  13
+   1: mapa 123214   dur   4  dma 0E0E40  ataque   0  corpo  14
+   2: mapa 12348c   dur   4  dma 0E08A0  ataque   0  corpo  19
+   3: mapa 12348c   dur   8  dma 0E08A0  ataque   0  corpo  19
+   4: mapa 12348c   dur  40  dma 0E08A0  ataque   0  corpo  19
+   5: mapa 12348c   dur  99  dma 0E08A0  ataque   0  corpo  19
+
+animacao 98  na_moto_f  em 0x1224E0  estados: -
+   0: mapa 124140   dur   2  dma 10CF60  ataque  17  corpo  42  golpe 2
+   1: mapa 124140   dur   2  dma 10CF60  ataque  17  corpo  42  golpe 2
+   2: mapa 124140   dur   2  dma 10CF60  ataque  17  corpo  42  golpe 2
+   3: mapa 124140   dur   2  dma 10CF60  ataque  17  corpo  42  golpe 2
+
+animacao 9A  na_moto_g  em 0x1224A6  estados: -
+   0: mapa 1240d4   dur   2  dma 10CB20  ataque  18  corpo  42  golpe 2
+   1: mapa 1240d4   dur   2  dma 10CB20  ataque  18  corpo  42  golpe 2
+   2: mapa 1240d4   dur   2  dma 10CB20  ataque  18  corpo  42  golpe 2
+   3: mapa 1240d4   dur   2  dma 10CB20  ataque  18  corpo  42  golpe 2
+
+animacao 9C  na_moto_h  em 0x12251A  estados: -
+   0: mapa 123fea   dur   2  dma 10C2E0  ataque  19  corpo  42  golpe 2
+   1: mapa 123fea   dur   2  dma 10C2E0  ataque  19  corpo  42  golpe 2
+   2: mapa 123fea   dur   2  dma 10C2E0  ataque  19  corpo  42  golpe 2
+   3: mapa 123fea   dur   2  dma 10C2E0  ataque  19  corpo  42  golpe 2
+
+animacao 9E  na_moto_i  em 0x122554  estados: -
+   0: mapa 124068   dur   2  dma 10C700  ataque  19  corpo  42  golpe 2
+   1: mapa 124068   dur   2  dma 10C700  ataque  19  corpo  42  golpe 2
+   2: mapa 124068   dur   2  dma 10C700  ataque  19  corpo  42  golpe 2
+   3: mapa 124068   dur   2  dma 10C700  ataque  19  corpo  42  golpe 2
+
+animacao A0    em 0x12173A  estados: -
+   0: mapa 1234c4   dur   2  dma 0E54C0  ataque   0  corpo  20
+   1: mapa 1234fc   dur   2  dma 0E5B80  ataque   7  corpo  21  golpe 8
+   2: mapa 123544   dur   2  dma 0E62C0  ataque   8  corpo  21  golpe 8
+   3: mapa 1234fc   dur   2  dma 0E5B80  ataque   7  corpo  21  golpe 8
+   4: mapa 123544   dur   2  dma 0E62C0  ataque   8  corpo  21  golpe 8
+   5: mapa 1234fc   dur   2  dma 0E5B80  ataque   7  corpo  21  golpe 8
+   6: mapa 123544   dur   2  dma 0E62C0  ataque   8  corpo  21  golpe 8
+   7: mapa 1234fc   dur   2  dma 0E5B80  ataque   7  corpo  21  golpe 8
+   8: mapa 123544   dur   4  dma 0E62C0  ataque   8  corpo  21  golpe 16*
+   9: mapa 1234c4   dur   2  dma 0E54C0  ataque   0  corpo  20
+
+animacao A2    em 0x121496  estados: -
+   0: mapa 122832   dur  12  dma 0D0500  ataque   0  corpo   1
+   1: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+   2: mapa 1228cc   dur   8  dma 0D1340  ataque   0  corpo   1
+   3: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+
+animacao A4    em 0x121496  estados: -
+   0: mapa 122832   dur  12  dma 0D0500  ataque   0  corpo   1
+   1: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+   2: mapa 1228cc   dur   8  dma 0D1340  ataque   0  corpo   1
+   3: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+
+animacao A6    em 0x121496  estados: -
+   0: mapa 122832   dur  12  dma 0D0500  ataque   0  corpo   1
+   1: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+   2: mapa 1228cc   dur   8  dma 0D1340  ataque   0  corpo   1
+   3: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+
+animacao A8    em 0x1227EA  estados: -
+   0: mapa 1231a4   dur  16  dma 0E08A0  ataque   0  corpo  13
+   1: mapa 123242   dur   4  dma 0E0E40  ataque   0  corpo  15
+   2: mapa 12348c   dur   6  dma 0E08A0  ataque   0  corpo  19
+   3: mapa 12348c   dur  20  dma 0E08A0  ataque   0  corpo  19
+   4: mapa 12348c   dur  99  dma 0E08A0  ataque   0  corpo  19
+
+animacao AA    em 0x121496  estados: -
+   0: mapa 122832   dur  12  dma 0D0500  ataque   0  corpo   1
+   1: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+   2: mapa 1228cc   dur   8  dma 0D1340  ataque   0  corpo   1
+   3: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+
+animacao AC    em 0x121496  estados: -
+   0: mapa 122832   dur  12  dma 0D0500  ataque   0  corpo   1
+   1: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+   2: mapa 1228cc   dur   8  dma 0D1340  ataque   0  corpo   1
+   3: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+
+animacao AE    em 0x121496  estados: -
+   0: mapa 122832   dur  12  dma 0D0500  ataque   0  corpo   1
+   1: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+   2: mapa 1228cc   dur   8  dma 0D1340  ataque   0  corpo   1
+   3: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+
+animacao B0    em 0x121496  estados: -
+   0: mapa 122832   dur  12  dma 0D0500  ataque   0  corpo   1
+   1: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1
+   2: mapa 1228cc   dur   8  dma 0D1340  ataque   0  corpo   1
+   3: mapa 122884   dur   8  dma 0D0C00  ataque   0  corpo   1

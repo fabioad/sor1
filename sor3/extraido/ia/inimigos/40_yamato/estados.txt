@@ -1,0 +1,338 @@
+Yamato (tipo 40) - maquina de estados
+Rotina: 0x14DD8 (ponteiro em 0x22F12); tabela de estados: 0x14E24, 65 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DECIDE E ANDA  (0x151DC)
+    Yamato, o ninja robo. 15 taticas em $CE: shurikens (22), espada em corrida (24), salto (18), sumico (82), ataque com clones (32). Fica mais rapido a cada barra perdida.
+    quadros vistos: 6194; duracao mediana 11 quadros; animacoes: 02 00 22
+    vai para: 22 (196x), 18 (62x), 24 (47x), 82 (26x), 80 (1x)
+    codigo: 18 82
+    tempos (quadros): $d0=2, $d0=16, $d0=10, $d0=8, $d0=20
+
+04  ATINGIDO  (0x14F2A)
+    Chama a rotina comum e desfaz os clones.
+
+06  MORRENDO  (0x14FEA)
+    Chama a rotina comum e desfaz os clones.
+
+08  MORTO  (0x1708E)
+    Chama a rotina comum e desfaz os clones.
+
+0A  DERRUBADO  (0x14F4A)
+    Chama a rotina comum e desfaz os clones.
+    quadros vistos: 332; duracao mediana 119 quadros; animacoes: 18 14 16
+    vai para: 02 (7x)
+
+0C  AGARRADO DE FRENTE  (0x14F6A)
+    Chama a rotina comum e desfaz os clones.
+
+0E  AGARRADO POR TRAS  (0x14F8A)
+    Chama a rotina comum e desfaz os clones.
+
+10  ARREMESSADO A  (0x14FAA)
+    Chama a rotina comum e desfaz os clones.
+
+12  ARREMESSADO B  (0x14FCA)
+    Chama a rotina comum e desfaz os clones.
+
+14  ENTRADA  (0x15054)
+    Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.
+    quadros vistos: 9; duracao mediana 3 quadros; animacoes: 00
+    vai para: 6A (7x)
+    codigo: 6A
+    tempos (quadros): $30=4
+
+16  NADA  (0x14F28)
+    Rotina vazia: volta sem fazer nada.
+
+18  AGACHA OU SALTA  (0x15980)
+    Comeco e fim do salto (04, 08).
+    quadros vistos: 874; duracao mediana 16 quadros; animacoes: 04 08
+    vai para: 1A (62x), 02 (62x), 22 (6x)
+    codigo: 02 22 1A
+
+1A  NO AR  (0x15A06)
+    Salto (06), girando. Alinhado com o alvo (12 px) joga o shuriken para baixo.
+    quadros vistos: 839; duracao mediana 36 quadros; animacoes: 06
+    vai para: 18 (62x)
+    codigo: 18
+
+1C  CORRIDA DE CLONES  (0x15E5C)
+    Escondido, solta corpos correndo (72), um a cada $D4 quadros.
+
+1E  SHURIKEN VOANDO  (0x15A9A)
+    Nao e ele: e o shuriken (5E, 60), objeto 92. Se leva um golpe e rebatido (2E) e da pontos (soma 100 em $80 do jogador).
+    codigo: 2E 20
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -3, $48 -2
+    tempos (quadros): $5c=20
+
+20  SHURIKEN NO CHAO  (0x15BDE)
+    Fincado no chao (64); some.
+
+22  JOGA SHURIKENS  (0x15C12)
+    (4C, ou 50 com o outro braco) Um shuriken nos quadros 2, 6 e 10, criado em 0x17648; com $BA ligado sai um segundo, em outro angulo. Repete $D0 vezes.
+    quadros vistos: 6490; duracao mediana 83 quadros; animacoes: 4C 62
+    vai para: 02 (198x), 18 (2x)
+    codigo: 02
+
+24  PUXA A ESPADA  (0x15CB8)
+    Faz a pose e puxa a espada das costas (4A); os dois ultimos quadros sao o corte. No quadro 3 usa a distancia (80 px) para decidir a investida; som 231.
+    quadros vistos: 1030; duracao mediana 41 quadros; animacoes: 4A
+    vai para: 26 (58x), 0A (7x)
+    codigo: 26
+    sons: 231
+
+26  INVESTIDA  (0x15D7E)
+    Avanca (0A) agachado, freando ate parar; duas imagens (7C) o seguem. No modo clone continua em 38.
+    quadros vistos: 329; duracao mediana 14 quadros; animacoes: 0A
+    vai para: 02 (58x)
+    codigo: 02 38
+
+28  SOME PONTO A PONTO  (0x15FA0)
+    Copia o desenho para a RAM e apaga pixels sorteados ate sumir. Espera $C0 quadros e reaparece a 80 px do alvo, do lado que couber na tela.
+    quadros vistos: 932; duracao mediana 98 quadros; animacoes: 1A
+    vai para: 2A (24x)
+
+2A  REAPARECE PONTO A PONTO  (0x1606E)
+    O contrario de 28.
+    quadros vistos: 177; duracao mediana 20 quadros; animacoes: 1A
+    vai para: 24 (18x), 02 (6x)
+
+2C  SHURIKEN FINCA  (0x15B66)
+    O shuriken toca o chao e fica fincado (64).
+    codigo: 2E
+
+2E  SHURIKEN REBATIDO  (0x15BAE)
+    Gira (68) e cai. Rebater da pontos.
+    codigo: 20
+
+30  ESCURECE E CORRE  (0x15E0C)
+    Corre (48) e apaga a paleta (som 353) antes de 1C.
+    codigo: 1C
+
+32  CRIA OS CLONES  (0x160DE)
+    Dois clones transparentes (piscam em quadros alternados) saem dele.
+    codigo: 34
+
+34  CLONES SE AFASTAM  (0x16172)
+    Cada um vai para o seu lugar.
+    codigo: 36
+
+36  CLONES PRONTOS  (0x161B8)
+    Todos puxam a espada (4A).
+    codigo: 40 24
+
+38  CLONES VOLTAM  (0x16222)
+    Trocam de lugar por 39 quadros.
+    codigo: 3A
+    tempos (quadros): $d0=39
+
+3A  TROCA DE LUGAR  (0x16306)
+    Meia-lua em volta do alvo, acelerando pela metade do caminho.
+    codigo: 3E 3C
+
+3C  CLONES SE JUNTAM  (0x1635A)
+    Som 353; quando os 3 chegam, espera 16 quadros.
+    codigo: 74
+    tempos (quadros): $d0=16
+
+3E  CLONE SOME  (0x16370)
+    Rotina curta de apoio.
+
+40  CLONE ESPELHA  (0x1639E)
+    O segundo corpo copia a animacao do primeiro com a velocidade trocada.
+    codigo: 38
+
+42  SOMBRA SE AFASTA  (0x16402)
+    Rotina curta de apoio.
+    codigo: 44
+
+44  SOMBRA IMITA  (0x16476)
+    Copia o quadro do dono com atraso.
+    codigo: 46
+
+46  SOMBRA INVESTE  (0x164E0)
+    Rotina curta de apoio.
+    codigo: 48
+
+48  SOMBRA VOLTA  (0x16532)
+    Retorna ao dono e some.
+
+4A  ENTRADA GIGANTE  (0x166E4)
+    Desenho ampliado por codigo (0x18094/0x18194): o samurai aparece grande e chega mais perto, 360 quadros.
+    quadros vistos: 1002; duracao mediana 362 quadros; animacoes: 00
+    vai para: 4E (7x)
+    codigo: 4E
+
+4C  ENTRADA B  (0x18182)
+    Rotina curta de apoio.
+    codigo: 4A
+
+4E  ENTRADA ESCURECE  (0x16AB2)
+    A paleta vira toda azul (0x16ADA).
+    quadros vistos: 65; duracao mediana 23 quadros; animacoes: 00
+    vai para: 50 (7x)
+    codigo: 50
+
+50  ENTRADA CLAREIA  (0x16AFA)
+    Volta a paleta normal.
+    quadros vistos: 62; duracao mediana 23 quadros; animacoes: 00
+    vai para: 52 (7x)
+    codigo: 52
+    tempos (quadros): $d0=8
+
+52  ENTRADA DIVIDE  (0x16B1E)
+    Som 353: cria dois corpos, e cada corpo, duas sombras.
+    quadros vistos: 22; duracao mediana 8 quadros; animacoes: 00
+    vai para: 54 (5x), 58 (2x)
+    codigo: 54
+
+54  CORPOS SE SEPARAM  (0x16BE6)
+    4 px por quadro.
+    quadros vistos: 127; duracao mediana 22 quadros; animacoes: 1A
+    vai para: 58 (19x)
+    codigo: 58
+
+56  SOMBRA DA DIVISAO  (0x16BFE)
+    Pisca 1 quadro em 4 e some no dono.
+    quadros vistos: 308; animacoes: 1A
+
+58  CORPOS PRONTOS  (0x16C46)
+    O do meio troca de lugar com outro: nao se sabe qual e o verdadeiro.
+    quadros vistos: 134; duracao mediana 10 quadros; animacoes: 1A
+    vai para: 5A (21x)
+    codigo: 5A
+    tempos (quadros): $d0=112
+
+5A  CORPOS DESCEM  (0x16CAC)
+    Cada um espera um tempo diferente e salta (Z -6) para o chao.
+    quadros vistos: 516; duracao mediana 65 quadros; animacoes: 1A
+    vai para: 5C (14x), 18 (4x), 02 (3x)
+    codigo: 5C
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -6
+
+5C  CORPO NO AR  (0x16D2C)
+    Rotina curta de apoio.
+    quadros vistos: 239; duracao mediana 46 quadros; animacoes: 08 04
+    vai para: 5E (14x)
+    codigo: 5E
+
+5E  RESERVA NO FUNDO  (0x16DA6)
+    Os outros assistem sentados no fundo, com a espada na mao (34, 36, 38). Quando o que luta cai, o proximo desce.
+    quadros vistos: 35041; animacoes: 34 36
+    codigo: 70 e apaga o objeto
+
+60  INVESTIDA GIGANTE A  (0x1675C)
+    Fica azul e cresce (1C).
+    codigo: 62
+
+62  INVESTIDA GIGANTE B  (0x167FE)
+    Persegue ampliado; alinhado e a mais de 120 px, joga shurikens (4C, 50).
+    codigo: 66
+
+64  INVESTIDA GIGANTE FIM  (0x168DC)
+    Volta ao tamanho normal.
+
+66  INVESTIDA GIGANTE ATAQUE  (0x1688C)
+    Shurikens do corpo gigante.
+    codigo: 64
+
+68  ASSUME O LUGAR  (0x165A0)
+    Rotina curta de apoio.
+
+6A  CENA INICIAL A  (0x165B2)
+    Espera a tela acender.
+    quadros vistos: 109; duracao mediana 39 quadros; animacoes: 02
+    vai para: 6C (7x)
+    codigo: 6C
+    tempos (quadros): $d0=100
+
+6C  CENA INICIAL B  (0x165E4)
+    100 quadros parado.
+    quadros vistos: 283; duracao mediana 100 quadros; animacoes: 02
+    vai para: 6E (7x)
+    codigo: 6E
+
+6E  CENA INICIAL C  (0x165FC)
+    Caminha ampliado ate X = 168.
+    quadros vistos: 189; duracao mediana 69 quadros; animacoes: 02
+    vai para: 4A (7x)
+    codigo: 4A
+    tempos (quadros): $d0=360
+
+70  DESCE PARA LUTAR  (0x16E96)
+    120 quadros invencivel.
+    codigo: 68
+    tempos (quadros): $5c=120
+
+72  CORPO CORRENDO  (0x15EB0)
+    Cada corpo da corrida de clones (66): atravessa a tela a 18 px por quadro.
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 -18
+
+74  FIM DO ATAQUE DUPLO  (0x16388)
+    Rotina curta de apoio.
+    tempos (quadros): $30=4
+
+76  FALA FINAL E EXPLODE  (0x16EC6)
+    6 passos: faz sinais com as maos (4E), treme, som 242 e desmonta.
+
+78  BOLAS DE FOGO DO FIM  (0x16FA8)
+    Objeto 92: cinco bolas de fogo (54 a 5C) saem do corpo em direcoes diferentes (0x17344).
+
+7A  CORPO QUE SOME  (0x16FEE)
+    Copia parada do corpo na cena final.
+
+7C  RASTRO DA INVESTIDA  (0x1705A)
+    Copia do corpo 32 px atras; some quando ele sai do estado 26.
+    quadros vistos: 658; animacoes: 0A
+
+7E  APAGA  (0x170C8)
+    Rotina curta de apoio.
+
+80  RECUA  (0x15DCE)
+    Desliza para tras (22) ate parar.
+    quadros vistos: 9; duracao mediana 24 quadros; animacoes: 22
+    vai para: 02 (1x)
+    codigo: 02
+
+82  DECIDE SUMIR  (0x15F4C)
+    Espera $D0 quadros, som 242, e vai para 28.
+    quadros vistos: 218; duracao mediana 21 quadros; animacoes: 1A
+    vai para: 28 (26x)
+    codigo: 28
+    sons: 242
+
+Taticas do estado 02 ($CE) vistas, em % do tempo: 14: 100%
+
+Parametros por nivel de IA: 0x15104, 32 bytes por nivel, niveis 0 a 5 (ver ../../parametros.txt).
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    48.0: caixa 09 ( -48, 88, -96, 96)  dano 4 derruba
+    48.1: caixa 09 ( -48, 88, -96, 96)  dano 4 derruba
+    48.2: caixa 09 ( -48, 88, -96, 96)  dano 4 derruba
+    48.3: caixa 09 ( -48, 88, -96, 96)  dano 4 derruba
+    4A.2: caixa 01 (-100,120, -76, 44)  dano 6 derruba bit6
+    4A.3: caixa 02 (  12, 64, -68, 36)  dano 2 derruba bit6
+    52.0: caixa 03 ( -12, 24,  -4, 56)  dano 1 derruba
+    54.0: caixa 03 ( -12, 24,  -4, 56)  dano 1 derruba
+    56.0: caixa 04 ( -60, 64, -12, 24)  dano 1 derruba
+    58.0: caixa 05 ( -32, 32,   0, 32)  dano 1 derruba
+    5A.0: caixa 06 (  -4, 64, -12, 24)  dano 1 derruba
+    5C.0: caixa 07 (   0, 32,   0, 32)  dano 1 derruba
+    5E.0: caixa 08 (  -4, 32, -12, 16)  dano 3
+    5E.1: caixa 08 (  -4, 32, -12, 16)  dano 3
+    60.0: caixa 08 (  -4, 32, -12, 16)  dano 3
+    60.1: caixa 08 (  -4, 32, -12, 16)  dano 3
+    64.0: caixa 08 (  -4, 32, -12, 16)  dano 1
+    66.0: caixa 09 ( -48, 88, -96, 96)  dano 4 derruba
+    66.1: caixa 09 ( -48, 88, -96, 96)  dano 4 derruba
+    66.2: caixa 09 ( -48, 88, -96, 96)  dano 4 derruba
+    66.3: caixa 09 ( -48, 88, -96, 96)  dano 4 derruba
+    6A.0: caixa 08 (  -4, 32, -12, 16)  dano 3 derruba
+    6A.1: caixa 08 (  -4, 32, -12, 16)  dano 3 derruba
+    6C.0: caixa 08 (  -4, 32, -12, 16)  dano 3 derruba
+    6C.1: caixa 08 (  -4, 32, -12, 16)  dano 3 derruba
+    6E.0: caixa 08 (  -4, 32, -12, 16)  dano 3 derruba
+    6E.1: caixa 08 (  -4, 32, -12, 16)  dano 3 derruba

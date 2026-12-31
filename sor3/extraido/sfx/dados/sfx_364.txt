@@ -1,0 +1,17 @@
+efeito 364  contagem dos bonus
+dados 0x1C70F3  canal FM3  duracao da sequencia 6 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C70F5  FA 26 C6               registro 26 = C6
+  1C70F8  F0 00                  instrumento 0
+  1C70FA  F1 10                  volume 16
+  1C70FC  03 62                  nota D6 por 3 quadros
+  1C70FE  03 67                  nota G6 por 3 quadros
+  1C7100  00                     fim
+
+instrumento 0  (0x1C7101)  algoritmo 1  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  7  4  7 15  41  3   2  6  1
+  2   31  4  4 11 15  35  3   3  6  1
+  3   31  4  4 11 15  43  3   3  6  1
+  4   31 10  3 11  0   0  2   1  6  1

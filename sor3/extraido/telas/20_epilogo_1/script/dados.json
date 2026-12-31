@@ -1,0 +1,75 @@
+{
+ "nome": "Epilogo 1 (modo 3C)",
+ "codigo": [
+  "0x04A754-0x04A912",
+  "0x04AB38-0x04AE3C"
+ ],
+ "arte": [
+  {
+   "rom": "0x27C168",
+   "fim": "0x27E8B3",
+   "comprimido": 10059,
+   "tamanho": 14240,
+   "destino": "0x0000",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x220748",
+   "fim": "0x2228EF",
+   "comprimido": 8615,
+   "tamanho": 13536,
+   "destino": "0x64E0",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x23AF1C",
+   "fim": "0x23AFC2",
+   "comprimido": 166,
+   "tamanho": 384,
+   "destino": "0xAC80",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x23AC48",
+   "fim": "0x23ADD7",
+   "comprimido": 399,
+   "tamanho": 960,
+   "destino": "0xAE00",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x26D24E",
+   "fim": "0x26D6E1",
+   "comprimido": 1171,
+   "tamanho": 1920,
+   "destino": "0xF800",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x27C106",
+   "fim": "0x27C168",
+   "palavras": 640,
+   "base": "0000",
+   "destino": "RAM 00AA00",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x00AA00",
+   "largura": 40,
+   "altura": 16,
+   "destino": "VRAM 0xE300",
+   "formato": "word por bloco"
+  }
+ ],
+ "paletas": [],
+ "sons": [
+  "11A",
+  "118"
+ ]
+}

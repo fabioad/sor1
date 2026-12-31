@@ -1,0 +1,194 @@
+Mr. A-Z (tipo 32) - maquina de estados
+Rotina: 0x1DAD6 (ponteiro em 0x22EF6); tabela de estados: 0x1DAEC, 36 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Mesmo codigo de: Robo X.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DECIDE E ANDA  (0x1DDA2)
+    Mr. A-Z e Robo X (os falsos Mr. X). Socam (20), atiram (24, 28) e investem (38). Riem com o som 250.
+    quadros vistos: 112; duracao mediana 2 quadros; animacoes: 5C 00
+    vai para: 3A (90x), 38 (17x), 20 (2x), 24 (1x), 04 (1x)
+    codigo: 38 20
+    sons: 250
+    tempos (quadros): $d0=2, $d0=60
+
+04  ATINGIDO  (0x1DB7C)
+    Usa o dano comum.
+    quadros vistos: 357; duracao mediana 19 quadros; animacoes: 12 10
+    vai para: 06 (17x), 38 (10x), 02 (7x), 3A (1x), 24 (1x), 20 (1x), 0C (1x), 0A (1x)
+
+06  MORRENDO  (0x1DB80)
+    Usa a morte comum.
+    quadros vistos: 970; duracao mediana 61 quadros; animacoes: 14 16
+    vai para: 08 (18x)
+
+08  QUEBRA  (0x1E710)
+    Sem a pele: some em pedacos.
+    quadros vistos: 18; animacoes: 16
+
+0A  DERRUBADO  (0x1DB84)
+    Usa a queda comum.
+    quadros vistos: 190; duracao mediana 95 quadros; animacoes: 14 18 16
+    vai para: 02 (2x), 3A (1x), 38 (1x)
+
+0C  AGARRADO  (0x1E382)
+    Preso: descarrega (4E) em quem segura.
+    quadros vistos: 9; duracao mediana 6 quadros; animacoes: 0C
+    vai para: 10 (1x), 06 (1x), 04 (1x)
+    codigo: 22
+    tempos (quadros): $5c=25
+
+0E  AGARRADO POR TRAS  (0x1E3E8)
+    Descarga pelas costas.
+    codigo: 22
+    tempos (quadros): $5c=25
+
+10  ARREMESSADO A  (0x1DB88)
+    Rotina comum.
+    quadros vistos: 9; duracao mediana 24 quadros; animacoes: 2A
+    vai para: 06 (1x)
+
+12  ARREMESSADO B  (0x1DB8C)
+    Rotina comum.
+
+14  ENTRADA  (0x1DB90)
+    Se a fase e a 5 (round do palacio) comeca sentado (42); nas outras ja investe (38). Tabelas em 0x1DCBE e 0x1DD7E.
+    codigo: 38 42
+    tempos (quadros): $d2=2, $d2=6, $d0=20, $30=4
+
+16  LEVANTA DO TRONO  (0x1E258)
+    Espera 30 quadros de terno (34).
+    codigo: 18
+    sons: 220
+    tempos (quadros): $d0=30
+
+18  RI  (0x1E28A)
+    Risada 220 a cada 70 quadros.
+    codigo: 1A
+    sons: 220
+    tempos (quadros): $d0=144
+
+1A  DERRETE A PELE  (0x1E2C0)
+    O disfarce some em fileiras de pixels (0x1E9F8) durante 144 quadros, rindo.
+    codigo: 1C
+    sons: 220
+    tempos (quadros): $d0=30
+
+1C  ROBO REVELADO  (0x1E356)
+    Termina a troca e comeca a luta.
+    codigo: 02
+
+1E  AUXILIAR  (0x1E372)
+    Rotina curta de apoio.
+
+20  SOCO DE MOLA  (0x1E416)
+    Soco (4A); sai do lugar 1C a cada acerto.
+    quadros vistos: 6655; duracao mediana 62 quadros; animacoes: 4A
+    vai para: 38 (123x), 02 (93x), 3A (44x), 04 (8x), 06 (3x), 0A (2x)
+    codigo: 02
+
+22  DESCARGA  (0x1E3EE)
+    Fim da descarga contra quem segura.
+    codigo: 02
+
+24  ATIRA MAO  (0x1E45C)
+    Dispara a mao (48): cria o objeto do punho.
+    quadros vistos: 336; duracao mediana 41 quadros; animacoes: 48
+    vai para: 02 (10x), 38 (6x), 06 (5x), 04 (3x), 3A (1x)
+    codigo: 02
+
+26  MAO VOANDO  (0x1E490)
+    O punho: anda reto e some ao acertar.
+
+28  METRALHA  (0x1E4DE)
+    No quadro 7 atira (som 366), alternando a mira entre os dois jogadores.
+    codigo: 2A
+
+2A  PREPARA AS GARRAS  (0x1E6B8)
+    Animacao 22, cria as garras.
+    codigo: 2E
+
+2C  GARRA DESCE  (0x1E558)
+    A garra: cai pelo cabo (som 230 se destruida).
+    codigo: 44
+    sons: 230
+
+2E  CONTROLA AS GARRAS  (0x1E6E2)
+    Fica parado enquanto as garras lutam.
+
+30  EFEITO A  (0x1E6FE)
+    Some no fim da animacao.
+
+32  PONTA DA GARRA  (0x1E67E)
+    Copia a posicao da garra e escolhe a figura pela direcao.
+
+34  GARRA PERSEGUE  (0x1E5C0)
+    Voa atras do jogador (som 35B a cada 30 quadros) e o agarra.
+    sons: 230
+
+36  NADA  (0x1E70E)
+    Rotina vazia: volta sem fazer nada.
+
+38  CORRE  (0x1E7F0)
+    Avanca com faiscas nos pes (02) e escolhe: soco, tiro, descanso.
+    quadros vistos: 7808; duracao mediana 3 quadros; animacoes: 02 06
+    vai para: 3A (181x), 20 (133x), 24 (17x), 04 (8x), 06 (3x)
+    codigo: 3A 20 24
+    sons: 250
+
+3A  FREIA  (0x1E93E)
+    Para a corrida (5C) por 40 quadros.
+    quadros vistos: 8013; duracao mediana 66 quadros; animacoes: 5C
+    vai para: 3C (292x), 04 (17x), 06 (4x), 0A (2x), 0C (1x)
+    codigo: 3C
+    tempos (quadros): $68=40
+
+3C  RETOMA  (0x1E976)
+    Vira (42) e volta a correr.
+    quadros vistos: 4723; duracao mediana 41 quadros; animacoes: 42
+    vai para: 20 (140x), 38 (138x), 24 (6x), 06 (5x), 0C (1x), 04 (1x)
+    codigo: 38
+
+3E  RETOMA B  (0x1E9B6)
+    Rotina curta de apoio.
+    codigo: 38
+
+40  AUXILIAR B  (0x1E9EA)
+    Rotina curta de apoio.
+
+42  NO TRONO  (0x1E0A0)
+    Cena do trono em 6 passos ($CE): entra a musica, a cadeira gira, ha um dialogo (roteiro 4) e ele levanta.
+
+44  GARRA ABRE  (0x1E5A4)
+    Estica o cabo ate 44 px.
+    codigo: 34
+    sons: 230
+
+46  NADA B  (0x1E7EE)
+    Rotina vazia: volta sem fazer nada.
+
+48  MEXE NO CHARUTO  (0x1E1B0)
+    Sentado (38, 3A) e, no sinal, levanta (3C). Nesta hora os tiles do robo sao descomprimidos na RAM.
+    codigo: 16
+    tempos (quadros): $d0=40
+
+Parametros por nivel de IA: 0x1DD7E, 6 bytes por nivel, niveis 0 a 5 (ver ../../parametros.txt).
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    4A.1: caixa 02 ( -72, 48, -72, 24)  dano 1
+    4A.3: caixa 02 ( -72, 48, -72, 24)  dano 1
+    4A.5: caixa 02 ( -72, 48, -72, 24)  dano 2
+    4A.6: caixa 03 ( -96, 72, -72, 24)  dano 6 derruba
+    4E.1: caixa 01 ( -40, 80, -96, 96)  dano 6 derruba
+    50.0: caixa 05 ( -12, 24,  -8, 16)  dano 6 derruba
+    50.1: caixa 05 ( -12, 24,  -8, 16)  dano 6 derruba
+    52.0: caixa 06 (  -8, 16,  -8, 16)  dano 6 derruba
+    52.1: caixa 06 (  -8, 16,  -8, 16)  dano 6 derruba
+    54.0: caixa 07 (  -8, 16, -12, 24)  dano 6 derruba
+    54.1: caixa 07 (  -8, 16, -12, 24)  dano 6 derruba
+    56.0: caixa 06 (  -8, 16,  -8, 16)  dano 6 derruba
+    56.1: caixa 06 (  -8, 16,  -8, 16)  dano 6 derruba
+    58.0: caixa 07 (  -8, 16, -12, 24)  dano 6 derruba
+    58.1: caixa 07 (  -8, 16, -12, 24)  dano 6 derruba
+    5A.0: caixa 04 (  -4, 16,  -4, 16)  dano 4 derruba

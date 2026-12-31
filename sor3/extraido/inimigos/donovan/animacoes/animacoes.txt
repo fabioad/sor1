@@ -1,0 +1,172 @@
+Donovan / Fernand / Z: animacoes do tipo 10
+Tabela de animacoes: 0x203732 (50 entradas de 1 word autorrelativa; numero = $E(objeto) & FFFE; bit 0 de $E = espelhado)
+Formato do quadro: duracao.w, mapa.l (bit 0 = quadro espelhado), caixa de ataque.b ($33), efeito.b ($34: bits 0-5 = dano, bit 7 = derruba). A caixa do corpo ($32) vem do 3o byte do mapa de sprite
+Duracao em quadros de video (1/60 s). Depois do ultimo quadro a animacao recomeca. Passo: 0x2C16; desenho: 0x2A6A.
+
+00 parado  (dados em 0x203796, 4 quadros)
+     quadro 0:   8/60 s  mapa 0x203B76 (7 pecas)  corpo 01
+     quadro 1:   8/60 s  mapa 0x203BA0 (7 pecas)  corpo 01
+     quadro 2:   8/60 s  mapa 0x203BCA (7 pecas)  corpo 01
+     quadro 3:   8/60 s  mapa 0x203BA0 (7 pecas)  corpo 01
+02 andando  (dados em 0x2037B8, 4 quadros)
+     quadro 0:   6/60 s  mapa 0x203B76 (7 pecas)  corpo 01
+     quadro 1:   6/60 s  mapa 0x203BF4 (10 pecas)  corpo 01
+     quadro 2:   6/60 s  mapa 0x203B76 (7 pecas)  corpo 01
+     quadro 3:   6/60 s  mapa 0x203C2C (7 pecas)  corpo 01
+04 acao_04  (dados em 0x203B62, 1 quadros)
+     quadro 0:  99/60 s  mapa 0x204034 (9 pecas)  corpo 01
+06 igual_a_00  (dados em 0x203796, 4 quadros)
+08 igual_a_00  (dados em 0x203796, 4 quadros)
+0A igual_a_00  (dados em 0x203796, 4 quadros)
+0C agarrado_dano  (dados em 0x2037DA, 1 quadros)
+     quadro 0:  99/60 s  mapa 0x203C56 (8 pecas)  corpo 02
+0E igual_a_0C  (dados em 0x2037DA, 1 quadros)
+10 dano_1  (dados em 0x2037E4, 10 quadros)
+     quadro 0:   3/60 s  mapa 0x203C56 (8 pecas)  corpo 02
+     quadro 1:   3/60 s  mapa 0x203C84 (8 pecas)  corpo 02
+     quadro 2:   3/60 s  mapa 0x203C56 (8 pecas)  corpo 02
+     quadro 3:   3/60 s  mapa 0x203C84 (8 pecas)  corpo 02
+     quadro 4:   3/60 s  mapa 0x203C56 (8 pecas)  corpo 02
+     quadro 5:   3/60 s  mapa 0x203C84 (8 pecas)  corpo 02
+     quadro 6:   3/60 s  mapa 0x203C56 (8 pecas)  corpo 02
+     quadro 7:   3/60 s  mapa 0x203C84 (8 pecas)  corpo 02
+     quadro 8:   3/60 s  mapa 0x203C56 (8 pecas)  corpo 02
+     quadro 9:   3/60 s  mapa 0x203C84 (8 pecas)  corpo 02
+12 dano_2  (dados em 0x203836, 10 quadros)
+     quadro 0:   3/60 s  mapa 0x203CFC (6 pecas)  corpo 04
+     quadro 1:   3/60 s  mapa 0x203D20 (6 pecas)  corpo 04
+     quadro 2:   3/60 s  mapa 0x203CFC (6 pecas)  corpo 04
+     quadro 3:   3/60 s  mapa 0x203D20 (6 pecas)  corpo 04
+     quadro 4:   3/60 s  mapa 0x203CFC (6 pecas)  corpo 04
+     quadro 5:   3/60 s  mapa 0x203D20 (6 pecas)  corpo 04
+     quadro 6:   3/60 s  mapa 0x203CFC (6 pecas)  corpo 04
+     quadro 7:   3/60 s  mapa 0x203D20 (6 pecas)  corpo 04
+     quadro 8:   3/60 s  mapa 0x203CFC (6 pecas)  corpo 04
+     quadro 9:   3/60 s  mapa 0x203D20 (6 pecas)  corpo 04
+14 queda  (dados em 0x203888, 2 quadros)
+     quadro 0:   4/60 s  mapa 0x203CFC (6 pecas)  corpo 04
+     quadro 1:  99/60 s  mapa 0x203D5E (6 pecas)  corpo 00
+16 caido  (dados em 0x20389A, 1 quadros)
+     quadro 0:  20/60 s  mapa 0x203D82 (4 pecas)  corpo 00
+18 levantando  (dados em 0x2038A4, 6 quadros)
+     quadro 0:   4/60 s  mapa 0x203D82 (4 pecas)  corpo 00
+     quadro 1:   4/60 s  mapa 0x203D9C (5 pecas)  corpo 00
+     quadro 2:   4/60 s  mapa 0x203D82 (4 pecas)  corpo 00
+     quadro 3:   6/60 s  mapa 0x203D9C (5 pecas)  corpo 00
+     quadro 4:   8/60 s  mapa 0x203D44 (4 pecas)  corpo 00
+     quadro 5:  10/60 s  mapa 0x203B76 (7 pecas)  corpo 01
+1A acao_1A  (dados em 0x2038D6, 4 quadros)
+     quadro 0:   4/60 s  mapa 0x203D82 (4 pecas)  corpo 00
+     quadro 1:   6/60 s  mapa 0x203D9C (5 pecas)  corpo 00
+     quadro 2:   8/60 s  mapa 0x203D44 (4 pecas)  corpo 00
+     quadro 3:  10/60 s  mapa 0x203B76 (7 pecas)  corpo 01
+1C acao_1C  (dados em 0x2038F8, 2 quadros)
+     quadro 0:  15/60 s  mapa 0x203D44 (4 pecas)  corpo 00
+     quadro 1:   8/60 s  mapa 0x203B76 (7 pecas)  corpo 01
+1E igual_a_00  (dados em 0x203796, 4 quadros)
+20 dano_e_queda  (dados em 0x2039B4, 5 quadros)
+     quadro 0:   6/60 s  mapa 0x203CB2 (5 pecas)  corpo 02
+     quadro 1:  12/60 s  mapa 0x203CB2 (5 pecas)  corpo 02
+     quadro 2:   4/60 s  mapa 0x203CD2 (7 pecas)  corpo 02
+     quadro 3:   2/60 s  mapa 0x203CD2 (7 pecas)  corpo 02
+     quadro 4:  99/60 s  mapa 0x203D5E (6 pecas)  corpo 00
+22 acao_22  (dados em 0x20390A, 1 quadros)
+     quadro 0:  16/60 s  mapa 0x203CD2 (7 pecas)  corpo 02
+24 arremessado_a  (dados em 0x203914, 5 quadros)
+     quadro 0:  16/60 s  mapa 0x203CB2 (5 pecas)  corpo 02
+     quadro 1:   4/60 s  mapa 0x203CD2 (7 pecas)  corpo 02
+     quadro 2:   6/60 s  mapa 0x203FEA (5 pecas)  corpo 02
+     quadro 3:  20/60 s  mapa 0x20400A (7 pecas)  corpo 02
+     quadro 4:  99/60 s  mapa 0x20400A (7 pecas)  corpo 02
+26 arremessado_b  (dados em 0x20393E, 5 quadros)
+     quadro 0:  16/60 s  mapa 0x203CB2 (5 pecas)  corpo 02
+     quadro 1:   4/60 s  mapa 0x203CD2 (7 pecas)  corpo 02
+     quadro 2:   6/60 s  mapa 0x203D82 (4 pecas)  corpo 00
+     quadro 3:   3/60 s  mapa 0x203CD2 (7 pecas)  corpo 02
+     quadro 4:  99/60 s  mapa 0x203D82 (4 pecas)  corpo 00
+28 arremessado_c  (dados em 0x203968, 6 quadros)
+     quadro 0:  16/60 s  mapa 0x203CB2 (5 pecas)  corpo 02
+     quadro 1:   4/60 s  mapa 0x203CD2 (7 pecas)  corpo 02
+     quadro 2:   6/60 s  mapa 0x203FEA (5 pecas)  corpo 02
+     quadro 3:  10/60 s  mapa 0x20400A (7 pecas)  corpo 02
+     quadro 4:  10/60 s  mapa 0x20400A (7 pecas)  corpo 02
+     quadro 5:  99/60 s  mapa 0x20400A (7 pecas)  corpo 02
+2A arremessado_d  (dados em 0x20399A, 3 quadros)
+     quadro 0:  16/60 s  mapa 0x203CFC (6 pecas)  corpo 04
+     quadro 1:   8/60 s  mapa 0x203D5E (6 pecas)  corpo 00
+     quadro 2:  99/60 s  mapa 0x203D82 (4 pecas)  corpo 00
+2C arremessado_e  (dados em 0x203A52, 4 quadros)
+     quadro 0:   6/60 s  mapa 0x20400A (7 pecas)  corpo 02
+     quadro 1:   9/60 s  mapa 0x20400A (7 pecas)  corpo 02
+     quadro 2:   3/60 s  mapa 0x20400A (7 pecas)  corpo 02
+     quadro 3:  99/60 s  mapa 0x20400A (7 pecas)  corpo 02
+2E arremessado_f  (dados em 0x203A74, 4 quadros)
+     quadro 0:   5/60 s  mapa 0x203CB2 (5 pecas)  corpo 02
+     quadro 1:  23/60 s  mapa 0x203CD2 (7 pecas)  corpo 02
+     quadro 2:   4/60 s  mapa 0x203D5E (6 pecas)  corpo 00
+     quadro 3:  99/60 s  mapa 0x203D82 (4 pecas)  corpo 00
+30 arremessado_g  (dados em 0x2039DE, 5 quadros)
+     quadro 0:  16/60 s  mapa 0x203CB2 (5 pecas)  corpo 02
+     quadro 1:   4/60 s  mapa 0x203CB2 (5 pecas)  corpo 02
+     quadro 2:   6/60 s  mapa 0x203CB2 (5 pecas)  corpo 02
+     quadro 3:  20/60 s  mapa 0x203CD2 (7 pecas)  corpo 02
+     quadro 4:  99/60 s  mapa 0x203CD2 (7 pecas)  corpo 02
+32 arremessado_h  (dados em 0x203A08, 9 quadros)
+     quadro 0:  16/60 s  mapa 0x203CB2 (5 pecas)  corpo 02
+     quadro 1:   4/60 s  mapa 0x203CB2 (5 pecas)  corpo 02
+     quadro 2:   6/60 s  mapa 0x203CB2 (5 pecas)  corpo 02
+     quadro 3:   4/60 s  mapa 0x203CB2 (5 pecas)  corpo 02
+     quadro 4:   6/60 s  mapa 0x203CD2 (7 pecas)  corpo 02
+     quadro 5:   4/60 s  mapa 0x203CD2 (7 pecas)  corpo 02
+     quadro 6:   6/60 s  mapa 0x203CD2 (7 pecas)  corpo 02
+     quadro 7:   4/60 s  mapa 0x203CD2 (7 pecas)  corpo 02
+     quadro 8:  99/60 s  mapa 0x203D82 (4 pecas)  corpo 00
+34 igual_a_00  (dados em 0x203796, 4 quadros)
+36 igual_a_00  (dados em 0x203796, 4 quadros)
+38 igual_a_00  (dados em 0x203796, 4 quadros)
+3A igual_a_00  (dados em 0x203796, 4 quadros)
+3C igual_a_00  (dados em 0x203796, 4 quadros)
+3E igual_a_00  (dados em 0x203796, 4 quadros)
+40 igual_a_00  (dados em 0x203796, 4 quadros)
+42 igual_a_00  (dados em 0x203796, 4 quadros)
+44 igual_a_00  (dados em 0x203796, 4 quadros)
+46 igual_a_00  (dados em 0x203796, 4 quadros)
+48 acao_48  (dados em 0x203A96, 6 quadros)
+     quadro 0:   2/60 s  mapa 0x203B76 (7 pecas)  corpo 01
+     quadro 1:   2/60 s  mapa 0x203F44 (7 pecas)  corpo 01
+     quadro 2:   2/60 s  mapa 0x203F6E (11 pecas)  corpo 0B
+     quadro 3:   4/60 s  mapa 0x203FAC (11 pecas)  corpo 0B ataque 01 dano 1
+     quadro 4:   2/60 s  mapa 0x203F6E (11 pecas)  corpo 0B
+     quadro 5:   2/60 s  mapa 0x203F44 (7 pecas)  corpo 01
+4A acao_4A  (dados em 0x203AC8, 6 quadros)
+     quadro 0:   2/60 s  mapa 0x203B76 (7 pecas)  corpo 01
+     quadro 1:   2/60 s  mapa 0x203E64 (10 pecas)  corpo 08
+     quadro 2:   3/60 s  mapa 0x203E9C (7 pecas)  corpo 09
+     quadro 3:   2/60 s  mapa 0x203EC6 (7 pecas)  corpo 09 ataque 03 dano 8 derruba
+     quadro 4:   3/60 s  mapa 0x203EC6 (7 pecas)  corpo 09
+     quadro 5:  20/60 s  mapa 0x203EF0 (7 pecas)  corpo 0A ataque 04 dano 8 derruba
+4C acao_4C  (dados em 0x203AFA, 5 quadros)
+     quadro 0:   2/60 s  mapa 0x203B76 (7 pecas)  corpo 01
+     quadro 1:   3/60 s  mapa 0x203DBC (5 pecas)  corpo 05
+     quadro 2:   4/60 s  mapa 0x203DDC (5 pecas)  corpo 06
+     quadro 3:   5/60 s  mapa 0x203DFC (9 pecas)  corpo 07 ataque 02 dano 4 derruba
+     quadro 4:  18/60 s  mapa 0x203E30 (9 pecas)  corpo 07
+4E acao_4E  (dados em 0x203B24, 5 quadros)
+     quadro 0:   2/60 s  mapa 0x203B76 (7 pecas)  corpo 01
+     quadro 1:   3/60 s  mapa 0x203DBC (5 pecas)  corpo 05
+     quadro 2:   4/60 s  mapa 0x203DDC (5 pecas)  corpo 06
+     quadro 3:   5/60 s  mapa 0x203DFC (9 pecas)  corpo 07
+     quadro 4:  18/60 s  mapa 0x203E30 (9 pecas)  corpo 07
+50 igual_a_00  (dados em 0x203796, 4 quadros)
+52 igual_a_00  (dados em 0x203796, 4 quadros)
+54 acao_54  (dados em 0x203B4E, 1 quadros)
+     quadro 0:  99/60 s  mapa 0x203D44 (4 pecas)  corpo 00
+56 acao_56  (dados em 0x203B58, 1 quadros)
+     quadro 0:  99/60 s  mapa 0x203D82 (4 pecas)  corpo 00
+58 igual_a_2E  (dados em 0x203A74, 4 quadros)
+5A acao_5A  (dados em 0x203B6C, 1 quadros)
+     quadro 0:   2/60 s  mapa 0x203B76 (7 pecas)  corpo 01
+5C igual_a_5A  (dados em 0x203B6C, 1 quadros)
+5E igual_a_5A  (dados em 0x203B6C, 1 quadros)
+60 igual_a_5A  (dados em 0x203B6C, 1 quadros)
+62 igual_a_5A  (dados em 0x203B6C, 1 quadros)

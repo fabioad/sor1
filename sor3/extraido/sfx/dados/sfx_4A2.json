@@ -1,0 +1,78 @@
+{
+ "id": "4A2",
+ "dados": "0x1C808F",
+ "tipo": "PSG",
+ "sequencia": [
+  {
+   "rom": "0x1C808F",
+   "bytes": "F0 00",
+   "comando": "envelope",
+   "args": [
+    0
+   ]
+  },
+  {
+   "rom": "0x1C8091",
+   "bytes": "F7 01",
+   "comando": "modo_ruido",
+   "args": [
+    1
+   ]
+  },
+  {
+   "rom": "0x1C8093",
+   "bytes": "F8 1E",
+   "comando": "frequencia_ruido",
+   "args": [
+    30
+   ]
+  },
+  {
+   "rom": "0x1C8095",
+   "bytes": "F1 0F",
+   "comando": "volume",
+   "args": [
+    15
+   ]
+  },
+  {
+   "rom": "0x1C8097",
+   "bytes": "F5 08 00",
+   "comando": "repete_inicio",
+   "args": []
+  },
+  {
+   "rom": "0x1C809A",
+   "bytes": "01 30",
+   "comando": "nota",
+   "args": [
+    1,
+    3,
+    0
+   ]
+  },
+  {
+   "rom": "0x1C809C",
+   "bytes": "FB FF",
+   "comando": "volume_relativo",
+   "args": [
+    -1
+   ]
+  },
+  {
+   "rom": "0x1C809E",
+   "bytes": "F6 0F 0F 07 00",
+   "comando": "repete_fim",
+   "args": [
+    15
+   ]
+  },
+  {
+   "rom": "0x1C80A3",
+   "bytes": "00",
+   "comando": "fim",
+   "args": []
+  }
+ ],
+ "instrumentos": {}
+}

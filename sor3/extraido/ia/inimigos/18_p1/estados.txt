@@ -1,0 +1,166 @@
+P-1 / P-2 / P-3 (tipo 18) - maquina de estados
+Rotina: 0x2A3CA (ponteiro em 0x22EC2); tabela de estados: 0x2A3DC, 19 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DECIDE E ANDA  (0x2A692)
+    Particle. Anda pesado (02) e escolhe tiro de laser (16), choque (1A, 1C) ou explosao (22).
+    quadros vistos: 21857; duracao mediana 55 quadros; animacoes: 02 42 00 04
+    vai para: 0A (110x), 04 (104x), 1A (79x), 06 (66x), 16 (31x), 22 (11x), 0C (7x), 0E (6x)
+
+04  ATINGIDO  (0x24208)
+    Levou golpe: toca o dano (10 ou 12), anda para tras e desconta a energia. Golpe que derruba leva a 0A ou 06; se foi agarrado, 0C; senao volta para 02. Rotina comum.
+    quadros vistos: 777; duracao mediana 10 quadros; animacoes: 12 10
+    vai para: 02 (127x), 1A (25x), 0C (11x), 0A (10x), 06 (3x), 22 (2x)
+    codigo: 02 0C
+
+06  MORRENDO  (0x24096)
+    Ultimo golpe: voa para tras (14) com gravidade e bate no chao com o som 346, duas vezes (o segundo quique sobe 1,75). Depois vai para 08. Rotina comum.
+    quadros vistos: 2569; duracao mediana 63 quadros; animacoes: 14 16 44
+    vai para: 08 (113x)
+    codigo: 08
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75
+    tempos (quadros): $68=60, $68=100
+
+08  MORTO PISCANDO  (0x2402A)
+    Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 4549; animacoes: 16 44
+    codigo: apaga o objeto
+
+0A  DERRUBADO  (0x24264)
+    Voa, quica, fica deitado e levanta (18). Se a energia acabou vai para 06. Rotina comum.
+    quadros vistos: 7175; duracao mediana 117 quadros; animacoes: 18 14 16 2C 30 28
+    vai para: 02 (129x), 1A (10x), 06 (5x), 04 (5x), 22 (1x), 16 (1x)
+    codigo: 06 1E 20 02 3C
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75, $48 -6, $48 +1.5, $4c -3.5, $48 -0.5
+    tempos (quadros): $5c=60, $5c=30
+
+0C  AGARRADO  (0x2AB80)
+    Agarrado de frente: solta-se com o tiro (48) e nao pode ser arremessado como os outros.
+    quadros vistos: 89; duracao mediana 14 quadros; animacoes: 0C
+    vai para: 04 (9x), 16 (3x), 0A (3x), 06 (2x), 10 (1x)
+    codigo: 16
+
+0E  AGARRADO POR TRAS  (0x2ABEE)
+    Agarrado pelas costas: da choque (4E) em quem segura.
+    quadros vistos: 14; duracao mediana 4 quadros; animacoes: 0E
+    vai para: 12 (6x), 04 (1x)
+    codigo: 1E
+    tempos (quadros): $5c=20
+
+10  ARREMESSADO A  (0x2496A)
+    Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.
+    quadros vistos: 13; duracao mediana 34 quadros; animacoes: 2E
+    vai para: 06 (1x)
+    codigo: 0A
+
+12  ARREMESSADO B  (0x24C28)
+    Segunda forma do arremesso (para tras). Rotina comum.
+    quadros vistos: 46; duracao mediana 19 quadros; animacoes: 2C 28 30
+    vai para: 0A (6x)
+    codigo: 0A
+
+14  ENTRADA  (0x2A442)
+    Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.
+    quadros vistos: 21; duracao mediana 3 quadros; animacoes: 00
+    vai para: 26 (14x), 02 (7x)
+    codigo: 02 26
+    tempos (quadros): $30=8
+
+16  ATIRA LASER  (0x2AC9A)
+    Dispara (48) e cria o objeto 12C, que anda reto.
+    quadros vistos: 728; duracao mediana 59 quadros; animacoes: 48
+    vai para: 02 (21x), 04 (6x), 1A (3x), 06 (3x), 0A (2x)
+    codigo: 02
+    cria objetos: 12C
+
+18  DECIDE B  (0x2A692)
+    Mesma rotina de 02.
+
+1A  ABAIXA PARA O CHOQUE  (0x2AABA)
+    Recua 1 px e dobra as pernas (4A).
+    quadros vistos: 679; duracao mediana 19 quadros; animacoes: 4A
+    vai para: 1C (55x), 04 (34x), 0A (14x), 06 (13x), 0E (1x)
+    codigo: 1C
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $48 -1
+
+1C  CHOQUE NOS PES  (0x2AB14)
+    Avanca com faiscas nos pes (4C).
+    quadros vistos: 900; duracao mediana 47 quadros; animacoes: 4C
+    vai para: 02 (24x), 04 (19x), 0A (6x), 06 (6x)
+    codigo: 02
+
+1E  CHOQUE EM QUEM AGARRA  (0x2AC6A)
+    Fim do contra-ataque de 0E.
+    codigo: 1A
+
+20  CHOQUE EM QUEM AGARRA B  (0x2AC6A)
+    Mesma rotina de 1E.
+    codigo: 1A
+
+22  ENTRA EM CURTO  (0x2AD76)
+    Sem energia: treme (50).
+    quadros vistos: 445; duracao mediana 80 quadros; animacoes: 50
+    vai para: 24 (14x)
+    codigo: 24
+
+24  EXPLODE  (0x2ADE8)
+    Curto-circuito (52) que machuca quem estiver perto; depois quebra (06).
+    quadros vistos: 130; duracao mediana 23 quadros; animacoes: 52
+    vai para: 06 (14x)
+    codigo: 06
+    tempos (quadros): $30=16
+
+26  ESPERA O JOGADOR  (0x23FE6)
+    Parado, sem poder ser atingido, ate um jogador chegar a 96 px ou ate levar a camera; ai passa a 02. Rotina comum.
+    quadros vistos: 332; duracao mediana 43 quadros; animacoes: 00
+    vai para: 02 (14x)
+    codigo: 02
+    tempos (quadros): $d0=20
+
+Taticas do estado 02 ($CE) vistas, em % do tempo: 2: 82%, 14: 18%
+
+Parametros por nivel de IA: 0x2A532, 32 bytes por nivel, niveis 0 a 7 (ver ../../parametros.txt).
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    4C.0: caixa 01 ( -30, 32, -50, 50)  dano 4 derruba
+    4C.1: caixa 01 ( -30, 32, -50, 50)  dano 4 derruba
+    4E.1: caixa 02 (  18, 16, -36, 16)  dano 2 bit6
+    52.1: caixa 03 ( -32, 64, -64, 64)  dano 12 derruba
+    54.0: caixa 01 ( -30, 32, -50, 50)  dano 6 derruba
+    54.1: caixa 01 ( -30, 32, -50, 50)  dano 6 derruba
+    56.0: caixa 01 ( -30, 32, -50, 50)  dano 6 derruba
+    56.1: caixa 02 (  18, 16, -36, 16)  dano 6 derruba
+    56.2: caixa 02 (  18, 16, -36, 16)  dano 6 derruba
+    56.3: caixa 03 ( -32, 64, -64, 64)  dano 6 derruba
+    5A.0: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    5A.1: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    5A.2: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    5A.3: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    5C.0: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    5C.1: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    5C.2: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    5C.3: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    7A.0: caixa 01 ( -30, 32, -50, 50)  dano 6 derruba
+    7A.1: caixa 01 ( -30, 32, -50, 50)  dano 6 derruba
+    7C.0: caixa 01 ( -30, 32, -50, 50)  dano 6 derruba
+    7C.1: caixa 01 ( -30, 32, -50, 50)  dano 6 derruba
+    7E.0: caixa 01 ( -30, 32, -50, 50)  dano 6 derruba
+    7E.1: caixa 02 (  18, 16, -36, 16)  dano 6 derruba
+    7E.2: caixa 02 (  18, 16, -36, 16)  dano 6 derruba
+    7E.3: caixa 03 ( -32, 64, -64, 64)  dano 6 derruba
+    82.0: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    82.1: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    82.2: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    82.3: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    84.0: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    84.1: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    84.2: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    84.3: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    86.0: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    86.1: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    86.2: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba
+    86.3: caixa 01 ( -30, 32, -50, 50)  dano 8 derruba

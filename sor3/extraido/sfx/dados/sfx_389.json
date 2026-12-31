@@ -1,0 +1,142 @@
+{
+ "id": "389",
+ "dados": "0x1C7BF8",
+ "tipo": "FM",
+ "sequencia": [
+  {
+   "rom": "0x1C7BFA",
+   "bytes": "FA 26 C6",
+   "comando": "registro",
+   "args": [
+    38,
+    198
+   ]
+  },
+  {
+   "rom": "0x1C7BFD",
+   "bytes": "F1 11",
+   "comando": "volume",
+   "args": [
+    17
+   ]
+  },
+  {
+   "rom": "0x1C7BFF",
+   "bytes": "F7 64 C8 00 32",
+   "comando": "canal3_especial",
+   "args": [
+    100,
+    200,
+    0,
+    50
+   ]
+  },
+  {
+   "rom": "0x1C7C04",
+   "bytes": "F4 00 0A 01 09 00 FA",
+   "comando": "vibrato",
+   "args": [
+    0,
+    10,
+    1,
+    9,
+    250
+   ]
+  },
+  {
+   "rom": "0x1C7C0B",
+   "bytes": "F0 00",
+   "comando": "instrumento",
+   "args": [
+    0
+   ]
+  },
+  {
+   "rom": "0x1C7C0D",
+   "bytes": "F2 F4 01 00",
+   "comando": "desafinacao",
+   "args": [
+    500,
+    0
+   ]
+  },
+  {
+   "rom": "0x1C7C11",
+   "bytes": "78 70",
+   "comando": "nota",
+   "args": [
+    120,
+    7,
+    0
+   ]
+  },
+  {
+   "rom": "0x1C7C13",
+   "bytes": "00",
+   "comando": "fim",
+   "args": []
+  }
+ ],
+ "instrumentos": {
+  "0": {
+   "rom": "0x1C7C14",
+   "algoritmo": 0,
+   "realimentacao": 7,
+   "operadores": [
+    {
+     "operador": 1,
+     "DT": 6,
+     "MUL": 3,
+     "TL": 26,
+     "KS": 0,
+     "AR": 16,
+     "AM": 0,
+     "DR": 14,
+     "SR": 0,
+     "SL": 3,
+     "RR": 3
+    },
+    {
+     "operador": 2,
+     "DT": 3,
+     "MUL": 1,
+     "TL": 25,
+     "KS": 0,
+     "AR": 19,
+     "AM": 0,
+     "DR": 1,
+     "SR": 1,
+     "SL": 1,
+     "RR": 5
+    },
+    {
+     "operador": 3,
+     "DT": 3,
+     "MUL": 1,
+     "TL": 26,
+     "KS": 0,
+     "AR": 26,
+     "AM": 0,
+     "DR": 1,
+     "SR": 1,
+     "SL": 1,
+     "RR": 3
+    },
+    {
+     "operador": 4,
+     "DT": 3,
+     "MUL": 1,
+     "TL": 0,
+     "KS": 0,
+     "AR": 27,
+     "AM": 0,
+     "DR": 8,
+     "SR": 6,
+     "SL": 4,
+     "RR": 11
+    }
+   ],
+   "bytes": "63 31 31 31 1A 1A 19 00 10 1A 13 1B 0E 01 01 08 00 01 01 06 33 13 15 4B 38"
+  }
+ }
+}

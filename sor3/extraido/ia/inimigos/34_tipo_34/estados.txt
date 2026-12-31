@@ -1,0 +1,122 @@
+sem nome (tipo 34) (tipo 34) - maquina de estados
+Rotina: 0x27400 (ponteiro em 0x22EFA); tabela de estados: 0x27412, 12 longs; laco dos inimigos: 0x22DF0
+O word $0 do objeto e 2 x posicao na tabela + 2 (0 = lugar livre). $E e a animacao (bit 0 = espelhado). Numeros entre parenteses nas descricoes sao animacoes.
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico; "codigo" sao as trocas escritas na rotina.
+Estado sem a linha "quadros vistos" existe no codigo, mas nao apareceu na medicao; a descricao dele vem so da leitura do codigo.
+
+02  DIRIGE ATE O JOGADOR  (0x2756A)
+    Operario no trator do tunel (3.2). Empurra a tela para a esquerda; o motor toca o som 35C a cada 10 quadros. Se passa 300 quadros sem apanhar, acelera.
+    quadros vistos: 8977; duracao mediana 15 quadros; animacoes: 00
+    vai para: 04 (776x), 0C (349x), 16 (118x)
+    codigo: 16 0C 0E 04
+    sons: 220 35A 36C
+    cria objetos: 124
+
+04  ATINGIDO  (0x27766)
+    Apanha (10) e o trator recua: e batendo nele que se ganha espaco.
+    quadros vistos: 13559; duracao mediana 40 quadros; animacoes: 10
+    vai para: 02 (784x), 16 (1x)
+    codigo: 02
+
+06  MORRENDO  (0x24096)
+    Rotina comum.
+    codigo: 08
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75
+    tempos (quadros): $68=60, $68=100
+
+08  MORTO PISCANDO  (0x2402A)
+    Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.
+    codigo: apaga o objeto
+
+0A  ATIRADO DO TRATOR  (0x278B0)
+    Cai do trator, quica e morre.
+    codigo: 06
+    sons: 346
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c -1.75
+
+0C  VIRA O ROSTO  (0x277AC)
+    Olha para tras (06) enquanto o trator anda; espera o jogador entrar na tela.
+    quadros vistos: 9145; duracao mediana 59 quadros; animacoes: 06
+    vai para: 16 (207x), 02 (129x), 04 (9x)
+    codigo: 02
+
+0E  TRATOR BATE  (0x277E6)
+    Bateu no obstaculo (objeto B0, som 35A): cai algo do alto (objeto 124) sobre o trator e ele voa longe (0A).
+
+10  CHEGA  (0x2752E)
+    Desce 0,75 px por quadro ate a posicao.
+    quadros vistos: 360; duracao mediana 61 quadros; animacoes: 00
+    vai para: 02 (15x)
+    codigo: 02
+    velocidades (px/quadro; $48/$50 = X, $4C = Z, $54 = Y): $4c +0.75
+
+12  NADA  (0x2752C)
+    Rotina vazia: volta sem fazer nada.
+
+14  ENTRADA  (0x27442)
+    Cria o trator como segundo objeto (18).
+    quadros vistos: 15; duracao mediana 2 quadros; animacoes: 00
+    vai para: 10 (15x)
+    codigo: 10
+    tempos (quadros): $30=32
+
+16  ESPERA JOGADOR VIVO  (0x27824)
+    Motor ligado, andando 1 px por quadro, enquanto ninguem pode ser atingido.
+    quadros vistos: 14613; duracao mediana 116 quadros; animacoes: 00
+    vai para: 02 (317x), 04 (5x)
+    codigo: 02
+
+18  TRATOR  (0x2793A)
+    Nao e o operario: e o trator (24), colado a posicao dele.
+    quadros vistos: 46849; animacoes: 24
+
+Taticas do estado 02 ($CE) vistas, em % do tempo: 14: 50%, 18: 50%
+
+Nao usa a tabela de parametros $E0-$FF: os numeros estao escritos no codigo.
+
+Golpes: animacao.quadro, caixa (X inicial, largura, Z inicial, altura; objeto virado para a direita da tabela), dano
+    00.0: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    02.0: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    04.0: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    04.1: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    04.2: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    04.3: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    04.4: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    04.5: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    04.6: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    04.7: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    06.0: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    06.1: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    06.2: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    06.3: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    06.4: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    06.5: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    06.6: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    06.7: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    06.8: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    06.9: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    06.10: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    06.11: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    06.12: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    06.13: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    06.14: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    06.15: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    08.0: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    0A.0: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    0C.0: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    0E.0: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    10.0: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    10.1: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    10.2: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    10.3: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    10.4: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    10.5: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    10.6: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    10.7: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    18.0: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    1A.0: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    1C.0: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    1E.0: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    20.0: caixa 01 ( -16,127, -64,127)  dano 24 derruba
+    22.0: caixa 01 ( -16,127, -64,127)  dano 24 derruba

@@ -1,0 +1,84 @@
+{
+ "nome": "Titulo Bare Knuckle III (modos 08 e 0A)",
+ "codigo": [
+  "0x013C32-0x014AC4"
+ ],
+ "arte": [
+  {
+   "rom": "0x2F0000",
+   "fim": "0x2F18D8",
+   "comprimido": 6360,
+   "tamanho": 9152,
+   "destino": "0x0020",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x2F18D8",
+   "fim": "0x2F1F8D",
+   "comprimido": 1717,
+   "tamanho": 7072,
+   "destino": "0x3000",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x2F2276",
+   "fim": "0x2F2C02",
+   "comprimido": 2444,
+   "tamanho": 4544,
+   "destino": "0x4C00",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x2F2C02",
+   "fim": "0x2F46CC",
+   "comprimido": 6858,
+   "tamanho": 12992,
+   "destino": "0x0040",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x2F1F8E",
+   "fim": "0x2F2276",
+   "comprimido": 744,
+   "tamanho": 3296,
+   "destino": "0x6000",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x26CDB8",
+   "fim": "0x26D22E",
+   "comprimido": 1142,
+   "tamanho": 2144,
+   "destino": "0xD6A0",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x254D66",
+   "fim": "0x254DC1",
+   "comprimido": 91,
+   "tamanho": 128,
+   "destino": "0x2800",
+   "formato": "nemesis"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x2F7C4A",
+   "fim": "0x2F7C80",
+   "palavras": 465,
+   "base": "0001",
+   "destino": "RAM FF0000",
+   "formato": "enigma"
+  },
+  {
+   "rom": "0x2F7C80",
+   "fim": "0x2F7D4A",
+   "palavras": 608,
+   "base": "2180",
+   "destino": "RAM FF2000",
+   "formato": "enigma"
+  }
+ ],
+ "paletas": [],
+ "sons": []
+}

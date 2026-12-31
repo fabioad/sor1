@@ -1,0 +1,168 @@
+{
+ "nome": "Resultado do BATTLE (modos 40 e 42)",
+ "codigo": [
+  "0x007A0A-0x00827E"
+ ],
+ "arte": [
+  {
+   "rom": "0x26B32C",
+   "fim": "0x26C629",
+   "comprimido": 4861,
+   "tamanho": 8288,
+   "destino": "0x7480",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x0078C8",
+   "fim": "0x0079B0",
+   "comprimido": 232,
+   "tamanho": 608,
+   "destino": "0x0920",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x006F82",
+   "fim": "0x007208",
+   "comprimido": 646,
+   "tamanho": 1280,
+   "destino": "0x6200",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x23DD94",
+   "fim": "0x23DDE6",
+   "comprimido": 82,
+   "tamanho": 128,
+   "destino": "0x6280",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x007208",
+   "fim": "0x007835",
+   "comprimido": 1581,
+   "tamanho": 3456,
+   "destino": "0x6700",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x23E27A",
+   "fim": "0x23E378",
+   "comprimido": 254,
+   "tamanho": 512,
+   "destino": "0x6800",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x23E190",
+   "fim": "0x23E279",
+   "comprimido": 233,
+   "tamanho": 384,
+   "destino": "0x7000",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x23C69E",
+   "fim": "0x23C73F",
+   "comprimido": 161,
+   "tamanho": 256,
+   "destino": "0x7080",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x23A8B8",
+   "fim": "0x23AA20",
+   "comprimido": 360,
+   "tamanho": 928,
+   "destino": "0x9320",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  },
+  {
+   "rom": "0x26CDB8",
+   "fim": "0x26D22E",
+   "comprimido": 1142,
+   "tamanho": 2144,
+   "destino": "0xD6A0",
+   "formato": "nemesis",
+   "achado": "comparando a VRAM"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x26C886",
+   "fim": "0x26CD38",
+   "palavras": 1280,
+   "base": "03A4",
+   "destino": "RAM FF0000",
+   "formato": "enigma"
+  }
+ ],
+ "paletas": [
+  {
+   "rom": "0x23E93C",
+   "cores": {
+    "32": "000",
+    "33": "EEE",
+    "34": "68C",
+    "35": "8AE",
+    "36": "46A",
+    "37": "248",
+    "38": "24E",
+    "39": "22A",
+    "40": "226",
+    "41": "C66",
+    "42": "842",
+    "43": "8CE",
+    "44": "444",
+    "45": "666",
+    "46": "08C",
+    "47": "222"
+   }
+  },
+  {
+   "rom": "0x26D22E",
+   "cores": {
+    "0": "000",
+    "1": "EEE",
+    "2": "222",
+    "3": "6AE",
+    "4": "26A",
+    "5": "026",
+    "6": "02E",
+    "7": "008",
+    "8": "EAA",
+    "9": "C66",
+    "10": "842",
+    "11": "AAA",
+    "12": "666",
+    "13": "0EE",
+    "14": "08E",
+    "15": "000"
+   }
+  },
+  {
+   "rom": "0x23E95C",
+   "cores": {
+    "17": "EEE",
+    "19": "AAA",
+    "20": "666",
+    "21": "444",
+    "23": "222",
+    "29": "CCC",
+    "30": "888",
+    "31": "000"
+   }
+  }
+ ],
+ "sons": [
+  "358",
+  "362"
+ ]
+}

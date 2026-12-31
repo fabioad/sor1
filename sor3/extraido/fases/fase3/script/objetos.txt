@@ -1,0 +1,34 @@
+FASE 3: objetos do cenario
+
+Registro de 10 bytes: tipo.w, x.w, y.w, conteudo.b, sinais.b, valor.w. Leitor 0x49ED8.
+
+== cena 3.0 ==
+  2315B0 tipo 054 x   248 y  216 conteudo 00 sinais 00 valor 0000  no inicio
+  231566 tipo 128 x   384 y  192 conteudo 01 sinais 80 valor 0000  conforme a camera
+  231570 tipo 070 x   960 y  168 conteudo A4 sinais 80 valor 0000  conforme a camera
+  23157A tipo 070 x  1110 y  232 conteudo 81 sinais 80 valor 0000  conforme a camera
+  231584 tipo 128 x  1096 y  192 conteudo 01 sinais 80 valor 0000  conforme a camera
+  23158E tipo 070 x  1472 y  168 conteudo 88 sinais 80 valor 0000  conforme a camera
+  231598 tipo 070 x  1616 y  168 conteudo 81 sinais 80 valor 0000  conforme a camera
+  2315A2 tipo 070 x  1680 y  168 conteudo 81 sinais 81 valor 0000  conforme a camera; so com dois jogadores
+
+== cena 3.1 ==
+  231630 tipo 126 x  1312 y  224 conteudo 00 sinais 80 valor 0001  no inicio
+  23163A tipo 126 x  1216 y  224 conteudo 00 sinais 80 valor 0100  no inicio
+  2315BE tipo 126 x  1120 y  224 conteudo 00 sinais 80 valor 0300  conforme a camera
+  2315C8 tipo 126 x  1024 y  224 conteudo 00 sinais 80 valor 0000  conforme a camera
+  2315D2 tipo 126 x   928 y  224 conteudo 00 sinais 80 valor 0200  conforme a camera
+  2315DC tipo 126 x   832 y  224 conteudo 00 sinais 80 valor 0100  conforme a camera
+  2315E6 tipo 126 x   736 y  224 conteudo 00 sinais 80 valor 0000  conforme a camera
+  2315F0 tipo 126 x   640 y  224 conteudo 00 sinais 80 valor 0300  conforme a camera
+  2315FA tipo 126 x   544 y  224 conteudo 00 sinais 80 valor 0100  conforme a camera
+  231604 tipo 126 x   448 y  224 conteudo 00 sinais 80 valor 0300  conforme a camera
+  23160E tipo 126 x   352 y  224 conteudo 00 sinais 80 valor 0200  conforme a camera
+  231618 tipo 126 x   256 y  224 conteudo 00 sinais 80 valor 0100  conforme a camera
+  231622 tipo 126 x   160 y  224 conteudo 00 sinais 80 valor 03FF  conforme a camera
+
+== cena 3.2 ==
+  231660 tipo 06E x    80 y  176 conteudo 81 sinais 80 valor 0000  no inicio
+  23166A tipo 06E x   128 y  176 conteudo 81 sinais 81 valor 0000  no inicio; so com dois jogadores
+  231648 tipo 06E x   480 y  176 conteudo 81 sinais 81 valor 0000  conforme a camera; so com dois jogadores
+  231652 tipo 06E x   528 y  176 conteudo 81 sinais 80 valor 0000  conforme a camera

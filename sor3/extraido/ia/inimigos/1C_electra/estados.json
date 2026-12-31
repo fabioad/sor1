@@ -1,0 +1,673 @@
+{
+ "id": "1C",
+ "nome": "Electra / Thundra / Gloria",
+ "rotina": "0x2AF2E",
+ "tabela": "0x2AF40",
+ "estados": [
+  {
+   "estado": "02",
+   "rom": "0x2B1AC",
+   "nome": "decide_e_anda",
+   "descricao": "Electra. Escolhe chicotada (18), chicote eletrico (1A) ou voadora rasteira (16). Foge quando o alvo encosta.",
+   "comum": false,
+   "quadros_vistos": 40411,
+   "duracao_mediana": 100,
+   "transicoes_vistas": {
+    "1A": 147,
+    "04": 114,
+    "18": 79,
+    "0A": 44,
+    "06": 38,
+    "16": 36,
+    "0C": 17,
+    "0E": 6
+   },
+   "transicoes_no_codigo": [
+    "18",
+    "1A",
+    "16"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "02",
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "48",
+    "4A",
+    "04"
+   ],
+   "sons": [],
+   "velocidades": {
+    "$48 -2": -2.0,
+    "$4c -5.5": -5.5
+   },
+   "tempos": [
+    "$d0=2",
+    "$d0=1"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x24208",
+   "nome": "atingido",
+   "descricao": "Levou golpe: toca o dano (10 ou 12), anda para tras e desconta a energia. Golpe que derruba leva a 0A ou 06; se foi agarrado, 0C; senao volta para 02. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 1972,
+   "duracao_mediana": 21,
+   "transicoes_vistas": {
+    "0A": 60,
+    "02": 58,
+    "06": 55,
+    "18": 10,
+    "0C": 9,
+    "16": 3
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "0C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "12",
+    "10"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "0C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x24096",
+   "nome": "morrendo",
+   "descricao": "Ultimo golpe: voa para tras (14) com gravidade e bate no chao com o som 346, duas vezes (o segundo quique sobe 1,75). Depois vai para 08. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 3475,
+   "duracao_mediana": 62,
+   "transicoes_vistas": {
+    "08": 139
+   },
+   "transicoes_no_codigo": [
+    "08"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "14",
+    "16"
+   ],
+   "animacoes_no_codigo": [
+    "16"
+   ],
+   "sons": [
+    "346"
+   ],
+   "velocidades": {
+    "$4c -1.75": -1.75
+   },
+   "tempos": [
+    "$68=60",
+    "$68=100"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x2402A",
+   "nome": "morto_piscando",
+   "descricao": "Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 5493,
+   "duracao_mediana": 100,
+   "transicoes_vistas": {
+    "02": 2
+   },
+   "transicoes_no_codigo": [],
+   "apaga": true,
+   "animacoes_vistas": [
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x24264",
+   "nome": "derrubado",
+   "descricao": "Voa, quica, fica deitado e levanta (18). Se a energia acabou vai para 06. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 16395,
+   "duracao_mediana": 276,
+   "transicoes_vistas": {
+    "1E": 152,
+    "06": 1
+   },
+   "transicoes_no_codigo": [
+    "06",
+    "1E",
+    "20",
+    "02",
+    "3C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "16",
+    "06",
+    "18",
+    "14",
+    "2C",
+    "26"
+   ],
+   "animacoes_no_codigo": [
+    "16",
+    "1E",
+    "06",
+    "18",
+    "00",
+    "3A",
+    "50"
+   ],
+   "sons": [
+    "346"
+   ],
+   "velocidades": {
+    "$4c -1.75": -1.75,
+    "$48 -6": -6.0,
+    "$48 +1.5": 1.5,
+    "$4c -3.5": -3.5,
+    "$48 -0.5": -0.5
+   },
+   "tempos": [
+    "$5c=60",
+    "$5c=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x2B750",
+   "nome": "agarrada_de_frente",
+   "descricao": "Presa: a cada tantos quadros revida com a cotovelada (1C).",
+   "comum": false,
+   "quadros_vistos": 109,
+   "duracao_mediana": 8,
+   "transicoes_vistas": {
+    "04": 16,
+    "10": 5,
+    "06": 5,
+    "0E": 1
+   },
+   "transicoes_no_codigo": [
+    "1C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "0C"
+   ],
+   "animacoes_no_codigo": [
+    "4C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x248D0",
+   "nome": "agarrado_por_tras",
+   "descricao": "Igual a 0C, com o jogador as costas (0E). Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 18,
+   "duracao_mediana": 6,
+   "transicoes_vistas": {
+    "12": 5,
+    "04": 1,
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "12",
+    "10"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "0E"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "30",
+    "24"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x2496A",
+   "nome": "arremessado_a",
+   "descricao": "Sendo arremessado: a posicao e a figura (24-34) saem da tabela do golpe do jogador; ao soltar vira 0A. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 53,
+   "duracao_mediana": 25,
+   "transicoes_vistas": {
+    "06": 3,
+    "0A": 2
+   },
+   "transicoes_no_codigo": [
+    "0A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "2A",
+    "2E"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x24C28",
+   "nome": "arremessado_b",
+   "descricao": "Segunda forma do arremesso (para tras). Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 50,
+   "duracao_mediana": 26,
+   "transicoes_vistas": {
+    "0A": 4,
+    "06": 1
+   },
+   "transicoes_no_codigo": [
+    "0A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "26",
+    "28",
+    "2C"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "14",
+   "rom": "0x2AF94",
+   "nome": "entrada",
+   "descricao": "Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.",
+   "comum": false,
+   "quadros_vistos": 21,
+   "duracao_mediana": 2,
+   "transicoes_vistas": {
+    "02": 21
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "28",
+    "24",
+    "26",
+    "2A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "02",
+    "04"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$30=8"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "16",
+   "rom": "0x2B48A",
+   "nome": "salto_para_tras",
+   "descricao": "Salto curto (04) para ganhar distancia.",
+   "comum": false,
+   "quadros_vistos": 485,
+   "duracao_mediana": 24,
+   "transicoes_vistas": {
+    "0A": 25,
+    "02": 24,
+    "06": 2,
+    "1A": 1,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "04"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "18",
+   "rom": "0x2B520",
+   "nome": "chicotada_curta",
+   "descricao": "Chicotada (48), que emenda em 1C.",
+   "comum": false,
+   "quadros_vistos": 677,
+   "duracao_mediana": 18,
+   "transicoes_vistas": {
+    "1C": 44,
+    "04": 29,
+    "06": 15,
+    "0A": 8
+   },
+   "transicoes_no_codigo": [
+    "1C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "48"
+   ],
+   "animacoes_no_codigo": [
+    "4C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1A",
+   "rom": "0x2B596",
+   "nome": "chicote_eletrico",
+   "descricao": "Chicote inteiro (4A). Quem encosta fica eletrocutado.",
+   "comum": false,
+   "quadros_vistos": 3598,
+   "duracao_mediana": 65,
+   "transicoes_vistas": {
+    "02": 114,
+    "04": 16,
+    "06": 11,
+    "0A": 8,
+    "18": 3
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "4A"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1C",
+   "rom": "0x2B686",
+   "nome": "chicotada_longa",
+   "descricao": "Chicote esticado (4C).",
+   "comum": false,
+   "quadros_vistos": 438,
+   "duracao_mediana": 30,
+   "transicoes_vistas": {
+    "02": 21,
+    "04": 11,
+    "16": 7,
+    "06": 3,
+    "18": 1,
+    "0C": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "4C"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1E",
+   "rom": "0x2B706",
+   "nome": "mortal_ao_levantar",
+   "descricao": "Levanta com um mortal (3A), 30 quadros invencivel: por isso ela nunca passa por \"levantando\".",
+   "comum": false,
+   "quadros_vistos": 366,
+   "duracao_mediana": 6,
+   "transicoes_vistas": {
+    "02": 121,
+    "16": 9,
+    "04": 8,
+    "06": 5,
+    "1A": 4,
+    "18": 3,
+    "0A": 2
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "3A"
+   ],
+   "animacoes_no_codigo": [
+    "02"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$5c=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "20",
+   "rom": "0x2B1AC",
+   "nome": "decide_b",
+   "descricao": "Mesma rotina de 02.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "18",
+    "1A",
+    "16"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00",
+    "48",
+    "4A",
+    "04"
+   ],
+   "sons": [],
+   "velocidades": {
+    "$48 -2": -2.0,
+    "$4c -5.5": -5.5
+   },
+   "tempos": [
+    "$d0=2",
+    "$d0=1"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "22",
+   "rom": "0x2B1AC",
+   "nome": "decide_c",
+   "descricao": "Mesma rotina de 02.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "18",
+    "1A",
+    "16"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00",
+    "48",
+    "4A",
+    "04"
+   ],
+   "sons": [],
+   "velocidades": {
+    "$48 -2": -2.0,
+    "$4c -5.5": -5.5
+   },
+   "tempos": [
+    "$d0=2",
+    "$d0=1"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "24",
+   "rom": "0x2B7BE",
+   "nome": "pose_de_danca",
+   "descricao": "Danca parada (04) ate o jogador chegar perto.",
+   "comum": false,
+   "quadros_vistos": 439,
+   "duracao_mediana": 1089,
+   "transicoes_vistas": {
+    "26": 1
+   },
+   "transicoes_no_codigo": [
+    "26",
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "04"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "26",
+   "rom": "0x2B812",
+   "nome": "sai_da_pose",
+   "descricao": "Salta da pose (04) para a luta.",
+   "comum": false,
+   "quadros_vistos": 1523,
+   "duracao_mediana": 45,
+   "transicoes_vistas": {
+    "02": 69,
+    "0A": 12,
+    "06": 3,
+    "1A": 1,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "04"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "28",
+   "rom": "0x23FE6",
+   "nome": "espera_o_jogador",
+   "descricao": "Parado, sem poder ser atingido, ate um jogador chegar a 96 px ou ate levar a camera; ai passa a 02. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 1877,
+   "duracao_mediana": 63,
+   "transicoes_vistas": {
+    "02": 20
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "2A",
+   "rom": "0x23F5A",
+   "nome": "espera_o_companheiro",
+   "descricao": "Parado ate o bit 7 de $E1DE ser ligado pelo primeiro inimigo da lista; entao todos do grupo atacam juntos. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 2,
+   "duracao_mediana": 3,
+   "transicoes_vistas": {
+    "02": 2
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "02"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

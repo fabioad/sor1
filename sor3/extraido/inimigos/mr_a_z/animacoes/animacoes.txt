@@ -1,0 +1,260 @@
+Mr. A-Z: animacoes do tipo 32
+Tabela de animacoes: 0x1278B4 (47 entradas de 1 word autorrelativa; numero = $E(objeto) & FFFE; bit 0 de $E = espelhado)
+Formato do quadro: duracao.w, mapa.l (bit 0 = quadro espelhado), caixa de ataque.b ($33), efeito.b ($34: bits 0-5 = dano, bit 7 = derruba). A caixa do corpo ($32) vem do 3o byte do mapa de sprite
+Duracao em quadros de video (1/60 s). Depois do ultimo quadro a animacao recomeca. Passo: 0x2C16; desenho: 0x2A6A.
+
+00 parado  (dados em 0x127912, 6 quadros)
+     quadro 0:  14/60 s  mapa 0x12806C (18 pecas)  corpo 01
+     quadro 1:  14/60 s  mapa 0x1280CC (18 pecas)  corpo 01
+     quadro 2:  14/60 s  mapa 0x12812C (17 pecas)  corpo 01
+     quadro 3:  14/60 s  mapa 0x12806C (18 pecas)  corpo 01
+     quadro 4:  14/60 s  mapa 0x1280CC (18 pecas)  corpo 01
+     quadro 5:  14/60 s  mapa 0x12812C (17 pecas)  corpo 01
+02 andando  (dados em 0x127944, 2 quadros)
+     quadro 0:   2/60 s  mapa 0x1283A0 (14 pecas)  corpo 02
+     quadro 1:   2/60 s  mapa 0x1283EC (13 pecas)  corpo 02
+04 acao_04  (dados em 0x127956, 2 quadros)
+     quadro 0:   2/60 s  mapa 0x128434 (22 pecas)  corpo 02
+     quadro 1:   2/60 s  mapa 0x1284A8 (21 pecas)  corpo 02
+06 acao_06  (dados em 0x127968, 2 quadros)
+     quadro 0:   8/60 s  mapa 0x127FF0 (11 pecas)  corpo 03
+     quadro 1:   8/60 s  mapa 0x12802E (11 pecas)  corpo 03
+08 acao_08  (dados em 0x12797A, 6 quadros)
+     quadro 0:   4/60 s  mapa 0x128A02 (3 pecas)  corpo 00
+     quadro 1:   4/60 s  mapa 0x128A18 (3 pecas)  corpo 00
+     quadro 2:   6/60 s  mapa 0x128A2E (2 pecas)  corpo 00
+     quadro 3:   8/60 s  mapa 0x128A3E (4 pecas)  corpo 00
+     quadro 4:  10/60 s  mapa 0x128A58 (5 pecas)  corpo 00
+     quadro 5:  12/60 s  mapa 0x128A78 (5 pecas)  corpo 00
+0A acao_0A  (dados em 0x1279AC, 1 quadros)
+     quadro 0:  99/60 s  mapa 0x128B5C (7 pecas)  corpo 00
+0C agarrado_dano  (dados em 0x1279B6, 1 quadros)
+     quadro 0:  99/60 s  mapa 0x128518 (9 pecas)  corpo 04
+0E agarrado_erguido  (dados em 0x1279C0, 1 quadros)
+     quadro 0:  99/60 s  mapa 0x128518 (9 pecas)  corpo 04
+10 dano_1  (dados em 0x1279CA, 8 quadros)
+     quadro 0:   1/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 1:   1/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 2:   1/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 3:   1/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 4:   1/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 5:   1/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 6:   6/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 7:   6/60 s  mapa 0x128188 (16 pecas)  corpo 05
+12 dano_2  (dados em 0x127A0C, 8 quadros)
+     quadro 0:   1/60 s  mapa 0x128234 (14 pecas)  corpo 07
+     quadro 1:   1/60 s  mapa 0x128234 (14 pecas)  corpo 07
+     quadro 2:   1/60 s  mapa 0x128234 (14 pecas)  corpo 07
+     quadro 3:   1/60 s  mapa 0x128234 (14 pecas)  corpo 07
+     quadro 4:   1/60 s  mapa 0x128234 (14 pecas)  corpo 07
+     quadro 5:   1/60 s  mapa 0x128234 (14 pecas)  corpo 07
+     quadro 6:   6/60 s  mapa 0x128234 (14 pecas)  corpo 07
+     quadro 7:   6/60 s  mapa 0x128234 (14 pecas)  corpo 07
+14 queda  (dados em 0x127A4E, 1 quadros)
+     quadro 0:  12/60 s  mapa 0x128280 (12 pecas)  corpo 08
+16 caido  (dados em 0x127A58, 1 quadros)
+     quadro 0:  16/60 s  mapa 0x128304 (9 pecas)  corpo 0C
+18 levantando  (dados em 0x127A62, 4 quadros)
+     quadro 0:   6/60 s  mapa 0x128304 (9 pecas)  corpo 0C
+     quadro 1:  10/60 s  mapa 0x128338 (11 pecas)  corpo 00
+     quadro 2:   8/60 s  mapa 0x128304 (9 pecas)  corpo 0C
+     quadro 3:  10/60 s  mapa 0x128376 (7 pecas)  corpo 00
+1A acao_1A  (dados em 0x127A84, 1 quadros)
+     quadro 0:  99/60 s  mapa 0x128A98 (1 pecas)  corpo 00
+1C acao_1C  (dados em 0x127A8E, 1 quadros)
+     quadro 0:  99/60 s  mapa 0x128AA4 (1 pecas)  corpo 00
+1E acao_1E  (dados em 0x127A98, 1 quadros)
+     quadro 0:  99/60 s  mapa 0x128AB0 (1 pecas)  corpo 00
+20 dano_e_queda  (dados em 0x127AA2, 5 quadros)
+     quadro 0:   6/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 1:  12/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 2:   4/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 3:   2/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 4:  99/60 s  mapa 0x128280 (12 pecas)  corpo 08
+22 acao_22  (dados em 0x127ACC, 1 quadros)
+     quadro 0:  99/60 s  mapa 0x12806C (18 pecas)  corpo 01
+24 arremessado_a  (dados em 0x127AD6, 5 quadros)
+     quadro 0:  16/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 1:   4/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 2:   6/60 s  mapa 0x1282C2 (12 pecas)  corpo 09
+     quadro 3:  20/60 s  mapa 0x1281DE (16 pecas)  corpo 06
+     quadro 4:  99/60 s  mapa 0x1281DE (16 pecas)  corpo 06
+26 arremessado_b  (dados em 0x127B00, 5 quadros)
+     quadro 0:  16/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 1:   4/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 2:   6/60 s  mapa 0x128304 (9 pecas)  corpo 0C
+     quadro 3:   3/60 s  mapa 0x128280 (12 pecas)  corpo 08
+     quadro 4:  99/60 s  mapa 0x128304 (9 pecas)  corpo 0C
+28 arremessado_c  (dados em 0x127B2A, 6 quadros)
+     quadro 0:  16/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 1:   4/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 2:  16/60 s  mapa 0x1281DE (16 pecas)  corpo 06
+     quadro 3:  10/60 s  mapa 0x1281DE (16 pecas)  corpo 06
+     quadro 4:  10/60 s  mapa 0x1281DE (16 pecas)  corpo 06
+     quadro 5:  99/60 s  mapa 0x1281DE (16 pecas)  corpo 06
+2A arremessado_d  (dados em 0x127B5C, 3 quadros)
+     quadro 0:  16/60 s  mapa 0x128234 (14 pecas)  corpo 07
+     quadro 1:   8/60 s  mapa 0x128280 (12 pecas)  corpo 08
+     quadro 2:  99/60 s  mapa 0x128304 (9 pecas)  corpo 0C
+2C arremessado_e  (dados em 0x127B76, 4 quadros)
+     quadro 0:   6/60 s  mapa 0x1281DE (16 pecas)  corpo 06
+     quadro 1:   9/60 s  mapa 0x1281DE (16 pecas)  corpo 06
+     quadro 2:   3/60 s  mapa 0x1281DE (16 pecas)  corpo 06
+     quadro 3:  99/60 s  mapa 0x1281DE (16 pecas)  corpo 06
+2E arremessado_f  (dados em 0x127B98, 4 quadros)
+     quadro 0:   5/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 1:  23/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 2:   4/60 s  mapa 0x128280 (12 pecas)  corpo 08
+     quadro 3:  99/60 s  mapa 0x128304 (9 pecas)  corpo 0C
+30 arremessado_g  (dados em 0x127BBA, 5 quadros)
+     quadro 0:  16/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 1:   4/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 2:   6/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 3:  20/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 4:  99/60 s  mapa 0x128188 (16 pecas)  corpo 05
+32 arremessado_h  (dados em 0x127BE4, 9 quadros)
+     quadro 0:  16/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 1:   4/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 2:   6/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 3:   4/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 4:   6/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 5:   4/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 6:   6/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 7:   4/60 s  mapa 0x128188 (16 pecas)  corpo 05
+     quadro 8:  99/60 s  mapa 0x128234 (14 pecas)  corpo 07
+34 arremessado_i  (dados em 0x127C2E, 2 quadros)
+     quadro 0:   8/60 s  mapa 0x128B92 (15 pecas)  corpo 00
+     quadro 1:   8/60 s  mapa 0x128BE4 (15 pecas)  corpo 00
+36 acao_36  (dados em 0x127C40, 42 quadros)
+     quadro 0:   6/60 s  mapa 0x128C36 (6 pecas)  corpo 00
+     quadro 1:   6/60 s  mapa 0x128C5A (2 pecas)  corpo 00
+     quadro 2:   6/60 s  mapa 0x128C36 (6 pecas)  corpo 00
+     quadro 3:   6/60 s  mapa 0x128C5A (2 pecas)  corpo 00
+     quadro 4:   6/60 s  mapa 0x128C36 (6 pecas)  corpo 00
+     quadro 5:   6/60 s  mapa 0x128C5A (2 pecas)  corpo 00
+     quadro 6:   6/60 s  mapa 0x128C6A (7 pecas)  corpo 00
+     quadro 7:   6/60 s  mapa 0x128C94 (3 pecas)  corpo 00
+     quadro 8:   6/60 s  mapa 0x128C6A (7 pecas)  corpo 00
+     quadro 9:   6/60 s  mapa 0x128C94 (3 pecas)  corpo 00
+     quadro 10:   6/60 s  mapa 0x128C6A (7 pecas)  corpo 00
+     quadro 11:   6/60 s  mapa 0x128C94 (3 pecas)  corpo 00
+     quadro 12:   6/60 s  mapa 0x128CAA (10 pecas)  corpo 00
+     quadro 13:   6/60 s  mapa 0x128CE2 (6 pecas)  corpo 00
+     quadro 14:   6/60 s  mapa 0x128CAA (10 pecas)  corpo 00
+     quadro 15:   6/60 s  mapa 0x128CE2 (6 pecas)  corpo 00
+     quadro 16:   6/60 s  mapa 0x128CAA (10 pecas)  corpo 00
+     quadro 17:   6/60 s  mapa 0x128CE2 (6 pecas)  corpo 00
+     quadro 18:   6/60 s  mapa 0x128D06 (10 pecas)  corpo 00
+     quadro 19:   6/60 s  mapa 0x128D3E (6 pecas)  corpo 00
+     quadro 20:   6/60 s  mapa 0x128D06 (10 pecas)  corpo 00
+     quadro 21:   6/60 s  mapa 0x128D3E (6 pecas)  corpo 00
+     quadro 22:   6/60 s  mapa 0x128D06 (10 pecas)  corpo 00
+     quadro 23:   6/60 s  mapa 0x128D3E (6 pecas)  corpo 00
+     quadro 24:   6/60 s  mapa 0x128D62 (12 pecas)  corpo 00
+     quadro 25:   6/60 s  mapa 0x128DA4 (9 pecas)  corpo 00
+     quadro 26:   6/60 s  mapa 0x128D62 (12 pecas)  corpo 00
+     quadro 27:   6/60 s  mapa 0x128DA4 (9 pecas)  corpo 00
+     quadro 28:   6/60 s  mapa 0x128D62 (12 pecas)  corpo 00
+     quadro 29:   6/60 s  mapa 0x128DA4 (9 pecas)  corpo 00
+     quadro 30:   6/60 s  mapa 0x128DD8 (3 pecas)  corpo 00
+     quadro 31:   6/60 s  mapa 0x128DEE (3 pecas)  corpo 00
+     quadro 32:   6/60 s  mapa 0x128DD8 (3 pecas)  corpo 00
+     quadro 33:   6/60 s  mapa 0x128DEE (3 pecas)  corpo 00
+     quadro 34:   6/60 s  mapa 0x128DD8 (3 pecas)  corpo 00
+     quadro 35:   6/60 s  mapa 0x128DEE (3 pecas)  corpo 00
+     quadro 36:   6/60 s  mapa 0x128E04 (6 pecas)  corpo 00
+     quadro 37:   6/60 s  mapa 0x128E28 (2 pecas)  corpo 00
+     quadro 38:   6/60 s  mapa 0x128E04 (6 pecas)  corpo 00
+     quadro 39:   6/60 s  mapa 0x128E28 (2 pecas)  corpo 00
+     quadro 40:   6/60 s  mapa 0x128E04 (6 pecas)  corpo 00
+     quadro 41:   6/60 s  mapa 0x128E28 (2 pecas)  corpo 00
+38 acao_38  (dados em 0x127D92, 1 quadros)
+     quadro 0:  99/60 s  mapa 0x128E70 (11 pecas)  corpo 00
+3A acao_3A  (dados em 0x127D9C, 3 quadros)
+     quadro 0:   2/60 s  mapa 0x128E70 (11 pecas)  corpo 00
+     quadro 1:  16/60 s  mapa 0x128E38 (10 pecas)  corpo 00
+     quadro 2:   2/60 s  mapa 0x128E70 (11 pecas)  corpo 00
+3C acao_3C  (dados em 0x127DB6, 1 quadros)
+     quadro 0:  12/60 s  mapa 0x128B92 (15 pecas)  corpo 00
+3E acao_3E  (dados em 0x127DC0, 2 quadros)
+     quadro 0:   2/60 s  mapa 0x128EAE (1 pecas)  corpo 00
+     quadro 1:   3/60 s  mapa 0x128EBA (1 pecas)  corpo 00
+40 acao_40  (dados em 0x127DD2, 2 quadros)
+     quadro 0:   2/60 s  mapa 0x128EBA (1 pecas)  corpo 00
+     quadro 1:   3/60 s  mapa 0x128EAE (1 pecas)  corpo 00
+42 acao_42  (dados em 0x127DE4, 3 quadros)
+     quadro 0:   3/60 s  mapa 0x12806C (18 pecas)  corpo 01
+     quadro 1:   3/60 s  mapa 0x1280CC (18 pecas)  corpo 01
+     quadro 2:   3/60 s  mapa 0x12812C (17 pecas)  corpo 01
+44 acao_44  (dados em 0x127DFE, 4 quadros)
+     quadro 0:  20/60 s  mapa 0x128304 (9 pecas)  corpo 0C
+     quadro 1:  36/60 s  mapa 0x128338 (11 pecas)  corpo 00
+     quadro 2:  48/60 s  mapa 0x128304 (9 pecas)  corpo 0C
+     quadro 3:  32/60 s  mapa 0x128338 (11 pecas)  corpo 00
+46 acao_46  (dados em 0x127E20, 1 quadros)
+     quadro 0:  99/60 s  mapa 0x128ABC (1 pecas)  corpo 00
+48 acao_48  (dados em 0x127E2A, 11 quadros)
+     quadro 0:   6/60 s  mapa 0x12861C (13 pecas)  corpo 0A
+     quadro 1:   6/60 s  mapa 0x128664 (16 pecas)  corpo 0B
+     quadro 2:   6/60 s  mapa 0x1288A8 (15 pecas)  corpo 0B
+     quadro 3:   3/60 s  mapa 0x128950 (16 pecas)  corpo 0B
+     quadro 4:   3/60 s  mapa 0x1289A6 (17 pecas)  corpo 0B
+     quadro 5:   3/60 s  mapa 0x128950 (16 pecas)  corpo 0B
+     quadro 6:   3/60 s  mapa 0x1289A6 (17 pecas)  corpo 0B
+     quadro 7:   3/60 s  mapa 0x128950 (16 pecas)  corpo 0B
+     quadro 8:   3/60 s  mapa 0x1289A6 (17 pecas)  corpo 0B
+     quadro 9:   3/60 s  mapa 0x128950 (16 pecas)  corpo 0B
+     quadro 10:   3/60 s  mapa 0x1289A6 (17 pecas)  corpo 0B
+4A acao_4A  (dados em 0x127E84, 7 quadros)
+     quadro 0:   4/60 s  mapa 0x12861C (13 pecas)  corpo 0A
+     quadro 1:  10/60 s  mapa 0x1288A8 (15 pecas)  corpo 0B ataque 02 dano 1
+     quadro 2:   4/60 s  mapa 0x12861C (13 pecas)  corpo 0A
+     quadro 3:  10/60 s  mapa 0x1288A8 (15 pecas)  corpo 0B ataque 02 dano 1
+     quadro 4:   8/60 s  mapa 0x12861C (13 pecas)  corpo 0A
+     quadro 5:  10/60 s  mapa 0x1288A8 (15 pecas)  corpo 0B ataque 02 dano 2
+     quadro 6:  16/60 s  mapa 0x1288FA (16 pecas)  corpo 0B ataque 03 dano 6 derruba
+4C acao_4C  (dados em 0x127EBE, 11 quadros)
+     quadro 0:   6/60 s  mapa 0x12861C (13 pecas)  corpo 0A
+     quadro 1:   6/60 s  mapa 0x128664 (16 pecas)  corpo 0B
+     quadro 2:   6/60 s  mapa 0x1286BA (15 pecas)  corpo 0B
+     quadro 3:   3/60 s  mapa 0x12870C (14 pecas)  corpo 0B
+     quadro 4:   3/60 s  mapa 0x128758 (16 pecas)  corpo 0B
+     quadro 5:   3/60 s  mapa 0x1287AE (16 pecas)  corpo 0B
+     quadro 6:   3/60 s  mapa 0x128804 (15 pecas)  corpo 0B
+     quadro 7:   3/60 s  mapa 0x128856 (15 pecas)  corpo 0B
+     quadro 8:   6/60 s  mapa 0x12870C (14 pecas)  corpo 0B
+     quadro 9:   6/60 s  mapa 0x1286BA (15 pecas)  corpo 0B
+     quadro 10:   6/60 s  mapa 0x128664 (16 pecas)  corpo 0B
+4E acao_4E  (dados em 0x127F18, 2 quadros)
+     quadro 0:   8/60 s  mapa 0x12854C (17 pecas)  corpo 00
+     quadro 1:  30/60 s  mapa 0x1285A8 (22 pecas)  corpo 00 ataque 01 dano 6 derruba
+50 acao_50  (dados em 0x127F2A, 2 quadros)
+     quadro 0:   2/60 s  mapa 0x128AC8 (1 pecas)  corpo 0D ataque 05 dano 6 derruba
+     quadro 1:   2/60 s  mapa 0x128AD4 (1 pecas)  corpo 0D ataque 05 dano 6 derruba
+52 acao_52  (dados em 0x127F3C, 2 quadros)
+     quadro 0:   2/60 s  mapa 0x128AE0 (2 pecas)  corpo 0E ataque 06 dano 6 derruba
+     quadro 1:   2/60 s  mapa 0x128AF0 (3 pecas)  corpo 0E ataque 06 dano 6 derruba
+54 acao_54  (dados em 0x127F4E, 2 quadros)
+     quadro 0:   2/60 s  mapa 0x128B06 (1 pecas)  corpo 0F ataque 07 dano 6 derruba
+     quadro 1:   2/60 s  mapa 0x128B12 (1 pecas)  corpo 0F ataque 07 dano 6 derruba
+56 acao_56  (dados em 0x127F60, 2 quadros)
+     quadro 0:   2/60 s  mapa 0x128B1E (2 pecas)  corpo 0E ataque 06 dano 6 derruba
+     quadro 1:   2/60 s  mapa 0x128B2E (3 pecas)  corpo 0E ataque 06 dano 6 derruba
+58 acao_58  (dados em 0x127F72, 2 quadros)
+     quadro 0:   2/60 s  mapa 0x128B44 (1 pecas)  corpo 0F ataque 07 dano 6 derruba
+     quadro 1:   2/60 s  mapa 0x128B50 (1 pecas)  corpo 0F ataque 07 dano 6 derruba
+5A acao_5A  (dados em 0x127F84, 1 quadros)
+     quadro 0:  99/60 s  mapa 0x128B86 (1 pecas)  corpo 00 ataque 04 dano 4 derruba
+5C acao_5C  (dados em 0x127F8E, 12 quadros)
+     quadro 0:  10/60 s  mapa 0x12806C (18 pecas)  corpo 01
+     quadro 1:  10/60 s  mapa 0x1280CC (18 pecas)  corpo 01
+     quadro 2:  10/60 s  mapa 0x12812C (17 pecas)  corpo 01
+     quadro 3:   6/60 s  mapa 0x12806C (18 pecas)  corpo 01
+     quadro 4:   6/60 s  mapa 0x1280CC (18 pecas)  corpo 01
+     quadro 5:   6/60 s  mapa 0x12812C (17 pecas)  corpo 01
+     quadro 6:   3/60 s  mapa 0x12806C (18 pecas)  corpo 01
+     quadro 7:   3/60 s  mapa 0x1280CC (18 pecas)  corpo 01
+     quadro 8:   3/60 s  mapa 0x12812C (17 pecas)  corpo 01
+     quadro 9:   3/60 s  mapa 0x12806C (18 pecas)  corpo 01
+     quadro 10:   3/60 s  mapa 0x1280CC (18 pecas)  corpo 01
+     quadro 11:   3/60 s  mapa 0x12812C (17 pecas)  corpo 01

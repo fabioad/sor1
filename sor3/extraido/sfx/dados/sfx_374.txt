@@ -1,0 +1,32 @@
+efeito 374  sem uso encontrado
+dados 0x1C75FA  canal FM3  duracao da sequencia 82 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C75FC  FA 26 C6               registro 26 = C6
+  1C75FF  F1 02                  volume 2
+  1C7601  F7 00 14 00 00         canal3_especial 0 20 0 0
+  1C7606  F0 00                  instrumento 0
+  1C7608  F1 11                  volume 17
+  1C760A  F5 0B 00               repete_inicio
+  1C760D  F2 8C 00 01            desafinacao 140 1
+  1C7611  02 00                  nota C0 por 2 quadros
+  1C7613  82                     pausa de 2 quadros
+  1C7614  F6 08 08 0A 00         repete_fim 8 vezes
+  1C7619  F5 0B 00               repete_inicio
+  1C761C  F2 14 00 01            desafinacao 20 1
+  1C7620  01 00                  nota C0 por 1 quadros
+  1C7622  81                     pausa de 1 quadros
+  1C7623  F6 14 14 0A 00         repete_fim 20 vezes
+  1C7628  F5 09 00               repete_inicio
+  1C762B  01 00                  nota C0 por 1 quadros
+  1C762D  81                     pausa de 1 quadros
+  1C762E  FB FD                  volume_relativo -3
+  1C7630  F6 05 05 08 00         repete_fim 5 vezes
+  1C7635  00                     fim
+
+instrumento 0  (0x1C7636)  algoritmo 5  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31 10 14  3 15  32  2   1  0  0
+  2   31 12 14  8 15  16  0   2  0  0
+  3   31 12 14  8 15  16  2   2  0  0
+  4   31 12 14  8 15  16  0   2  0  0

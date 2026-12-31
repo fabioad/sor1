@@ -1,0 +1,313 @@
+{
+ "id": "34",
+ "nome": "sem nome (tipo 34)",
+ "rotina": "0x27400",
+ "tabela": "0x27412",
+ "estados": [
+  {
+   "estado": "02",
+   "rom": "0x2756A",
+   "nome": "dirige_ate_o_jogador",
+   "descricao": "Operario no trator do tunel (3.2). Empurra a tela para a esquerda; o motor toca o som 35C a cada 10 quadros. Se passa 300 quadros sem apanhar, acelera.",
+   "comum": false,
+   "quadros_vistos": 8977,
+   "duracao_mediana": 15,
+   "transicoes_vistas": {
+    "04": 776,
+    "0C": 349,
+    "16": 118
+   },
+   "transicoes_no_codigo": [
+    "16",
+    "0C",
+    "0E",
+    "04"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "04",
+    "06",
+    "12",
+    "10"
+   ],
+   "sons": [
+    "220",
+    "35A",
+    "36C"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": [
+    "124"
+   ]
+  },
+  {
+   "estado": "04",
+   "rom": "0x27766",
+   "nome": "atingido",
+   "descricao": "Apanha (10) e o trator recua: e batendo nele que se ganha espaco.",
+   "comum": false,
+   "quadros_vistos": 13559,
+   "duracao_mediana": 40,
+   "transicoes_vistas": {
+    "02": 784,
+    "16": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "10"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x24096",
+   "nome": "morrendo",
+   "descricao": "Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "08"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "16"
+   ],
+   "sons": [
+    "346"
+   ],
+   "velocidades": {
+    "$4c -1.75": -1.75
+   },
+   "tempos": [
+    "$68=60",
+    "$68=100"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x2402A",
+   "nome": "morto_piscando",
+   "descricao": "Deitado (16), pisca, soma os pontos e apaga o objeto. Rotina comum.",
+   "comum": true,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": true,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x278B0",
+   "nome": "atirado_do_trator",
+   "descricao": "Cai do trator, quica e morre.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "06"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "16"
+   ],
+   "sons": [
+    "346"
+   ],
+   "velocidades": {
+    "$4c -1.75": -1.75
+   },
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x277AC",
+   "nome": "vira_o_rosto",
+   "descricao": "Olha para tras (06) enquanto o trator anda; espera o jogador entrar na tela.",
+   "comum": false,
+   "quadros_vistos": 9145,
+   "duracao_mediana": 59,
+   "transicoes_vistas": {
+    "16": 207,
+    "02": 129,
+    "04": 9
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "06"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x277E6",
+   "nome": "trator_bate",
+   "descricao": "Bateu no obstaculo (objeto B0, som 35A): cai algo do alto (objeto 124) sobre o trator e ele voa longe (0A).",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "02"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x2752E",
+   "nome": "chega",
+   "descricao": "Desce 0,75 px por quadro ate a posicao.",
+   "comum": false,
+   "quadros_vistos": 360,
+   "duracao_mediana": 61,
+   "transicoes_vistas": {
+    "02": 15
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {
+    "$4c +0.75": 0.75
+   },
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x2752C",
+   "nome": "nada",
+   "descricao": "Rotina vazia: volta sem fazer nada.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "14",
+   "rom": "0x27442",
+   "nome": "entrada",
+   "descricao": "Cria o trator como segundo objeto (18).",
+   "comum": false,
+   "quadros_vistos": 15,
+   "duracao_mediana": 2,
+   "transicoes_vistas": {
+    "10": 15
+   },
+   "transicoes_no_codigo": [
+    "10"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$30=32"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "16",
+   "rom": "0x27824",
+   "nome": "espera_jogador_vivo",
+   "descricao": "Motor ligado, andando 1 px por quadro, enquanto ninguem pode ser atingido.",
+   "comum": false,
+   "quadros_vistos": 14613,
+   "duracao_mediana": 116,
+   "transicoes_vistas": {
+    "02": 317,
+    "04": 5
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "18",
+   "rom": "0x2793A",
+   "nome": "trator",
+   "descricao": "Nao e o operario: e o trator (24), colado a posicao dele.",
+   "comum": false,
+   "quadros_vistos": 46849,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "24"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

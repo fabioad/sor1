@@ -1,0 +1,24 @@
+efeito 37D  sem uso encontrado
+dados 0x1C7870  canal FM3  duracao da sequencia 48 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C7872  FA 26 C6               registro 26 = C6
+  1C7875  F0 00                  instrumento 0
+  1C7877  F1 11                  volume 17
+  1C7879  F7 C8 01 32 00         canal3_especial 200 1 50 0
+  1C787E  F4 00 01 01 8C 00 FA   vibrato 0 1 1 140 250
+  1C7885  03 00                  nota C0 por 3 quadros
+  1C7887  83                     pausa de 3 quadros
+  1C7888  F5 0C 00               repete_inicio
+  1C788B  06 10                  nota C1 por 6 quadros
+  1C788D  F2 38 FF 01            desafinacao -200 1
+  1C7891  FB FE                  volume_relativo -2
+  1C7893  F6 07 07 0B 00         repete_fim 7 vezes
+  1C7898  00                     fim
+
+instrumento 0  (0x1C7899)  algoritmo 2  realimentacao 6
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   28 15  0  6 15  26  1   2  3  0
+  2   24 16  0  7 15  32  0   8  7  0
+  3   26 11  0  7 15  29  1   5  3  0
+  4   24  7  0  6 15   0  2   2  7  0

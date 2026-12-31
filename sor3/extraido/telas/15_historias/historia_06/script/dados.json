@@ -1,0 +1,56 @@
+{
+ "nome": "Historia 6: fuga da base (final)",
+ "codigo": [
+  "0x046020-0x0460B6",
+  "0x046B72-0x046DD0"
+ ],
+ "arte": [
+  {
+   "rom": "0x264858",
+   "fim": "0x2648B3",
+   "comprimido": 91,
+   "tamanho": 96,
+   "destino": "0x0002",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x2648B4",
+   "fim": "0x2673CE",
+   "comprimido": 11034,
+   "tamanho": 16288,
+   "destino": "0x0005",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x2673CE",
+   "fim": "0x26932B",
+   "comprimido": 8029,
+   "tamanho": 9376,
+   "destino": "0x0202",
+   "formato": "nemesis"
+  },
+  {
+   "rom": "0x26932C",
+   "fim": "0x269F65",
+   "comprimido": 3129,
+   "tamanho": 7392,
+   "destino": "0x0327",
+   "formato": "nemesis"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x26A79E",
+   "fim": "0x26A856",
+   "palavras": 720,
+   "base": "2202",
+   "destino": "RAM FF1000",
+   "formato": "enigma"
+  }
+ ],
+ "paletas": [],
+ "sons": [
+  "11F",
+  "37A"
+ ]
+}

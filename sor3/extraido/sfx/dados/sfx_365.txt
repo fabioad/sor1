@@ -1,0 +1,23 @@
+efeito 365  sem uso encontrado
+dados 0x1C711A  canal FM3  duracao da sequencia 54 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C711C  FA 26 C6               registro 26 = C6
+  1C711F  F0 00                  instrumento 0
+  1C7121  F1 13                  volume 19
+  1C7123  F4 00 01 01 88 FF FE   vibrato 0 1 1 -120 254
+  1C712A  F1 13                  volume 19
+  1C712C  F5 09 00               repete_inicio
+  1C712F  09 3B                  nota B3 por 9 quadros
+  1C7131  FD                     ligadura
+  1C7132  FB FF                  volume_relativo -1
+  1C7134  F6 01 05 08 00         repete_fim 5 vezes
+  1C7139  09 3B                  nota B3 por 9 quadros
+  1C713B  00                     fim
+
+instrumento 0  (0x1C713C)  algoritmo 6  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31 10 15  9  5  35  0   4  3  1
+  2   20  6  0  9 15  12  0   4  3  1
+  3   20 11  0  9  1  10  0   4  3  1
+  4   20 11  0  9  1   0  0   4  3  1

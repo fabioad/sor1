@@ -1,0 +1,27 @@
+efeito 369  sem uso encontrado
+dados 0x1C7260  canal FM3  duracao da sequencia 150 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  1C7262  FA 26 C6               registro 26 = C6
+  1C7265  F0 00                  instrumento 0
+  1C7267  F7 C8 96 96 00         canal3_especial 200 150 150 0
+  1C726C  F1 13                  volume 19
+  1C726E  F4 00 01 01 34 00 FF   vibrato 0 1 1 52 255
+  1C7275  12 00                  nota C0 por 18 quadros
+  1C7277  F4 01                  vibrato 1
+  1C7279  FD                     ligadura
+  1C727A  60 14                  nota E1 por 96 quadros
+  1C727C  FD                     ligadura
+  1C727D  F5 09 00               repete_inicio
+  1C7280  03 14                  nota E1 por 3 quadros
+  1C7282  FD                     ligadura
+  1C7283  FB FF                  volume_relativo -1
+  1C7285  F6 01 0C 08 00         repete_fim 12 vezes
+  1C728A  00                     fim
+
+instrumento 0  (0x1C728B)  algoritmo 0  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   20  5  0  9  9  40  0  10  6  1
+  2   20  8  0  9  0  51  0  10  3  1
+  3   16  2  0  9  0  29  0   1  4  1
+  4   14  8  0  9  1   0  0   2  3  1

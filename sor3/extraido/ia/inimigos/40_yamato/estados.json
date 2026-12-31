@@ -1,0 +1,1479 @@
+{
+ "id": "40",
+ "nome": "Yamato",
+ "rotina": "0x14DD8",
+ "tabela": "0x14E24",
+ "estados": [
+  {
+   "estado": "02",
+   "rom": "0x151DC",
+   "nome": "decide_e_anda",
+   "descricao": "Yamato, o ninja robo. 15 taticas em $CE: shurikens (22), espada em corrida (24), salto (18), sumico (82), ataque com clones (32). Fica mais rapido a cada barra perdida.",
+   "comum": false,
+   "quadros_vistos": 6194,
+   "duracao_mediana": 11,
+   "transicoes_vistas": {
+    "22": 196,
+    "18": 62,
+    "24": 47,
+    "82": 26,
+    "80": 1
+   },
+   "transicoes_no_codigo": [
+    "18",
+    "82"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "02",
+    "00",
+    "22"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "04",
+    "1A"
+   ],
+   "sons": [],
+   "velocidades": {
+    "$54 +0": 0.0,
+    "$50 +0": 0.0
+   },
+   "tempos": [
+    "$d0=2",
+    "$d0=16",
+    "$d0=10",
+    "$d0=8",
+    "$d0=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x14F2A",
+   "nome": "atingido",
+   "descricao": "Chama a rotina comum e desfaz os clones.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x14FEA",
+   "nome": "morrendo",
+   "descricao": "Chama a rotina comum e desfaz os clones.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x1708E",
+   "nome": "morto",
+   "descricao": "Chama a rotina comum e desfaz os clones.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x14F4A",
+   "nome": "derrubado",
+   "descricao": "Chama a rotina comum e desfaz os clones.",
+   "comum": false,
+   "quadros_vistos": 332,
+   "duracao_mediana": 119,
+   "transicoes_vistas": {
+    "02": 7
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "18",
+    "14",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x14F6A",
+   "nome": "agarrado_de_frente",
+   "descricao": "Chama a rotina comum e desfaz os clones.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x14F8A",
+   "nome": "agarrado_por_tras",
+   "descricao": "Chama a rotina comum e desfaz os clones.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x14FAA",
+   "nome": "arremessado_a",
+   "descricao": "Chama a rotina comum e desfaz os clones.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x14FCA",
+   "nome": "arremessado_b",
+   "descricao": "Chama a rotina comum e desfaz os clones.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "14",
+   "rom": "0x15054",
+   "nome": "entrada",
+   "descricao": "Primeiro quadro do inimigo: copia 32 bytes de parametros (linha = nivel de IA $DF) para $E0-$FF e usa $CE, dado pelo registro da onda, para escolher como entra.",
+   "comum": false,
+   "quadros_vistos": 9,
+   "duracao_mediana": 3,
+   "transicoes_vistas": {
+    "6A": 7
+   },
+   "transicoes_no_codigo": [
+    "6A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "02"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$30=4"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "16",
+   "rom": "0x14F28",
+   "nome": "nada",
+   "descricao": "Rotina vazia: volta sem fazer nada.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "18",
+   "rom": "0x15980",
+   "nome": "agacha_ou_salta",
+   "descricao": "Comeco e fim do salto (04, 08).",
+   "comum": false,
+   "quadros_vistos": 874,
+   "duracao_mediana": 16,
+   "transicoes_vistas": {
+    "1A": 62,
+    "02": 62,
+    "22": 6
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "22",
+    "1A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "04",
+    "08"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "62",
+    "06"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1A",
+   "rom": "0x15A06",
+   "nome": "no_ar",
+   "descricao": "Salto (06), girando. Alinhado com o alvo (12 px) joga o shuriken para baixo.",
+   "comum": false,
+   "quadros_vistos": 839,
+   "duracao_mediana": 36,
+   "transicoes_vistas": {
+    "18": 62
+   },
+   "transicoes_no_codigo": [
+    "18"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "06"
+   ],
+   "animacoes_no_codigo": [
+    "08"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1C",
+   "rom": "0x15E5C",
+   "nome": "corrida_de_clones",
+   "descricao": "Escondido, solta corpos correndo (72), um a cada $D4 quadros.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1E",
+   "rom": "0x15A9A",
+   "nome": "shuriken_voando",
+   "descricao": "Nao e ele: e o shuriken (5E, 60), objeto 92. Se leva um golpe e rebatido (2E) e da pontos (soma 100 em $80 do jogador).",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "2E",
+    "20"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "68",
+    "64"
+   ],
+   "sons": [],
+   "velocidades": {
+    "$4c -3": -3.0,
+    "$48 -2": -2.0
+   },
+   "tempos": [
+    "$5c=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "20",
+   "rom": "0x15BDE",
+   "nome": "shuriken_no_chao",
+   "descricao": "Fincado no chao (64); some.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "22",
+   "rom": "0x15C12",
+   "nome": "joga_shurikens",
+   "descricao": "(4C, ou 50 com o outro braco) Um shuriken nos quadros 2, 6 e 10, criado em 0x17648; com $BA ligado sai um segundo, em outro angulo. Repete $D0 vezes.",
+   "comum": false,
+   "quadros_vistos": 6490,
+   "duracao_mediana": 83,
+   "transicoes_vistas": {
+    "02": 198,
+    "18": 2
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "4C",
+    "62"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "24",
+   "rom": "0x15CB8",
+   "nome": "puxa_a_espada",
+   "descricao": "Faz a pose e puxa a espada das costas (4A); os dois ultimos quadros sao o corte. No quadro 3 usa a distancia (80 px) para decidir a investida; som 231.",
+   "comum": false,
+   "quadros_vistos": 1030,
+   "duracao_mediana": 41,
+   "transicoes_vistas": {
+    "26": 58,
+    "0A": 7
+   },
+   "transicoes_no_codigo": [
+    "26"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "4A"
+   ],
+   "animacoes_no_codigo": [
+    "0A"
+   ],
+   "sons": [
+    "231"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "26",
+   "rom": "0x15D7E",
+   "nome": "investida",
+   "descricao": "Avanca (0A) agachado, freando ate parar; duas imagens (7C) o seguem. No modo clone continua em 38.",
+   "comum": false,
+   "quadros_vistos": 329,
+   "duracao_mediana": 14,
+   "transicoes_vistas": {
+    "02": 58
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "38"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "0A"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "28",
+   "rom": "0x15FA0",
+   "nome": "some_ponto_a_ponto",
+   "descricao": "Copia o desenho para a RAM e apaga pixels sorteados ate sumir. Espera $C0 quadros e reaparece a 80 px do alvo, do lado que couber na tela.",
+   "comum": false,
+   "quadros_vistos": 932,
+   "duracao_mediana": 98,
+   "transicoes_vistas": {
+    "2A": 24
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "1A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "2A",
+   "rom": "0x1606E",
+   "nome": "reaparece_ponto_a_ponto",
+   "descricao": "O contrario de 28.",
+   "comum": false,
+   "quadros_vistos": 177,
+   "duracao_mediana": 20,
+   "transicoes_vistas": {
+    "24": 18,
+    "02": 6
+   },
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "1A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "2C",
+   "rom": "0x15B66",
+   "nome": "shuriken_finca",
+   "descricao": "O shuriken toca o chao e fica fincado (64).",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "2E"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "64"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "2E",
+   "rom": "0x15BAE",
+   "nome": "shuriken_rebatido",
+   "descricao": "Gira (68) e cai. Rebater da pontos.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "20"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "30",
+   "rom": "0x15E0C",
+   "nome": "escurece_e_corre",
+   "descricao": "Corre (48) e apaga a paleta (som 353) antes de 1C.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "1C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "48"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "32",
+   "rom": "0x160DE",
+   "nome": "cria_os_clones",
+   "descricao": "Dois clones transparentes (piscam em quadros alternados) saem dele.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "34"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "34",
+   "rom": "0x16172",
+   "nome": "clones_se_afastam",
+   "descricao": "Cada um vai para o seu lugar.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "36"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "36",
+   "rom": "0x161B8",
+   "nome": "clones_prontos",
+   "descricao": "Todos puxam a espada (4A).",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "40",
+    "24"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "4A"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "38",
+   "rom": "0x16222",
+   "nome": "clones_voltam",
+   "descricao": "Trocam de lugar por 39 quadros.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "3A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "1A"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=39"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "3A",
+   "rom": "0x16306",
+   "nome": "troca_de_lugar",
+   "descricao": "Meia-lua em volta do alvo, acelerando pela metade do caminho.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "3E",
+    "3C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "3C",
+   "rom": "0x1635A",
+   "nome": "clones_se_juntam",
+   "descricao": "Som 353; quando os 3 chegam, espera 16 quadros.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "74"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=16"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "3E",
+   "rom": "0x16370",
+   "nome": "clone_some",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "40",
+   "rom": "0x1639E",
+   "nome": "clone_espelha",
+   "descricao": "O segundo corpo copia a animacao do primeiro com a velocidade trocada.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "38"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "42",
+   "rom": "0x16402",
+   "nome": "sombra_se_afasta",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "44"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "4A"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "44",
+   "rom": "0x16476",
+   "nome": "sombra_imita",
+   "descricao": "Copia o quadro do dono com atraso.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "46"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "46",
+   "rom": "0x164E0",
+   "nome": "sombra_investe",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "48"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "48",
+   "rom": "0x16532",
+   "nome": "sombra_volta",
+   "descricao": "Retorna ao dono e some.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "4A",
+   "rom": "0x166E4",
+   "nome": "entrada_gigante",
+   "descricao": "Desenho ampliado por codigo (0x18094/0x18194): o samurai aparece grande e chega mais perto, 360 quadros.",
+   "comum": false,
+   "quadros_vistos": 1002,
+   "duracao_mediana": 362,
+   "transicoes_vistas": {
+    "4E": 7
+   },
+   "transicoes_no_codigo": [
+    "4E"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "4C",
+   "rom": "0x18182",
+   "nome": "entrada_b",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "4A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "4E",
+   "rom": "0x16AB2",
+   "nome": "entrada_escurece",
+   "descricao": "A paleta vira toda azul (0x16ADA).",
+   "comum": false,
+   "quadros_vistos": 65,
+   "duracao_mediana": 23,
+   "transicoes_vistas": {
+    "50": 7
+   },
+   "transicoes_no_codigo": [
+    "50"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "50",
+   "rom": "0x16AFA",
+   "nome": "entrada_clareia",
+   "descricao": "Volta a paleta normal.",
+   "comum": false,
+   "quadros_vistos": 62,
+   "duracao_mediana": 23,
+   "transicoes_vistas": {
+    "52": 7
+   },
+   "transicoes_no_codigo": [
+    "52"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=8"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "52",
+   "rom": "0x16B1E",
+   "nome": "entrada_divide",
+   "descricao": "Som 353: cria dois corpos, e cada corpo, duas sombras.",
+   "comum": false,
+   "quadros_vistos": 22,
+   "duracao_mediana": 8,
+   "transicoes_vistas": {
+    "54": 5,
+    "58": 2
+   },
+   "transicoes_no_codigo": [
+    "54"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "1A"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "54",
+   "rom": "0x16BE6",
+   "nome": "corpos_se_separam",
+   "descricao": "4 px por quadro.",
+   "comum": false,
+   "quadros_vistos": 127,
+   "duracao_mediana": 22,
+   "transicoes_vistas": {
+    "58": 19
+   },
+   "transicoes_no_codigo": [
+    "58"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "1A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "56",
+   "rom": "0x16BFE",
+   "nome": "sombra_da_divisao",
+   "descricao": "Pisca 1 quadro em 4 e some no dono.",
+   "comum": false,
+   "quadros_vistos": 308,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "1A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "58",
+   "rom": "0x16C46",
+   "nome": "corpos_prontos",
+   "descricao": "O do meio troca de lugar com outro: nao se sabe qual e o verdadeiro.",
+   "comum": false,
+   "quadros_vistos": 134,
+   "duracao_mediana": 10,
+   "transicoes_vistas": {
+    "5A": 21
+   },
+   "transicoes_no_codigo": [
+    "5A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "1A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=112"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "5A",
+   "rom": "0x16CAC",
+   "nome": "corpos_descem",
+   "descricao": "Cada um espera um tempo diferente e salta (Z -6) para o chao.",
+   "comum": false,
+   "quadros_vistos": 516,
+   "duracao_mediana": 65,
+   "transicoes_vistas": {
+    "5C": 14,
+    "18": 4,
+    "02": 3
+   },
+   "transicoes_no_codigo": [
+    "5C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "1A"
+   ],
+   "animacoes_no_codigo": [
+    "04"
+   ],
+   "sons": [],
+   "velocidades": {
+    "$4c -6": -6.0
+   },
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "5C",
+   "rom": "0x16D2C",
+   "nome": "corpo_no_ar",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 239,
+   "duracao_mediana": 46,
+   "transicoes_vistas": {
+    "5E": 14
+   },
+   "transicoes_no_codigo": [
+    "5E"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "08",
+    "04"
+   ],
+   "animacoes_no_codigo": [
+    "08",
+    "34"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "5E",
+   "rom": "0x16DA6",
+   "nome": "reserva_no_fundo",
+   "descricao": "Os outros assistem sentados no fundo, com a espada na mao (34, 36, 38). Quando o que luta cai, o proximo desce.",
+   "comum": false,
+   "quadros_vistos": 35041,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "70"
+   ],
+   "apaga": true,
+   "animacoes_vistas": [
+    "34",
+    "36"
+   ],
+   "animacoes_no_codigo": [
+    "34",
+    "38",
+    "36"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "60",
+   "rom": "0x1675C",
+   "nome": "investida_gigante_a",
+   "descricao": "Fica azul e cresce (1C).",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "62"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "02",
+    "1C"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "62",
+   "rom": "0x167FE",
+   "nome": "investida_gigante_b",
+   "descricao": "Persegue ampliado; alinhado e a mais de 120 px, joga shurikens (4C, 50).",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "66"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "4C",
+    "50"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "64",
+   "rom": "0x168DC",
+   "nome": "investida_gigante_fim",
+   "descricao": "Volta ao tamanho normal.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "66",
+   "rom": "0x1688C",
+   "nome": "investida_gigante_ataque",
+   "descricao": "Shurikens do corpo gigante.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "64"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "02"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "68",
+   "rom": "0x165A0",
+   "nome": "assume_o_lugar",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "6A",
+   "rom": "0x165B2",
+   "nome": "cena_inicial_a",
+   "descricao": "Espera a tela acender.",
+   "comum": false,
+   "quadros_vistos": 109,
+   "duracao_mediana": 39,
+   "transicoes_vistas": {
+    "6C": 7
+   },
+   "transicoes_no_codigo": [
+    "6C"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "02"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=100"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "6C",
+   "rom": "0x165E4",
+   "nome": "cena_inicial_b",
+   "descricao": "100 quadros parado.",
+   "comum": false,
+   "quadros_vistos": 283,
+   "duracao_mediana": 100,
+   "transicoes_vistas": {
+    "6E": 7
+   },
+   "transicoes_no_codigo": [
+    "6E"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "02"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "6E",
+   "rom": "0x165FC",
+   "nome": "cena_inicial_c",
+   "descricao": "Caminha ampliado ate X = 168.",
+   "comum": false,
+   "quadros_vistos": 189,
+   "duracao_mediana": 69,
+   "transicoes_vistas": {
+    "4A": 7
+   },
+   "transicoes_no_codigo": [
+    "4A"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "02"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$d0=360"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "70",
+   "rom": "0x16E96",
+   "nome": "desce_para_lutar",
+   "descricao": "120 quadros invencivel.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "68"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "08"
+   ],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$5c=120"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "72",
+   "rom": "0x15EB0",
+   "nome": "corpo_correndo",
+   "descricao": "Cada corpo da corrida de clones (66): atravessa a tela a 18 px por quadro.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {
+    "$48 -18": -18.0
+   },
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "74",
+   "rom": "0x16388",
+   "nome": "fim_do_ataque_duplo",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [
+    "$30=4"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "76",
+   "rom": "0x16EC6",
+   "nome": "fala_final_e_explode",
+   "descricao": "6 passos: faz sinais com as maos (4E), treme, som 242 e desmonta.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "78",
+   "rom": "0x16FA8",
+   "nome": "bolas_de_fogo_do_fim",
+   "descricao": "Objeto 92: cinco bolas de fogo (54 a 5C) saem do corpo em direcoes diferentes (0x17344).",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "7A",
+   "rom": "0x16FEE",
+   "nome": "corpo_que_some",
+   "descricao": "Copia parada do corpo na cena final.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "7C",
+   "rom": "0x1705A",
+   "nome": "rastro_da_investida",
+   "descricao": "Copia do corpo 32 px atras; some quando ele sai do estado 26.",
+   "comum": false,
+   "quadros_vistos": 658,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [
+    "0A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "7E",
+   "rom": "0x170C8",
+   "nome": "apaga",
+   "descricao": "Rotina curta de apoio.",
+   "comum": false,
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "apaga": false,
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "80",
+   "rom": "0x15DCE",
+   "nome": "recua",
+   "descricao": "Desliza para tras (22) ate parar.",
+   "comum": false,
+   "quadros_vistos": 9,
+   "duracao_mediana": 24,
+   "transicoes_vistas": {
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "22"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "82",
+   "rom": "0x15F4C",
+   "nome": "decide_sumir",
+   "descricao": "Espera $D0 quadros, som 242, e vai para 28.",
+   "comum": false,
+   "quadros_vistos": 218,
+   "duracao_mediana": 21,
+   "transicoes_vistas": {
+    "28": 26
+   },
+   "transicoes_no_codigo": [
+    "28"
+   ],
+   "apaga": false,
+   "animacoes_vistas": [
+    "1A"
+   ],
+   "animacoes_no_codigo": [
+    "1A"
+   ],
+   "sons": [
+    "242"
+   ],
+   "velocidades": {},
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

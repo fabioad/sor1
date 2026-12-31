@@ -1,0 +1,160 @@
+FASE 4: posicao dos inimigos, por onda
+
+Cabecalho da cena na tabela 0x22A800; leitor 0x498FC (um registro de 0x1A bytes por inimigo).
+x,y = posicao no mapa; "cam" = relativo a camera quando o bit 0 dos sinais esta ligado. Vida em pontos (52 = uma barra). Nivel = agressividade inicial ($DF).
+
+== cena 4.0 (cabecalho 0x22AAD0) ==
+  tiles: 0x220748 -> VRAM 3000, 0x200000 -> VRAM 64E0, 0x26D24E -> VRAM F800; paleta 0x2321B6 na linha 1
+  onda 1 (0x22D1B0, 40 itens):
+    22D1B2 1E VICE        cam-32,208  vida  20           nivel 2 IA 00  entra quando restam no maximo 1 inimigos; depois de 20 quadros
+    22D1CC 20 SLUM       cam+352,192  vida  40           nivel 5 IA 00  entra quando restam no maximo 2 inimigos
+    22D1E6 1E VICE        cam-32,208  vida  20           nivel 2 IA 00  entra quando restam no maximo 3 inimigos
+    22D200 1E VICE       cam+352,208  vida  20           nivel 2 IA 00  entra quando restam no maximo 3 inimigos; depois de 20 quadros; dificuldade minima 2 (NORMAL)
+    22D21A 1E VICE        cam-32,208  vida  20           nivel 2 IA 00  entra quando restam no maximo 3 inimigos; depois de 20 quadros; dificuldade minima 2 (NORMAL)
+    22D234 1E VICE        cam-32,208  vida  20           nivel 2 IA 00  entra quando restam no maximo 3 inimigos; depois de 20 quadros; dificuldade minima 3 (HARD)
+    22D24E 1E NASTY      cam+352,184  vida  20           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 1 (EASY)
+    22D268 1E NASTY      cam+352,192  vida  20           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 1 (EASY)
+    22D282 0E GALSIA     cam+352,208  vida   8           nivel 1 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    22D29C 10 DONOVAN     cam-32,176  vida  16           nivel 2 IA 00  entra quando restam no maximo 1 inimigos; depois de 10 quadros; so com dois jogadores
+    22D2B6 20 CASINO      cam-32,192  vida  16           nivel 1 IA 00  entra quando restam no maximo 2 inimigos; so com dois jogadores; dificuldade minima 3 (HARD)
+    22D2D0 20 SLUM        cam-32,200  vida  52           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; so com dois jogadores; dificuldade minima 3 (HARD)
+    22D2EA 1E NASTY      cam+352,176  vida  32           nivel 5 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 3 (HARD)
+    22D304 1E NASTY      cam+352,184  vida  32           nivel 5 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 1 (EASY)
+    22D31E 1E NASTY      cam+352,192  vida  20           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 1 (EASY)
+    22D338 1E NASTY      cam+352,184  vida  20           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 1 (EASY)
+    22D352 0E CARLOS     cam+352,208  vida  32           nivel 5 IA 00  entra quando restam no maximo 3 inimigos; depois de 20 quadros
+    22D36C 0E CARLOS     cam+352,208  vida  32           nivel 5 IA 00  entra quando restam no maximo 3 inimigos; depois de 20 quadros; dificuldade minima 1 (EASY)
+    22D386 20 CASINO      cam-32,184  vida  32           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 4 (VERY HARD)
+    22D3A0 comando: quando nao restar inimigo: paleta 0x231CAC na linha 1
+    22D3A6 0E GALSIA      cam-32,192  vida  20           nivel 1 IA 00  entra quando restam no maximo 0 inimigos; depois de 110 quadros; so com dois jogadores
+    22D3C0 10 FERNAND    cam+352,208  vida  32           nivel 6 IA 00  entra quando restam no maximo 1 inimigos; depois de 20 quadros; dificuldade minima 2 (NORMAL)
+    22D3DA 0E GALSIA      cam-32,184  vida  16           nivel 1 IA 00  entra quando restam no maximo 2 inimigos; depois de 10 quadros; so com dois jogadores
+    22D3F4 10 DONOVAN     cam-32,192  vida  20           nivel 1 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros
+    22D40E 0E GALSIA     cam+352,208  vida  20           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 1 (EASY)
+    22D428 1E VICE        cam-32,192  vida  32           nivel 3 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros; so com dois jogadores
+    22D442 1E VICE       cam+352,176  vida  32           nivel 5 IA 00  entra quando restam no maximo 1 inimigos; depois de 10 quadros; dificuldade minima 2 (NORMAL)
+    22D45C 1E NASTY      cam+352,208  vida  32           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; dificuldade minima 2 (NORMAL)
+    22D476 1E NASTY      cam+352,192  vida  20           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 1 (EASY)
+    22D490 1E NASTY      cam+352,184  vida  20           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 1 (EASY)
+    22D4AA 1E NASTY       cam-32,208  vida  32           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 3 (HARD)
+    22D4C4 1E VICE       cam+352,200  vida  32           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    22D4DE 0E JULIO       cam-32,184  vida  32           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 4 (VERY HARD)
+    22D4F8 0E JULIO       cam-32,184  vida  32           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; so com dois jogadores; dificuldade minima 3 (HARD)
+    22D512 1E NASTY       cam-32,208  vida  32           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 3 (HARD)
+    22D52C 1E NASTY       cam-32,208  vida  32           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 3 (HARD)
+    22D546 1E NASTY       cam-32,208  vida  32           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 4 (VERY HARD)
+    22D560 comando: quando nao restar inimigo: paleta 0x231C70 na linha 1
+    22D566 comando: quando restarem 0 inimigos: tiles 0x2280DC -> VRAM 3000
+    22D56E comando: fim da onda: libera a camera quando nao restar inimigo
+  onda 2 (0x22D570, 32 itens):
+    22D572 0E GALSIA         672,152  vida  20           nivel 3 IA 09  entra sem esperar; depois de 8 quadros
+    22D58C 0E GALSIA         704,152  vida  20           nivel 3 IA 09  entra sem esperar; depois de 8 quadros
+    22D5A6 0E GALSIA         736,152  vida  20           nivel 3 IA 09  entra sem esperar; depois de 8 quadros
+    22D5C0 0E CARLOS     cam+184,176  vida  32           nivel 5 IA 08  entra quando restam no maximo 1 inimigos; depois de 8 quadros
+    22D5DA 0E GALSIA     cam+208,192  vida  20           nivel 3 IA 08  entra quando restam no maximo 2 inimigos; depois de 8 quadros
+    22D5F4 0E GALSIA     cam+232,208  vida  20           nivel 3 IA 08  entra quando restam no maximo 3 inimigos; dificuldade minima 2 (NORMAL)
+    22D60E 12 SIGNAL     cam+352,208  vida  20           nivel 2 IA 00  entra quando restam no maximo 0 inimigos; depois de 20 quadros; dificuldade minima 1 (EASY)
+    22D628 12 SIGNAL      cam-32,192  vida  20           nivel 2 IA 00  entra quando restam no maximo 1 inimigos; depois de 20 quadros; dificuldade minima 1 (EASY)
+    22D642 12 ICE        cam+352,192  vida  20           nivel 3 IA 00  entra quando restam no maximo 2 inimigos; depois de 20 quadros
+    22D65C 12 SIGNAL      cam-32,184  vida  20           nivel 2 IA 00  entra quando restam no maximo 3 inimigos; depois de 20 quadros; dificuldade minima 1 (EASY)
+    22D676 12 SIGNAL      cam-32,208  vida  20           nivel 2 IA 00  entra quando restam no maximo 3 inimigos; depois de 20 quadros; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    22D690 10 DONOVAN    cam+352,176  vida  12           nivel 4 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 3 (HARD)
+    22D6AA 10 DONOVAN     cam-32,176  vida  16           nivel 5 IA 00  entra quando restam no maximo 3 inimigos; depois de 20 quadros; so com dois jogadores; dificuldade minima 3 (HARD)
+    22D6C4 0E CARLOS     cam+328,176  vida  12           nivel 4 IA 04  entra quando restam no maximo 0 inimigos; dificuldade minima 2 (NORMAL)
+    22D6DE 0E CARLOS     cam+328,192  vida  12           nivel 4 IA 04  entra quando restam no maximo 1 inimigos; dificuldade minima 2 (NORMAL)
+    22D6F8 0E CARLOS     cam+328,208  vida  12           nivel 4 IA 04  entra quando restam no maximo 2 inimigos; dificuldade minima 2 (NORMAL)
+    22D712 12 ICE        cam+352,208  vida  24           nivel 3 IA 00  entra quando restam no maximo 0 inimigos; depois de 20 quadros
+    22D72C 12 ANGLE      cam+352,208  vida  48           nivel 7 IA 00  entra quando restam no maximo 1 inimigos; depois de 20 quadros
+    22D746 12 ICE        cam+352,208  vida  24           nivel 3 IA 00  entra quando restam no maximo 2 inimigos; depois de 20 quadros; so com dois jogadores
+    22D760 12 ICE        cam+352,208  vida  24           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 20 quadros; dificuldade minima 3 (HARD)
+    22D77A 12 ICE        cam+352,208  vida  24           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 20 quadros; dificuldade minima 4 (VERY HARD)
+    22D794 10 DONOVAN    cam+352,176  vida  12           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 2 (NORMAL)
+    22D7AE 10 DONOVAN     cam-32,176  vida  12           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 2 (NORMAL)
+    22D7C8 10 DONOVAN    cam+352,176  vida  12           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; so com dois jogadores; dificuldade minima 3 (HARD)
+    22D7E2 10 DONOVAN     cam-32,176  vida  12           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; so com dois jogadores; dificuldade minima 4 (VERY HARD)
+    22D7FC 10 FERNAND     cam-32,176  vida  52           nivel 7 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 2 (NORMAL)
+    22D816 0E CARLOS     cam+176,176  vida  32           nivel 5 IA 08  entra quando restam no maximo 3 inimigos; depois de 38 quadros
+    22D830 0E CARLOS     cam+184,176  vida  32           nivel 5 IA 08  entra quando restam no maximo 3 inimigos
+    22D84A comando: quando nao restar inimigo: paleta 0x23226A na linha 1
+    22D850 comando: quando restarem 0 inimigos: tiles 0x20E8AC -> VRAM 3000
+    22D858 comando: quando restarem 0 inimigos: tiles 0x21DC96 -> VRAM 64E0
+    22D860 comando: fim da onda: libera a camera quando nao restar inimigo
+  onda 3 (0x22D862, 23 itens):
+    22D864 1C GLORIA        1160,192  vida   8+1 barras  nivel 5 IA 03  usa vaga de chefe (0x4A2A8); entra sem esperar
+    22D87E 2E GARNET      cam-64,192  vida  20           nivel 1 IA 00  entra quando restam no maximo 1 inimigos; depois de 10 quadros
+    22D898 2E GARNET     cam+384,208  vida  20           nivel 1 IA 00  entra quando restam no maximo 2 inimigos; depois de 20 quadros
+    22D8B2 2E GARNET     cam+384,184  vida  20           nivel 1 IA 00  entra quando restam no maximo 3 inimigos; depois de 20 quadros; dificuldade minima 2 (NORMAL)
+    22D8CC 2E DIAMOND     cam-64,176  vida  28           nivel 2 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; so com dois jogadores; dificuldade minima 1 (EASY)
+    22D8E6 1C GLORIA        1296,192  vida  32+1 barras  nivel 4 IA 00  entra quando restam no maximo 1 inimigos; depois de 120 quadros
+    22D900 2E RUBBY       cam-64,192  vida  16           nivel 2 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros
+    22D91A 2E RUBBY      cam+384,184  vida  16           nivel 2 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 3 (HARD)
+    22D934 2E DIAMOND     cam-64,216  vida  16           nivel 5 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; so com dois jogadores
+    22D94E 2E GARNET      cam-64,208  vida  16           nivel 2 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 1 (EASY)
+    22D968 2E GARNET     cam+384,176  vida  16           nivel 2 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 2 (NORMAL)
+    22D982 2E RUBBY       cam-64,200  vida  16           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; so com dois jogadores
+    22D99C 1C ELECTRA    cam+352,216  vida  32           nivel 1 IA 00  entra quando restam no maximo 1 inimigos; depois de 40 quadros; dificuldade minima 3 (HARD)
+    22D9B6 2E GARNET      cam-64,192  vida  16           nivel 2 IA 00  entra quando restam no maximo 3 inimigos; depois de 30 quadros
+    22D9D0 1C THUNDRA    cam+352,216  vida   4+1 barras  nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 40 quadros; dificuldade minima 3 (HARD)
+    22D9EA 1C GLORIA     cam+352,216  vida   8+1 barras  nivel 5 IA 00  entra quando restam no maximo 3 inimigos; depois de 40 quadros; dificuldade minima 4 (VERY HARD)
+    22DA04 2E DIAMOND    cam+384,176  vida  32           nivel 5 IA 00  entra quando restam no maximo 2 inimigos; depois de 10 quadros; so com dois jogadores; dificuldade minima 1 (EASY)
+    22DA1E 2E RUBBY       cam-64,216  vida  16           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; dificuldade minima 2 (NORMAL)
+    22DA38 2E DIAMOND    cam+384,168  vida  32           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 30 quadros; so com dois jogadores; dificuldade minima 3 (HARD)
+    22DA52 2E DIAMOND     cam-64,168  vida  40           nivel 5 IA 00  entra quando restam no maximo 3 inimigos; depois de 30 quadros; dificuldade minima 3 (HARD)
+    22DA6C 2E DIAMOND    cam+384,168  vida  40           nivel 5 IA 00  entra quando restam no maximo 3 inimigos; depois de 30 quadros; dificuldade minima 4 (VERY HARD)
+    22DA86 2E DIAMOND     cam-64,168  vida  40           nivel 5 IA 00  entra quando restam no maximo 0 inimigos; dificuldade minima 3 (HARD)
+    22DAA0 2E DIAMOND    cam+384,168  vida  40           nivel 5 IA 00  entra quando restam no maximo 1 inimigos; dificuldade minima 4 (VERY HARD)
+
+== cena 4.1 (cabecalho 0x22AB04) ==
+  tiles: 0x204306 -> VRAM 3000, 0x26DA80 -> VRAM F800; paleta 0x232120 na linha 1
+  presentes no inicio (0x22DED2):
+    22DED4 22 MIFUNE           200,0  vida  28           nivel 4 IA 04  entra quando a camera chega perto do X; depois de 10 quadros; dificuldade minima 1 (EASY)
+    22DEEE 22 MIFUNE           280,0  vida  28           nivel 4 IA 04  entra quando a camera chega perto do X; depois de 10 quadros; dificuldade minima 1 (EASY)
+  onda 1 (0x22DAC8, 20 itens):
+    22DACA 22 MIFUNE     cam+352,208  vida  12           nivel 2 IA 00  entra quando restam no maximo 0 inimigos; depois de 120 quadros
+    22DAE4 22 MIFUNE      cam-32,216  vida  12           nivel 2 IA 00  entra quando restam no maximo 1 inimigos; depois de 60 quadros; dificuldade minima 1 (EASY)
+    22DAFE 22 MIFUNE      cam-32,208  vida  12           nivel 2 IA 00  entra quando restam no maximo 2 inimigos; depois de 10 quadros; dificuldade minima 2 (NORMAL)
+    22DB18 24 KOSUGI      cam-32,216  vida  16           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 60 quadros; dificuldade minima 3 (HARD)
+    22DB32 22 KOSUGI      cam-32,216  vida  16           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 120 quadros; dificuldade minima 2 (NORMAL)
+    22DB4C 26 CHIBA       cam-32,208  vida  48           nivel 7 IA 00  entra quando restam no maximo 0 inimigos; depois de 240 quadros; dificuldade minima 4 (VERY HARD)
+    22DB66 22 MIFUNE      cam-32,216  vida  12           nivel 3 IA 00  entra quando restam no maximo 1 inimigos; depois de 240 quadros
+    22DB80 22 MIFUNE      cam-32,216  vida  12           nivel 3 IA 00  entra quando restam no maximo 2 inimigos; depois de 240 quadros; so com dois jogadores; dificuldade minima 1 (EASY)
+    22DB9A 22 MIFUNE     cam+352,200  vida  12           nivel 3 IA 00  entra quando restam no maximo 3 inimigos; depois de 20 quadros; dificuldade minima 2 (NORMAL)
+    22DBB4 22 KOSUGI     cam+352,208  vida  16           nivel 4 IA 00  entra quando restam no maximo 3 inimigos; depois de 20 quadros; so com dois jogadores; dificuldade minima 3 (HARD)
+    22DBCE 22 MIFUNE     cam+352,200  vida  12           nivel 5 IA 00  entra quando restam no maximo 3 inimigos; depois de 20 quadros; dificuldade minima 4 (VERY HARD)
+    22DBE8 comando: quando nao restar inimigo: paleta 0x23226A na linha 1
+    22DBEE 22 KOSUGI     cam+352,208  vida  16           nivel 5 IA 00  entra quando restam no maximo 0 inimigos; depois de 20 quadros; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    22DC08 26 CHIBA       cam-32,208  vida  48           nivel 6 IA 00  entra quando restam no maximo 1 inimigos; depois de 240 quadros; dificuldade minima 2 (NORMAL)
+    22DC22 22 CHIBA       cam-32,208  vida  48           nivel 7 IA 00  entra quando restam no maximo 2 inimigos; depois de 240 quadros; dificuldade minima 2 (NORMAL)
+    22DC3C 22 CHIBA       cam-32,208  vida  48           nivel 6 IA 00  entra quando restam no maximo 3 inimigos; depois de 240 quadros; dificuldade minima 2 (NORMAL)
+    22DC56 22 CHIBA       cam-32,208  vida  48           nivel 7 IA 00  entra quando restam no maximo 3 inimigos; depois de 240 quadros; dificuldade minima 3 (HARD)
+    22DC70 24 CHIBA       cam-32,208  vida  48           nivel 10 IA 00  entra quando restam no maximo 3 inimigos; depois de 240 quadros; dificuldade minima 4 (VERY HARD)
+    22DC8A comando: quando nao restar inimigo: paleta 0x23215C na linha 1
+    22DC90 comando: fim da onda: libera a camera quando nao restar inimigo
+  onda 2 (0x22DC92, 22 itens):
+    22DC94 26 CHIBA         1480,192  vida  28           nivel 8 IA 04  usa vaga de chefe (0x4A2A8); entra sem esperar
+    22DCAE 22 KOSUGI     cam+352,216  vida  28           nivel 5 IA 00  entra quando restam no maximo 3 inimigos
+    22DCC8 22 MIFUNE     cam+352,216  vida  28           nivel 4 IA 00  entra quando restam no maximo 1 inimigos; depois de 10 quadros; dificuldade minima 1 (EASY)
+    22DCE2 22 MIFUNE     cam+352,200  vida  28           nivel 2 IA 00  entra quando restam no maximo 2 inimigos; depois de 10 quadros; dificuldade minima 1 (EASY)
+    22DCFC 22 MIFUNE     cam+352,200  vida  28           nivel 2 IA 00  entra quando restam no maximo 2 inimigos; depois de 10 quadros; so com dois jogadores; dificuldade minima 1 (EASY)
+    22DD16 22 MIFUNE     cam+352,216  vida  16           nivel 2 IA 00  entra quando restam no maximo 3 inimigos; depois de 10 quadros; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    22DD30 22 KOSUGI     cam+352,216  vida  28           nivel 5 IA 00  entra quando restam no maximo 3 inimigos
+    22DD4A 22 KOSUGI     cam+352,216  vida  28           nivel 5 IA 00  entra quando restam no maximo 2 inimigos; dificuldade minima 3 (HARD)
+    22DD64 22 MIFUNE     cam+352,216  vida  24           nivel 2 IA 00  entra quando restam no maximo 1 inimigos; depois de 10 quadros; dificuldade minima 4 (VERY HARD)
+    22DD7E 22 MIFUNE     cam+352,216  vida  24           nivel 2 IA 00  entra quando restam no maximo 1 inimigos; depois de 10 quadros; dificuldade minima 1 (EASY)
+    22DD98 22 KOSUGI      cam-32,216  vida  24           nivel 5 IA 00  entra quando restam no maximo 1 inimigos; depois de 10 quadros; dificuldade minima 2 (NORMAL)
+    22DDB2 22 MIFUNE     cam+352,216  vida  24           nivel 2 IA 00  entra quando restam no maximo 2 inimigos; depois de 60 quadros; dificuldade minima 3 (HARD)
+    22DDCC 22 MIFUNE     cam+352,216  vida  20           nivel 3 IA 03  entra quando restam no maximo 2 inimigos; depois de 60 quadros; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    22DDE6 22 KOSUGI     cam+352,192  vida  32           nivel 6 IA 03  entra quando restam no maximo 3 inimigos; depois de 60 quadros; dificuldade minima 3 (HARD)
+    22DE00 22 KOSUGI     cam+352,216  vida  32           nivel 6 IA 00  entra quando restam no maximo 1 inimigos
+    22DE1A 22 CHIBA       cam-32,208  vida  48           nivel 7 IA 00  entra quando restam no maximo 0 inimigos; depois de 60 quadros; dificuldade minima 2 (NORMAL)
+    22DE34 26 CHIBA      cam+352,208  vida  48           nivel 7 IA 00  entra quando restam no maximo 1 inimigos; depois de 90 quadros; dificuldade minima 2 (NORMAL)
+    22DE4E 22 CHIBA       cam-32,208  vida  48           nivel 7 IA 00  entra quando restam no maximo 2 inimigos; depois de 120 quadros; so com dois jogadores; dificuldade minima 2 (NORMAL)
+    22DE68 22 CHIBA       cam-32,208  vida  48           nivel 7 IA 00  entra quando restam no maximo 3 inimigos; depois de 60 quadros; dificuldade minima 3 (HARD)
+    22DE82 22 CHIBA       cam-32,208  vida  48           nivel 7 IA 00  entra quando restam no maximo 3 inimigos; depois de 60 quadros; dificuldade minima 4 (VERY HARD)
+    22DE9C 22 CHIBA      cam+352,208  vida  48           nivel 7 IA 00  entra quando restam no maximo 3 inimigos; depois de 60 quadros; dificuldade minima 3 (HARD)
+    22DEB6 22 CHIBA      cam+352,208  vida  48           nivel 7 IA 00  entra quando restam no maximo 3 inimigos; depois de 60 quadros; dificuldade minima 4 (VERY HARD)
+
+== cena 4.2 (cabecalho 0x22AB30) ==
+  tiles: 0x15F206 -> VRAM 30E0, 0x26E9E2 -> VRAM F800; paleta 0x231B86 na linha 1
+  presentes no inicio (0x22DF0C):
+    22DF0E 40 YAMATO         208,200  vida  52           nivel 2 IA 00  usa vaga de chefe (0x4A2A8); entra quando a camera chega perto do X

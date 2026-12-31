@@ -1,0 +1,10 @@
+Garnet / Rubby / Diamond: tipo 2E
+Rotina de IA 0x2F000; animacoes 0x21FDFE
+
+Aparicoes nas ondas das fases (energia base; o jogo soma 4 por degrau de dificuldade, rotina 0x49DDE;
+valores acima de 34 hex = 52 viram barras extras em $8A)
+
+nome      vezes  energia  niveis  atributo (tile base)  fase.cena
+GARNET      31   12..32   0..7   0180 0327 2180   1.0 2.1 3.2 4.0 5.7
+RUBBY        9   12..32   2..8   0180 0327   1.0 3.2 4.0
+DIAMOND     10   4..52   2..8   0180 0327   4.0 5.7
