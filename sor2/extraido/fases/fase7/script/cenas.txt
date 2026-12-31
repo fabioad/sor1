@@ -1,0 +1,133 @@
+FASE 7: scripts das cenas
+
+Cada cena e uma linha da tabela de dois niveis (fase -> cena). $FC42 = fase*2, $FC44 = cena*2.
+A cena termina quando $FC4A fica ligado: a camera chegou ao limite e nao ha mais inimigos (0xDE6A).
+
+== cena 0 ==
+  tiles do cenario: 0x12A988 -> VRAM 0000
+  blocos 256x256: 0x12FB78 -> RAM FF0000
+  mapa do cenario 0x405C, segundo plano 0x4068, largura 1 linha blocos; cenario no plano B
+  paleta das linhas 2 e 3: 0xAB00; limite da camera: X=448
+  rolagem do segundo plano: rotina 0x36E2; troca de cena: rotina 0xA0F0; fim da cena: rotina 0x839C
+  arte de objetos do cenario: 0x1005B8 -> VRAM B7E0
+  comando de som 11A (musica)
+  script da cena em 0x1EF9A4:
+    1EF9A4: 04 listas: inimigos A=0x1F3CC4, inimigos B=0x1F454E, objetos=0x1F08BA
+    1EF9B2: 01 limpa objetos e itens (0x10A4E)
+    1EF9B4: 02 tiles 0x1BB8E4 -> VRAM 4400
+    1EF9BE: 02 tiles 0x1402B8 -> VRAM 45C0
+    1EF9C8: 02 tiles 0x1BBD68 -> VRAM 4940
+    1EF9D2: 02 tiles 0x161B90 -> VRAM 4A40
+    1EF9DC: 02 tiles 0x168FB8 -> VRAM 78C0
+    1EF9E6: 03 paleta da linha 1 = 0x1EFC34
+    1EF9EC: 00 fim
+
+== cena 1 ==
+  tiles do cenario: 0x12A988 -> VRAM 0000 (mantidos da cena anterior)
+  blocos 256x256: 0x12FB78 -> RAM FF0000 (mantidos)
+  mapa do cenario 0x405C, segundo plano 0x4068, largura 1 linha blocos; cenario no plano B
+  paleta das linhas 2 e 3: 0xAB00; limite da camera: X=1216
+  rolagem do segundo plano: rotina 0x36E2; troca de cena: rotina 0x9B6E; fim da cena: rotina 0x839C
+  script da cena em 0x1EF9EE:
+    1EF9EE: 03 paleta da linha 1 = 0x1EFBF0
+    1EF9F4: 02 tiles 0x1BCA08 -> VRAM 78C0
+    1EF9FE: 00 fim
+
+== cena 2 ==
+  tiles do cenario: 0x12A988 -> VRAM 0000 (mantidos da cena anterior)
+  blocos 256x256: 0x12FB78 -> RAM FF0000 (mantidos)
+  mapa do cenario 0x405C, segundo plano 0x4068, largura 1 linha blocos; cenario no plano B
+  paleta das linhas 2 e 3: 0xAB00; limite da camera: X=1984
+  rolagem do segundo plano: rotina 0x36E2; troca de cena: rotina 0x9B6E; fim da cena: rotina 0x8452
+  script da cena em 0x1EFA00:
+    1EFA00: 03 paleta da linha 1 = 0x1EFC12
+    1EFA06: 02 tiles 0x1647CA -> VRAM 4A40
+    1EFA10: 02 tiles 0x1B972C -> VRAM 7F20
+    1EFA1A: 00 fim
+
+== cena 3 ==
+  tiles do cenario: 0x12BBB8 -> VRAM 0000
+  blocos 256x256: 0x130698 -> RAM FF0000
+  mapa do cenario 0x4066, segundo plano 0x406A, largura 3 blocos; cenario no plano A
+  paleta das linhas 2 e 3: 0xAB40; limite da camera: X=0
+  rolagem do segundo plano: rotina 0x3776; troca de cena: rotina 0xA17A; fim da cena: rotina 0x839C
+  comando de som 115 (musica)
+  script da cena em 0x1EFA1C:
+    1EFA1C: 01 limpa objetos e itens (0x10A4E)
+    1EFA1E: 02 tiles 0x14040E -> VRAM 4400
+    1EFA28: 02 tiles 0x1BBB52 -> VRAM 45C0
+    1EFA32: 02 tiles 0x161B90 -> VRAM 4A40
+    1EFA3C: 02 tiles 0x166E3E -> VRAM 78C0
+    1EFA46: 00 fim
+
+== cena 4 ==
+  tiles do cenario: 0x12BBB8 -> VRAM 0000 (mantidos da cena anterior)
+  blocos 256x256: 0x130698 -> RAM FF0000 (mantidos)
+  mapa do cenario 0x4066, segundo plano 0x406A, largura 3 blocos; cenario no plano A
+  paleta das linhas 2 e 3: 0xAB40; limite da camera: X=0
+  rolagem do segundo plano: rotina 0x3776; troca de cena: rotina 0x9B76; fim da cena: rotina 0x839C
+  efeito sonoro 44A
+  script da cena em 0x1EFA48:
+    1EFA48: 03 paleta da linha 1 = 0x1EFBAC
+    1EFA4E: 02 tiles 0x19A29A -> VRAM 78C0
+    1EFA58: 00 fim
+
+== cena 5 ==
+  tiles do cenario: 0x12BBB8 -> VRAM 0000 (mantidos da cena anterior)
+  blocos 256x256: 0x130698 -> RAM FF0000 (mantidos)
+  mapa do cenario 0x4066, segundo plano 0x406A, largura 3 blocos; cenario no plano A
+  paleta das linhas 2 e 3: 0xAB40; limite da camera: X=0
+  rolagem do segundo plano: rotina 0x3776; troca de cena: rotina 0x9B76; fim da cena: rotina 0x839C
+  efeito sonoro 44A
+  script da cena em 0x1EFA5A:
+    1EFA5A: 03 paleta da linha 1 = 0x1EFBF0
+    1EFA60: 02 tiles 0x1825CC -> VRAM 4A40
+    1EFA6A: 02 tiles 0x1B972C -> VRAM 7DC0
+    1EFA74: 00 fim
+
+== cena 6 ==
+  tiles do cenario: 0x12BBB8 -> VRAM 0000 (mantidos da cena anterior)
+  blocos 256x256: 0x130698 -> RAM FF0000 (mantidos)
+  mapa do cenario 0x4066, segundo plano 0x406A, largura 3 blocos; cenario no plano A
+  paleta das linhas 2 e 3: 0xAB40; limite da camera: X=0
+  rolagem do segundo plano: rotina 0x3776; troca de cena: rotina 0x9B76; fim da cena: rotina 0x839C
+  efeito sonoro 44A
+  script da cena em 0x1EFA76:
+    1EFA76: 03 paleta da linha 1 = 0x1EFB8A
+    1EFA7C: 02 tiles 0x1BCA08 -> VRAM 4A40
+    1EFA86: 02 tiles 0x1979B6 -> VRAM 7EC0
+    1EFA90: 00 fim
+
+== cena 7 ==
+  tiles do cenario: 0x12BBB8 -> VRAM 0000 (mantidos da cena anterior)
+  blocos 256x256: 0x130698 -> RAM FF0000 (mantidos)
+  mapa do cenario 0x4066, segundo plano 0x406A, largura 3 blocos; cenario no plano A
+  paleta das linhas 2 e 3: 0xAB80; limite da camera: X=0
+  rolagem do segundo plano: rotina 0x3776; troca de cena: rotina 0x9B76; fim da cena: rotina 0x839C
+  efeito sonoro 44A
+  script da cena em 0x1EFA92:
+    1EFA92: 02 tiles 0x161B90 -> VRAM 4A40
+    1EFA9C: 02 tiles 0x168FB8 -> VRAM 78C0
+    1EFAA6: 00 fim
+
+== cena 8 ==
+  tiles do cenario: 0x12BBB8 -> VRAM 0000 (mantidos da cena anterior)
+  blocos 256x256: 0x130698 -> RAM FF0000 (mantidos)
+  mapa do cenario 0x4066, segundo plano 0x406A, largura 3 blocos; cenario no plano A
+  paleta das linhas 2 e 3: 0xABC0; limite da camera: X=0
+  rolagem do segundo plano: rotina 0x3776; troca de cena: rotina 0x9B76; fim da cena: rotina 0x839C
+  efeito sonoro 44A
+  script da cena em 0x1EF57A:
+    1EF57A: 00 fim
+
+== cena 9 ==
+  tiles do cenario: 0x12BBB8 -> VRAM 0000 (mantidos da cena anterior)
+  blocos 256x256: 0x130698 -> RAM FF0000 (mantidos)
+  mapa do cenario 0x4056, segundo plano 0x406E, largura 3 blocos; cenario no plano A
+  paleta das linhas 2 e 3: 0xAC00; limite da camera: X=0
+  rolagem do segundo plano: rotina 0x37B6; troca de cena: rotina 0x9BA6; fim da cena: rotina 0x897E
+  comando de som 102 (musica de chefe)
+  script da cena em 0x1EFAA8:
+    1EFAA8: 03 paleta da linha 1 = 0x1EFC12
+    1EFAAE: 02 tiles 0x1BF99C -> VRAM 78C0
+    1EFAB8: 00 fim

@@ -1,0 +1,265 @@
+{
+ "id": "3A",
+ "nome": "Vehelits (alienigena mecanico)",
+ "tabela": "0x207F2",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x2099C",
+   "nome": "voa_e_ataca",
+   "descricao": "Vehelits. Voa por pontos sorteados: a cada 80 quadros sorteia X, Y e altura e vai em linha reta. O corpo machuca. Grita (0x451) a cada 160 a 360 quadros. Fica preso ao cenario por um pescoco de 7 bolas (0x208C4).",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "30"
+   ],
+   "sons": [
+    "451"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "01",
+   "rom": "0x20A7A",
+   "nome": "atingido",
+   "descricao": "Perde energia (som 0x452); recua 20 quadros piscando (0A). Sem energia e sem barras extras vai para 02.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "02",
+    "0A"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "452"
+   ],
+   "velocidades": [
+    "X +6.00",
+    "Z -2.00",
+    "X +5.00"
+   ],
+   "tempos": [
+    "$d0=60",
+    "$d0=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x20B94",
+   "nome": "morrendo",
+   "descricao": "Afasta-se 60 quadros, faz a explosao (objetos 38) e apaga.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "452"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x20B94",
+   "nome": "morrendo_b",
+   "descricao": "Mesma rotina de 02.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "452"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x20A7A",
+   "nome": "atingido_b",
+   "descricao": "Mesma rotina de 01.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "02",
+    "0A"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "452"
+   ],
+   "velocidades": [
+    "X +6.00",
+    "Z -2.00",
+    "X +5.00"
+   ],
+   "tempos": [
+    "$d0=60",
+    "$d0=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x2099C",
+   "nome": "voa_b",
+   "descricao": "Mesma rotina de 00.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "30"
+   ],
+   "sons": [
+    "451"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x2099C",
+   "nome": "voa_c",
+   "descricao": "Mesma rotina de 00.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "30"
+   ],
+   "sons": [
+    "451"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "07",
+   "rom": "0x2099C",
+   "nome": "voa_d",
+   "descricao": "Mesma rotina de 00.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "30"
+   ],
+   "sons": [
+    "451"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x2099C",
+   "nome": "voa_e",
+   "descricao": "Mesma rotina de 00.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "30"
+   ],
+   "sons": [
+    "451"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "09",
+   "rom": "0x20822",
+   "nome": "monta_o_corpo",
+   "descricao": "Espera 7 efeitos livres, cria as bolas do pescoco e passa a 0B.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0B"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [
+    "altura -64.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x20B16",
+   "nome": "recupera",
+   "descricao": "Pisca por 20 quadros sem poder ser atingido.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "30"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x20934",
+   "nome": "fora_da_tela",
+   "descricao": "Espera a camera chegar a X 0x4C0, gritando.",
+   "quadros_vistos": 2808,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "30"
+   ],
+   "animacoes_no_codigo": [
+    "30"
+   ],
+   "sons": [
+    "451"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

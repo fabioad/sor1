@@ -1,0 +1,197 @@
+Shiva (tipo 32) - maquina de estados
+Tabela de estados: 0x1F626 (ponteiro em 0x0DE54); laco dos inimigos: 0xDD9E
+O word $0 do objeto e (estado+1)*2; zero = lugar livre. $E e a animacao (bit 0 = espelhado).
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico em todas as fases; "codigo" sao as trocas escritas na rotina.
+Estado sem linha "quadros vistos" existe no codigo mas nao apareceu na medicao.
+
+00  DECIDE E ANDA  (0x1F800)
+    Shiva. Aproxima (46), socos (0A, 0B), chute alto (0E), salto com chute (16, 1A), corrida (17-1B), defesa com contragolpe (12, 13).
+    quadros vistos: 1633; duracao mediana 50 quadros; animacoes: 00 02 46
+    vai para: 12 (12x), 01 (12x), 16 (7x), 0A (7x), 04 (7x), 0E (5x), 0B (5x), 13 (3x)
+    codigo: 12 17 16 05 06
+
+01  ATINGIDO  (0x2076A)
+    Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Este inimigo usa versao propria da rotina.
+    quadros vistos: 60; duracao mediana 14 quadros; animacoes: 12
+    vai para: 00 (5x), 13 (4x), 04 (3x), 12 (1x)
+    codigo: 00 13 05
+
+02  MORTO VOANDO  (0x0E7E0)
+    Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.
+    sons: 20B
+
+03  MORTO PISCANDO  (0x0E692)
+    Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.
+    sons: 217
+
+04  DERRUBADO  (0x1FF3C)
+    Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Este inimigo usa versao propria da rotina.
+    quadros vistos: 335; duracao mediana 108 quadros; animacoes: 14 18 16
+    vai para: 00 (6x), 12 (2x), 0C (1x)
+    codigo: 11 02 00
+    sons: 422
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -0.00, Z -1.75, X +2.00, Z -1.50
+
+05  AGARRADO DE FRENTE  (0x201DA)
+    Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Este inimigo usa versao propria da rotina.
+    codigo: 00 07 13
+
+06  AGARRADO POR TRAS  (0x20258)
+    Igual a 05, com o jogador as costas (0E). Este inimigo usa versao propria da rotina.
+    codigo: 00 08 13
+
+07  ARREMESSADO A  (0x0EC9E)
+    Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.
+
+08  ARREMESSADO B  (0x0ED46)
+    Segunda forma do arremesso (por cima ou para tras). Rotina comum.
+
+09  ENTRADA  (0x1F69A)
+    Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.
+    codigo: 0F
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura +272.00
+
+0A  SOCO  (0x0F03A)
+    Soco com rastro (30). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 48; duracao mediana 21 quadros; animacoes: 30
+    vai para: 00 (7x)
+
+0B  ESTOCADA  (0x0F03A)
+    Golpe de palma avancando (32). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 40; duracao mediana 22 quadros; animacoes: 32
+    vai para: 00 (5x)
+
+0C  AGARRA DE FRENTE  (0x1FCBC)
+    Segura $D0 quadros e bate 3 vezes (14).
+    quadros vistos: 19; duracao mediana 21 quadros; animacoes: 08
+    vai para: 14 (3x)
+    codigo: 14 00
+
+0D  AGARRA POR TRAS  (0x1FCFC)
+    Segura (0A) e arremessa com grito 0x21D (10).
+    quadros vistos: 28; duracao mediana 19 quadros; animacoes: 0A
+    vai para: 10 (4x)
+    codigo: 10 00
+    sons: 21D
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): Z -3.00
+
+0E  CHUTE ALTO  (0x0F03A)
+    Chute em pe (34). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 65; duracao mediana 40 quadros; animacoes: 34
+    vai para: 00 (5x)
+
+0F  BRACOS CRUZADOS  (0x1FDFC)
+    Ao lado do trono de Mr. X, invisivel para a mira, ate ele mandar ($CE diferente de 0).
+    quadros vistos: 2246; duracao mediana 1626 quadros; animacoes: 42
+    vai para: 1C (4x)
+    codigo: 1C
+
+10  ARREMESSA  (0x1FD6E)
+    Joga o jogador (40).
+    quadros vistos: 95; duracao mediana 70 quadros; animacoes: 40
+    vai para: 00 (4x)
+    codigo: 00
+
+11  PAUSA  (0x1FF0C)
+    Espera $D0 quadros.
+    codigo: 00
+
+12  DEFESA  (0x20174)
+    Guarda com um braco (20): golpe so empurra 3 px e soma 10 quadros.
+    quadros vistos: 149; duracao mediana 17 quadros; animacoes: 20
+    vai para: 00 (17x)
+    codigo: 00
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +3.00
+
+13  CONTRAGOLPE  (0x207E6)
+    Chute flamejante (3E) 2 quadros invencivel, logo depois da defesa.
+    quadros vistos: 103; duracao mediana 45 quadros; animacoes: 3E
+    vai para: 00 (5x), 12 (2x)
+
+14  GOLPES NO AGARRADO  (0x202D8)
+    Tres golpes (3A) no jogador preso; as vezes passa por cima dele (15).
+    quadros vistos: 67; duracao mediana 78 quadros; animacoes: 3A
+    vai para: 15 (2x), 12 (1x)
+    codigo: 00 15
+
+15  PASSA POR CIMA  (0x2034E)
+    Vira por cima do jogador agarrado (06) e fica as costas dele: segue em 0C ou 0D.
+    quadros vistos: 17; duracao mediana 28 quadros; animacoes: 06
+    vai para: 0D (2x)
+    codigo: 0C
+
+16  SALTO  (0x2051E)
+    Salta X 2, Z -5,5 (sons 0x421 e 0x422). A menos de 90 px joelhada (36), entre 90 e 100 voadora (38, grito 0x21D).
+    quadros vistos: 15; duracao mediana 6 quadros; animacoes: 04
+    vai para: 1A (7x)
+    codigo: 00 1A
+    sons: 421 422 21D
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +2.00, Z -5.50
+
+17  TOMA IMPULSO  (0x203F4)
+    Agacha (1A) e dispara a 7 px por quadro por 20 quadros (som 0x434).
+    quadros vistos: 7; duracao mediana 11 quadros; animacoes: 1A
+    vai para: 18 (2x)
+    codigo: 18
+    sons: 434
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +7.00
+
+18  DESLIZADA  (0x20442)
+    Desliza (1C). Se o alvo fica entre 90 e 110 px, solta o chute flamejante (1B, grito 0x22D); senao freia (19).
+    quadros vistos: 5; duracao mediana 10 quadros; animacoes: 1C
+    vai para: 1B (2x)
+    codigo: 1B 19
+    sons: 22D
+
+19  FREIA  (0x204D0)
+    Levanta da deslizada (1E).
+    codigo: 00
+
+1A  CHUTE NO AR  (0x2063A)
+    Ataque durante o salto; cai e volta a 00.
+    quadros vistos: 127; duracao mediana 66 quadros; animacoes: 38 36
+    vai para: 00 (5x), 01 (1x)
+    codigo: 00 1A
+    sons: 422 21D
+
+1B  CHUTE FLAMEJANTE  (0x20672)
+    Mortal com a perna em fogo (3C): vira de lado, sobe Z -3 e fica 28 quadros invencivel.
+    quadros vistos: 52; duracao mediana 79 quadros; animacoes: 3C
+    vai para: 00 (2x)
+    codigo: 00
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +0.50, Z -3.00
+
+1C  DESCE DO TRONO  (0x1FE38)
+    Pula para a arena (44) e comeca, 10 quadros invencivel.
+    quadros vistos: 105; duracao mediana 81 quadros; animacoes: 44
+    vai para: 00 (4x)
+    codigo: 00
+    sons: 421 422
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X -1.00, Z -7.00
+
+Taticas do estado 00 ($CE) vistas, em % do tempo: 0: 44%, 1: 1%, 2: 5%, 3: 17%, 4: 1%, 5: 10%, 7: 1%, 8: 17%, 9: 1%, A: 2%, B: 1%, C: 1%
+
+Parametros por nivel de IA: 0x1F710, 32 bytes por nivel, niveis 0 a 5 (ver ../../parametros.txt).
+
+Golpes (tabela 0x4940): animacao.quadro, deslocamento X, altura, dano
+    30.0: x   64  y   64  dano 4
+    30.1: x   72  y   56  dano 4
+    32.1: x   80  y   56  dano 8
+    34.0: x   60  y   16  dano 4
+    34.1: x   80  y   56  dano 12 derruba
+    34.2: x   56  y   88  dano 12 derruba
+    34.3: x   32  y  104  dano 12 derruba
+    36.0: x   40  y    1  dano 8
+    38.0: x   68  y   28  dano 12 derruba
+    3A.1: x   48  y   64  dano 4
+    3A.2: x   40  y   60  dano 4
+    3C.1: x   56  y   24  dano 4
+    3C.2: x  -32  y    8  dano 8
+    3C.3: x   72  y   24  dano 8
+    3C.4: x   88  y   60  dano 12 derruba
+    3C.5: x   48  y  104  dano 16 derruba
+    3E.2: x  -52  y   30  dano 12 derruba
+    3E.3: x  -56  y   56  dano 12 derruba
+    3E.4: x   48  y   88  dano 12 derruba
+    3E.5: x   68  y   56  dano 16 derruba
+    3E.6: x   60  y   24  dano 12 derruba

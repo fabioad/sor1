@@ -1,0 +1,952 @@
+{
+ "id": "14",
+ "nome": "Fog (motoqueiro)",
+ "tabela": "0x1C110",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x1C5CA",
+   "nome": "decide_e_anda",
+   "descricao": "Fog a pe. Soco curto (0A), soco duplo (17), golpe forte (18), agarra (0D). Ou esta na moto, se a entrada mandou.",
+   "quadros_vistos": 16069,
+   "duracao_mediana": 110,
+   "transicoes_vistas": {
+    "01": 131,
+    "17": 64,
+    "02": 49,
+    "0A": 47,
+    "04": 45,
+    "18": 17,
+    "0D": 17,
+    "22": 5,
+    "05": 5,
+    "06": 1
+   },
+   "transicoes_no_codigo": [
+    "22",
+    "06"
+   ],
+   "animacoes_vistas": [
+    "02",
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "20",
+    "0E"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=2",
+    "$d0=60"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "01",
+   "rom": "0x1CFEC",
+   "nome": "atingido",
+   "descricao": "Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 1675,
+   "duracao_mediana": 30,
+   "transicoes_vistas": {
+    "00": 59,
+    "02": 50,
+    "04": 44
+   },
+   "transicoes_no_codigo": [
+    "04"
+   ],
+   "animacoes_vistas": [
+    "12",
+    "10"
+   ],
+   "animacoes_no_codigo": [
+    "14"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x1CFF8",
+   "nome": "morto_voando",
+   "descricao": "Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 2743,
+   "duracao_mediana": 66,
+   "transicoes_vistas": {
+    "03": 124
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "14",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x0E692",
+   "nome": "morto_piscando",
+   "descricao": "Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.",
+   "quadros_vistos": 2474,
+   "duracao_mediana": 60,
+   "transicoes_vistas": {
+    "14": 8,
+    "00": 6,
+    "1F": 1,
+    "1B": 1,
+    "16": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "217"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x1D004",
+   "nome": "derrubado",
+   "descricao": "Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 3606,
+   "duracao_mediana": 95,
+   "transicoes_vistas": {
+    "00": 106,
+    "01": 3,
+    "0D": 2,
+    "22": 1,
+    "0A": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "14",
+    "18",
+    "16",
+    "2A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x0EBB0",
+   "nome": "agarrado_de_frente",
+   "descricao": "Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.",
+   "quadros_vistos": 22,
+   "duracao_mediana": 13,
+   "transicoes_vistas": {
+    "07": 3,
+    "04": 1,
+    "01": 1
+   },
+   "transicoes_no_codigo": [
+    "07"
+   ],
+   "animacoes_vistas": [
+    "0C"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x0EC54",
+   "nome": "agarrado_por_tras",
+   "descricao": "Igual a 05, com o jogador as costas (0E). Rotina comum.",
+   "quadros_vistos": 1,
+   "duracao_mediana": 2,
+   "transicoes_vistas": {
+    "08": 1
+   },
+   "transicoes_no_codigo": [
+    "08"
+   ],
+   "animacoes_vistas": [
+    "0E"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "07",
+   "rom": "0x0EC9E",
+   "nome": "arremessado_a",
+   "descricao": "Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.",
+   "quadros_vistos": 25,
+   "duracao_mediana": 23,
+   "transicoes_vistas": {
+    "04": 3
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "2A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x0ED46",
+   "nome": "arremessado_b",
+   "descricao": "Segunda forma do arremesso (por cima ou para tras). Rotina comum.",
+   "quadros_vistos": 12,
+   "duracao_mediana": 41,
+   "transicoes_vistas": {
+    "02": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "28"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "09",
+   "rom": "0x1C2EA",
+   "nome": "entrada",
+   "descricao": "Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00",
+    "20",
+    "0F",
+    "10",
+    "11",
+    "12",
+    "13",
+    "16"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00",
+    "30",
+    "20",
+    "22",
+    "1A",
+    "1C",
+    "1E"
+   ],
+   "sons": [],
+   "velocidades": [
+    "altura -24.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x0F03A",
+   "nome": "soco",
+   "descricao": "Soco (38). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 229,
+   "duracao_mediana": 15,
+   "transicoes_vistas": {
+    "00": 40,
+    "01": 5,
+    "04": 2,
+    "17": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "38"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x1CB80",
+   "nome": "moto_sai_da_tela",
+   "descricao": "De moto a 6 px por quadro. Ao sair 88 px da tela passa a frear (14). Som 0x214.",
+   "quadros_vistos": 42,
+   "duracao_mediana": 3,
+   "transicoes_vistas": {
+    "14": 42
+   },
+   "transicoes_no_codigo": [
+    "14",
+    "19"
+   ],
+   "animacoes_vistas": [
+    "30"
+   ],
+   "animacoes_no_codigo": [
+    "04"
+   ],
+   "sons": [
+    "214"
+   ],
+   "velocidades": [
+    "X +6.00",
+    "X +2.00",
+    "Z -3.00",
+    "altura -40.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x1D436",
+   "nome": "agarra_por_tras",
+   "descricao": "Segura e solta depois de $D0 quadros.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0D",
+   "rom": "0x1D436",
+   "nome": "agarra_de_frente",
+   "descricao": "Segura o jogador (0A) para o parceiro bater; se ele se solta ou o tempo acaba, recua (tatica 0B).",
+   "quadros_vistos": 288,
+   "duracao_mediana": 59,
+   "transicoes_vistas": {
+    "00": 17,
+    "17": 2
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "0A"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x1D0E8",
+   "nome": "moto_batendo",
+   "descricao": "A moto sem piloto (3E, 40, 42): cai, desliza e explode (objetos 38, som 0x219).",
+   "quadros_vistos": 1430,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "3E",
+    "42",
+    "40"
+   ],
+   "animacoes_no_codigo": [
+    "42",
+    "40"
+   ],
+   "sons": [
+    "219"
+   ],
+   "velocidades": [],
+   "tempos": [
+    "$d0=50",
+    "$d0=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "0F",
+   "rom": "0x0E63E",
+   "nome": "espera_parado",
+   "descricao": "Espera parado fora da acao (invisivel para a mira) ate o jogador chegar perto ou a camera alcancar; ai fica ativo.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x1D4C2",
+   "nome": "sentado_na_moto_parada",
+   "descricao": "Encostado (22). Quando o jogador chega a 96 px, salta (19).",
+   "quadros_vistos": 6381,
+   "duracao_mediana": 578,
+   "transicoes_vistas": {
+    "19": 11
+   },
+   "transicoes_no_codigo": [
+    "19"
+   ],
+   "animacoes_vistas": [
+    "22"
+   ],
+   "animacoes_no_codigo": [
+    "04"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "11",
+   "rom": "0x1D49A",
+   "nome": "torcida_a",
+   "descricao": "De bracos erguidos (1A) ate morrer o inimigo do lugar $F100.",
+   "quadros_vistos": 5625,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "1A"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x1D49A",
+   "nome": "torcida_b",
+   "descricao": "Agachado batendo (1C), mesma regra.",
+   "quadros_vistos": 5625,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "1C"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "13",
+   "rom": "0x1D49A",
+   "nome": "torcida_c",
+   "descricao": "Outra pose (1E), mesma regra.",
+   "quadros_vistos": 11250,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "1E"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "14",
+   "rom": "0x1CBDA",
+   "nome": "moto_freia",
+   "descricao": "Fora da tela: perde 0,25 px/quadro ate parar, espera 30 quadros.",
+   "quadros_vistos": 1337,
+   "duracao_mediana": 25,
+   "transicoes_vistas": {
+    "15": 160,
+    "02": 3
+   },
+   "transicoes_no_codigo": [
+    "15",
+    "19"
+   ],
+   "animacoes_vistas": [
+    "30"
+   ],
+   "animacoes_no_codigo": [
+    "04"
+   ],
+   "sons": [
+    "214"
+   ],
+   "velocidades": [
+    "X +2.00",
+    "Z -3.00",
+    "altura -40.00"
+   ],
+   "tempos": [
+    "$d0=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "15",
+   "rom": "0x1CC2C",
+   "nome": "moto_ataca",
+   "descricao": "Vira, mira a linha (Y) do jogador e acelera 1 px/quadro ate o limite $FF/16, que depende da dificuldade. Atropela quem estiver na frente (menos em VERY EASY). Se bate no cenario ou leva golpe, cai da moto.",
+   "quadros_vistos": 4564,
+   "duracao_mediana": 92,
+   "transicoes_vistas": {
+    "14": 68,
+    "0B": 42,
+    "02": 17,
+    "04": 6,
+    "01": 2,
+    "1B": 1
+   },
+   "transicoes_no_codigo": [
+    "0B",
+    "19"
+   ],
+   "animacoes_vistas": [
+    "30"
+   ],
+   "animacoes_no_codigo": [
+    "30",
+    "04"
+   ],
+   "sons": [
+    "214"
+   ],
+   "velocidades": [
+    "X +2.00",
+    "Z -3.00",
+    "altura -40.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "16",
+   "rom": "0x1D276",
+   "nome": "na_rampa_espera",
+   "descricao": "No fundo do cenario, espera o jogador a 96 px. A cada 50 quadros joga algo (1F); depois de $D2 vezes vai embora (23).",
+   "quadros_vistos": 9760,
+   "duracao_mediana": 52,
+   "transicoes_vistas": {
+    "1F": 87,
+    "23": 20
+   },
+   "transicoes_no_codigo": [
+    "1F",
+    "23"
+   ],
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "06",
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [
+    "Z +1.00"
+   ],
+   "tempos": [
+    "$d0=50",
+    "$d0=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "17",
+   "rom": "0x0F03A",
+   "nome": "soco_duplo",
+   "descricao": "Soco com giro (3A). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 519,
+   "duracao_mediana": 27,
+   "transicoes_vistas": {
+    "00": 54,
+    "04": 5,
+    "01": 5,
+    "02": 3
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "3A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "18",
+   "rom": "0x0F03A",
+   "nome": "golpe_forte",
+   "descricao": "Golpe de cima (3C). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 201,
+   "duracao_mediana": 45,
+   "transicoes_vistas": {
+    "00": 8,
+    "04": 5,
+    "01": 4
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "3C"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "19",
+   "rom": "0x1D206",
+   "nome": "salta_da_moto",
+   "descricao": "Pulo mortal ao largar a moto (04): X 2, Z -3; cai em pe e vai para 00.",
+   "quadros_vistos": 351,
+   "duracao_mediana": 52,
+   "transicoes_vistas": {
+    "00": 22,
+    "01": 1
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "04"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1A",
+   "rom": "0x1CCEE",
+   "nome": "moto_passa_e_salta",
+   "descricao": "Entra de moto e, com a tela entre 80 e 240, pula fora (19) deixando a moto ir.",
+   "quadros_vistos": 67,
+   "duracao_mediana": 17,
+   "transicoes_vistas": {
+    "19": 12
+   },
+   "transicoes_no_codigo": [
+    "19"
+   ],
+   "animacoes_vistas": [
+    "30"
+   ],
+   "animacoes_no_codigo": [
+    "04"
+   ],
+   "sons": [
+    "214"
+   ],
+   "velocidades": [
+    "X +2.00",
+    "Z -3.00",
+    "altura -40.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1B",
+   "rom": "0x1CD88",
+   "nome": "moto_com_granada",
+   "descricao": "Atravessa a tela; ao entrar nela tira a granada (sons 0x220, 0x43D) e a solta: vira o objeto 46 com velocidade X 2, Z -4.",
+   "quadros_vistos": 39,
+   "duracao_mediana": 7,
+   "transicoes_vistas": {
+    "1C": 18
+   },
+   "transicoes_no_codigo": [
+    "19",
+    "1C"
+   ],
+   "animacoes_vistas": [
+    "36"
+   ],
+   "animacoes_no_codigo": [
+    "04",
+    "44"
+   ],
+   "sons": [
+    "214",
+    "220",
+    "43D"
+   ],
+   "velocidades": [
+    "X +2.00",
+    "Z -3.00",
+    "altura -40.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1C",
+   "rom": "0x1CE98",
+   "nome": "moto_atravessa",
+   "descricao": "Depois de jogar a granada segue ate sair da tela e apaga piloto e moto.",
+   "quadros_vistos": 311,
+   "duracao_mediana": 52,
+   "transicoes_vistas": {
+    "1B": 2,
+    "04": 2,
+    "14": 1
+   },
+   "transicoes_no_codigo": [
+    "19"
+   ],
+   "animacoes_vistas": [
+    "44"
+   ],
+   "animacoes_no_codigo": [
+    "04"
+   ],
+   "sons": [
+    "214"
+   ],
+   "velocidades": [
+    "X +2.00",
+    "Z -3.00",
+    "altura -40.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1D",
+   "rom": "0x1CEE0",
+   "nome": "moto_no_ar",
+   "descricao": "Salta com a moto (32), com gravidade 0,25.",
+   "quadros_vistos": 366,
+   "duracao_mediana": 48,
+   "transicoes_vistas": {
+    "1E": 23
+   },
+   "transicoes_no_codigo": [
+    "1E"
+   ],
+   "animacoes_vistas": [
+    "32"
+   ],
+   "animacoes_no_codigo": [
+    "30"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=2"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "1E",
+   "rom": "0x1CF2E",
+   "nome": "moto_aterrissa",
+   "descricao": "Amortece a queda em 4 passos (30, 34, 30, 32) e segue.",
+   "quadros_vistos": 159,
+   "duracao_mediana": 23,
+   "transicoes_vistas": {
+    "1B": 1,
+    "01": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "30",
+    "34",
+    "32"
+   ],
+   "animacoes_no_codigo": [
+    "34",
+    "30",
+    "32"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=5",
+    "$d0=2"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "1F",
+   "rom": "0x1D30E",
+   "nome": "joga_do_fundo",
+   "descricao": "Do fundo do cenario, joga um objeto (06).",
+   "quadros_vistos": 1710,
+   "duracao_mediana": 58,
+   "transicoes_vistas": {
+    "16": 88
+   },
+   "transicoes_no_codigo": [
+    "16"
+   ],
+   "animacoes_vistas": [
+    "06"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "20",
+   "rom": "0x1CA04",
+   "nome": "monta_na_moto",
+   "descricao": "Cria a moto como segundo objeto e escolhe 0B, 1A, 1B ou 1D.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0B",
+    "1A",
+    "1B",
+    "1D"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "30",
+    "36",
+    "32"
+   ],
+   "sons": [
+    "214"
+   ],
+   "velocidades": [
+    "altura -96.00",
+    "Z -4.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "21",
+   "rom": "0x1CB72",
+   "nome": "moto_acoplada",
+   "descricao": "Objeto da moto: fica apagado enquanto o piloto a desenha.",
+   "quadros_vistos": 6897,
+   "duracao_mediana": 85,
+   "transicoes_vistas": {
+    "0E": 43
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "3E"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "22",
+   "rom": "0x1D52A",
+   "nome": "pega_ou_chuta",
+   "descricao": "Agacha (20) para pegar a arma do chao.",
+   "quadros_vistos": 43,
+   "duracao_mediana": 26,
+   "transicoes_vistas": {
+    "00": 5,
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "20"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "23",
+   "rom": "0x1D2EE",
+   "nome": "cai_do_fundo",
+   "descricao": "Pula para fora do cenario e apaga.",
+   "quadros_vistos": 202,
+   "duracao_mediana": 31,
+   "transicoes_vistas": {
+    "16": 3,
+    "00": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

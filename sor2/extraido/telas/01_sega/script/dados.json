@@ -1,0 +1,110 @@
+{
+ "arte": [
+  {
+   "rom": "0x3A4A8",
+   "fim": "0x3AAC8",
+   "comprimido": 1568,
+   "tamanho": 1568,
+   "destino_vram": "0x0020",
+   "formato": "sem compressao"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x3AAC8",
+   "largura": 12,
+   "altura": 4,
+   "destino_vram": "0xC61C",
+   "formato": "word por bloco"
+  }
+ ],
+ "textos": [
+  {
+   "rom": "0x059A8",
+   "vram": "0xC484",
+   "coluna": 2,
+   "linha": 9,
+   "texto": "THIS CARTRIDGE HAS BEEN DEVELOPED FOR"
+  },
+  {
+   "rom": "0x059D2",
+   "vram": "0xC584",
+   "coluna": 2,
+   "linha": 11,
+   "texto": "USE IN NORTH AND SOUTH AMERICA."
+  },
+  {
+   "rom": "0x059F6",
+   "vram": "0xC684",
+   "coluna": 2,
+   "linha": 13,
+   "texto": "IT CANNOT BE USED WITH HARDWARE UNITS"
+  },
+  {
+   "rom": "0x05A20",
+   "vram": "0xC784",
+   "coluna": 2,
+   "linha": 15,
+   "texto": "FOR SALE OUTSIDE THESE AREAS."
+  }
+ ],
+ "paletas": [
+  {
+   "rom": "0x0A5E0",
+   "primeira_cor": 0,
+   "cores": [
+    "0000",
+    "0EEE",
+    "0222",
+    "06AE",
+    "026A",
+    "0026",
+    "002E",
+    "0008",
+    "0EAA",
+    "0C66",
+    "0842",
+    "0AAA",
+    "0666",
+    "00EE",
+    "008E",
+    "0000",
+    "0000",
+    "0220",
+    "0440",
+    "0660",
+    "0680",
+    "06C0",
+    "0002",
+    "0006",
+    "004A",
+    "006C",
+    "04AE",
+    "0224",
+    "0246",
+    "0222",
+    "0244",
+    "0466"
+   ]
+  },
+  {
+   "rom": "0x05848",
+   "primeira_cor": 0,
+   "cores": [
+    "0000",
+    "0EEE",
+    "0EC0",
+    "0EA0",
+    "0E80",
+    "0E60",
+    "0E40",
+    "0E20",
+    "0E00",
+    "0C00",
+    "0A00",
+    "0800",
+    "0600"
+   ]
+  }
+ ]
+}

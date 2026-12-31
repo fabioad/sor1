@@ -1,0 +1,2607 @@
+{
+ "personagem": "Skate",
+ "tipo": "06",
+ "animacoes": [
+  {
+   "animacao": "00",
+   "nome": "parado",
+   "rom": "0x0FB732",
+   "estados": [
+    "00",
+    "01",
+    "04",
+    "05",
+    "06",
+    "09",
+    "0A",
+    "0B",
+    "0C",
+    "0D",
+    "0E",
+    "0F",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18"
+   ],
+   "quadros": [
+    {
+     "mapa": "0DFEAE",
+     "dur": 4,
+     "dma": "0E6CCC",
+     "bytes": 896,
+     "golpe": []
+    },
+    {
+     "mapa": "0DFECC",
+     "dur": 6,
+     "dma": "0E704C",
+     "bytes": 960,
+     "golpe": []
+    },
+    {
+     "mapa": "0DFEFC",
+     "dur": 10,
+     "dma": "0E740C",
+     "bytes": 992,
+     "golpe": []
+    },
+    {
+     "mapa": "0DFECC",
+     "dur": 6,
+     "dma": "0E704C",
+     "bytes": 960,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "02",
+   "nome": "andando",
+   "rom": "0x0FB764",
+   "estados": [
+    "00"
+   ],
+   "quadros": [
+    {
+     "mapa": "0DFF38",
+     "dur": 4,
+     "dma": "0E77EC",
+     "bytes": 864,
+     "golpe": []
+    },
+    {
+     "mapa": "0DFF50",
+     "dur": 5,
+     "dma": "0E7B4C",
+     "bytes": 992,
+     "golpe": []
+    },
+    {
+     "mapa": "0DFF7A",
+     "dur": 13,
+     "dma": "0E7F2C",
+     "bytes": 1056,
+     "golpe": []
+    },
+    {
+     "mapa": "0DFFB6",
+     "dur": 4,
+     "dma": "0E834C",
+     "bytes": 1024,
+     "golpe": []
+    },
+    {
+     "mapa": "0DFFD4",
+     "dur": 5,
+     "dma": "0E874C",
+     "bytes": 1024,
+     "golpe": []
+    },
+    {
+     "mapa": "0DFFF8",
+     "dur": 12,
+     "dma": "0E8B4C",
+     "bytes": 1152,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "04",
+   "nome": "pulo_vertical",
+   "rom": "0x0FB7AE",
+   "estados": [
+    "00",
+    "0B"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0034",
+     "dur": 4,
+     "dma": "0E8FCC",
+     "bytes": 736,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0052",
+     "dur": 15,
+     "dma": "0E92AC",
+     "bytes": 992,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0076",
+     "dur": 3,
+     "dma": "0E968C",
+     "bytes": 768,
+     "golpe": []
+    },
+    {
+     "mapa": "0E073C",
+     "dur": 3,
+     "dma": "0F004C",
+     "bytes": 512,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0754",
+     "dur": 3,
+     "dma": "0F024C",
+     "bytes": 512,
+     "golpe": []
+    },
+    {
+     "mapa": "0E076C",
+     "dur": 3,
+     "dma": "0F044C",
+     "bytes": 512,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0784",
+     "dur": 3,
+     "dma": "0F064C",
+     "bytes": 512,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0748",
+     "dur": 3,
+     "dma": "0F004C",
+     "bytes": 512,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0760",
+     "dur": 3,
+     "dma": "0F024C",
+     "bytes": 512,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0778",
+     "dur": 3,
+     "dma": "0F044C",
+     "bytes": 512,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0790",
+     "dur": 3,
+     "dma": "0F064C",
+     "bytes": 512,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0076",
+     "dur": 30,
+     "dma": "0E968C",
+     "bytes": 768,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "06",
+   "nome": "giro_por_cima",
+   "rom": "0x0FB840",
+   "estados": [
+    "0C",
+    "0D",
+    "10"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E009A",
+     "dur": 4,
+     "dma": "0E998C",
+     "bytes": 800,
+     "golpe": []
+    },
+    {
+     "mapa": "0E00EE",
+     "dur": 6,
+     "dma": "0E9CAC",
+     "bytes": 864,
+     "golpe": []
+    },
+    {
+     "mapa": "0E015A",
+     "dur": 8,
+     "dma": "0EA00C",
+     "bytes": 896,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0124",
+     "dur": 6,
+     "dma": "0E9CAC",
+     "bytes": 864,
+     "golpe": []
+    },
+    {
+     "mapa": "0E00C4",
+     "dur": 4,
+     "dma": "0E998C",
+     "bytes": 800,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "08",
+   "nome": "agarrando",
+   "rom": "0x0FB87E",
+   "estados": [
+    "0A",
+    "0C",
+    "10"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0196",
+     "dur": 12,
+     "dma": "0EA38C",
+     "bytes": 832,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "0A",
+   "nome": "segurando",
+   "rom": "0x0FB88C",
+   "estados": [
+    "0D"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E01C0",
+     "dur": 12,
+     "dma": "0EA6CC",
+     "bytes": 832,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "0C",
+   "nome": "agarrado_dano",
+   "rom": "0x0FB89A",
+   "estados": [
+    "01",
+    "05"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E01EA",
+     "dur": 12,
+     "dma": "0EAA0C",
+     "bytes": 800,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "0E",
+   "nome": "agarrado_erguido",
+   "rom": "0x0FB8A8",
+   "estados": [
+    "06"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0214",
+     "dur": 12,
+     "dma": "0EAD2C",
+     "bytes": 704,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "10",
+   "nome": "dano_1",
+   "rom": "0x0FB8B6",
+   "estados": [
+    "01"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0232",
+     "dur": 3,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    },
+    {
+     "mapa": "0E025C",
+     "dur": 3,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0232",
+     "dur": 3,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    },
+    {
+     "mapa": "0E025C",
+     "dur": 3,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "12",
+   "nome": "dano_2",
+   "rom": "0x0FB8E8",
+   "estados": [
+    "01"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E02B0",
+     "dur": 3,
+     "dma": "0EB2AC",
+     "bytes": 1024,
+     "golpe": []
+    },
+    {
+     "mapa": "0E02EC",
+     "dur": 3,
+     "dma": "0EB2AC",
+     "bytes": 1024,
+     "golpe": []
+    },
+    {
+     "mapa": "0E02B0",
+     "dur": 3,
+     "dma": "0EB2AC",
+     "bytes": 1024,
+     "golpe": []
+    },
+    {
+     "mapa": "0E02EC",
+     "dur": 3,
+     "dma": "0EB2AC",
+     "bytes": 1024,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "14",
+   "nome": "queda",
+   "rom": "0x0FB91A",
+   "estados": [
+    "04"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0328",
+     "dur": 12,
+     "dma": "0EB6AC",
+     "bytes": 1184,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "16",
+   "nome": "caido",
+   "rom": "0x0FB928",
+   "estados": [
+    "02",
+    "04"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E03A0",
+     "dur": 40,
+     "dma": "0EBB4C",
+     "bytes": 672,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "18",
+   "nome": "levantando",
+   "rom": "0x0FB936",
+   "estados": [
+    "04"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E03BE",
+     "dur": 8,
+     "dma": "0EBDEC",
+     "bytes": 768,
+     "golpe": []
+    },
+    {
+     "mapa": "0E03A0",
+     "dur": 8,
+     "dma": "0EBB4C",
+     "bytes": 672,
+     "golpe": []
+    },
+    {
+     "mapa": "0E03BE",
+     "dur": 10,
+     "dma": "0EBDEC",
+     "bytes": 768,
+     "golpe": []
+    },
+    {
+     "mapa": "0E03E2",
+     "dur": 10,
+     "dma": "0EC0EC",
+     "bytes": 672,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "1A",
+   "nome": "eletrocutado",
+   "rom": "0x0FB968",
+   "estados": [
+    "04"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0406",
+     "dur": 4,
+     "dma": "0EC38C",
+     "bytes": 1504,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0328",
+     "dur": 4,
+     "dma": "0EB6AC",
+     "bytes": 1184,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "1C",
+   "nome": "apoiado_no_chao",
+   "rom": "0x0FB982",
+   "estados": [
+    "00",
+    "15"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E03E2",
+     "dur": 12,
+     "dma": "0EC0EC",
+     "bytes": 672,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "1E",
+   "nome": "agachado",
+   "rom": "0x0FB990",
+   "estados": [
+    "0B",
+    "18"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0034",
+     "dur": 2,
+     "dma": "0E8FCC",
+     "bytes": 736,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "20",
+   "nome": "agachado_pegar",
+   "rom": "0x0FB990",
+   "estados": [
+    "0B"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0034",
+     "dur": 2,
+     "dma": "0E8FCC",
+     "bytes": 736,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "22",
+   "nome": "no_ar",
+   "rom": "0x0FB99E",
+   "estados": [
+    "18"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0076",
+     "dur": 40,
+     "dma": "0E968C",
+     "bytes": 768,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "24",
+   "nome": "arremessado_a",
+   "rom": "0x0FB9AC",
+   "estados": [
+    "04",
+    "07"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0232",
+     "dur": 16,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0232",
+     "dur": 4,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0364",
+     "dur": 6,
+     "dma": "0EB6AC",
+     "bytes": 1184,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0286",
+     "dur": 20,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0286",
+     "dur": 99,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "26",
+   "nome": "arremessado_b",
+   "rom": "0x0FB9EA",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "0E0232",
+     "dur": 16,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0232",
+     "dur": 4,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0232",
+     "dur": 6,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0328",
+     "dur": 3,
+     "dma": "0EB6AC",
+     "bytes": 1184,
+     "golpe": []
+    },
+    {
+     "mapa": "0E03A0",
+     "dur": 99,
+     "dma": "0EBB4C",
+     "bytes": 672,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "28",
+   "nome": "arremessado_c",
+   "rom": "0x0FBA28",
+   "estados": [
+    "04",
+    "08"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0232",
+     "dur": 16,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0232",
+     "dur": 4,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0286",
+     "dur": 20,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0286",
+     "dur": 99,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "2A",
+   "nome": "arremessado_d",
+   "rom": "0x0FBA5A",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "0E02B0",
+     "dur": 16,
+     "dma": "0EB2AC",
+     "bytes": 1024,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0328",
+     "dur": 8,
+     "dma": "0EB6AC",
+     "bytes": 1184,
+     "golpe": []
+    },
+    {
+     "mapa": "0E03A0",
+     "dur": 99,
+     "dma": "0EBB4C",
+     "bytes": 672,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "2C",
+   "nome": "arremessado_e",
+   "rom": "0x0FBA80",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "0E0364",
+     "dur": 10,
+     "dma": "0EB6AC",
+     "bytes": 1184,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0232",
+     "dur": 99,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "2E",
+   "nome": "arremessado_f",
+   "rom": "0x0FBA9A",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "0E0232",
+     "dur": 99,
+     "dma": "0EAFEC",
+     "bytes": 704,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "30",
+   "nome": "arremesso_para_tras",
+   "rom": "0x0FBAA8",
+   "estados": [
+    "0C"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0B56",
+     "dur": 6,
+     "dma": "0F4F8C",
+     "bytes": 832,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0B7A",
+     "dur": 12,
+     "dma": "0F52CC",
+     "bytes": 832,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0BA4",
+     "dur": 4,
+     "dma": "0F560C",
+     "bytes": 672,
+     "golpe": [
+      {
+       "alcance": 40,
+       "altura": 40,
+       "dano": 16,
+       "derruba": false,
+       "som": "202"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0BC2",
+     "dur": 2,
+     "dma": "0F58AC",
+     "bytes": 672,
+     "golpe": [
+      {
+       "alcance": 52,
+       "altura": 64,
+       "dano": 24,
+       "derruba": true,
+       "som": "203"
+      }
+     ]
+    },
+    {
+     "mapa": "0E06C4",
+     "dur": 4,
+     "dma": "0EF8EC",
+     "bytes": 864,
+     "golpe": []
+    },
+    {
+     "mapa": "0E06FA",
+     "dur": 4,
+     "dma": "0EFC4C",
+     "bytes": 1024,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0034",
+     "dur": 4,
+     "dma": "0E8FCC",
+     "bytes": 736,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "32",
+   "nome": "arremesso_com_giro",
+   "rom": "0x0FBAFE",
+   "estados": [
+    "0D",
+    "0F"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E07B4",
+     "dur": 2,
+     "dma": "0F0AAC",
+     "bytes": 800,
+     "golpe": []
+    },
+    {
+     "mapa": "0E07D8",
+     "dur": 2,
+     "dma": "0F0DCC",
+     "bytes": 768,
+     "golpe": []
+    },
+    {
+     "mapa": "0E07FC",
+     "dur": 6,
+     "dma": "0F10CC",
+     "bytes": 736,
+     "golpe": [
+      {
+       "alcance": 16,
+       "altura": 24,
+       "dano": 16,
+       "derruba": false,
+       "som": "201"
+      }
+     ]
+    },
+    {
+     "mapa": "0E081A",
+     "dur": 2,
+     "dma": "0F13AC",
+     "bytes": 672,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0844",
+     "dur": 2,
+     "dma": "0F164C",
+     "bytes": 832,
+     "golpe": []
+    },
+    {
+     "mapa": "0E086E",
+     "dur": 6,
+     "dma": "0F198C",
+     "bytes": 800,
+     "golpe": [
+      {
+       "alcance": 16,
+       "altura": 24,
+       "dano": 4,
+       "derruba": false,
+       "som": "21B"
+      }
+     ]
+    },
+    {
+     "mapa": "0E07B4",
+     "dur": 2,
+     "dma": "0F0AAC",
+     "bytes": 800,
+     "golpe": []
+    },
+    {
+     "mapa": "0E07D8",
+     "dur": 2,
+     "dma": "0F0DCC",
+     "bytes": 768,
+     "golpe": []
+    },
+    {
+     "mapa": "0E07FC",
+     "dur": 6,
+     "dma": "0F10CC",
+     "bytes": 736,
+     "golpe": [
+      {
+       "alcance": 16,
+       "altura": 24,
+       "dano": 4,
+       "derruba": false,
+       "som": "21B"
+      }
+     ]
+    },
+    {
+     "mapa": "0E081A",
+     "dur": 2,
+     "dma": "0F13AC",
+     "bytes": 672,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0844",
+     "dur": 2,
+     "dma": "0F164C",
+     "bytes": 832,
+     "golpe": []
+    },
+    {
+     "mapa": "0E086E",
+     "dur": 6,
+     "dma": "0F198C",
+     "bytes": 800,
+     "golpe": [
+      {
+       "alcance": 16,
+       "altura": 24,
+       "dano": 4,
+       "derruba": false,
+       "som": "21B"
+      }
+     ]
+    },
+    {
+     "mapa": "0E07B4",
+     "dur": 2,
+     "dma": "0F0AAC",
+     "bytes": 800,
+     "golpe": []
+    },
+    {
+     "mapa": "0E07D8",
+     "dur": 2,
+     "dma": "0F0DCC",
+     "bytes": 768,
+     "golpe": []
+    },
+    {
+     "mapa": "0E07FC",
+     "dur": 6,
+     "dma": "0F10CC",
+     "bytes": 736,
+     "golpe": [
+      {
+       "alcance": 16,
+       "altura": 24,
+       "dano": 4,
+       "derruba": false,
+       "som": "21B"
+      }
+     ]
+    },
+    {
+     "mapa": "0E081A",
+     "dur": 2,
+     "dma": "0F13AC",
+     "bytes": 672,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0844",
+     "dur": 2,
+     "dma": "0F164C",
+     "bytes": 832,
+     "golpe": []
+    },
+    {
+     "mapa": "0E086E",
+     "dur": 6,
+     "dma": "0F198C",
+     "bytes": 800,
+     "golpe": [
+      {
+       "alcance": 16,
+       "altura": 24,
+       "dano": 16,
+       "derruba": true,
+       "som": "21A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "animacao": "34",
+   "nome": "golpe_aereo_neutro",
+   "rom": "0x0FBBD8",
+   "estados": [
+    "0B"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0442",
+     "dur": 4,
+     "dma": "0EC96C",
+     "bytes": 928,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0472",
+     "dur": 15,
+     "dma": "0ECD0C",
+     "bytes": 864,
+     "golpe": [
+      {
+       "alcance": 48,
+       "altura": 32,
+       "dano": 24,
+       "derruba": true,
+       "som": "425"
+      }
+     ]
+    },
+    {
+     "mapa": "0E04A2",
+     "dur": 4,
+     "dma": "0ED06C",
+     "bytes": 896,
+     "golpe": []
+    },
+    {
+     "mapa": "0E04CC",
+     "dur": 4,
+     "dma": "0ED3EC",
+     "bytes": 864,
+     "golpe": []
+    },
+    {
+     "mapa": "0E04F6",
+     "dur": 40,
+     "dma": "0ED74C",
+     "bytes": 992,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "36",
+   "nome": "voadora",
+   "rom": "0x0FBC16",
+   "estados": [
+    "0B"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0442",
+     "dur": 4,
+     "dma": "0EC96C",
+     "bytes": 928,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0BF2",
+     "dur": 40,
+     "dma": "0F5B4C",
+     "bytes": 1120,
+     "golpe": [
+      {
+       "alcance": 52,
+       "altura": 32,
+       "dano": 16,
+       "derruba": true,
+       "som": "202"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "animacao": "38",
+   "nome": "golpe_aereo_para_baixo",
+   "rom": "0x0FBC30",
+   "estados": [
+    "0B"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0E8C",
+     "dur": 40,
+     "dma": "0F87CC",
+     "bytes": 928,
+     "golpe": [
+      {
+       "alcance": 0,
+       "altura": 1,
+       "dano": 24,
+       "derruba": false,
+       "som": "204"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "animacao": "3A",
+   "nome": "combo_1",
+   "rom": "0x0FBC3E",
+   "estados": [
+    "09"
+   ],
+   "quadros": [
+    {
+     "mapa": "0DFEAE",
+     "dur": 3,
+     "dma": "0E6CCC",
+     "bytes": 896,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0526",
+     "dur": 2,
+     "dma": "0EDB2C",
+     "bytes": 896,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0556",
+     "dur": 3,
+     "dma": "0EDEAC",
+     "bytes": 1152,
+     "golpe": [
+      {
+       "alcance": 38,
+       "altura": 48,
+       "dano": 4,
+       "derruba": false,
+       "som": "21B"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0526",
+     "dur": 4,
+     "dma": "0EDB2C",
+     "bytes": 896,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "3C",
+   "nome": "combo_2",
+   "rom": "0x0FBC70",
+   "estados": [
+    "09"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0598",
+     "dur": 8,
+     "dma": "0EE32C",
+     "bytes": 960,
+     "golpe": []
+    },
+    {
+     "mapa": "0E05C2",
+     "dur": 3,
+     "dma": "0EE6EC",
+     "bytes": 1024,
+     "golpe": [
+      {
+       "alcance": 40,
+       "altura": 36,
+       "dano": 4,
+       "derruba": false,
+       "som": "201"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0598",
+     "dur": 2,
+     "dma": "0EE32C",
+     "bytes": 960,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0034",
+     "dur": 4,
+     "dma": "0E8FCC",
+     "bytes": 736,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "3E",
+   "nome": "combo_3",
+   "rom": "0x0FBCA2",
+   "estados": [
+    "09"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E05FE",
+     "dur": 4,
+     "dma": "0EEAEC",
+     "bytes": 1152,
+     "golpe": [
+      {
+       "alcance": -40,
+       "altura": 28,
+       "dano": 8,
+       "derruba": false,
+       "som": "201"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0646",
+     "dur": 8,
+     "dma": "0EEF6C",
+     "bytes": 1248,
+     "golpe": [
+      {
+       "alcance": 52,
+       "altura": 36,
+       "dano": 16,
+       "derruba": true,
+       "som": "202"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0688",
+     "dur": 4,
+     "dma": "0EF44C",
+     "bytes": 1184,
+     "golpe": [
+      {
+       "alcance": 28,
+       "altura": 48,
+       "dano": 16,
+       "derruba": true,
+       "som": "203"
+      }
+     ]
+    },
+    {
+     "mapa": "0E06C4",
+     "dur": 6,
+     "dma": "0EF8EC",
+     "bytes": 864,
+     "golpe": []
+    },
+    {
+     "mapa": "0E06FA",
+     "dur": 4,
+     "dma": "0EFC4C",
+     "bytes": 1024,
+     "golpe": []
+    },
+    {
+     "mapa": "0E04F6",
+     "dur": 3,
+     "dma": "0ED74C",
+     "bytes": 992,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0034",
+     "dur": 2,
+     "dma": "0E8FCC",
+     "bytes": 736,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "40",
+   "nome": "combo_final",
+   "rom": "0x0FBCA2",
+   "estados": [
+    "09"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E05FE",
+     "dur": 4,
+     "dma": "0EEAEC",
+     "bytes": 1152,
+     "golpe": [
+      {
+       "alcance": -40,
+       "altura": 28,
+       "dano": 8,
+       "derruba": false,
+       "som": "201"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0646",
+     "dur": 8,
+     "dma": "0EEF6C",
+     "bytes": 1248,
+     "golpe": [
+      {
+       "alcance": 52,
+       "altura": 36,
+       "dano": 16,
+       "derruba": true,
+       "som": "202"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0688",
+     "dur": 4,
+     "dma": "0EF44C",
+     "bytes": 1184,
+     "golpe": [
+      {
+       "alcance": 28,
+       "altura": 48,
+       "dano": 16,
+       "derruba": true,
+       "som": "203"
+      }
+     ]
+    },
+    {
+     "mapa": "0E06C4",
+     "dur": 6,
+     "dma": "0EF8EC",
+     "bytes": 864,
+     "golpe": []
+    },
+    {
+     "mapa": "0E06FA",
+     "dur": 4,
+     "dma": "0EFC4C",
+     "bytes": 1024,
+     "golpe": []
+    },
+    {
+     "mapa": "0E04F6",
+     "dur": 3,
+     "dma": "0ED74C",
+     "bytes": 992,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0034",
+     "dur": 2,
+     "dma": "0E8FCC",
+     "bytes": 736,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "42",
+   "nome": "golpe_agarrado_preparo",
+   "rom": "0x0FBCF8",
+   "estados": [
+    "0A"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E089E",
+     "dur": 8,
+     "dma": "0F1CAC",
+     "bytes": 960,
+     "golpe": []
+    },
+    {
+     "mapa": "0E08DA",
+     "dur": 6,
+     "dma": "0F206C",
+     "bytes": 704,
+     "golpe": [
+      {
+       "alcance": 24,
+       "altura": 48,
+       "dano": 6,
+       "derruba": false,
+       "som": "201"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "animacao": "44",
+   "nome": "golpe_agarrado",
+   "rom": "0x0FBD12",
+   "estados": [
+    "0A"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E090A",
+     "dur": 10,
+     "dma": "0F232C",
+     "bytes": 1120,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0934",
+     "dur": 14,
+     "dma": "0F278C",
+     "bytes": 1120,
+     "golpe": [
+      {
+       "alcance": 32,
+       "altura": 56,
+       "dano": 16,
+       "derruba": true,
+       "som": "203"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "animacao": "46",
+   "nome": "especial_defensivo",
+   "rom": "0x0FBD2C",
+   "estados": [
+    "0C",
+    "0D",
+    "11"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E03E2",
+     "dur": 4,
+     "dma": "0EC0EC",
+     "bytes": 672,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0CA6",
+     "dur": 4,
+     "dma": "0F696C",
+     "bytes": 864,
+     "golpe": [
+      {
+       "alcance": 8,
+       "altura": 48,
+       "dano": 16,
+       "derruba": true,
+       "som": "203"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0CDC",
+     "dur": 4,
+     "dma": "0F6CCC",
+     "bytes": 992,
+     "golpe": [
+      {
+       "alcance": -36,
+       "altura": 16,
+       "dano": 16,
+       "derruba": true,
+       "som": "203"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0D0C",
+     "dur": 4,
+     "dma": "0F70AC",
+     "bytes": 1088,
+     "golpe": [
+      {
+       "alcance": 8,
+       "altura": 12,
+       "dano": 16,
+       "derruba": true,
+       "som": "203"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0D54",
+     "dur": 4,
+     "dma": "0F74EC",
+     "bytes": 1152,
+     "golpe": [
+      {
+       "alcance": 44,
+       "altura": 24,
+       "dano": 16,
+       "derruba": true,
+       "som": "203"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0CA6",
+     "dur": 4,
+     "dma": "0F696C",
+     "bytes": 864,
+     "golpe": [
+      {
+       "alcance": 8,
+       "altura": 48,
+       "dano": 16,
+       "derruba": true,
+       "som": "203"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0CDC",
+     "dur": 4,
+     "dma": "0F6CCC",
+     "bytes": 992,
+     "golpe": [
+      {
+       "alcance": -36,
+       "altura": 16,
+       "dano": 16,
+       "derruba": true,
+       "som": "203"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0D0C",
+     "dur": 4,
+     "dma": "0F70AC",
+     "bytes": 1088,
+     "golpe": [
+      {
+       "alcance": 8,
+       "altura": 12,
+       "dano": 16,
+       "derruba": true,
+       "som": "203"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0D54",
+     "dur": 4,
+     "dma": "0F74EC",
+     "bytes": 1152,
+     "golpe": [
+      {
+       "alcance": 44,
+       "altura": 24,
+       "dano": 16,
+       "derruba": true,
+       "som": "203"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "animacao": "48",
+   "nome": "golpe_de_avanco",
+   "rom": "0x0FBD9A",
+   "estados": [
+    "00",
+    "12"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0A8A",
+     "dur": 4,
+     "dma": "0F426C",
+     "bytes": 864,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0ABA",
+     "dur": 10,
+     "dma": "0F45CC",
+     "bytes": 672,
+     "golpe": [
+      {
+       "alcance": 28,
+       "altura": 52,
+       "dano": 40,
+       "derruba": true,
+       "som": "201"
+      }
+     ]
+    },
+    {
+     "mapa": "0E073C",
+     "dur": 2,
+     "dma": "0F004C",
+     "bytes": 512,
+     "golpe": [
+      {
+       "alcance": 16,
+       "altura": 32,
+       "dano": 24,
+       "derruba": true,
+       "som": "202"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0754",
+     "dur": 2,
+     "dma": "0F024C",
+     "bytes": 512,
+     "golpe": [
+      {
+       "alcance": 16,
+       "altura": 32,
+       "dano": 24,
+       "derruba": true,
+       "som": "201"
+      }
+     ]
+    },
+    {
+     "mapa": "0E076C",
+     "dur": 2,
+     "dma": "0F044C",
+     "bytes": 512,
+     "golpe": [
+      {
+       "alcance": 16,
+       "altura": 32,
+       "dano": 24,
+       "derruba": true,
+       "som": "202"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0784",
+     "dur": 2,
+     "dma": "0F064C",
+     "bytes": 512,
+     "golpe": [
+      {
+       "alcance": 16,
+       "altura": 32,
+       "dano": 24,
+       "derruba": true,
+       "som": "201"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0748",
+     "dur": 3,
+     "dma": "0F004C",
+     "bytes": 512,
+     "golpe": [
+      {
+       "alcance": 16,
+       "altura": 32,
+       "dano": 24,
+       "derruba": true,
+       "som": "202"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0760",
+     "dur": 3,
+     "dma": "0F024C",
+     "bytes": 512,
+     "golpe": [
+      {
+       "alcance": 16,
+       "altura": 32,
+       "dano": 24,
+       "derruba": true,
+       "som": "203"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0778",
+     "dur": 3,
+     "dma": "0F044C",
+     "bytes": 512,
+     "golpe": [
+      {
+       "alcance": 16,
+       "altura": 32,
+       "dano": 24,
+       "derruba": true,
+       "som": "201"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0790",
+     "dur": 3,
+     "dma": "0F064C",
+     "bytes": 512,
+     "golpe": [
+      {
+       "alcance": 16,
+       "altura": 32,
+       "dano": 24,
+       "derruba": true,
+       "som": "203"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0034",
+     "dur": 8,
+     "dma": "0E8FCC",
+     "bytes": 736,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "4A",
+   "nome": "especial_ofensivo",
+   "rom": "0x0FBE20",
+   "estados": [
+    "0C",
+    "13"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0034",
+     "dur": 8,
+     "dma": "0E8FCC",
+     "bytes": 736,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0052",
+     "dur": 20,
+     "dma": "0E92AC",
+     "bytes": 992,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0442",
+     "dur": 3,
+     "dma": "0EC96C",
+     "bytes": 928,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0D96",
+     "dur": 3,
+     "dma": "0F796C",
+     "bytes": 960,
+     "golpe": [
+      {
+       "alcance": 36,
+       "altura": 4,
+       "dano": 8,
+       "derruba": false,
+       "som": "42A"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0DD8",
+     "dur": 3,
+     "dma": "0F7D2C",
+     "bytes": 864,
+     "golpe": [
+      {
+       "alcance": 36,
+       "altura": 4,
+       "dano": 8,
+       "derruba": false,
+       "som": "42A"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0E0E",
+     "dur": 3,
+     "dma": "0F808C",
+     "bytes": 960,
+     "golpe": [
+      {
+       "alcance": 36,
+       "altura": 4,
+       "dano": 8,
+       "derruba": false,
+       "som": "42A"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0E56",
+     "dur": 3,
+     "dma": "0F844C",
+     "bytes": 896,
+     "golpe": [
+      {
+       "alcance": 36,
+       "altura": 4,
+       "dano": 8,
+       "derruba": false,
+       "som": "42A"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0D96",
+     "dur": 3,
+     "dma": "0F796C",
+     "bytes": 960,
+     "golpe": [
+      {
+       "alcance": 36,
+       "altura": 4,
+       "dano": 8,
+       "derruba": false,
+       "som": "42A"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0DD8",
+     "dur": 3,
+     "dma": "0F7D2C",
+     "bytes": 864,
+     "golpe": [
+      {
+       "alcance": 36,
+       "altura": 4,
+       "dano": 24,
+       "derruba": true,
+       "som": "426"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0034",
+     "dur": 8,
+     "dma": "0E8FCC",
+     "bytes": 736,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "4C",
+   "nome": "golpe_para_tras",
+   "rom": "0x0FBE9A",
+   "estados": [
+    "00",
+    "09"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0A8A",
+     "dur": 3,
+     "dma": "0F426C",
+     "bytes": 864,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0C22",
+     "dur": 4,
+     "dma": "0F5FAC",
+     "bytes": 800,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0C52",
+     "dur": 4,
+     "dma": "0F62CC",
+     "bytes": 736,
+     "golpe": [
+      {
+       "alcance": -14,
+       "altura": 32,
+       "dano": 16,
+       "derruba": false,
+       "som": "201"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0C70",
+     "dur": 4,
+     "dma": "0F65AC",
+     "bytes": 960,
+     "golpe": [
+      {
+       "alcance": -20,
+       "altura": 58,
+       "dano": 24,
+       "derruba": true,
+       "som": "202"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0EB6",
+     "dur": 4,
+     "dma": "0F8B6C",
+     "bytes": 928,
+     "golpe": [
+      {
+       "alcance": -52,
+       "altura": 52,
+       "dano": 24,
+       "derruba": true,
+       "som": "202"
+      }
+     ]
+    },
+    {
+     "mapa": "0E06FA",
+     "dur": 6,
+     "dma": "0EFC4C",
+     "bytes": 1024,
+     "golpe": [
+      {
+       "alcance": -32,
+       "altura": 32,
+       "dano": 24,
+       "derruba": true,
+       "som": "202"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0034",
+     "dur": 6,
+     "dma": "0E8FCC",
+     "bytes": 736,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "4E",
+   "nome": "golpe_agarrado_final",
+   "rom": "0x0FBAA8",
+   "estados": [
+    "0C"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0B56",
+     "dur": 6,
+     "dma": "0F4F8C",
+     "bytes": 832,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0B7A",
+     "dur": 12,
+     "dma": "0F52CC",
+     "bytes": 832,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0BA4",
+     "dur": 4,
+     "dma": "0F560C",
+     "bytes": 672,
+     "golpe": [
+      {
+       "alcance": 40,
+       "altura": 40,
+       "dano": 16,
+       "derruba": false,
+       "som": "202"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0BC2",
+     "dur": 2,
+     "dma": "0F58AC",
+     "bytes": 672,
+     "golpe": [
+      {
+       "alcance": 52,
+       "altura": 64,
+       "dano": 24,
+       "derruba": true,
+       "som": "203"
+      }
+     ]
+    },
+    {
+     "mapa": "0E06C4",
+     "dur": 4,
+     "dma": "0EF8EC",
+     "bytes": 864,
+     "golpe": []
+    },
+    {
+     "mapa": "0E06FA",
+     "dur": 4,
+     "dma": "0EFC4C",
+     "bytes": 1024,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0034",
+     "dur": 4,
+     "dma": "0E8FCC",
+     "bytes": 736,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "50",
+   "nome": "arremesso_a",
+   "rom": "0x0FBEF0",
+   "estados": [
+    "00"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0970",
+     "dur": 4,
+     "dma": "0F2BEC",
+     "bytes": 864,
+     "golpe": []
+    },
+    {
+     "mapa": "0E09A0",
+     "dur": 6,
+     "dma": "0F2F4C",
+     "bytes": 832,
+     "golpe": []
+    },
+    {
+     "mapa": "0E09D6",
+     "dur": 10,
+     "dma": "0F328C",
+     "bytes": 1120,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0A06",
+     "dur": 4,
+     "dma": "0F36EC",
+     "bytes": 896,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0A30",
+     "dur": 6,
+     "dma": "0F3A6C",
+     "bytes": 800,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0A5A",
+     "dur": 10,
+     "dma": "0F3D8C",
+     "bytes": 1248,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "52",
+   "nome": "arremesso_b",
+   "rom": "0x0FBF3A",
+   "estados": [
+    "10",
+    "14"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E0AF0",
+     "dur": 20,
+     "dma": "0F486C",
+     "bytes": 896,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0B2C",
+     "dur": 10,
+     "dma": "0F4BEC",
+     "bytes": 928,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "54",
+   "nome": "faca",
+   "rom": "0x0FBC3E",
+   "estados": [
+    "17"
+   ],
+   "quadros": [
+    {
+     "mapa": "0DFEAE",
+     "dur": 3,
+     "dma": "0E6CCC",
+     "bytes": 896,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0526",
+     "dur": 2,
+     "dma": "0EDB2C",
+     "bytes": 896,
+     "golpe": [
+      {
+       "alcance": 32,
+       "altura": 44,
+       "dano": 16,
+       "derruba": true,
+       "som": "42F"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0556",
+     "dur": 3,
+     "dma": "0EDEAC",
+     "bytes": 1152,
+     "golpe": [
+      {
+       "alcance": 60,
+       "altura": 48,
+       "dano": 16,
+       "derruba": true,
+       "som": "42F"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0526",
+     "dur": 4,
+     "dma": "0EDB2C",
+     "bytes": 896,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "56",
+   "nome": "cano",
+   "rom": "0x0FBF54",
+   "estados": [
+    "17"
+   ],
+   "quadros": [
+    {
+     "mapa": "0DFEAE",
+     "dur": 4,
+     "dma": "0E6CCC",
+     "bytes": 896,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0EE6",
+     "dur": 8,
+     "dma": "0F8F0C",
+     "bytes": 928,
+     "golpe": [
+      {
+       "alcance": -36,
+       "altura": 104,
+       "dano": 24,
+       "derruba": true,
+       "som": "204"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0F2E",
+     "dur": 3,
+     "dma": "0F92AC",
+     "bytes": 992,
+     "golpe": [
+      {
+       "alcance": 68,
+       "altura": 40,
+       "dano": 24,
+       "derruba": true,
+       "som": "204"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0F5E",
+     "dur": 12,
+     "dma": "0F968C",
+     "bytes": 832,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0F7C",
+     "dur": 6,
+     "dma": "0F99CC",
+     "bytes": 896,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "58",
+   "nome": "arma_58",
+   "rom": "0x0FBC3E",
+   "estados": [
+    "00",
+    "16"
+   ],
+   "quadros": [
+    {
+     "mapa": "0DFEAE",
+     "dur": 3,
+     "dma": "0E6CCC",
+     "bytes": 896,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0526",
+     "dur": 2,
+     "dma": "0EDB2C",
+     "bytes": 896,
+     "golpe": [
+      {
+       "alcance": 32,
+       "altura": 44,
+       "dano": 16,
+       "derruba": true,
+       "som": "42F"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0556",
+     "dur": 3,
+     "dma": "0EDEAC",
+     "bytes": 1152,
+     "golpe": [
+      {
+       "alcance": 60,
+       "altura": 48,
+       "dano": 16,
+       "derruba": true,
+       "som": "42F"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0526",
+     "dur": 4,
+     "dma": "0EDB2C",
+     "bytes": 896,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "5A",
+   "nome": "arma_5A",
+   "rom": "0x0FBF54",
+   "estados": [
+    "17"
+   ],
+   "quadros": [
+    {
+     "mapa": "0DFEAE",
+     "dur": 4,
+     "dma": "0E6CCC",
+     "bytes": 896,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0EE6",
+     "dur": 8,
+     "dma": "0F8F0C",
+     "bytes": 928,
+     "golpe": [
+      {
+       "alcance": -36,
+       "altura": 104,
+       "dano": 38,
+       "derruba": true,
+       "som": "42F"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0F2E",
+     "dur": 3,
+     "dma": "0F92AC",
+     "bytes": 992,
+     "golpe": [
+      {
+       "alcance": 68,
+       "altura": 40,
+       "dano": 38,
+       "derruba": true,
+       "som": "42F"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0F5E",
+     "dur": 12,
+     "dma": "0F968C",
+     "bytes": 832,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0F7C",
+     "dur": 6,
+     "dma": "0F99CC",
+     "bytes": 896,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "5C",
+   "nome": "arma_5C",
+   "rom": "0x0FBC3E",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "0DFEAE",
+     "dur": 3,
+     "dma": "0E6CCC",
+     "bytes": 896,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0526",
+     "dur": 2,
+     "dma": "0EDB2C",
+     "bytes": 896,
+     "golpe": [
+      {
+       "alcance": 32,
+       "altura": 44,
+       "dano": 16,
+       "derruba": true,
+       "som": "42F"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0556",
+     "dur": 3,
+     "dma": "0EDEAC",
+     "bytes": 1152,
+     "golpe": [
+      {
+       "alcance": 60,
+       "altura": 48,
+       "dano": 16,
+       "derruba": true,
+       "som": "42F"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0526",
+     "dur": 4,
+     "dma": "0EDB2C",
+     "bytes": 896,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "5E",
+   "nome": "arma_5E",
+   "rom": "0x0FBC3E",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "0DFEAE",
+     "dur": 3,
+     "dma": "0E6CCC",
+     "bytes": 896,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0526",
+     "dur": 2,
+     "dma": "0EDB2C",
+     "bytes": 896,
+     "golpe": [
+      {
+       "alcance": 32,
+       "altura": 44,
+       "dano": 16,
+       "derruba": true,
+       "som": "42F"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0556",
+     "dur": 3,
+     "dma": "0EDEAC",
+     "bytes": 1152,
+     "golpe": [
+      {
+       "alcance": 60,
+       "altura": 48,
+       "dano": 16,
+       "derruba": true,
+       "som": "42F"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0526",
+     "dur": 4,
+     "dma": "0EDB2C",
+     "bytes": 896,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "60",
+   "nome": "arma_60",
+   "rom": "0x0FBF54",
+   "estados": [],
+   "quadros": [
+    {
+     "mapa": "0DFEAE",
+     "dur": 4,
+     "dma": "0E6CCC",
+     "bytes": 896,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0EE6",
+     "dur": 8,
+     "dma": "0F8F0C",
+     "bytes": 928,
+     "golpe": [
+      {
+       "alcance": -36,
+       "altura": 104,
+       "dano": 38,
+       "derruba": true,
+       "som": "42F"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0F2E",
+     "dur": 3,
+     "dma": "0F92AC",
+     "bytes": 992,
+     "golpe": [
+      {
+       "alcance": 68,
+       "altura": 40,
+       "dano": 38,
+       "derruba": true,
+       "som": "42F"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0F5E",
+     "dur": 12,
+     "dma": "0F968C",
+     "bytes": 832,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0F7C",
+     "dur": 6,
+     "dma": "0F99CC",
+     "bytes": 896,
+     "golpe": []
+    }
+   ]
+  },
+  {
+   "animacao": "62",
+   "nome": "chute_carregado",
+   "rom": "0x0FBCA2",
+   "estados": [
+    "00"
+   ],
+   "quadros": [
+    {
+     "mapa": "0E05FE",
+     "dur": 4,
+     "dma": "0EEAEC",
+     "bytes": 1152,
+     "golpe": [
+      {
+       "alcance": -40,
+       "altura": 28,
+       "dano": 12,
+       "derruba": false,
+       "som": "201"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0646",
+     "dur": 8,
+     "dma": "0EEF6C",
+     "bytes": 1248,
+     "golpe": [
+      {
+       "alcance": 52,
+       "altura": 36,
+       "dano": 12,
+       "derruba": true,
+       "som": "202"
+      }
+     ]
+    },
+    {
+     "mapa": "0E0688",
+     "dur": 4,
+     "dma": "0EF44C",
+     "bytes": 1184,
+     "golpe": [
+      {
+       "alcance": 28,
+       "altura": 48,
+       "dano": 12,
+       "derruba": true,
+       "som": "203"
+      }
+     ]
+    },
+    {
+     "mapa": "0E06C4",
+     "dur": 6,
+     "dma": "0EF8EC",
+     "bytes": 864,
+     "golpe": []
+    },
+    {
+     "mapa": "0E06FA",
+     "dur": 4,
+     "dma": "0EFC4C",
+     "bytes": 1024,
+     "golpe": []
+    },
+    {
+     "mapa": "0E04F6",
+     "dur": 3,
+     "dma": "0ED74C",
+     "bytes": 992,
+     "golpe": []
+    },
+    {
+     "mapa": "0E0034",
+     "dur": 2,
+     "dma": "0E8FCC",
+     "bytes": 736,
+     "golpe": []
+    }
+   ]
+  }
+ ]
+}

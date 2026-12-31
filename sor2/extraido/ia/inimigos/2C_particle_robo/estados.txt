@@ -1,0 +1,105 @@
+Particle / Molecule (robo) (tipo 2C) - maquina de estados
+Tabela de estados: 0x1D58E (ponteiro em 0x0DE48); laco dos inimigos: 0xDD9E
+O word $0 do objeto e (estado+1)*2; zero = lugar livre. $E e a animacao (bit 0 = espelhado).
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico em todas as fases; "codigo" sao as trocas escritas na rotina.
+Estado sem linha "quadros vistos" existe no codigo mas nao apareceu na medicao.
+
+00  DECIDE E ANDA  (0x1D812)
+    Particle/Molecule. Anda com jatos nos pes (04). Escolhe socos de mola (0B, 0C, 0D), projetil (0E) ou choque (10).
+    quadros vistos: 1859; duracao mediana 60 quadros; animacoes: 02 04 00
+    vai para: 04 (15x), 01 (14x), 0D (10x), 0E (1x), 02 (1x)
+
+01  ATINGIDO  (0x0E908)
+    Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Rotina comum.
+    quadros vistos: 233; duracao mediana 31 quadros; animacoes: 12
+    vai para: 04 (8x), 00 (8x), 02 (2x)
+    codigo: 00
+
+02  MORTO VOANDO  (0x0E7E0)
+    Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.
+    quadros vistos: 65; duracao mediana 67 quadros; animacoes: 14 16
+    vai para: 03 (2x)
+    sons: 20B
+
+03  MORTO PISCANDO  (0x1DD7E)
+    Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Este inimigo usa versao propria da rotina.
+    quadros vistos: 2; animacoes: 16
+
+04  DERRUBADO  (0x1DDBC)
+    Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Este inimigo usa versao propria da rotina.
+    quadros vistos: 670; duracao mediana 86 quadros; animacoes: 14 16 18
+    vai para: 00 (23x)
+    codigo: 02 00
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -0.00, Z -1.75, X -32.00
+
+05  AGARRADO DE FRENTE  (0x1E3F8)
+    Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Este inimigo usa versao propria da rotina.
+    codigo: 07 10 00
+
+06  AGARRADO POR TRAS  (0x1E476)
+    Igual a 05, com o jogador as costas (0E). Este inimigo usa versao propria da rotina.
+    codigo: 08 10 00
+
+07  ARREMESSADO A  (0x0EC9E)
+    Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.
+
+08  ARREMESSADO B  (0x0ED46)
+    Segunda forma do arremesso (por cima ou para tras). Rotina comum.
+
+09  ENTRADA  (0x1D5DE)
+    Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.
+    codigo: 00 0A 11 12
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -256.00
+
+0A  ESPERA PARADO  (0x0E63E)
+    Espera parado fora da acao (invisivel para a mira) ate o jogador chegar perto ou a camera alcancar; ai fica ativo.
+    codigo: 00
+
+0B  BRACO DE MOLA RETO  (0x1E08A)
+    A bola de espinhos sai reta: 10 quadros indo e 10 voltando; a distancia vem da tabela 0x1E626 (potencia de 2) e 3 elos sao desenhados entre a bola e o corpo.
+    codigo: 00
+
+0C  BRACO DE MOLA DIAGONAL  (0x1E100)
+    Igual a 0B, subindo na diagonal: golpe contra quem pula.
+    codigo: 00
+
+0D  BOLA GIRATORIA  (0x1E230)
+    A bola gira em volta do corpo: angulo em 36 passos (seno em 0x1E646), raio de 1760 diminuindo 24 por quadro.
+    quadros vistos: 235; duracao mediana 119 quadros; animacoes: 36
+    vai para: 00 (5x), 01 (4x), 04 (1x)
+    codigo: 00
+
+0E  ATIRA  (0x1DF60)
+    Agacha (34) e no quadro 9 cria um projetil (20) a 16 px por quadro, som 0x43E, dano 0x14.
+    quadros vistos: 22; duracao mediana 65 quadros; animacoes: 34
+    vai para: 00 (1x)
+    codigo: 00
+    sons: 43E
+
+0F  PROJETIL  (0x1E050)
+    O tiro: anda reto ate 60 quadros ou bater no cenario.
+
+10  CHOQUE  (0x1E540)
+    Descarga em volta do corpo (38); quem encosta fica eletrocutado (animacao 1A do jogador).
+    codigo: 00
+
+11  ESPERA NA ESTEIRA  (0x1E576)
+    Espera o jogador a 80 px.
+
+12  ACORDA  (0x1E59C)
+    Liga e salta (06).
+    codigo: 13
+
+13  CAI  (0x1E5C4)
+    Cai com o som 0x426 e comeca.
+    codigo: 00
+    sons: 426
+
+Taticas do estado 00 ($CE) vistas, em % do tempo: 0: 1%, 1: 1%, 2: 3%, 6: 1%, 9: 79%, A: 12%, B: 1%, D: 1%
+
+Parametros por nivel de IA: 0x1D63C, 32 bytes por nivel, niveis 0 a 10 (ver ../../parametros.txt).
+
+Golpes (tabela 0x4940): animacao.quadro, deslocamento X, altura, dano
+    38.7: x   30  y   56  dano 8 derruba
+    38.8: x  -30  y   39  dano 8 derruba
+    38.9: x  -30  y   39  dano 8 derruba

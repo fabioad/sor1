@@ -1,0 +1,104 @@
+Mr. X (tipo 30) - maquina de estados
+Tabela de estados: 0x1E674 (ponteiro em 0x0DE50); laco dos inimigos: 0xDD9E
+O word $0 do objeto e (estado+1)*2; zero = lugar livre. $E e a animacao (bit 0 = espelhado).
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico em todas as fases; "codigo" sao as trocas escritas na rotina.
+Estado sem linha "quadros vistos" existe no codigo mas nao apareceu na medicao.
+
+00  DECIDE E ANDA  (0x1E8BC)
+    Mr. X. Anda com a metralhadora (00, 08) e escolhe coronhada (0A) ou rajada (11). Ri (0x230).
+    sons: 230
+
+01  ATINGIDO  (0x0E908)
+    Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Rotina comum.
+    codigo: 00
+
+02  MORTO VOANDO  (0x1F37C)
+    Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Este inimigo usa versao propria da rotina.
+    codigo: 03
+    sons: 20B
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -0.00, Z -0.75
+
+03  MORTO PISCANDO  (0x1F49C)
+    Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Este inimigo usa versao propria da rotina.
+    sons: 426
+
+04  DERRUBADO  (0x1F4FC)
+    Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Este inimigo usa versao propria da rotina.
+    codigo: 02
+
+05  AGARRADO DE FRENTE  (0x0EBB0)
+    Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.
+    codigo: 07
+
+06  AGARRADO POR TRAS  (0x0EC54)
+    Igual a 05, com o jogador as costas (0E). Rotina comum.
+    codigo: 08
+
+07  ARREMESSADO A  (0x0EC9E)
+    Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.
+
+08  ARREMESSADO B  (0x0ED46)
+    Segunda forma do arremesso (por cima ou para tras). Rotina comum.
+
+09  ENTRADA  (0x1E6CC)
+    Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.
+    codigo: 0B
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura +272.00
+
+0A  CORONHADA  (0x0F03A)
+    Bate com a arma (30). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+
+0B  NO TRONO  (0x1EBC0)
+    Sentado no trono, assiste a tropa. Se nao ha jogador vivo, ri (0x230). Quando sobram 2 inimigos na ultima cena, chama Shiva (0C).
+    quadros vistos: 3670; duracao mediana 3115 quadros; animacoes: 52
+    vai para: 0C (4x)
+    codigo: 0C
+    sons: 232
+
+0C  CHAMA SHIVA  (0x1EC54)
+    Estala os dedos (0x232), avisa Shiva somando 1 ao $CE dele e troca a musica para 0x10E.
+    quadros vistos: 118; duracao mediana 87 quadros; animacoes: 54
+    vai para: 0D (4x)
+    codigo: 0D
+
+0D  ASSISTE A LUTA  (0x1EC96)
+    Assiste a luta com Shiva. Quando so resta ele, corta a musica e levanta (0E).
+    quadros vistos: 2970; animacoes: 52
+    codigo: 0E
+
+0E  LEVANTA DO TRONO  (0x1ED60)
+    Joga o charuto (cria 0F) e troca de lugar na memoria: vira o inimigo de $F100.
+    codigo: 10 e apaga
+
+0F  CHARUTO  (0x1EE8C)
+    O charuto (3A): cai quicando, pisca e some.
+
+10  PEGA A METRALHADORA  (0x1EEF6)
+    Termina de levantar (04), fica atingivel, toca a musica 0x113.
+    codigo: 00
+
+11  RAJADA RETA  (0x1EF74)
+    Atira para a frente (1C). A cada 8 quadros cria uma bala (16) e uma capsula (14). Dura 32 quadros.
+    codigo: 00 12
+
+12  RAJADA DIAGONAL  (0x1EFCA)
+    Atira em angulo intermediario (1E).
+    codigo: 13 11
+
+13  RAJADA PARA BAIXO  (0x1F03C)
+    Atira para o fundo/frente (20) e volta pelo caminho inverso: varre a tela em leque. O angulo anda na tabela de seno 0x1E646 (36 passos).
+    codigo: 13 12
+
+14  CAPSULAS  (0x1F0BE)
+    Atualiza ate 13 capsulas de bala que caem e quicam.
+
+15  BALA  (0x1F340)
+    Bala: anda reto 40 quadros, dano 0x10; some ao acertar.
+
+Parametros por nivel de IA: 0x1E782, 32 bytes por nivel, niveis 0 a 5 (ver ../../parametros.txt).
+
+Golpes (tabela 0x4940): animacao.quadro, deslocamento X, altura, dano
+    30.1: x   40  y   52  dano 8
+    30.2: x   52  y   64  dano 20 derruba
+    30.3: x   48  y   88  dano 20 derruba
+    30.4: x   40  y  100  dano 28 derruba

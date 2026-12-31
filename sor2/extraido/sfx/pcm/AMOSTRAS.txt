@@ -1,0 +1,66 @@
+AMOSTRAS DIGITAIS
+
+Formato: DPCM de 4 bits. Os 16 primeiros bytes sao a tabela de passos da propria amostra; o passo 0 e na
+verdade um contador: o nibble 0 repete o ultimo passo esse tanto de vezes. Ver ../../motor/interpretadores/07_som.md.
+
+arquivo            entrada  dados    bytes  atraso   Hz     amostras
+bateria_1.wav      55B81    55B95    1445     4    13357     3398
+bateria_2.wav      55B86    5613A    2091     4    13357     4410
+bateria_3.wav      55B8B    56965    2097     4    13357     4398
+bateria_4.wav      55B90    57196    1821    18     7955     3704
+voz_200.wav        60000    60064    2507     1    15631     4998
+voz_201.wav        60005    60064    2507     3    14037     4998
+voz_202.wav        6000A    60064    2507     5    12739     4998
+voz_203.wav        6000F    60064    2507     7    11660     4998
+voz_204.wav        60014    60064    2507    17     8191     4998
+voz_205.wav        60019    60064    2507    25     6617     4998
+voz_206.wav        6001E    60A2F    2458    16     8442     4894
+voz_207.wav        60023    613C9    2037    16     8442     4094
+voz_208.wav        60028    61BBE     984    16     8442     1942
+voz_209.wav        6002D    61F96    1072    16     8442     2168
+voz_20A.wav        60032    623C6    2746    16     8442     5470
+voz_20B.wav        60037    62E80    3544    16     8442     7132
+voz_20C.wav        6003C    63C58    1551    16     8442     3072
+voz_20D.wav        60041    64267     736    16     8442     1450
+voz_20E.wav        60046    64547    1335    16     8442     2648
+voz_20F.wav        6004B    64A7E    2110    16     8442     4318
+voz_210.wav        60050    652BC     758    16     8442     1490
+voz_211.wav        60055    655B2    2102    16     8442     4200
+voz_212.wav        6005A    65DE8    3560    16     8442     7114
+voz_213.wav        6005F    66BD0    3855    16     8442     7726
+voz_214.wav        68000    6803C    4638    16     8442     9256
+voz_215.wav        68005    6925A    1839    16     8442     3782
+voz_216.wav        6800A    69989    4210    16     8442     8604
+voz_217.wav        6800F    6A9FB    4089    16     8442     8148
+voz_218.wav        68014    6B9F4    1986    16     8442     3944
+voz_219.wav        68019    6C1B6    2643    16     8442     5306
+voz_21A.wav        6801E    6CC09    1487    16     8442     2972
+voz_21B.wav        68023    6D1D8    1159    16     8442     2298
+voz_21C.wav        68028    6D65F    1890    16     8442     3784
+voz_21D.wav        6802D    6DDC1    3082    16     8442     6162
+voz_21E.wav        68032    6E9CB    1451    16     8442     2934
+voz_21F.wav        68037    6EF76    3333    16     8442     6646
+voz_220.wav        70000    70037    1480    16     8442     2936
+voz_221.wav        70005    705FF    4128    16     8442     8282
+voz_222.wav        7000A    7161F    1564    16     8442     3136
+voz_223.wav        7000F    71C3B    2623    16     8442     5248
+voz_224.wav        70014    7267A    1337    16     8442     2768
+voz_225.wav        70019    72BB3    3833    16     8442     7906
+voz_226.wav        7001E    73AAC    2983    16     8442     6314
+voz_227.wav        70023    74653    1378    16     8442     2846
+voz_228.wav        70028    74BB5    3942    16     8442     8056
+voz_229.wav        7002D    75B1B    3928    16     8442     8264
+voz_22A.wav        70032    76A73    4391    16     8442     9496
+voz_22B.wav        78000    78041    1413    16     8442     3020
+voz_22C.wav        78005    785C6    1473    16     8442     3062
+voz_22D.wav        7800A    78B87    5284    16     8442    10904
+voz_22E.wav        7800F    7A02B    4660    18     7955     9566
+voz_22F.wav        78014    7B25F    2184    18     7955     4428
+voz_230.wav        78019    7BAE7    6129    18     7955    14770
+voz_231.wav        7801E    7D2D8    4089    16     8442     8828
+voz_232.wav        78023    7E2D1    1194    16     8442     2728
+voz_233.wav        78028    7E77B    1272    16     8442     2680
+voz_234.wav        7802D    7EC73    2524    16     8442     5142
+
+bateria_1 a 4 ficam na RAM do Z80 (dentro do programa, ROM 0x559C2) e so a musica usa.
+200 a 204 sao a mesma amostra em cinco velocidades: golpe leve = rapido e agudo, golpe forte = lento e grave.

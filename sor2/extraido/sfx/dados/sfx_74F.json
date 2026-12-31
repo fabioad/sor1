@@ -1,0 +1,145 @@
+{
+ "id": "74F",
+ "cabecalho": "0x55504",
+ "prioridade": 0,
+ "tipo": "PSG",
+ "sequencia": [
+  {
+   "rom": "0x5553F",
+   "bytes": "F0 00",
+   "comando": "envelope",
+   "args": [
+    0
+   ]
+  },
+  {
+   "rom": "0x55541",
+   "bytes": "F7 08",
+   "comando": "modo_ruido",
+   "args": [
+    8
+   ]
+  },
+  {
+   "rom": "0x55543",
+   "bytes": "F7 01",
+   "comando": "modo_ruido",
+   "args": [
+    1
+   ]
+  },
+  {
+   "rom": "0x55545",
+   "bytes": "F8 14",
+   "comando": "frequencia_ruido",
+   "args": [
+    20
+   ]
+  },
+  {
+   "rom": "0x55547",
+   "bytes": "F1 00",
+   "comando": "volume",
+   "args": [
+    0
+   ]
+  },
+  {
+   "rom": "0x55549",
+   "bytes": "F5 08 00",
+   "comando": "repete_inicio",
+   "args": []
+  },
+  {
+   "rom": "0x5554C",
+   "bytes": "02 50",
+   "comando": "nota",
+   "args": [
+    2,
+    5,
+    0
+   ]
+  },
+  {
+   "rom": "0x5554E",
+   "bytes": "FB 01",
+   "comando": "volume_relativo",
+   "args": [
+    1
+   ]
+  },
+  {
+   "rom": "0x55550",
+   "bytes": "F6 0F 0F 07 00",
+   "comando": "repete_fim",
+   "args": [
+    15
+   ]
+  },
+  {
+   "rom": "0x55555",
+   "bytes": "7F 50",
+   "comando": "nota",
+   "args": [
+    127,
+    5,
+    0
+   ]
+  },
+  {
+   "rom": "0x55557",
+   "bytes": "FD",
+   "comando": "ligadura",
+   "args": []
+  },
+  {
+   "rom": "0x55558",
+   "bytes": "01 50",
+   "comando": "nota",
+   "args": [
+    1,
+    5,
+    0
+   ]
+  },
+  {
+   "rom": "0x5555A",
+   "bytes": "F5 08 00",
+   "comando": "repete_inicio",
+   "args": []
+  },
+  {
+   "rom": "0x5555D",
+   "bytes": "08 50",
+   "comando": "nota",
+   "args": [
+    8,
+    5,
+    0
+   ]
+  },
+  {
+   "rom": "0x5555F",
+   "bytes": "FB FF",
+   "comando": "volume_relativo",
+   "args": [
+    -1
+   ]
+  },
+  {
+   "rom": "0x55561",
+   "bytes": "F6 0F 0F 07 00",
+   "comando": "repete_fim",
+   "args": [
+    15
+   ]
+  },
+  {
+   "rom": "0x55566",
+   "bytes": "00",
+   "comando": "fim",
+   "args": []
+  }
+ ],
+ "instrumentos": {}
+}

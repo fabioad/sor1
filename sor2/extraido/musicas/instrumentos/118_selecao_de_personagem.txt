@@ -1,0 +1,48 @@
+instrumento 0  (0x52AE6)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  8  0  14  0  15  3  1
+  2   31 15 17 12  2  17  0   0  3  1
+  3   31 24  0  8 11  19  0   0  3  1
+  4   31 19 16 12  2   0  0   0  3  1
+
+instrumento 1  (0x52AFF)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0 15  3   0  0   2  3  1
+  2   31 17 18 15  2   0  0   2  3  1
+  3   31  0 31 15  2   0  0   3  7  1
+  4   31 17 18 15  4   0  0   3  7  1
+
+instrumento 2  (0x52B18)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0 15  3   0  0   2  3  1
+  2   31 11 16 15  2   0  0   2  3  1
+  3   31  0 31 15  2   0  0   3  7  1
+  4   31 10 15 15  4   0  0   3  7  1
+
+instrumento 3  (0x52B31)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   15  9  8  8  2  26  1   3  7  1
+  2   18 15  1  8  3  10  0   3  3  1
+  3   16  9  8  8  2  19  1   4  3  1
+  4   31 15  1  8  3  10  0   4  7  1
+
+instrumento 4  (0x52B4A)  algoritmo 4  realimentacao 4
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31 16  0 10 11  30  1   9  6  1
+  2   27  7 10  5  8  25  3   6  2  1
+  3   30 12 11  6 15  65  2   5  3  1
+  4   30  5 10  5 15   0  2   1  3  1
+
+instrumento 5  (0x52B63)  algoritmo 2  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   13 14  0  3  1  23  2   1  3  1
+  2   13 14  0 10 15  40  2   7  3  1
+  3   14 14  0  3  1  38  2   1  3  1
+  4   19  3  0 10  0   0  1   1  3  1
+
+instrumento 6  (0x52B7C)  algoritmo 6  realimentacao 0
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31 10 14  8 15  23  2   0  7  1
+  2   31  4  4  8  4   8  0   0  7  1
+  3   31 17 14  8 15   7  2   0  3  1
+  4   31  4  4  8 15  16  0   0  3  1

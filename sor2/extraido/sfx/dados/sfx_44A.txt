@@ -1,0 +1,27 @@
+efeito 44A  elevador ou plataforma liga
+cabecalho 0x552C2  prioridade 6  canal FM2 ou FM3  duracao da sequencia 150 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  552FC  FA 26 C6               registro 26 = C6
+  552FF  F0 00                  instrumento 0
+  55301  F7 C8 96 00 96         canal3_especial 200 150 0 150
+  55306  F1 13                  volume 19
+  55308  F4 00 01 01 34 00 FF   vibrato 0 1 1 52 255
+  5530F  12 00                  nota C0 por 18 quadros
+  55311  F4 01                  vibrato 1
+  55313  FD                     ligadura
+  55314  60 14                  nota E1 por 96 quadros
+  55316  FD                     ligadura
+  55317  F5 09 00               repete_inicio
+  5531A  03 14                  nota E1 por 3 quadros
+  5531C  FD                     ligadura
+  5531D  FB FF                  volume_relativo -1
+  5531F  F6 0C 0C 08 00         repete_fim 12 vezes
+  55324  00                     fim
+
+instrumento 0  (0x5532E)  algoritmo 0  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   20  5  0  9  9  40  0  10  6  1
+  2   20  8  0  9  0  51  0  10  3  1
+  3   16  2  0  9  0  29  0   1  4  1
+  4   14  8  0  9  1   0  0   2  3  1

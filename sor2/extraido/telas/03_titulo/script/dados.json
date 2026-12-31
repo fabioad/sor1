@@ -1,0 +1,83 @@
+{
+ "arte": [
+  {
+   "rom": "0x39018",
+   "fim": "0x3A4A2",
+   "comprimido": 5258,
+   "tamanho": 11648,
+   "destino_vram": "0x0000"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x38B94",
+   "largura": 34,
+   "altura": 17,
+   "destino_vram": "0xE106",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x369A8",
+   "largura": 38,
+   "altura": 17,
+   "destino_vram": "0xE104",
+   "formato": "word por bloco"
+  }
+ ],
+ "textos": [
+  {
+   "rom": "0x05D0A",
+   "vram": "0xCC22",
+   "coluna": 17,
+   "linha": 24,
+   "texto": "@ 1992 #$%&"
+  },
+  {
+   "rom": "0x05D1A",
+   "vram": "0xCD16",
+   "coluna": 11,
+   "linha": 26,
+   "texto": "MUSIC @ YUZO KOSHIRO"
+  }
+ ],
+ "paletas": [
+  {
+   "rom": "0x05D34",
+   "primeira_cor": 0,
+   "cores": [
+    "0000",
+    "0EEE",
+    "0222",
+    "06AE",
+    "026A",
+    "0026",
+    "002E",
+    "0008",
+    "0EAA",
+    "0C66",
+    "0842",
+    "0AAA",
+    "0666",
+    "00EE",
+    "008E",
+    "0000",
+    "0000",
+    "000C",
+    "006E",
+    "0EEE",
+    "04EE",
+    "006A",
+    "028A",
+    "00AC",
+    "00CE",
+    "0046",
+    "0068",
+    "008A",
+    "00AC",
+    "0002",
+    "06AA",
+    "0004"
+   ]
+  }
+ ]
+}

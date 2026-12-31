@@ -1,0 +1,18 @@
+PAUSA, TIME OVER, CONTINUAR, INICIAIS E GAME OVER
+=================================================
+
+Nenhuma destas telas troca de modo: tudo acontece dentro do modo 14, no canto do painel.
+
+PAUSA       0x7802   objeto tipo A0 em $FA40; $FC3F para os objetos. No console japones, A mostra K.O.
+TIME OVER   0x7986   tempo $FC3C = 0: som 446, todos perdem uma vida, tempo volta a 99
+CONTINUAR            estado 1B do jogador. Lista CONTINUE n / GAME OVER no painel; $EFA4 = continues.
+                     Quem continua escolhe outro personagem no proprio painel (seta esquerda/direita).
+INICIAIS             estado 1D do jogador, se a pontuacao entra no ranking (0xBAA4): 3 letras, direcional
+                     troca a letra e o botao confirma. 0xBAD4 insere a entrada em $FD30.
+GAME OVER   0x7AA4   musica 119, 300 quadros e modo 28 (ranking)
+
+ARTE (compressor 0x30C0, salvo indicacao)
+  0x341E0  1971 -> 7680 bytes  VRAM 0x7EC0
+
+TEXTOS (VRAM, coluna, linha)
+  0x07958  0xD000   0, 0  "                                        "

@@ -1,0 +1,35 @@
+FIM DE CENA E STAGE CLEAR
+=========================
+
+ENTRADA   $FC4A = 1: a cena acabou (chefe morto ou lista de inimigos vazia e jogador na saida)
+SAIDA     cena seguinte, fase seguinte ou modo 1C (depois da fase 8)
+
+FIM DE CENA (0x81DA)   a tabela 0x81B2 escolhe a rotina por fase; quantidade de cenas em 0x81C6.
+ 839C normal, 839E, 841A, 8506, 8550, 8626 (saidas especiais), 8976 STAGE CLEAR
+STAGE CLEAR (0x897E)   musica 10B, letras 0x341E0 na VRAM 7EC0, lista de letras 0x902E
+ CLEAR BONUS  0x8AEA   5000 x numero da fase
+ TIME BONUS   0x8B10   tempo que sobrou x 100
+ LEVEL BONUS  0x8B5A   0, 5000, 10000, 20000, 30000, 40000 conforme a dificuldade
+ A contagem passa os bonus para o placar com o som 445; botao acelera.
+FADES     0x8812 apaga e 0x88C4 acende, 8 passos.
+
+ARTE (compressor 0x30C0, salvo indicacao)
+  0x341E0  1971 -> 7680 bytes  VRAM 0x7EC0
+
+MAPAS
+  0x0A5BE  4x4  VRAM 0xD0A4  (word por bloco)
+  0x0A59E  4x4  VRAM 0xD0A4  (word por bloco)
+
+PALETAS
+  0x0A5E0  cor 0  16 cores
+  0x0A5E0  cor 0  1 cores
+  0x0A5E2  cor 1  15 cores
+  0x1090A  cor 16  16 cores
+  0x0983C  cor 32  32 cores
+  0x0983C  cor 0  1 cores
+  0x0A5E0  cor 16  16 cores
+
+TEXTOS (VRAM, coluna, linha)
+  0x08F8E  0xC610   8,12  "CLEAR BONUS 000000 PTS"
+  0x08FAA  0xE712   9,14  "TIME BONUS 000000 PTS"
+  0x08FC4  0xC810   8,16  "LEVEL BONUS 000000 PTS"

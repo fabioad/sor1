@@ -1,0 +1,859 @@
+{
+ "id": "36",
+ "nome": "Ninja (variante 36)",
+ "tabela": "0x1A976",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x1AD20",
+   "nome": "decide_e_anda",
+   "descricao": "Ninja. Aproxima e escolhe salto mortal (14), soco (0A), espada/garra (0B), adaga (0F), rolamento (18) e kunais (19). As vezes some deixando rastros (4A) e reaparece.",
+   "quadros_vistos": 4162,
+   "duracao_mediana": 147,
+   "transicoes_vistas": {
+    "1F": 25,
+    "01": 13,
+    "04": 10,
+    "1C": 8,
+    "21": 2,
+    "24": 1,
+    "20": 1
+   },
+   "transicoes_no_codigo": [
+    "24",
+    "05",
+    "0F",
+    "19",
+    "14",
+    "1C",
+    "20"
+   ],
+   "animacoes_vistas": [
+    "00",
+    "02",
+    "04",
+    "4A"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "4A",
+    "18",
+    "0C",
+    "34",
+    "38",
+    "06",
+    "1C",
+    "46"
+   ],
+   "sons": [
+    "231"
+   ],
+   "velocidades": [
+    "Y +0.00",
+    "X +0.00",
+    "Z -4.00",
+    "Z -5.00",
+    "X +1.50",
+    "Z -6.00"
+   ],
+   "tempos": [
+    "$d0=2",
+    "$d0=14",
+    "$50=40",
+    "$d0=40"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "01",
+   "rom": "0x0E908",
+   "nome": "atingido",
+   "descricao": "Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Rotina comum.",
+   "quadros_vistos": 198,
+   "duracao_mediana": 31,
+   "transicoes_vistas": {
+    "00": 11,
+    "04": 5,
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "12"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x0E7E0",
+   "nome": "morto_voando",
+   "descricao": "Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.",
+   "quadros_vistos": 64,
+   "duracao_mediana": 64,
+   "transicoes_vistas": {
+    "03": 3
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "14",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "20B"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x0E692",
+   "nome": "morto_piscando",
+   "descricao": "Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.",
+   "quadros_vistos": 58,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "217"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x0E964",
+   "nome": "derrubado",
+   "descricao": "Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Rotina comum.",
+   "quadros_vistos": 674,
+   "duracao_mediana": 97,
+   "transicoes_vistas": {
+    "00": 8,
+    "24": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "14",
+    "16",
+    "18"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x0EBB0",
+   "nome": "agarrado_de_frente",
+   "descricao": "Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "07"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x0EC54",
+   "nome": "agarrado_por_tras",
+   "descricao": "Igual a 05, com o jogador as costas (0E). Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "08"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "07",
+   "rom": "0x0EC9E",
+   "nome": "arremessado_a",
+   "descricao": "Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x0ED46",
+   "nome": "arremessado_b",
+   "descricao": "Segunda forma do arremesso (por cima ou para tras). Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "09",
+   "rom": "0x1AA0E",
+   "nome": "entrada",
+   "descricao": "Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00",
+    "22",
+    "23",
+    "25"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00",
+    "1A",
+    "4C"
+   ],
+   "sons": [],
+   "velocidades": [
+    "altura -256.00"
+   ],
+   "tempos": [],
+   "cria": [
+    "44",
+    "42"
+   ]
+  },
+  {
+   "estado": "0A",
+   "rom": "0x0F03A",
+   "nome": "soco",
+   "descricao": "Soco (3A). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x0F03A",
+   "nome": "golpe_giratorio",
+   "descricao": "Golpe com rastro em lua (3C). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x1BA28",
+   "nome": "agarra_de_frente",
+   "descricao": "Agarrou o jogador: segura por $D0 quadros com a animacao de segurar. Se o jogador se solta (marcas $49 dos dois), volta a decidir (00). Senao arremessa (0E), grito 0x210.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0E",
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "30",
+    "00"
+   ],
+   "sons": [
+    "210"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0D",
+   "rom": "0x1BA28",
+   "nome": "agarra_por_tras",
+   "descricao": "Mesma rotina de 0C.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0E",
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "30",
+    "00"
+   ],
+   "sons": [
+    "210"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x1BA82",
+   "nome": "arremessa",
+   "descricao": "Joga o jogador (30), 30 quadros invencivel.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$50=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "0F",
+   "rom": "0x1BAD4",
+   "nome": "arremessa_kunai",
+   "descricao": "De pe (34). No quadro 3 cria um projetil (estado 10) a 8 px por quadro, dano 0x10, som 0x424.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [
+    "424"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": [
+    "16"
+   ]
+  },
+  {
+   "estado": "10",
+   "rom": "0x1BBD0",
+   "nome": "kunai_voando",
+   "descricao": "O projetil: anda com gravidade ate 60 quadros; acertou, some; bateu, espeta (12, 13).",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "12",
+    "13"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "22"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "11",
+   "rom": "0x1BC46",
+   "nome": "kunai_solta",
+   "descricao": "Kunai que nao acertou.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "12"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "22"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x1BC86",
+   "nome": "kunai_quica",
+   "descricao": "Quica no chao.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "13"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "22"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "13",
+   "rom": "0x1BCB6",
+   "nome": "kunai_some",
+   "descricao": "Pisca e apaga.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "22"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "14",
+   "rom": "0x1BCE6",
+   "nome": "salto_mortal",
+   "descricao": "Impulso X 3, Z -7 (06).",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "15"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "20"
+   ],
+   "sons": [],
+   "velocidades": [
+    "X +3.00",
+    "Z -7.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "15",
+   "rom": "0x1BD34",
+   "nome": "girando_no_ar",
+   "descricao": "Gira em bola (20). Perto do alvo abre a voadora (17).",
+   "quadros_vistos": 117,
+   "duracao_mediana": 25,
+   "transicoes_vistas": {
+    "16": 12
+   },
+   "transicoes_no_codigo": [
+    "16",
+    "17"
+   ],
+   "animacoes_vistas": [
+    "20"
+   ],
+   "animacoes_no_codigo": [
+    "06",
+    "3E"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "16",
+   "rom": "0x1BDA6",
+   "nome": "cai_em_pe",
+   "descricao": "Agacha ao cair (06) por 10 quadros.",
+   "quadros_vistos": 43,
+   "duracao_mediana": 10,
+   "transicoes_vistas": {
+    "00": 12
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "06"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "17",
+   "rom": "0x1BDBE",
+   "nome": "voadora",
+   "descricao": "Chute no ar (3E).",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "16"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "06"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "18",
+   "rom": "0x0F03A",
+   "nome": "rolamento",
+   "descricao": "Rola pelo chao (36). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "19",
+   "rom": "0x1BE08",
+   "nome": "salta_e_joga_kunais",
+   "descricao": "Mortal para tras (38), Z -9, soltando kunais para baixo: 1, 2 se o nivel de IA e 4 ou mais, 3 se e 5 ou mais. Som 0x424.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [
+    "424"
+   ],
+   "velocidades": [
+    "Z -9.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1A",
+   "rom": "0x1BF84",
+   "nome": "sombra",
+   "descricao": "Copia atrasada do ninja (rastro 4A): segue as posicoes antigas guardadas em $4C, $AE, $A4, $9C.",
+   "quadros_vistos": 304,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "4A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1B",
+   "rom": "0x0F03A",
+   "nome": "golpe_com_katana",
+   "descricao": "Corte (42), so o que tem katana. Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1C",
+   "rom": "0x1BFD6",
+   "nome": "prepara_giro",
+   "descricao": "Agacha (1C) $D4 quadros.",
+   "quadros_vistos": 12,
+   "duracao_mediana": 5,
+   "transicoes_vistas": {
+    "1D": 7,
+    "01": 1
+   },
+   "transicoes_no_codigo": [
+    "1D"
+   ],
+   "animacoes_vistas": [
+    "1C"
+   ],
+   "animacoes_no_codigo": [
+    "32"
+   ],
+   "sons": [],
+   "velocidades": [
+    "altura -4.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1D",
+   "rom": "0x1C004",
+   "nome": "giro_com_katana",
+   "descricao": "Investida girando em bola (32) com a katana, som 0x420.",
+   "quadros_vistos": 82,
+   "duracao_mediana": 55,
+   "transicoes_vistas": {
+    "1E": 4,
+    "04": 3
+   },
+   "transicoes_no_codigo": [
+    "1E"
+   ],
+   "animacoes_vistas": [
+    "32"
+   ],
+   "animacoes_no_codigo": [
+    "1C"
+   ],
+   "sons": [
+    "420"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1E",
+   "rom": "0x1C07A",
+   "nome": "para_o_giro",
+   "descricao": "Volta a ficar em pe (1C).",
+   "quadros_vistos": 21,
+   "duracao_mediana": 19,
+   "transicoes_vistas": {
+    "00": 2,
+    "04": 1,
+    "01": 1
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "1C"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1F",
+   "rom": "0x0F03A",
+   "nome": "golpe_com_kunai_a",
+   "descricao": "Dois golpes com kunais nas maos (44). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 309,
+   "duracao_mediana": 44,
+   "transicoes_vistas": {
+    "00": 21,
+    "04": 2,
+    "02": 1,
+    "01": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "44"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "20",
+   "rom": "0x0F03A",
+   "nome": "golpe_com_kunai_b",
+   "descricao": "Golpe para cima com kunai (46), contra quem pula. Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 10,
+   "duracao_mediana": 30,
+   "transicoes_vistas": {
+    "00": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "46"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "21",
+   "rom": "0x0F03A",
+   "nome": "rasteira_com_kunai",
+   "descricao": "Golpe agachado (48). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 30,
+   "duracao_mediana": 44,
+   "transicoes_vistas": {
+    "00": 2
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "48"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "22",
+   "rom": "0x0E63E",
+   "nome": "espera_parado",
+   "descricao": "Espera parado fora da acao (invisivel para a mira) ate o jogador chegar perto ou a camera alcancar; ai fica ativo.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "23",
+   "rom": "0x1C092",
+   "nome": "pendurado",
+   "descricao": "Preso no teto ou na corda (4C) ate o jogador passar por baixo.",
+   "quadros_vistos": 4376,
+   "duracao_mediana": 1787,
+   "transicoes_vistas": {
+    "15": 8
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "4C"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "24",
+   "rom": "0x1C0E6",
+   "nome": "levanta_do_giro",
+   "descricao": "Animacao curta (18) antes de decidir.",
+   "quadros_vistos": 59,
+   "duracao_mediana": 16,
+   "transicoes_vistas": {
+    "00": 10,
+    "02": 1,
+    "01": 1
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "18"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "25",
+   "rom": "0x1C0B8",
+   "nome": "solta_se",
+   "descricao": "Larga o teto e cai girando (15).",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "15"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "20"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

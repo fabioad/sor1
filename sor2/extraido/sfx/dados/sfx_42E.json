@@ -1,0 +1,218 @@
+{
+ "id": "42E",
+ "cabecalho": "0x543B6",
+ "prioridade": 3,
+ "tipo": "FM",
+ "sequencia": [
+  {
+   "rom": "0x543F0",
+   "bytes": "FA 26 C6",
+   "comando": "registro",
+   "args": [
+    38,
+    198
+   ]
+  },
+  {
+   "rom": "0x543F3",
+   "bytes": "F0 00",
+   "comando": "instrumento",
+   "args": [
+    0
+   ]
+  },
+  {
+   "rom": "0x543F5",
+   "bytes": "F1 13",
+   "comando": "volume",
+   "args": [
+    19
+   ]
+  },
+  {
+   "rom": "0x543F7",
+   "bytes": "F4 00 01 01 9C FF FE",
+   "comando": "vibrato",
+   "args": [
+    0,
+    1,
+    1,
+    -100,
+    254
+   ]
+  },
+  {
+   "rom": "0x543FE",
+   "bytes": "F1 13",
+   "comando": "volume",
+   "args": [
+    19
+   ]
+  },
+  {
+   "rom": "0x54400",
+   "bytes": "F5 09 00",
+   "comando": "repete_inicio",
+   "args": []
+  },
+  {
+   "rom": "0x54403",
+   "bytes": "06 7B",
+   "comando": "nota",
+   "args": [
+    6,
+    7,
+    11
+   ]
+  },
+  {
+   "rom": "0x54405",
+   "bytes": "FD",
+   "comando": "ligadura",
+   "args": []
+  },
+  {
+   "rom": "0x54406",
+   "bytes": "FB FF",
+   "comando": "volume_relativo",
+   "args": [
+    -1
+   ]
+  },
+  {
+   "rom": "0x54408",
+   "bytes": "F6 08 08 08 00",
+   "comando": "repete_fim",
+   "args": [
+    8
+   ]
+  },
+  {
+   "rom": "0x5440D",
+   "bytes": "F5 0F 00",
+   "comando": "repete_inicio",
+   "args": []
+  },
+  {
+   "rom": "0x54410",
+   "bytes": "01 74",
+   "comando": "nota",
+   "args": [
+    1,
+    7,
+    4
+   ]
+  },
+  {
+   "rom": "0x54412",
+   "bytes": "81",
+   "comando": "pausa",
+   "args": [
+    1
+   ]
+  },
+  {
+   "rom": "0x54413",
+   "bytes": "01 7B",
+   "comando": "nota",
+   "args": [
+    1,
+    7,
+    11
+   ]
+  },
+  {
+   "rom": "0x54415",
+   "bytes": "FB FF",
+   "comando": "volume_relativo",
+   "args": [
+    -1
+   ]
+  },
+  {
+   "rom": "0x54417",
+   "bytes": "F2 38 FF 2B",
+   "comando": "desafinacao",
+   "args": [
+    -200,
+    43
+   ]
+  },
+  {
+   "rom": "0x5441B",
+   "bytes": "F6 0A 0A 0E 00",
+   "comando": "repete_fim",
+   "args": [
+    10
+   ]
+  },
+  {
+   "rom": "0x54420",
+   "bytes": "00",
+   "comando": "fim",
+   "args": []
+  }
+ ],
+ "instrumentos": {
+  "0": {
+   "rom": "0x5442A",
+   "algoritmo": 4,
+   "realimentacao": 7,
+   "operadores": [
+    {
+     "operador": 1,
+     "DT": 3,
+     "MUL": 2,
+     "TL": 0,
+     "KS": 0,
+     "AR": 31,
+     "AM": 1,
+     "DR": 0,
+     "SR": 0,
+     "SL": 3,
+     "RR": 15
+    },
+    {
+     "operador": 2,
+     "DT": 3,
+     "MUL": 2,
+     "TL": 0,
+     "KS": 0,
+     "AR": 31,
+     "AM": 1,
+     "DR": 8,
+     "SR": 4,
+     "SL": 2,
+     "RR": 15
+    },
+    {
+     "operador": 3,
+     "DT": 7,
+     "MUL": 3,
+     "TL": 0,
+     "KS": 0,
+     "AR": 31,
+     "AM": 1,
+     "DR": 0,
+     "SR": 31,
+     "SL": 2,
+     "RR": 15
+    },
+    {
+     "operador": 4,
+     "DT": 7,
+     "MUL": 3,
+     "TL": 0,
+     "KS": 0,
+     "AR": 31,
+     "AM": 1,
+     "DR": 8,
+     "SR": 4,
+     "SL": 4,
+     "RR": 15
+    }
+   ],
+   "bytes": "32 73 32 73 00 00 00 00 1F 1F 1F 1F 80 80 88 88 00 1F 04 04 3F 2F 2F 4F 3C"
+  }
+ }
+}

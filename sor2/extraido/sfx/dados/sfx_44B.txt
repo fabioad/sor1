@@ -1,0 +1,31 @@
+efeito 44B  plataforma chega
+cabecalho 0x55348  prioridade 6  canal FM2 ou FM3  duracao da sequencia 44 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  55382  FA 26 C6               registro 26 = C6
+  55385  F0 00                  instrumento 0
+  55387  F7 64 32 00 00         canal3_especial 100 50 0 0
+  5538C  F4 00 01 01 8C 00 02   vibrato 0 1 1 140 2
+  55393  F1 13                  volume 19
+  55395  F5 22 00               repete_inicio
+  55398  F2 00 00 00            desafinacao 0 0
+  5539C  03 3B                  nota B3 por 3 quadros
+  5539E  06 00                  nota C0 por 6 quadros
+  553A0  F5 0D 00               repete_inicio
+  553A3  03 10                  nota C1 por 3 quadros
+  553A5  FD                     ligadura
+  553A6  F2 6A FF 2B            desafinacao -150 43
+  553AA  FB FF                  volume_relativo -1
+  553AC  F6 04 04 0C 00         repete_fim 4 vezes
+  553B1  81                     pausa de 1 quadros
+  553B2  F8 01                  panorama 1
+  553B4  FB FD                  volume_relativo -3
+  553B6  F6 02 02 21 00         repete_fim 2 vezes
+  553BB  00                     fim
+
+instrumento 0  (0x553C5)  algoritmo 2  realimentacao 6
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   28 15  0  6 15  26  1   2  3  1
+  2   24 16  0  7 15  32  0   8  7  1
+  3   26 11  0  7 15  29  1   5  3  1
+  4   24  7  0  6 15   0  2   2  7  1

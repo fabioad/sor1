@@ -1,0 +1,51 @@
+SELECAO DE PERSONAGEM (MODO 18)
+===============================
+
+ENTRADA   menu
+SAIDA     modo 14 (jogo) ou modo 20 (duelo); B volta ao menu
+MUSICA    118
+
+ - Ordem na tela MAX, AXEL, BLAZE, SKATE; indices internos 0, 2, 4, 6.
+ - Retratos 34998, 349D8, 34A18 e 34A58 (8x8 blocos, 1 byte por bloco). O retrato apontado fica
+   claro por troca de paleta; os outros usam a linha escura.
+ - Cinco atributos (POWER, TECHNIQUE, SPEED, JUMP, STAMINA): as estrelas (0x7598) vem das
+   tabelas 0x7580 e 0x758C. Sao so enfeite: a forca real esta nas tabelas de golpes.
+ - O boneco anda e, ao confirmar, faz a pose. E a mesma animacao usada na fase.
+ - No DUEL ainda se escolhe a arena (STAGE, 0x75B8, $FD12) e SPECIAL ON/OFF ($FD14).
+ - Paletas dos personagens em 0x6D22.
+
+ARTE (compressor 0x30C0, salvo indicacao)
+  0x34A98  5385 -> 7424 bytes  VRAM 0x6000
+  0x32BE0  2560 -> 2560 bytes sem compressao  VRAM 0xA000
+  0x35FA8  256 -> 256 bytes sem compressao  VRAM 0xB000
+
+MAPAS
+  0x0748E  26x2  VRAM 0xE08E  (byte por bloco + 0x0500)
+  0x34998  8x8  VRAM 0xE288  (byte por bloco + 0x2300)
+  0x349D8  8x8  VRAM 0xE298  (byte por bloco + 0x2300)
+  0x34A18  8x8  VRAM 0xE2A8  (byte por bloco + 0x2300)
+  0x34A58  8x8  VRAM 0xE2B8  (byte por bloco + 0x2300)
+  0x073DA  10x2  VRAM 0xE784  (byte por bloco + 0x0500)
+  0x073DA  10x2  VRAM 0xE7BA  (byte por bloco + 0x0500)
+  0x34998  8x8  VRAM 0xE288  (byte por bloco + 0x4300)
+  0x349D8  8x8  VRAM 0xE298  (byte por bloco + 0x4300)
+  0x34A18  8x8  VRAM 0xE2A8  (byte por bloco + 0x4300)
+  0x34A58  8x8  VRAM 0xE2B8  (byte por bloco + 0x4300)
+
+PALETAS
+  0x0A5E0  cor 0  16 cores
+  0x07540  cor 16  32 cores
+
+TEXTOS (VRAM, coluna, linha)
+  0x07608  0xE71C  14,14  "              "
+  0x0761C  0xE79E  15,15  "           "
+  0x075E4  0xE71C  14,14  "PRESS B BUTTON"
+  0x075F8  0xE79E  15,15  "  TO EXIT  "
+  0x075B8  0xE7A2  17,15  "STAGE "
+  0x075D4  0xE79E  15,15  "SPECIAL OFF"
+  0x074E4  0xE20E   7, 4  "MAX    AXEL    BLAZE   SAMMY"
+  0x07506  0xE8A4  18,17  "POWER"
+  0x07510  0xE9A0  16,19  "TECHNIQUE"
+  0x0751E  0xEAA4  18,21  "SPEED"
+  0x07528  0xEBA4  18,23  "JUMP"
+  0x07532  0xECA2  17,25  "STAMINA"

@@ -1,0 +1,22 @@
+MENU PRINCIPAL (MODO 0C)
+========================
+
+ENTRADA   titulo com START
+SAIDA     $FC18 = 0 1 PLAYER, 1 2 PLAYERS, 2 DUEL -> modo 18 (selecao); 3 OPTIONS -> modo 10
+SONS      437 mover, 438 confirmar
+
+ - Quatro linhas de texto (744E, 745C, 746A, 7482); no console japones DUEL vira BATTLE (7474).
+ - Letras: 0x32000 (BE0h bytes, sem compressao) -> VRAM F000, copiadas por 0x1C40. Servem a todas as telas.
+ - A seta e o objeto tipo 96 em $FA00; a altura dele sai direto de $FC18.
+
+ARTE (compressor 0x30C0, salvo indicacao)
+  0x32000  3040 -> 3040 bytes sem compressao  VRAM 0xF000
+
+PALETAS
+  0x0697E  cor 0  32 cores
+
+TEXTOS (VRAM, coluna, linha)
+  0x0745C  0xE6A0  16,13  "2 PLAYERS"
+  0x07474  0xE7A0  16,15  "BATTLING"
+  0x0744E  0xE5A0  16,11  "1 PLAYER"
+  0x07482  0xE8A0  16,17  "OPTIONS"

@@ -1,0 +1,452 @@
+{
+ "id": "2C",
+ "nome": "Particle / Molecule (robo)",
+ "tabela": "0x1D58E",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x1D812",
+   "nome": "decide_e_anda",
+   "descricao": "Particle/Molecule. Anda com jatos nos pes (04). Escolhe socos de mola (0B, 0C, 0D), projetil (0E) ou choque (10).",
+   "quadros_vistos": 1859,
+   "duracao_mediana": 60,
+   "transicoes_vistas": {
+    "04": 15,
+    "01": 14,
+    "0D": 10,
+    "0E": 1,
+    "02": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "02",
+    "04",
+    "00"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "01",
+   "rom": "0x0E908",
+   "nome": "atingido",
+   "descricao": "Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Rotina comum.",
+   "quadros_vistos": 233,
+   "duracao_mediana": 31,
+   "transicoes_vistas": {
+    "04": 8,
+    "00": 8,
+    "02": 2
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "12"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x0E7E0",
+   "nome": "morto_voando",
+   "descricao": "Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.",
+   "quadros_vistos": 65,
+   "duracao_mediana": 67,
+   "transicoes_vistas": {
+    "03": 2
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "14",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "20B"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x1DD7E",
+   "nome": "morto_piscando",
+   "descricao": "Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 2,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x1DDBC",
+   "nome": "derrubado",
+   "descricao": "Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 670,
+   "duracao_mediana": 86,
+   "transicoes_vistas": {
+    "00": 23
+   },
+   "transicoes_no_codigo": [
+    "02",
+    "00"
+   ],
+   "animacoes_vistas": [
+    "14",
+    "16",
+    "18"
+   ],
+   "animacoes_no_codigo": [
+    "16",
+    "18",
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [
+    "altura -0.00",
+    "Z -1.75",
+    "X -32.00"
+   ],
+   "tempos": [
+    "$50=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x1E3F8",
+   "nome": "agarrado_de_frente",
+   "descricao": "Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "07",
+    "10",
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "38",
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$50=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x1E476",
+   "nome": "agarrado_por_tras",
+   "descricao": "Igual a 05, com o jogador as costas (0E). Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "08",
+    "10",
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "38",
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$50=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "07",
+   "rom": "0x0EC9E",
+   "nome": "arremessado_a",
+   "descricao": "Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x0ED46",
+   "nome": "arremessado_b",
+   "descricao": "Segunda forma do arremesso (por cima ou para tras). Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "09",
+   "rom": "0x1D5DE",
+   "nome": "entrada",
+   "descricao": "Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00",
+    "0A",
+    "11",
+    "12"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [
+    "altura -256.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x0E63E",
+   "nome": "espera_parado",
+   "descricao": "Espera parado fora da acao (invisivel para a mira) ate o jogador chegar perto ou a camera alcancar; ai fica ativo.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x1E08A",
+   "nome": "braco_de_mola_reto",
+   "descricao": "A bola de espinhos sai reta: 10 quadros indo e 10 voltando; a distancia vem da tabela 0x1E626 (potencia de 2) e 3 elos sao desenhados entre a bola e o corpo.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x1E100",
+   "nome": "braco_de_mola_diagonal",
+   "descricao": "Igual a 0B, subindo na diagonal: golpe contra quem pula.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0D",
+   "rom": "0x1E230",
+   "nome": "bola_giratoria",
+   "descricao": "A bola gira em volta do corpo: angulo em 36 passos (seno em 0x1E646), raio de 1760 diminuindo 24 por quadro.",
+   "quadros_vistos": 235,
+   "duracao_mediana": 119,
+   "transicoes_vistas": {
+    "00": 5,
+    "01": 4,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "36"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=1760"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x1DF60",
+   "nome": "atira",
+   "descricao": "Agacha (34) e no quadro 9 cria um projetil (20) a 16 px por quadro, som 0x43E, dano 0x14.",
+   "quadros_vistos": 22,
+   "duracao_mediana": 65,
+   "transicoes_vistas": {
+    "00": 1
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "34"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [
+    "43E"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": [
+    "2C"
+   ]
+  },
+  {
+   "estado": "0F",
+   "rom": "0x1E050",
+   "nome": "projetil",
+   "descricao": "O tiro: anda reto ate 60 quadros ou bater no cenario.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x1E540",
+   "nome": "choque",
+   "descricao": "Descarga em volta do corpo (38); quem encosta fica eletrocutado (animacao 1A do jogador).",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "11",
+   "rom": "0x1E576",
+   "nome": "espera_na_esteira",
+   "descricao": "Espera o jogador a 80 px.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x1E59C",
+   "nome": "acorda",
+   "descricao": "Liga e salta (06).",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "13"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "06"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "13",
+   "rom": "0x1E5C4",
+   "nome": "cai",
+   "descricao": "Cai com o som 0x426 e comeca.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [
+    "426"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+R. Bear (tipo 24) - maquina de estados
+Tabela de estados: 0x11DB0 (ponteiro em 0x0DE38); laco dos inimigos: 0xDD9E
+O word $0 do objeto e (estado+1)*2; zero = lugar livre. $E e a animacao (bit 0 = espelhado).
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico em todas as fases; "codigo" sao as trocas escritas na rotina.
+Estado sem linha "quadros vistos" existe no codigo mas nao apareceu na medicao.
+
+00  DECIDE E ANDA  (0x1201A)
+    R. Bear. Jabs em serie (0A), gancho corrido (0F), sentada (10), salto (11) e agarrao (0C).
+    quadros vistos: 1824; duracao mediana 10 quadros; animacoes: 04 02 00
+    vai para: 0F (27x), 10 (13x), 0A (13x), 11 (7x), 01 (7x), 0C (5x), 04 (2x)
+    codigo: 11 05
+    sons: 74D
+
+01  ATINGIDO  (0x0E908)
+    Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Rotina comum.
+    quadros vistos: 95; duracao mediana 13 quadros; animacoes: 12
+    vai para: 00 (19x), 0C (2x), 04 (2x), 11 (1x)
+    codigo: 00
+
+02  MORTO VOANDO  (0x0E7E0)
+    Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.
+    sons: 20B
+
+03  MORTO PISCANDO  (0x0E692)
+    Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.
+    sons: 217
+
+04  DERRUBADO  (0x0E964)
+    Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Rotina comum.
+    quadros vistos: 425; duracao mediana 108 quadros; animacoes: 14 18 16
+    vai para: 00 (10x), 0C (1x)
+
+05  AGARRADO DE FRENTE  (0x0EBB0)
+    Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.
+    codigo: 07
+
+06  AGARRADO POR TRAS  (0x12560)
+    Igual a 05, com o jogador as costas (0E). Este inimigo usa versao propria da rotina.
+    codigo: 15
+
+07  ARREMESSADO A  (0x0EC9E)
+    Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.
+
+08  ARREMESSADO B  (0x0ED46)
+    Segunda forma do arremesso (por cima ou para tras). Rotina comum.
+
+09  ENTRADA  (0x11E0C)
+    Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.
+    codigo: 00 12 13
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -256.00
+
+0A  JABS  (0x124A2)
+    Jab repetido (32), sons 0x74C e 0x74D; no fim direto (0B) ou volta a 00.
+    quadros vistos: 43; duracao mediana 8 quadros; animacoes: 32
+    vai para: 00 (6x), 11 (3x), 0B (2x), 04 (1x), 01 (1x)
+    codigo: 0A 0B 00
+    sons: 74C 74D
+
+0B  DIRETO  (0x0F03A)
+    Soco direto com o corpo todo (34). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 9; duracao mediana 16 quadros; animacoes: 34
+    vai para: 00 (2x)
+
+0C  AGARRA DE FRENTE  (0x1236A)
+    Abraca o jogador $D0 quadros e aperta (16).
+    quadros vistos: 54; duracao mediana 17 quadros; animacoes: 08
+    vai para: 16 (7x)
+    codigo: 16 00
+    sons: 22F
+
+0D  AGARRA POR TRAS  (0x1236A)
+    Mesma rotina de 0C.
+    codigo: 16 00
+    sons: 22F
+
+0E  SOCO QUE SOLTA  (0x0F03A)
+    Soco que joga o jogador longe depois do aperto (38). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 51; duracao mediana 27 quadros; animacoes: 38
+    vai para: 00 (6x)
+
+0F  INVESTIDA COM GANCHO  (0x125AA)
+    Mira o alvo, triplica a velocidade e corre com o gancho (36). Para no contato.
+    quadros vistos: 261; duracao mediana 29 quadros; animacoes: 36
+    vai para: 00 (17x), 01 (7x), 11 (2x), 04 (1x)
+
+10  SALTO E SENTADA  (0x1265A)
+    Pula com impulso Z -5 mirando em 41 quadros (06); a menos de 32 px do alvo vira sentada (3E) e cai em cima.
+    quadros vistos: 167; duracao mediana 26 quadros; animacoes: 06 3E
+    vai para: 01 (6x), 04 (3x), 00 (3x)
+
+11  GANCHO SALTANDO  (0x127EC)
+    Uppercut que tira o corpo do chao (3A); usado contra quem pula.
+    quadros vistos: 177; duracao mediana 45 quadros; animacoes: 3A
+    vai para: 00 (10x), 01 (2x)
+    codigo: 00
+
+12  ESPERA PARADO  (0x1288A)
+    Espera na plateia do ringue ate o jogador chegar.
+    quadros vistos: 2382; duracao mediana 2060 quadros; animacoes: 00
+    vai para: 00 (3x)
+    codigo: 00
+
+13  ENTRA NO RINGUE  (0x128BE)
+    Salta para o ringue (3E).
+    codigo: 14
+
+14  CAI NO RINGUE  (0x128E6)
+    Cai com estrondo (0x426) e comeca.
+    quadros vistos: 69; duracao mediana 53 quadros; animacoes: 3E
+    vai para: 00 (2x), 04 (1x), 01 (1x)
+    codigo: 00
+    sons: 426
+
+15  SOCA AGARRADO  (0x12462)
+    Se solta do agarrao com um golpe.
+    codigo: 06 00
+
+16  APERTA  (0x123EE)
+    Aperto (30): cada volta da animacao tira energia e toca 0x22F, por $D0 voltas; depois 0E.
+    quadros vistos: 153; duracao mediana 63 quadros; animacoes: 30
+    vai para: 0E (6x), 04 (1x)
+    codigo: 00 0E
+    sons: 22F
+
+Taticas do estado 00 ($CE) vistas, em % do tempo: 0: 63%, 2: 2%, 3: 1%, 4: 10%, 6: 1%, 8: 19%, 9: 1%, A: 1%, C: 2%
+
+Parametros por nivel de IA: 0x11E6E, 32 bytes por nivel, niveis 0 a 7 (ver ../../parametros.txt).
+
+Golpes (tabela 0x4940): animacao.quadro, deslocamento X, altura, dano
+    30.1: x   28  y   72  dano 4
+    30.2: x   40  y   56  dano 4
+    32.0: x   56  y   64  dano 4
+    34.1: x  112  y   56  dano 12 derruba
+    36.1: x   80  y   60  dano 8
+    36.2: x   56  y   64  dano 12 derruba
+    38.1: x   68  y   48  dano 16 derruba
+    38.2: x   72  y   48  dano 16 derruba
+    3A.1: x   56  y   56  dano 16
+    3A.2: x   40  y   96  dano 12 derruba
+    3A.3: x    8  y  127  dano 12 derruba
+    3C.1: x  -36  y   44  dano 16 derruba
+    3E.0: x   24  y    8  dano 16 derruba

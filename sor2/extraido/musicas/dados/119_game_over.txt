@@ -1,0 +1,161 @@
+musica 119  game over
+cabecalho 0x52B96   instrumentos 0x52CF7
+
+===== FM1  inicio 0x52BCE  volta nenhuma  256 quadros  24 notas
+  52BCE  F0 00                  instrumento 0
+  52BD0  F1 12                  volume 18
+  52BD2  F5 0A 00               repete_inicio
+  52BD5  10 34                  nota E3 por 16 quadros
+  52BD7  08 34                  nota E3 por 8 quadros
+  52BD9  08 34                  nota E3 por 8 quadros
+  52BDB  F6 08 08 09 00         repete_fim 8 vezes
+  52BE0  00                     fim
+
+===== FM2  inicio 0x52BE1  volta nenhuma  256 quadros  10 notas
+  52BE1  F0 01                  instrumento 1
+  52BE3  F1 10                  volume 16
+  52BE5  F3 03                  quantizacao 3
+  52BE7  08 34                  nota E3 por 8 quadros
+  52BE9  08 34                  nota E3 por 8 quadros
+  52BEB  08 34                  nota E3 por 8 quadros
+  52BED  88                     pausa de 8 quadros
+  52BEE  08 32                  nota D3 por 8 quadros
+  52BF0  08 34                  nota E3 por 8 quadros
+  52BF2  88                     pausa de 8 quadros
+  52BF3  7F 39                  nota A3 por 127 quadros
+  52BF5  FD                     ligadura
+  52BF6  29 39                  nota A3 por 41 quadros
+  52BF8  08 44                  nota E4 por 8 quadros
+  52BFA  08 44                  nota E4 por 8 quadros
+  52BFC  08 44                  nota E4 por 8 quadros
+  52BFE  08 44                  nota E4 por 8 quadros
+  52C00  00                     fim
+
+===== FM3  inicio 0x52C01  volta nenhuma  256 quadros  32 notas
+  52C01  F0 02                  instrumento 2
+  52C03  F1 11                  volume 17
+  52C05  F3 00                  quantizacao 0
+  52C07  F5 1C 00               repete_inicio
+  52C0A  08 44                  nota E4 por 8 quadros
+  52C0C  FB FD                  volume_relativo -3
+  52C0E  08 44                  nota E4 por 8 quadros
+  52C10  08 44                  nota E4 por 8 quadros
+  52C12  08 44                  nota E4 por 8 quadros
+  52C14  08 44                  nota E4 por 8 quadros
+  52C16  FB 03                  volume_relativo 3
+  52C18  08 44                  nota E4 por 8 quadros
+  52C1A  FB FD                  volume_relativo -3
+  52C1C  08 44                  nota E4 por 8 quadros
+  52C1E  08 44                  nota E4 por 8 quadros
+  52C20  FB 03                  volume_relativo 3
+  52C22  F6 04 04 1B 00         repete_fim 4 vezes
+  52C27  00                     fim
+
+===== PSG1  inicio 0x52C28  volta nenhuma  256 quadros  12 notas
+  52C28  F0 00                  envelope 0
+  52C2A  F7 08                  modo_ruido 8
+  52C2C  F7 01                  modo_ruido 1
+  52C2E  F8 0A                  frequencia_ruido 10
+  52C30  F5 25 00               repete_inicio
+  52C33  F1 05                  volume 5
+  52C35  D0                     pausa de 80 quadros
+  52C36  F8 00                  frequencia_ruido 0
+  52C38  04 50                  nota C5 por 4 quadros
+  52C3A  FB 01                  volume_relativo 1
+  52C3C  04 50                  nota C5 por 4 quadros
+  52C3E  FB 01                  volume_relativo 1
+  52C40  04 50                  nota C5 por 4 quadros
+  52C42  FB 01                  volume_relativo 1
+  52C44  04 50                  nota C5 por 4 quadros
+  52C46  FB 01                  volume_relativo 1
+  52C48  04 50                  nota C5 por 4 quadros
+  52C4A  FB 01                  volume_relativo 1
+  52C4C  04 50                  nota C5 por 4 quadros
+  52C4E  FB 01                  volume_relativo 1
+  52C50  8C                     pausa de 12 quadros
+  52C51  FB 01                  volume_relativo 1
+  52C53  8C                     pausa de 12 quadros
+  52C54  F6 02 02 24 00         repete_fim 2 vezes
+  52C59  00                     fim
+
+===== PSG2  inicio 0x52C5A  volta nenhuma  1536 quadros  0 notas
+  52C5A  F5 06 00               repete_inicio
+  52C5D  EF                     pausa de 111 quadros
+  52C5E  91                     pausa de 17 quadros
+  52C5F  F6 09 0C 05 00         repete_fim 12 vezes
+  52C64  00                     fim
+
+===== PSG3  inicio 0x52C65  volta nenhuma  0 quadros  0 notas
+  52C65  F1 0F                  volume 15
+  52C67  F0 00                  envelope 0
+  52C69  F7 08                  modo_ruido 8
+  52C6B  F1 08                  volume 8
+  52C6D  00                     fim
+
+===== FM4  inicio 0x52C6F  volta nenhuma  256 quadros  10 notas
+  52C6F  F0 01                  instrumento 1
+  52C71  F1 0E                  volume 14
+  52C73  F2 04 00 00            desafinacao 4 0
+  52C77  F3 03                  quantizacao 3
+  52C79  08 2B                  nota B2 por 8 quadros
+  52C7B  08 2B                  nota B2 por 8 quadros
+  52C7D  08 2B                  nota B2 por 8 quadros
+  52C7F  88                     pausa de 8 quadros
+  52C80  08 29                  nota A2 por 8 quadros
+  52C82  08 2B                  nota B2 por 8 quadros
+  52C84  88                     pausa de 8 quadros
+  52C85  7F 34                  nota E3 por 127 quadros
+  52C87  FD                     ligadura
+  52C88  29 34                  nota E3 por 41 quadros
+  52C8A  08 3B                  nota B3 por 8 quadros
+  52C8C  08 3B                  nota B3 por 8 quadros
+  52C8E  08 3B                  nota B3 por 8 quadros
+  52C90  08 3B                  nota B3 por 8 quadros
+  52C92  00                     fim
+
+===== FM5  inicio 0x52C93  volta nenhuma  208 quadros  2 notas
+  52C93  F0 03                  instrumento 3
+  52C95  F1 13                  volume 19
+  52C97  FA 89 6F               registro 89 = 6F
+  52C9A  F4 00 01 01 B0 FF FA   vibrato 0 1 1 -80 250
+  52CA1  F5 19 00               repete_inicio
+  52CA4  A0                     pausa de 32 quadros
+  52CA5  F0 03                  instrumento 3
+  52CA7  FA 89 82               registro 89 = 82
+  52CAA  B0                     pausa de 48 quadros
+  52CAB  FE 0E 00               sai_na_ultima
+  52CAE  F0 04                  instrumento 4
+  52CB0  FB FC                  volume_relativo -4
+  52CB2  10 50                  nota C5 por 16 quadros
+  52CB4  FB 04                  volume_relativo 4
+  52CB6  10 50                  nota C5 por 16 quadros
+  52CB8  90                     pausa de 16 quadros
+  52CB9  F6 01 02 18 00         repete_fim 2 vezes
+  52CBE  00                     fim
+
+===== DAC  inicio 0x52CC0  volta nenhuma  256 quadros  18 notas
+  52CC0  FA 26 C5               registro 26 = C5
+  52CC3  F1 68                  volume 104
+  52CC5  F5 24 00               repete_inicio
+  52CC8  F0 01                  amostra 1
+  52CCA  18 01                  toca a amostra por 24 quadros
+  52CCC  08 01                  toca a amostra por 8 quadros
+  52CCE  F0 02                  amostra 2
+  52CD0  10 01                  toca a amostra por 16 quadros
+  52CD2  F0 01                  amostra 1
+  52CD4  18 01                  toca a amostra por 24 quadros
+  52CD6  F0 01                  amostra 1
+  52CD8  08 01                  toca a amostra por 8 quadros
+  52CDA  10 01                  toca a amostra por 16 quadros
+  52CDC  F0 02                  amostra 2
+  52CDE  FE 0A 00               sai_na_ultima
+  52CE1  10 01                  toca a amostra por 16 quadros
+  52CE3  F0 01                  amostra 1
+  52CE5  0C 02                  toca a amostra por 12 quadros
+  52CE7  84                     pausa de 4 quadros
+  52CE8  F6 01 02 23 00         repete_fim 2 vezes
+  52CED  08 02                  toca a amostra por 8 quadros
+  52CEF  08 02                  toca a amostra por 8 quadros
+  52CF1  08 02                  toca a amostra por 8 quadros
+  52CF3  08 02                  toca a amostra por 8 quadros
+  52CF5  00                     fim

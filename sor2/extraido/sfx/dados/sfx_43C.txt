@@ -1,0 +1,33 @@
+efeito 43C  explosao
+cabecalho 0x54B64  prioridade 1  canal FM2 ou FM3  duracao da sequencia 58 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  54B9E  FA 26 C6               registro 26 = C6
+  54BA1  F0 00                  instrumento 0
+  54BA3  F1 0B                  volume 11
+  54BA5  F7 96 C8 5A 00         canal3_especial 150 200 90 0
+  54BAA  F3 00                  quantizacao 0
+  54BAC  FA 66 00               registro 66 = 00
+  54BAF  F4 00 96 01 FC FF FA   vibrato 0 150 1 -4 250
+  54BB6  F2 CA FE 00            desafinacao -310 0
+  54BBA  F1 0F                  volume 15
+  54BBC  F5 09 00               repete_inicio
+  54BBF  01 01                  nota C#0 por 1 quadros
+  54BC1  FD                     ligadura
+  54BC2  FB 01                  volume_relativo 1
+  54BC4  F6 04 04 08 00         repete_fim 4 vezes
+  54BC9  0C 01                  nota C#0 por 12 quadros
+  54BCB  FD                     ligadura
+  54BCC  F5 09 00               repete_inicio
+  54BCF  03 01                  nota C#0 por 3 quadros
+  54BD1  FD                     ligadura
+  54BD2  FB FF                  volume_relativo -1
+  54BD4  F6 0E 0E 08 00         repete_fim 14 vezes
+  54BD9  00                     fim
+
+instrumento 0  (0x54BE3)  algoritmo 2  realimentacao 4
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  7  0  17  3   2  6  1
+  2   31  5  4  7  0  27  0   4  6  1
+  3   31  4  4  7  1   7  0   0  6  1
+  4   31  1  2 12 10   0  3   1  6  1

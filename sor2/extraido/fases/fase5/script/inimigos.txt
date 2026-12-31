@@ -1,0 +1,86 @@
+FASE 5: posicao dos inimigos, na ordem do script
+
+Listas em 0x1F2C9C (A) e 0x1F32FE (B), 24 bytes por inimigo; leitor em 0xDF6E. As duas listas andam ao mesmo tempo.
+X: na condicao "ao entrar" e posicao no mapa; nas outras e relativo a borda esquerda da tela (acima de 320 = entra pela direita, negativo = pela esquerda).
+Y = "jog" usa a profundidade do jogador. Dif = dificuldade minima (cai um nivel com dois jogadores).
+Vida: pontos somados das barras em EASY / NORMAL / HARDEST. IA = indice de decisao ($CE); pressa = $DF.
+
+end    L cena tipo nome          X    Y     vida E/N/H pontos  IA pressa pal  Dif / condicao
+1F2C9C A    0 08   GARAM       360  jog       24/24/32    100   3      0   1  todas; jogador passa de X=8
+1F2CB4 A    0 0A   GUDDEN     -120  jog       40/48/64    150   0      0   1  todas; jogador passa de X=80
+1F2CCC A    0 0A   GUDDEN      360  jog       40/48/64    150   4      0   1  >=NORMAL; jogador passa de X=160
+1F2CE4 A    0 08   GARAM      -120  jog       32/32/40    100   0      0   1  todas; jogador passa de X=240
+1F2CFC A    0 08   GARAM       360  jog       24/24/32    100   0      0   1  todas; jogador passa de X=320
+1F2D14 A    0 0A   GUDDEN     -120  jog       40/48/64    150   0      0   1  >=NORMAL; jogador passa de X=400
+1F2D2C A    0 0A   GUDDEN      240  176       40/48/64    150   6      0   1  todas; jogador passa de X=480
+1F2D44 A    0 08   GARAM       240  208       32/32/40    100   6      0   1  todas; jogador passa de X=512
+1F2D5C A    0 18   HEART       592  192    160/208/312    600   2      5   1  todas; ao entrar na cena
+1F2D74 A    1 1A   BYATCKO    1493  192      64/80/120    300   1      7   1  todas; ao entrar na cena
+1F2D8C A    1 08   GALSIA      400  jog       24/24/32    100   0      2   0  todas; jogador passa de X=640
+1F2DA4 A    1 0A   GUDDEN      -40  jog       40/48/64    150   0      2   1  >=NORMAL; jogador passa de X=720
+1F2DBC A    1 08   GALSIA      -40  jog       32/32/40    100   0      2   0  todas; jogador passa de X=800
+1F2DD4 A    1 0A   GUDDEN      400  jog       40/48/64    150   0      2   1  todas; jogador passa de X=880
+1F2DEC A    1 08   GARAM       400  jog       24/24/32    100   0      2   1  todas; jogador passa de X=960
+1F2E04 A    1 1A   HAKUYO      240  jog       56/64/88    300   2      3   0  >=HARD; jogador passa de X=1024
+1F2E1C A    1 0A   GUDDEN      -40  jog       40/48/64    150   0      2   1  >=NORMAL; jogador passa de X=1040
+1F2E34 A    1 08   GARAM       -40  jog       32/32/40    100   0      2   1  todas; jogador passa de X=1120
+1F2E4C A    1 0A   GUDDEN      400  jog       40/48/64    150   1      2   1  todas; jogador passa de X=1200
+1F2E64 A    2 0E   WAYNE       680  192    160/208/312   2000   3      4   0  todas; ao entrar na cena
+1F2E7C A    2 1E   EAGLE       160  jog    104/144/208    800   2      5   0  >=HARD; jogador passa de X=184
+1F2E94 A    2 1E   RAVEN       280  jog    104/144/208    800   2      5   0  todas; jogador passa de X=184
+1F2EAC A    2 08   GALSIA      400  jog       24/24/32    100   0      0   0  todas; jogador passa de X=160
+1F2EC4 A    2 0A   DONOVAN     400  jog       40/48/64    150   1      0   0  todas; jogador passa de X=240
+1F2EDC A    2 08   GALSIA      -40  jog       32/32/40    100   0      0   0  todas; jogador passa de X=320
+1F2EF4 A    2 0A   DONOVAN     -40  jog       40/48/64    150   0      0   0  todas; jogador passa de X=400
+1F2F0C A    2 08   GALSIA      -40  jog       32/32/40    100   0      0   0  >=NORMAL; jogador passa de X=480
+1F2F24 A    2 0A   DONOVAN     -40  jog       40/48/64    150   0      0   0  >=NORMAL; jogador passa de X=480
+1F2F3C A    2 08   GALSIA      -40  jog       32/32/40    100   0      0   0  todas; jogador passa de X=480
+1F2F54 A    2 0A   DONOVAN     -40  jog       40/48/64    150   0      0   0  todas; jogador passa de X=480
+1F2F6C A    3 08   GALSIA      360  jog       24/24/32    100   0      0   0  todas; jogador passa de X=8
+1F2F84 A    3 0A   BROWN       360  jog       40/48/64    150   0      0   1  todas; jogador passa de X=160
+1F2F9C A    3 0A   BROWN       360  jog       40/48/64    150   0      0   1  >=NORMAL; jogador passa de X=240
+1F2FB4 A    3 08   GALSIA      360  jog       32/32/40    100   0      0   0  >=NORMAL; jogador passa de X=320
+1F2FCC A    3 08   GALSIA      360  jog       24/24/32    100   0      0   0  todas; jogador passa de X=400
+1F2FE4 A    3 0A   BROWN       360  jog       40/48/64    150   0      0   1  todas; jogador passa de X=480
+1F2FFC A    3 20   MACH        360  jog      64/80/120   3000   0      0   1  todas; jogador passa de X=512
+1F3014 A    3 20   BOMBER      -40  jog      64/80/120   3000   0      1   0  >=HARDEST; jogador passa de X=512
+1F302C A    3 20   SPITFIRE    -40  jog      64/80/120   3000   0      2   1  >=MANIA; jogador passa de X=512
+1F3044 A    3 0A   BROWN       -40  jog       40/48/64    150   0      0   1  todas; jogador passa de X=512
+1F305C A    3 08   GALSIA      -40  jog       32/32/40    100   0      0   0  todas; jogador passa de X=512
+1F3074 A    3 0A   BROWN       360  jog       40/48/64    150   0      0   1  todas; jogador passa de X=512
+1F308C A    3 08   GALSIA      360  jog       32/32/40    100   0      0   0  >=NORMAL; jogador passa de X=512
+1F30A4 A    3 0A   BROWN       -40  jog       40/48/64    150   0      0   1  >=NORMAL; jogador passa de X=512
+1F30BC A    3 08   GALSIA      -40  jog       32/32/40    100   0      0   0  todas; jogador passa de X=512
+1F30D4 A    4 14   FOG         360  jog       32/40/56    100   0      2   0  todas; jogador passa de X=640
+1F30EC A    4 14   CALM        -40  jog       32/40/56    100   0      2   1  todas; jogador passa de X=720
+1F3104 A    4 36   YAGASIRA   1280  160     80/104/160   1000 194      2   1  todas; ao entrar na cena
+1F311C A    4 14   MIST       1112  152       32/40/56    100  39      2   1  todas; ao entrar na cena
+1F3134 A    4 14   GALE        360  jog       32/40/56    100   0      2   0  todas; jogador passa de X=800
+1F314C A    4 14   CALM        -40  jog       32/40/56    100   0      2   1  >=NORMAL; jogador passa de X=880
+1F3164 A    4 08   GALSIA      -40  jog       32/32/40    100   0      0   0  >=NORMAL; espera 240 quadros
+1F317C A    4 34   SETSURA     -40  jog     80/104/160   1000   0      1   0  >=NORMAL; jogador passa de X=960
+1F3194 A    4 14   MIST       1224  152       32/40/56    100 103      2   1  todas; ao entrar na cena
+1F31AC A    4 14   GALE        360  jog       32/40/56    100   0      2   0  todas; jogador passa de X=1040
+1F31C4 A    4 14   CALM        -40  jog       32/40/56    100   0      2   1  todas; jogador passa de X=960
+1F31DC A    4 08   GALSIA      -40  jog       32/32/40    100   0      0   0  >=NORMAL; espera 240 quadros
+1F31F4 A    4 16   IZAYOI      360  jog     80/104/160   1000   0      1   0  todas; jogador passa de X=1120
+1F320C A    4 14   FOG        1456  152       32/40/56    100  71      2   0  todas; ao entrar na cena
+1F3224 A    4 14   GALE        360  jog       32/40/56    100   0      2   0  >=NORMAL; jogador passa de X=1200
+1F323C A    4 14   CALM        -40  jog       32/40/56    100   0      2   1  todas; jogador passa de X=1280
+1F3254 A    5 18   BALLOON    1902  173    160/208/312    600   1      5   0  >=NORMAL; ao entrar na cena
+1F326C A    5 24   R.BEAR     2190  186    240/312/472   6000   1      0   0  todas; ao entrar na cena
+1F3284 A    5 18   BONGO      2208  206    160/208/312    600   1      5   0  >=HARDEST; ao entrar na cena
+1F329C A    5 08   GALSIA      400  jog       24/24/32    100   0      0   0  todas; jogador passa de X=1600
+1F32B4 A    5 0A   DONOVAN     360  jog       40/48/64    150   0      0   0  todas; jogador passa de X=1640
+1F32CC A    5 0A   DONOVAN     -40  jog       40/48/64    150   1      0   0  todas; jogador passa de X=1680
+1F32E4 A    5 08   GALSIA      -40  jog       32/32/40    100   1      0   0  >=NORMAL; jogador passa de X=1760
+1F32FE B    5 08   GALSIA      -40  jog       32/32/40    100   0      7   0  >=MANIA; restam no maximo 4 inimigos
+1F3316 B    5 08   GALSIA      -40  jog       32/32/40    100   0      7   0  >=MANIA; restam no maximo 4 inimigos
+1F332E B    5 08   GALSIA      -40  192       32/32/40    100   0      5   0  >=HARDEST; restam no maximo 3 inimigos
+1F3346 B    5 08   GALSIA      -40  192       32/32/40    100   0      5   0  >=HARDEST; restam no maximo 3 inimigos
+1F335E B    5 08   GALSIA      -40  216       24/24/32    100   0      2   0  >=HARD; restam no maximo 2 inimigos
+1F3376 B    5 08   GALSIA      -40  216       24/24/32    100   0      3   0  >=HARD; restam no maximo 2 inimigos
+1F338E B    5 08   GALSIA      -40  168       24/24/32    100   0      0   0  >=NORMAL; restam no maximo 1 inimigos
+1F33A6 B    5 08   GALSIA      -40  168       24/24/32    100   0      1   0  >=NORMAL; restam no maximo 1 inimigos
+1F33BE B    5 08   GALSIA      -40  168       24/24/32    100   0      0   0  >=EASY; restam no maximo 1 inimigos
+1F33D6 B    5 08   GALSIA      -40  168       24/24/32    100   0      1   0  >=EASY; restam no maximo 1 inimigos

@@ -1,0 +1,239 @@
+Fog (motoqueiro) (tipo 14) - maquina de estados
+Tabela de estados: 0x1C110 (ponteiro em 0x0DE18); laco dos inimigos: 0xDD9E
+O word $0 do objeto e (estado+1)*2; zero = lugar livre. $E e a animacao (bit 0 = espelhado).
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico em todas as fases; "codigo" sao as trocas escritas na rotina.
+Estado sem linha "quadros vistos" existe no codigo mas nao apareceu na medicao.
+
+00  DECIDE E ANDA  (0x1C5CA)
+    Fog a pe. Soco curto (0A), soco duplo (17), golpe forte (18), agarra (0D). Ou esta na moto, se a entrada mandou.
+    quadros vistos: 16069; duracao mediana 110 quadros; animacoes: 02 00
+    vai para: 01 (131x), 17 (64x), 02 (49x), 0A (47x), 04 (45x), 18 (17x), 0D (17x), 22 (5x)
+    codigo: 22 06
+
+01  ATINGIDO  (0x1CFEC)
+    Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Este inimigo usa versao propria da rotina.
+    quadros vistos: 1675; duracao mediana 30 quadros; animacoes: 12 10
+    vai para: 00 (59x), 02 (50x), 04 (44x)
+    codigo: 04
+
+02  MORTO VOANDO  (0x1CFF8)
+    Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Este inimigo usa versao propria da rotina.
+    quadros vistos: 2743; duracao mediana 66 quadros; animacoes: 14 16
+    vai para: 03 (124x)
+
+03  MORTO PISCANDO  (0x0E692)
+    Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 2474; duracao mediana 60 quadros; animacoes: 16
+    vai para: 14 (8x), 00 (6x), 1F (1x), 1B (1x), 16 (1x)
+    sons: 217
+
+04  DERRUBADO  (0x1D004)
+    Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Este inimigo usa versao propria da rotina.
+    quadros vistos: 3606; duracao mediana 95 quadros; animacoes: 14 18 16 2A
+    vai para: 00 (106x), 01 (3x), 0D (2x), 22 (1x), 0A (1x)
+
+05  AGARRADO DE FRENTE  (0x0EBB0)
+    Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.
+    quadros vistos: 22; duracao mediana 13 quadros; animacoes: 0C
+    vai para: 07 (3x), 04 (1x), 01 (1x)
+    codigo: 07
+
+06  AGARRADO POR TRAS  (0x0EC54)
+    Igual a 05, com o jogador as costas (0E). Rotina comum.
+    quadros vistos: 1; duracao mediana 2 quadros; animacoes: 0E
+    vai para: 08 (1x)
+    codigo: 08
+
+07  ARREMESSADO A  (0x0EC9E)
+    Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.
+    quadros vistos: 25; duracao mediana 23 quadros; animacoes: 2A
+    vai para: 04 (3x)
+
+08  ARREMESSADO B  (0x0ED46)
+    Segunda forma do arremesso (por cima ou para tras). Rotina comum.
+    quadros vistos: 12; duracao mediana 41 quadros; animacoes: 28
+    vai para: 02 (1x)
+
+09  ENTRADA  (0x1C2EA)
+    Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.
+    codigo: 00 20 0F 10 11 12 13 16
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -24.00
+
+0A  SOCO  (0x0F03A)
+    Soco (38). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 229; duracao mediana 15 quadros; animacoes: 38
+    vai para: 00 (40x), 01 (5x), 04 (2x), 17 (1x)
+
+0B  MOTO SAI DA TELA  (0x1CB80)
+    De moto a 6 px por quadro. Ao sair 88 px da tela passa a frear (14). Som 0x214.
+    quadros vistos: 42; duracao mediana 3 quadros; animacoes: 30
+    vai para: 14 (42x)
+    codigo: 14 19
+    sons: 214
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +6.00, X +2.00, Z -3.00, altura -40.00
+
+0C  AGARRA POR TRAS  (0x1D436)
+    Segura e solta depois de $D0 quadros.
+    codigo: 00
+
+0D  AGARRA DE FRENTE  (0x1D436)
+    Segura o jogador (0A) para o parceiro bater; se ele se solta ou o tempo acaba, recua (tatica 0B).
+    quadros vistos: 288; duracao mediana 59 quadros; animacoes: 0A
+    vai para: 00 (17x), 17 (2x)
+    codigo: 00
+
+0E  MOTO BATENDO  (0x1D0E8)
+    A moto sem piloto (3E, 40, 42): cai, desliza e explode (objetos 38, som 0x219).
+    quadros vistos: 1430; animacoes: 3E 42 40
+    sons: 219
+
+0F  ESPERA PARADO  (0x0E63E)
+    Espera parado fora da acao (invisivel para a mira) ate o jogador chegar perto ou a camera alcancar; ai fica ativo.
+    codigo: 00
+
+10  SENTADO NA MOTO PARADA  (0x1D4C2)
+    Encostado (22). Quando o jogador chega a 96 px, salta (19).
+    quadros vistos: 6381; duracao mediana 578 quadros; animacoes: 22
+    vai para: 19 (11x)
+    codigo: 19
+
+11  TORCIDA A  (0x1D49A)
+    De bracos erguidos (1A) ate morrer o inimigo do lugar $F100.
+    quadros vistos: 5625; animacoes: 1A
+    codigo: 00
+
+12  TORCIDA B  (0x1D49A)
+    Agachado batendo (1C), mesma regra.
+    quadros vistos: 5625; animacoes: 1C
+    codigo: 00
+
+13  TORCIDA C  (0x1D49A)
+    Outra pose (1E), mesma regra.
+    quadros vistos: 11250; animacoes: 1E
+    codigo: 00
+
+14  MOTO FREIA  (0x1CBDA)
+    Fora da tela: perde 0,25 px/quadro ate parar, espera 30 quadros.
+    quadros vistos: 1337; duracao mediana 25 quadros; animacoes: 30
+    vai para: 15 (160x), 02 (3x)
+    codigo: 15 19
+    sons: 214
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +2.00, Z -3.00, altura -40.00
+
+15  MOTO ATACA  (0x1CC2C)
+    Vira, mira a linha (Y) do jogador e acelera 1 px/quadro ate o limite $FF/16, que depende da dificuldade. Atropela quem estiver na frente (menos em VERY EASY). Se bate no cenario ou leva golpe, cai da moto.
+    quadros vistos: 4564; duracao mediana 92 quadros; animacoes: 30
+    vai para: 14 (68x), 0B (42x), 02 (17x), 04 (6x), 01 (2x), 1B (1x)
+    codigo: 0B 19
+    sons: 214
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +2.00, Z -3.00, altura -40.00
+
+16  NA RAMPA ESPERA  (0x1D276)
+    No fundo do cenario, espera o jogador a 96 px. A cada 50 quadros joga algo (1F); depois de $D2 vezes vai embora (23).
+    quadros vistos: 9760; duracao mediana 52 quadros; animacoes: 00
+    vai para: 1F (87x), 23 (20x)
+    codigo: 1F 23
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): Z +1.00
+
+17  SOCO DUPLO  (0x0F03A)
+    Soco com giro (3A). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 519; duracao mediana 27 quadros; animacoes: 3A
+    vai para: 00 (54x), 04 (5x), 01 (5x), 02 (3x)
+
+18  GOLPE FORTE  (0x0F03A)
+    Golpe de cima (3C). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 201; duracao mediana 45 quadros; animacoes: 3C
+    vai para: 00 (8x), 04 (5x), 01 (4x)
+
+19  SALTA DA MOTO  (0x1D206)
+    Pulo mortal ao largar a moto (04): X 2, Z -3; cai em pe e vai para 00.
+    quadros vistos: 351; duracao mediana 52 quadros; animacoes: 04
+    vai para: 00 (22x), 01 (1x)
+    codigo: 00
+
+1A  MOTO PASSA E SALTA  (0x1CCEE)
+    Entra de moto e, com a tela entre 80 e 240, pula fora (19) deixando a moto ir.
+    quadros vistos: 67; duracao mediana 17 quadros; animacoes: 30
+    vai para: 19 (12x)
+    codigo: 19
+    sons: 214
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +2.00, Z -3.00, altura -40.00
+
+1B  MOTO COM GRANADA  (0x1CD88)
+    Atravessa a tela; ao entrar nela tira a granada (sons 0x220, 0x43D) e a solta: vira o objeto 46 com velocidade X 2, Z -4.
+    quadros vistos: 39; duracao mediana 7 quadros; animacoes: 36
+    vai para: 1C (18x)
+    codigo: 19 1C
+    sons: 214 220 43D
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +2.00, Z -3.00, altura -40.00
+
+1C  MOTO ATRAVESSA  (0x1CE98)
+    Depois de jogar a granada segue ate sair da tela e apaga piloto e moto.
+    quadros vistos: 311; duracao mediana 52 quadros; animacoes: 44
+    vai para: 1B (2x), 04 (2x), 14 (1x)
+    codigo: 19
+    sons: 214
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +2.00, Z -3.00, altura -40.00
+
+1D  MOTO NO AR  (0x1CEE0)
+    Salta com a moto (32), com gravidade 0,25.
+    quadros vistos: 366; duracao mediana 48 quadros; animacoes: 32
+    vai para: 1E (23x)
+    codigo: 1E
+
+1E  MOTO ATERRISSA  (0x1CF2E)
+    Amortece a queda em 4 passos (30, 34, 30, 32) e segue.
+    quadros vistos: 159; duracao mediana 23 quadros; animacoes: 30 34 32
+    vai para: 1B (1x), 01 (1x)
+
+1F  JOGA DO FUNDO  (0x1D30E)
+    Do fundo do cenario, joga um objeto (06).
+    quadros vistos: 1710; duracao mediana 58 quadros; animacoes: 06
+    vai para: 16 (88x)
+    codigo: 16
+
+20  MONTA NA MOTO  (0x1CA04)
+    Cria a moto como segundo objeto e escolhe 0B, 1A, 1B ou 1D.
+    codigo: 0B 1A 1B 1D e apaga
+    sons: 214
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -96.00, Z -4.00
+
+21  MOTO ACOPLADA  (0x1CB72)
+    Objeto da moto: fica apagado enquanto o piloto a desenha.
+    quadros vistos: 6897; duracao mediana 85 quadros; animacoes: 3E
+    vai para: 0E (43x)
+
+22  PEGA OU CHUTA  (0x1D52A)
+    Agacha (20) para pegar a arma do chao.
+    quadros vistos: 43; duracao mediana 26 quadros; animacoes: 20
+    vai para: 00 (5x), 02 (1x)
+    codigo: 00
+
+23  CAI DO FUNDO  (0x1D2EE)
+    Pula para fora do cenario e apaga.
+    quadros vistos: 202; duracao mediana 31 quadros; animacoes: 00
+    vai para: 16 (3x), 00 (1x)
+
+Taticas do estado 00 ($CE) vistas, em % do tempo: 0: 22%, 1: 2%, 2: 14%, 3: 12%, 4: 16%, 5: 1%, 6: 10%, 8: 16%, 9: 1%, A: 1%, B: 4%, C: 1%
+
+Parametros por nivel de IA: 0x1C1A0, 32 bytes por nivel, niveis 0 a 9 (ver ../../parametros.txt).
+
+Golpes (tabela 0x4940): animacao.quadro, deslocamento X, altura, dano
+    30.0: x   56  y   32  dano 12 derruba
+    30.1: x  -48  y   24  dano 12 derruba
+    32.0: x   56  y    8  dano 12 derruba
+    32.1: x   56  y    8  dano 12 derruba
+    34.0: x   56  y   32  dano 12 derruba
+    36.0: x   56  y   24  dano 12 derruba
+    36.1: x  -48  y   25  dano 12 derruba
+    38.0: x   44  y   50  dano 4
+    3A.1: x   56  y   59  dano 8 derruba
+    3C.1: x   74  y   38  dano 16 derruba
+    3E.0: x   36  y   32  dano 12 derruba
+    3E.1: x   36  y   32  dano 12 derruba
+    40.0: x   16  y    2  dano 12 derruba
+    40.1: x   16  y    2  dano 12 derruba
+    40.2: x   16  y    2  dano 12 derruba
+    40.3: x   16  y    2  dano 12 derruba
+    44.0: x   56  y   30  dano 12 derruba
+    44.1: x  -48  y   27  dano 12 derruba

@@ -1,0 +1,14 @@
+FASE 7: objetos do cenario e itens; lista em 0x1F08BA, 18 bytes por objeto; leitor em 0xE21A
+
+end    cena tipo     X    Y alt  tile  conteudo
+1F08BA    0 86     624  168   0  05BF  maca (registro 08, tipo 92)
+1F08CC    0 86     687  168   0  05BF  saco de dinheiro (registro 05, tipo 8C)
+1F08DE    1 86     946  168   0  05BF  barra de ouro (registro 06, tipo 8E)
+1F08F0    1 86     978  168   0  05BF  saco de dinheiro (registro 05, tipo 8C)
+1F0902    1 86    1080  216   0  05BF  maca (registro 08, tipo 92)
+1F0914    1 86    1337  168   0  05BF  maca (registro 08, tipo 92) ; bit 7 ligado
+1F0926    2 86    1808  168   0  05BF  vida extra (1UP) (registro 07, tipo 90)
+1F0938    2 86    2070  189   0  05BF  frango (registro 09, tipo 94) ; bit 7 ligado
+1F094A    2 86    2103  172   0  05BF  frango (registro 09, tipo 94)
+1F095C    3 86     128  176   0  05BF  frango (registro 09, tipo 94) ; bit 7 ligado
+1F096E    3 86     160  176   0  05BF  frango (registro 09, tipo 94)

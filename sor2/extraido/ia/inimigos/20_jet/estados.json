@@ -1,0 +1,702 @@
+{
+ "id": "20",
+ "nome": "Jet (mochila a jato)",
+ "tabela": "0x199C0",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x19CE8",
+   "nome": "decide_e_voa",
+   "descricao": "Jet, nunca pisa no chao. Flutua com oscilacao (0x1A060), circunda o alvo e escolhe mergulho (0E), rasante (11) ou agarrao (13).",
+   "quadros_vistos": 4598,
+   "duracao_mediana": 97,
+   "transicoes_vistas": {
+    "0E": 38,
+    "13": 24,
+    "04": 17,
+    "11": 16,
+    "02": 3,
+    "01": 1
+   },
+   "transicoes_no_codigo": [
+    "0E",
+    "11",
+    "13"
+   ],
+   "animacoes_vistas": [
+    "02",
+    "06",
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "06",
+    "1E"
+   ],
+   "sons": [],
+   "velocidades": [
+    "Y +0.00",
+    "X +0.00",
+    "altura -0.00",
+    "Z +1.00",
+    "Z +0.50"
+   ],
+   "tempos": [
+    "$d0=2",
+    "$d0=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "01",
+   "rom": "0x0E908",
+   "nome": "atingido",
+   "descricao": "Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Rotina comum.",
+   "quadros_vistos": 44,
+   "duracao_mediana": 67,
+   "transicoes_vistas": {
+    "02": 2
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "12"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x0E7E0",
+   "nome": "morto_voando",
+   "descricao": "Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.",
+   "quadros_vistos": 234,
+   "duracao_mediana": 72,
+   "transicoes_vistas": {
+    "03": 9
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "14",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "20B"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x0E692",
+   "nome": "morto_piscando",
+   "descricao": "Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.",
+   "quadros_vistos": 231,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "217"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x1A0C6",
+   "nome": "derrubado",
+   "descricao": "Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 546,
+   "duracao_mediana": 46,
+   "transicoes_vistas": {
+    "0B": 36
+   },
+   "transicoes_no_codigo": [
+    "0B",
+    "02",
+    "00"
+   ],
+   "animacoes_vistas": [
+    "1A",
+    "14"
+   ],
+   "animacoes_no_codigo": [
+    "1A",
+    "16",
+    "18",
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [
+    "altura -0.00",
+    "Z -1.75"
+   ],
+   "tempos": [
+    "$50=50",
+    "$50=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x0EBB0",
+   "nome": "agarrado_de_frente",
+   "descricao": "Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "07"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x1A798",
+   "nome": "agarrado_por_tras",
+   "descricao": "Igual a 05, com o jogador as costas (0E). Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "08",
+    "17",
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "32",
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [
+    "X +1.00",
+    "Z -0.50"
+   ],
+   "tempos": [
+    "$50=10"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "07",
+   "rom": "0x0EC9E",
+   "nome": "arremessado_a",
+   "descricao": "Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x0ED46",
+   "nome": "arremessado_b",
+   "descricao": "Segunda forma do arremesso (por cima ou para tras). Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "09",
+   "rom": "0x19A2C",
+   "nome": "entrada",
+   "descricao": "Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00",
+    "19",
+    "1A"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00",
+    "34"
+   ],
+   "sons": [
+    "43B"
+   ],
+   "velocidades": [
+    "altura -32.00",
+    "altura +144.00",
+    "Z -0.50",
+    "X +6.00",
+    "altura -104.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x1A4A8",
+   "nome": "rasante",
+   "descricao": "Voa deitado em linha reta (34) acelerando 0,25 px/quadro, por 40 quadros ou ate sair da tela.",
+   "quadros_vistos": 263,
+   "duracao_mediana": 47,
+   "transicoes_vistas": {
+    "00": 14,
+    "04": 2,
+    "13": 1,
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "34"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x1A26E",
+   "nome": "atingido_no_ar",
+   "descricao": "Perde altura e recua (1A); depois volta a flutuar com a tatica de recuo por 20 quadros.",
+   "quadros_vistos": 248,
+   "duracao_mediana": 23,
+   "transicoes_vistas": {
+    "00": 36
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "1A"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x1A5CE",
+   "nome": "agarrou_e_segura",
+   "descricao": "Segura o jogador (08). Se ele nao se solta, liga o jato (grito 0x20D).",
+   "quadros_vistos": 69,
+   "duracao_mediana": 16,
+   "transicoes_vistas": {
+    "14": 13
+   },
+   "transicoes_no_codigo": [
+    "14",
+    "00"
+   ],
+   "animacoes_vistas": [
+    "08"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [
+    "20D"
+   ],
+   "velocidades": [
+    "Z -4.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0D",
+   "rom": "0x1A5CE",
+   "nome": "agarrou_por_tras",
+   "descricao": "Mesma rotina de 0C.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "14",
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [
+    "20D"
+   ],
+   "velocidades": [
+    "Z -4.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x1A314",
+   "nome": "acerta_altura",
+   "descricao": "Sobe ou desce 1 px por quadro ate a altura $AA e mira.",
+   "quadros_vistos": 647,
+   "duracao_mediana": 50,
+   "transicoes_vistas": {
+    "0F": 35,
+    "04": 3,
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "0F"
+   ],
+   "animacoes_vistas": [
+    "06"
+   ],
+   "animacoes_no_codigo": [
+    "36"
+   ],
+   "sons": [
+    "43B"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0F",
+   "rom": "0x1A376",
+   "nome": "mergulho",
+   "descricao": "Mergulha de pe a frente (36), acelerando 0,5 px/quadro em X e Z; ao tocar o chao freia por 20 quadros.",
+   "quadros_vistos": 492,
+   "duracao_mediana": 44,
+   "transicoes_vistas": {
+    "00": 32,
+    "04": 3
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "36"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x1A3FE",
+   "nome": "cai",
+   "descricao": "Cai com gravidade ate o chao.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "11",
+   "rom": "0x1A420",
+   "nome": "desce_para_atacar",
+   "descricao": "Desce ate o chao (1E).",
+   "quadros_vistos": 68,
+   "duracao_mediana": 14,
+   "transicoes_vistas": {
+    "12": 16
+   },
+   "transicoes_no_codigo": [
+    "12"
+   ],
+   "animacoes_vistas": [
+    "1E"
+   ],
+   "animacoes_no_codigo": [
+    "20"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x1A45C",
+   "nome": "impulso",
+   "descricao": "Toma impulso (20) e sai no rasante (0A) ou no agarrao.",
+   "quadros_vistos": 106,
+   "duracao_mediana": 16,
+   "transicoes_vistas": {
+    "0A": 18,
+    "02": 2,
+    "01": 1
+   },
+   "transicoes_no_codigo": [
+    "0A"
+   ],
+   "animacoes_vistas": [
+    "20"
+   ],
+   "animacoes_no_codigo": [
+    "34"
+   ],
+   "sons": [
+    "43B"
+   ],
+   "velocidades": [
+    "X +1.00",
+    "altura -8.00"
+   ],
+   "tempos": [
+    "$d0=40"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "13",
+   "rom": "0x1A4FA",
+   "nome": "tenta_agarrar",
+   "descricao": "Avanca baixo; se encosta em jogador vulneravel, agarra (0C) por 15 quadros.",
+   "quadros_vistos": 123,
+   "duracao_mediana": 15,
+   "transicoes_vistas": {
+    "0C": 13,
+    "04": 7,
+    "12": 5
+   },
+   "transicoes_no_codigo": [
+    "12",
+    "05"
+   ],
+   "animacoes_vistas": [
+    "1E"
+   ],
+   "animacoes_no_codigo": [
+    "20",
+    "0C"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=15"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "14",
+   "rom": "0x1A624",
+   "nome": "sobe_com_o_jogador",
+   "descricao": "Sobe acelerando com o jogador preso ate 370 px de altura.",
+   "quadros_vistos": 136,
+   "duracao_mediana": 32,
+   "transicoes_vistas": {
+    "15": 13
+   },
+   "transicoes_no_codigo": [
+    "15"
+   ],
+   "animacoes_vistas": [
+    "08"
+   ],
+   "animacoes_no_codigo": [
+    "22"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "15",
+   "rom": "0x1A65E",
+   "nome": "desce_e_solta",
+   "descricao": "Desce e, a 120 px do chao, solta o jogador: ele cai com dano 0x20 (32). Fica 20 quadros invencivel.",
+   "quadros_vistos": 147,
+   "duracao_mediana": 34,
+   "transicoes_vistas": {
+    "16": 13
+   },
+   "transicoes_no_codigo": [
+    "04",
+    "16"
+   ],
+   "animacoes_vistas": [
+    "22"
+   ],
+   "animacoes_no_codigo": [
+    "16",
+    "30"
+   ],
+   "sons": [],
+   "velocidades": [
+    "X +4.00"
+   ],
+   "tempos": [
+    "$50=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "16",
+   "rom": "0x1A722",
+   "nome": "vai_embora_subindo",
+   "descricao": "Sobe outra vez (30).",
+   "quadros_vistos": 121,
+   "duracao_mediana": 27,
+   "transicoes_vistas": {
+    "18": 13
+   },
+   "transicoes_no_codigo": [
+    "18"
+   ],
+   "animacoes_vistas": [
+    "30"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=240"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "17",
+   "rom": "0x1A86E",
+   "nome": "sobe_atacando",
+   "descricao": "Sobe em curva batendo em quem encosta (escolhido so por codigo).",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "18",
+   "rom": "0x1A77E",
+   "nome": "flutua_longe",
+   "descricao": "Flutua no alto por 240 quadros antes de voltar.",
+   "quadros_vistos": 894,
+   "duracao_mediana": 239,
+   "transicoes_vistas": {
+    "00": 8,
+    "04": 4,
+    "0E": 1
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "19",
+   "rom": "0x1A8CC",
+   "nome": "entrada_subindo",
+   "descricao": "Sobe de baixo ate 48 px de altura.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1A",
+   "rom": "0x1A904",
+   "nome": "entrada_como_chefe",
+   "descricao": "Entra voando a 6 px por quadro ate sair do outro lado, toca a musica de chefe (0x102) e comeca.",
+   "quadros_vistos": 27,
+   "duracao_mediana": 77,
+   "transicoes_vistas": {
+    "00": 1
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "34"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

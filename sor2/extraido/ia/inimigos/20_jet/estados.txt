@@ -1,0 +1,175 @@
+Jet (mochila a jato) (tipo 20) - maquina de estados
+Tabela de estados: 0x199C0 (ponteiro em 0x0DE30); laco dos inimigos: 0xDD9E
+O word $0 do objeto e (estado+1)*2; zero = lugar livre. $E e a animacao (bit 0 = espelhado).
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico em todas as fases; "codigo" sao as trocas escritas na rotina.
+Estado sem linha "quadros vistos" existe no codigo mas nao apareceu na medicao.
+
+00  DECIDE E VOA  (0x19CE8)
+    Jet, nunca pisa no chao. Flutua com oscilacao (0x1A060), circunda o alvo e escolhe mergulho (0E), rasante (11) ou agarrao (13).
+    quadros vistos: 4598; duracao mediana 97 quadros; animacoes: 02 06 00
+    vai para: 0E (38x), 13 (24x), 04 (17x), 11 (16x), 02 (3x), 01 (1x)
+    codigo: 0E 11 13
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -0.00, Z +1.00, Z +0.50
+
+01  ATINGIDO  (0x0E908)
+    Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Rotina comum.
+    quadros vistos: 44; duracao mediana 67 quadros; animacoes: 12
+    vai para: 02 (2x)
+    codigo: 00
+
+02  MORTO VOANDO  (0x0E7E0)
+    Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.
+    quadros vistos: 234; duracao mediana 72 quadros; animacoes: 14 16
+    vai para: 03 (9x)
+    sons: 20B
+
+03  MORTO PISCANDO  (0x0E692)
+    Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 231; animacoes: 16
+    sons: 217
+
+04  DERRUBADO  (0x1A0C6)
+    Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Este inimigo usa versao propria da rotina.
+    quadros vistos: 546; duracao mediana 46 quadros; animacoes: 1A 14
+    vai para: 0B (36x)
+    codigo: 0B 02 00
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -0.00, Z -1.75
+
+05  AGARRADO DE FRENTE  (0x0EBB0)
+    Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.
+    codigo: 07
+
+06  AGARRADO POR TRAS  (0x1A798)
+    Igual a 05, com o jogador as costas (0E). Este inimigo usa versao propria da rotina.
+    codigo: 08 17 00
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +1.00, Z -0.50
+
+07  ARREMESSADO A  (0x0EC9E)
+    Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.
+
+08  ARREMESSADO B  (0x0ED46)
+    Segunda forma do arremesso (por cima ou para tras). Rotina comum.
+
+09  ENTRADA  (0x19A2C)
+    Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.
+    codigo: 00 19 1A
+    sons: 43B
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -32.00, altura +144.00, Z -0.50, X +6.00, altura -104.00
+
+0A  RASANTE  (0x1A4A8)
+    Voa deitado em linha reta (34) acelerando 0,25 px/quadro, por 40 quadros ou ate sair da tela.
+    quadros vistos: 263; duracao mediana 47 quadros; animacoes: 34
+    vai para: 00 (14x), 04 (2x), 13 (1x), 02 (1x)
+    codigo: 00
+
+0B  ATINGIDO NO AR  (0x1A26E)
+    Perde altura e recua (1A); depois volta a flutuar com a tatica de recuo por 20 quadros.
+    quadros vistos: 248; duracao mediana 23 quadros; animacoes: 1A
+    vai para: 00 (36x)
+    codigo: 00
+
+0C  AGARROU E SEGURA  (0x1A5CE)
+    Segura o jogador (08). Se ele nao se solta, liga o jato (grito 0x20D).
+    quadros vistos: 69; duracao mediana 16 quadros; animacoes: 08
+    vai para: 14 (13x)
+    codigo: 14 00
+    sons: 20D
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): Z -4.00
+
+0D  AGARROU POR TRAS  (0x1A5CE)
+    Mesma rotina de 0C.
+    codigo: 14 00
+    sons: 20D
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): Z -4.00
+
+0E  ACERTA ALTURA  (0x1A314)
+    Sobe ou desce 1 px por quadro ate a altura $AA e mira.
+    quadros vistos: 647; duracao mediana 50 quadros; animacoes: 06
+    vai para: 0F (35x), 04 (3x), 02 (1x)
+    codigo: 0F
+    sons: 43B
+
+0F  MERGULHO  (0x1A376)
+    Mergulha de pe a frente (36), acelerando 0,5 px/quadro em X e Z; ao tocar o chao freia por 20 quadros.
+    quadros vistos: 492; duracao mediana 44 quadros; animacoes: 36
+    vai para: 00 (32x), 04 (3x)
+    codigo: 00
+
+10  CAI  (0x1A3FE)
+    Cai com gravidade ate o chao.
+    codigo: 00
+
+11  DESCE PARA ATACAR  (0x1A420)
+    Desce ate o chao (1E).
+    quadros vistos: 68; duracao mediana 14 quadros; animacoes: 1E
+    vai para: 12 (16x)
+    codigo: 12
+
+12  IMPULSO  (0x1A45C)
+    Toma impulso (20) e sai no rasante (0A) ou no agarrao.
+    quadros vistos: 106; duracao mediana 16 quadros; animacoes: 20
+    vai para: 0A (18x), 02 (2x), 01 (1x)
+    codigo: 0A
+    sons: 43B
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +1.00, altura -8.00
+
+13  TENTA AGARRAR  (0x1A4FA)
+    Avanca baixo; se encosta em jogador vulneravel, agarra (0C) por 15 quadros.
+    quadros vistos: 123; duracao mediana 15 quadros; animacoes: 1E
+    vai para: 0C (13x), 04 (7x), 12 (5x)
+    codigo: 12 05
+
+14  SOBE COM O JOGADOR  (0x1A624)
+    Sobe acelerando com o jogador preso ate 370 px de altura.
+    quadros vistos: 136; duracao mediana 32 quadros; animacoes: 08
+    vai para: 15 (13x)
+    codigo: 15
+
+15  DESCE E SOLTA  (0x1A65E)
+    Desce e, a 120 px do chao, solta o jogador: ele cai com dano 0x20 (32). Fica 20 quadros invencivel.
+    quadros vistos: 147; duracao mediana 34 quadros; animacoes: 22
+    vai para: 16 (13x)
+    codigo: 04 16
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +4.00
+
+16  VAI EMBORA SUBINDO  (0x1A722)
+    Sobe outra vez (30).
+    quadros vistos: 121; duracao mediana 27 quadros; animacoes: 30
+    vai para: 18 (13x)
+    codigo: 18
+
+17  SOBE ATACANDO  (0x1A86E)
+    Sobe em curva batendo em quem encosta (escolhido so por codigo).
+    codigo: 00
+
+18  FLUTUA LONGE  (0x1A77E)
+    Flutua no alto por 240 quadros antes de voltar.
+    quadros vistos: 894; duracao mediana 239 quadros; animacoes: 00
+    vai para: 00 (8x), 04 (4x), 0E (1x)
+    codigo: 00
+
+19  ENTRADA SUBINDO  (0x1A8CC)
+    Sobe de baixo ate 48 px de altura.
+    codigo: 00
+
+1A  ENTRADA COMO CHEFE  (0x1A904)
+    Entra voando a 6 px por quadro ate sair do outro lado, toca a musica de chefe (0x102) e comeca.
+    quadros vistos: 27; duracao mediana 77 quadros; animacoes: 34
+    vai para: 00 (1x)
+    codigo: 00
+
+Taticas do estado 00 ($CE) vistas, em % do tempo: 0: 28%, 1: 13%, 2: 1%, 3: 4%, 4: 44%, 6: 3%, 8: 7%
+
+Parametros por nivel de IA: 0x19AA0, 32 bytes por nivel, niveis 0 a 9 (ver ../../parametros.txt).
+
+Golpes (tabela 0x4940): animacao.quadro, deslocamento X, altura, dano
+    32.0: x  -24  y   43  dano 16 derruba
+    32.1: x  -28  y   46  dano 12 derruba
+    32.2: x  -40  y   50  dano 14 derruba
+    32.3: x  -28  y   46  dano 12 derruba
+    34.0: x   50  y   27  dano 16 derruba
+    34.1: x   50  y   27  dano 8
+    34.2: x   50  y   27  dano 16 derruba
+    34.3: x   50  y   27  dano 8
+    36.0: x   18  y    4  dano 20 derruba
+    36.1: x   18  y    4  dano 20 derruba

@@ -1,0 +1,83 @@
+instrumento 0  (0x44B5E)  algoritmo 3  realimentacao 5
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   23  0  1 10 10   7  0   1  0  1
+  2   24  0 23 15 10  18  1   2  0  1
+  3   24  0 18  9 15  36  2   2  0  1
+  4   26 11  0 12  1   5  1   1  0  1
+
+instrumento 1  (0x44B77)  algoritmo 2  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   13 14  0 10  1  24  2   0  3  1
+  2   13 14  4 10  1  40  2   1  3  1
+  3   14 14  4 10  1  38  2   1  3  1
+  4   19  3  4 10  1   0  1   1  3  1
+
+instrumento 2  (0x44B90)  algoritmo 7  realimentacao 0
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0 15  1   0  0   1  3  1
+  2   31  0  0 15  1   0  0   2  3  1
+  3   31  0  0 15  1   0  0   3  3  1
+  4   31  0  0 15  1   0  0   4  3  1
+
+instrumento 3  (0x44BA9)  algoritmo 1  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  8  7  7  0  23  0   2  2  1
+  2   31  7  7  7  0  21  0   1  7  1
+  3   31  4  2  7  0  20  0   2  7  1
+  4   31  0  1  7  0  16  0   1  4  1
+
+instrumento 4  (0x44BC2)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0 15  3   0  0   2  3  1
+  2   31 11 16 15  2   0  0   2  3  1
+  3   31  0 31 15  2   0  0   3  7  1
+  4   31 10 15 15  4   0  0   3  7  1
+
+instrumento 5  (0x44BDB)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  8  0  14  0  15  3  1
+  2   31 15 17 12  2  17  0   0  3  1
+  3   31 24  0  8 11  19  0   0  3  1
+  4   31 19 16 12  2   0  0   0  3  1
+
+instrumento 6  (0x44BF4)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0 15  3   0  0   2  3  1
+  2   31 17 18 15  2   0  0   2  3  1
+  3   31  0 31 15  2   0  0   3  7  1
+  4   31 17 18 15  4   0  0   3  7  1
+
+instrumento 7  (0x44C0D)  algoritmo 4  realimentacao 0
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  9  0  51  2   0  7  1
+  2   31  0  0  9  0   8  0   0  7  1
+  3   31 31 18  9  0   8  2   0  3  1
+  4   31 14  0  9  0  16  0   1  3  1
+
+instrumento 8  (0x44C26)  algoritmo 6  realimentacao 0
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31 10 14  8 15  23  2   0  0  1
+  2   31 10 10  8  4   8  0   0  0  1
+  3   31 17 14  8 15   7  2   1  0  1
+  4   31 20 14  8 15  16  0   2  0  1
+
+instrumento 9  (0x44C3F)  algoritmo 3  realimentacao 5
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  1 10 10  15  0   1  3  1
+  2   25  0 23 15 10  18  1   2  3  1
+  3   30  0 18  9 15  70  2   5  3  1
+  4   30  5 10 12 15   5  1   1  3  1
+
+instrumento 10  (0x44C58)  algoritmo 4  realimentacao 0
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  9  0  50  2   0  7  1
+  2   31  7 11  9 12   0  0   0  7  1
+  3   31 23 24  9  0   0  2   0  3  1
+  4   31  7 11  9 12   0  0   0  3  1
+
+instrumento 11  (0x44C71)  algoritmo 4  realimentacao 0
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   18  0  0  6  0  35  0   2  7  1
+  2   18  0  0  6  0   0  0   2  4  1
+  3   18  0  0  6  0  35  0   2  3  1
+  4   18  0  0  6  0   0  0   2  3  1

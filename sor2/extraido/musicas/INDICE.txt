@@ -1,0 +1,44 @@
+MUSICAS
+
+*.ogg         gravacao do emulador: introducao, uma volta completa e mais 8 segundos com fade
+*.mid         partitura tirada do driver (60 ticks por segundo; loopStart marca a volta)
+dados/        sequencia de cada canal: .bin, .txt e .json
+instrumentos/ timbres FM de cada musica (25 bytes cada um)
+
+ID   SOUND TEST  segundos  volta em  canais  onde toca
+
+100  BGM 00       104.7      0.0    9      fase1
+101  BGM 01        89.7      0.0    9      sem uso 01
+102  BGM 02       104.7      0.0    9      chefe sem introducao
+103  BGM 03        36.3      0.0    9      fase1 bar
+104  BGM 04        43.6      0.0    9      fase1 bar mais lenta sem uso
+105  BGM 05       104.7      0.0    9      fase6 parte2
+106  BGM 06        67.3      0.0    9      fase5
+107  BGM 07       128.2      0.0    9      fase2
+108  BGM 08       104.4      0.0    9      fase4 parte2
+109  BGM 09        86.0      0.5    9      sem uso 09
+10A  BGM 0A       173.0     19.2    9      abertura e fase8
+10B  BGM 0B         7.8      7.4    9      stage clear e ranking
+10C  -              1.6      0.0    0      vazia 0C
+10D  BGM 0C        89.7      0.0    9      fase6
+10E  BGM 0D        57.7      0.0    9      chefe shiva
+10F  BGM 0E        67.3      0.0    9      fase3
+110  -              1.6      0.0    0      vazia 10
+111  BGM 0F        59.8     15.0    9      fase4
+112  BGM 10       119.6      7.5    9      chefe
+113  BGM 11        44.9     15.0    9      chefe final mr x
+114  BGM 12        89.7      0.0    9      fase3 navio
+115  BGM 13        70.5      0.0    9      fase7 parte2
+116  BGM 14        46.7      1.9    9      fase3 subchefe
+117  BGM 15        46.7      1.9    9      fase2 subchefe
+118  BGM 16        77.5      0.0    7      selecao de personagem
+119  BGM 17         4.3   -    7      game over
+11A  BGM 18        29.9      0.0    9      fase7
+11B  BGM 19        57.7     19.2    9      creditos
+
+103 e 104 tem as mesmas notas; 104 e 20% mais lenta (2592 quadros contra 2160) e o jogo nunca pede.
+102 e 112 sao o mesmo tema de chefe; 112 tem uma introducao de 7,5 segundos.
+116 e 117 sao quase iguais; muda o canal FM3.
+10C e 110 sao vagas vazias, puladas no SOUND TEST. 1FF nao existe: pedir 1FF so silencia a musica.
+
+O MIDI guarda notas, tempos e volumes. Vibrato, desafinacao e eco ficam nos arquivos de dados/.

@@ -1,0 +1,112 @@
+Jack (tipo 0C) - maquina de estados
+Tabela de estados: 0x14426 (ponteiro em 0x0DE08); laco dos inimigos: 0xDD9E
+O word $0 do objeto e (estado+1)*2; zero = lugar livre. $E e a animacao (bit 0 = espelhado).
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico em todas as fases; "codigo" sao as trocas escritas na rotina.
+Estado sem linha "quadros vistos" existe no codigo mas nao apareceu na medicao.
+
+00  DECIDE E ANDA  (0x14664)
+    Chefe Jack. Pula de um pe para o outro (38), anda (02, 04) e escolhe: soco (0A), facada (0B), malabarismo e arremesso (0C), corrida (0D), facada forte (0E). As vezes grita (som 0x213).
+    quadros vistos: 3271; duracao mediana 33 quadros; animacoes: 38 00 02 04
+    vai para: 0D (60x), 0C (33x), 0A (22x), 01 (20x), 04 (14x), 0B (13x), 0E (9x), 10 (7x)
+    codigo: 10
+    sons: 213
+
+01  ATINGIDO  (0x0E908)
+    Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Rotina comum.
+    quadros vistos: 711; duracao mediana 44 quadros; animacoes: 12
+    vai para: 04 (21x), 00 (14x), 02 (3x), 05 (2x), 0B (1x)
+    codigo: 00
+
+02  MORTO VOANDO  (0x0E7E0)
+    Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.
+    quadros vistos: 97; duracao mediana 67 quadros; animacoes: 14 16
+    vai para: 03 (3x)
+    sons: 20B
+
+03  MORTO PISCANDO  (0x0E692)
+    Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 60; animacoes: 16
+    sons: 217
+
+04  DERRUBADO  (0x0E964)
+    Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Rotina comum.
+    quadros vistos: 2122; duracao mediana 115 quadros; animacoes: 14 18 16
+    vai para: 00 (43x), 10 (2x), 0B (2x), 01 (2x)
+
+05  AGARRADO DE FRENTE  (0x0EBB0)
+    Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.
+    quadros vistos: 29; duracao mediana 22 quadros; animacoes: 0C
+    vai para: 07 (2x), 04 (1x), 01 (1x), 00 (1x)
+    codigo: 07
+
+06  AGARRADO POR TRAS  (0x0EC54)
+    Igual a 05, com o jogador as costas (0E). Rotina comum.
+    codigo: 08
+
+07  ARREMESSADO A  (0x0EC9E)
+    Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.
+    quadros vistos: 16; duracao mediana 24 quadros; animacoes: 2A
+    vai para: 04 (2x)
+
+08  ARREMESSADO B  (0x0ED46)
+    Segunda forma do arremesso (por cima ou para tras). Rotina comum.
+
+09  ENTRADA  (0x1446A)
+    Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.
+    codigo: 00 0F
+
+0A  SOCO  (0x0F03A)
+    Soco (3A). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 99; duracao mediana 14 quadros; animacoes: 3A
+    vai para: 00 (18x), 01 (3x), 04 (1x)
+
+0B  FACADA  (0x0F03A)
+    Facada curta (3C). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 77; duracao mediana 18 quadros; animacoes: 3C
+    vai para: 00 (7x), 04 (4x), 01 (4x), 02 (1x)
+
+0C  ARREMESSA FACA  (0x14B28)
+    Malabarismo (08): num quadro certo cria um objeto 3C (faca) que voa reto. Som 0x436.
+    quadros vistos: 663; duracao mediana 57 quadros; animacoes: 08
+    vai para: 00 (34x)
+    codigo: 00
+    sons: 436
+
+0D  CORRIDA COM FACADA  (0x14C98)
+    Avanca muito rapido com a faca no alto (3E) e da a facada no fim.
+    quadros vistos: 987; duracao mediana 57 quadros; animacoes: 3E
+    vai para: 00 (40x), 04 (9x), 01 (9x), 05 (2x)
+    codigo: 00
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X -88.00
+
+0E  FACADA FORTE  (0x14CF0)
+    Estocada com o braco esticado (40), som 0x424.
+    quadros vistos: 109; duracao mediana 35 quadros; animacoes: 40
+    vai para: 00 (9x)
+    codigo: 00
+    sons: 424
+
+0F  ABERTURA PALETA  (0x14A42)
+    Entrada do chefe: anda enquanto a paleta clareia em 8 passos (0x18D0), 15 quadros cada. So depois a barra e a luta comecam.
+    quadros vistos: 83; duracao mediana 128 quadros; animacoes: 06
+    vai para: 0C (2x)
+    codigo: 0C
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): Y +0.50
+
+10  ABAIXA E ATACA  (0x14AD6)
+    Agacha (0A) por alguns quadros; se o ultimo golpe foi a facada, volta a 00, senao emenda a estocada (0E).
+    quadros vistos: 52; duracao mediana 25 quadros; animacoes: 0A
+    vai para: 00 (5x), 01 (3x), 04 (1x)
+    codigo: 00 0E
+
+Taticas do estado 00 ($CE) vistas, em % do tempo: 0: 60%, 1: 1%, 2: 2%, 3: 1%, 4: 5%, 5: 4%, 6: 8%, 8: 2%, 9: 1%, B: 4%, D: 12%
+
+Parametros por nivel de IA: 0x144CA, 32 bytes por nivel, niveis 0 a 7 (ver ../../parametros.txt).
+
+Golpes (tabela 0x4940): animacao.quadro, deslocamento X, altura, dano
+    3A.1: x   52  y   52  dano 4
+    3C.2: x   72  y   52  dano 8 derruba
+    3E.1: x   56  y   56  dano 16 derruba
+    3E.2: x   88  y   80  dano 16 derruba
+    3E.4: x   40  y   64  dano 16 derruba
+    3E.5: x   48  y   40  dano 16 derruba

@@ -1,0 +1,94 @@
+FASE 2: posicao dos inimigos, na ordem do script
+
+Listas em 0x1F15B0 (A) e 0x1F1A62 (B), 24 bytes por inimigo; leitor em 0xDF6E. As duas listas andam ao mesmo tempo.
+X: na condicao "ao entrar" e posicao no mapa; nas outras e relativo a borda esquerda da tela (acima de 320 = entra pela direita, negativo = pela esquerda).
+Y = "jog" usa a profundidade do jogador. Dif = dificuldade minima (cai um nivel com dois jogadores).
+Vida: pontos somados das barras em EASY / NORMAL / HARDEST. IA = indice de decisao ($CE); pressa = $DF.
+
+end    L cena tipo nome          X    Y     vida E/N/H pontos  IA pressa pal  Dif / condicao
+1F15B0 A    0 08   GALSIA      400  jog       24/24/32    100   0      1   0  todas; espera 360 quadros
+1F15C8 A    0 08   GALSIA      400  jog       24/24/32    100   0      1   0  todas; jogador passa de X=432
+1F15E0 A    0 14   FOG         360  192          8/8/8    100   2      0   0  todas; jogador passa de X=456
+1F15F8 A    0 0A   Z          -120  jog       40/48/64    150   0      0   1  >=EASY; jogador passa de X=512
+1F1610 A    0 14   BLADE         0  212          8/8/8  10000   5      5   1  todas; jogador passa de X=520
+1F1628 A    0 08   GALSIA      400  jog       24/24/32    100   0      2   0  >=HARD; jogador passa de X=560
+1F1640 A    0 0A   Z          -120  jog       40/48/64    150   0      0   1  >=HARDEST; jogador passa de X=600
+1F1658 A    1 0A   DONOVAN     360  jog       40/48/64    150   0      0   0  >=EASY; jogador passa de X=800
+1F1670 A    1 08   GALSIA      360  170       24/24/32    100   0      2   0  todas; jogador passa de X=880
+1F1688 A    1 08   GALSIA      -40  184       24/24/32    100   0      3   0  todas; jogador passa de X=960
+1F16A0 A    1 14   FROST       -40  176          8/8/8    100   2      2   1  todas; jogador passa de X=1104
+1F16B8 A    1 14   FOG         -72  200          8/8/8    100   2      2   0  todas; jogador passa de X=1104
+1F16D0 A    1 14   STORM       360  200       40/48/64    100   3      3   1  todas; jogador passa de X=1280
+1F16E8 A    2 14   HAIL          0  208          8/8/8    100   5      2   1  >=NORMAL; jogador passa de X=1520
+1F1700 A    2 14   TEMPEST       0  176          8/8/8    100 134      2   1  todas; jogador passa de X=1536
+1F1718 A    2 14   GALE        360  192          8/8/8    100   1      2   0  >=EASY; jogador passa de X=1552
+1F1730 A    2 0A   DONOVAN     360  jog       40/48/64    150   0      0   0  >=EASY; jogador passa de X=1568
+1F1748 A    2 08   GALSIA      360  170       24/24/32    100   0      2   0  todas; jogador passa de X=1648
+1F1760 A    2 14   GALE        -40  176          8/8/8    100   1      2   0  todas; jogador passa de X=1792
+1F1778 A    2 14   FOG         400  192          8/8/8    100   4      2   0  todas; jogador passa de X=1792
+1F1790 A    2 14   TEMPEST     -40  208       40/48/64    100 131      3   1  todas; jogador passa de X=2048
+1F17A8 A    2 14   HAIL        400  176          8/8/8    100   1      3   1  >=NORMAL; jogador passa de X=2064
+1F17C0 A    3 14   FOG           0  168          8/8/8    100   5      4   0  todas; jogador passa de X=2208
+1F17D8 A    3 14   GALE          0  184          8/8/8    100   6      4   0  todas; jogador passa de X=2200
+1F17F0 A    3 14   FOG         -40  168          8/8/8    100   2      4   0  todas; jogador passa de X=2320
+1F1808 A    3 14   GALE        360  184          8/8/8    100   2      4   0  todas; jogador passa de X=2320
+1F1820 A    3 14   FOG         360  176       32/40/56    100   3      6   0  >=NORMAL; jogador passa de X=2448
+1F1838 A    3 14   GALE        -40  200       40/48/64    100   3      5   0  >=HARD; jogador passa de X=2448
+1F1850 A    3 14   FOG         -40  208          8/8/8    100   2      5   0  >=HARD; jogador passa de X=2448
+1F1868 A    3 14   BLADE      2848  168      56/72/104  10000 137      7   1  todas; ao entrar na cena
+1F1880 A    3 12   Y.SIGNAL    400  192       56/64/88    200   0      2   0  >=HARD; jogador passa de X=2608
+1F1898 A    3 12   Y.SIGNAL   2912  208      56/72/104    200   1      3   0  todas; ao entrar na cena
+1F18B0 A    4 14   FOG         176  168       40/48/64    100  12      2   0  todas; ao entrar na cena
+1F18C8 A    4 14   GALE        240  168       32/40/56    100  10      2   0  todas; ao entrar na cena
+1F18E0 A    4 14   FOG         336  168       32/40/56    100  11      2   0  todas; ao entrar na cena
+1F18F8 A    4 14   FROST       390  168       40/48/64    100 140      4   1  todas; ao entrar na cena
+1F1910 A    4 1A   HAKUYO      404  194      64/80/120    300   1      1   0  todas; ao entrar na cena
+1F1928 A    4 1A   RYOKUROU    388  194      64/80/120    300   2      2   1  >=NORMAL; ao entrar na cena
+1F1940 A    5 08   JOSEPH      400  jog       32/32/40    100   0      4   1  todas; jogador passa de X=320
+1F1958 A    5 0A   GONZALEZ   -120  jog       48/56/80    150   0      4   1  >=NORMAL; jogador passa de X=320
+1F1970 A    5 08   JOSEPH      400  jog       32/32/40    100   0      4   1  >=EASY; jogador passa de X=432
+1F1988 A    5 0A   GONZALEZ   -120  jog       48/56/80    150   0      4   1  >=HARD; jogador passa de X=432
+1F19A0 A    5 12   Y.SIGNAL    400  jog       56/64/88    200   0      2   0  todas; jogador passa de X=512
+1F19B8 A    5 12   R.SIGNAL   -120  jog      56/72/104    200   0      3   1  >=HARD; jogador passa de X=512
+1F19D0 A    6 20   JET         400  jog     80/104/160   3000   1      0   0  todas; jogador passa de X=1104
+1F19E8 A    6 20   TOMCAT      -40  jog       56/64/88   3000   0      3   0  >=MANIA; jogador passa de X=1104
+1F1A00 A    6 0A   REID        400  176       40/48/64    150   0      0   1  >=EASY; jogador passa de X=1104
+1F1A18 A    6 0A   REID        -40  184       40/48/64    150   0      1   1  >=NORMAL; jogador passa de X=1104
+1F1A30 A    6 0A   REID        400  192       40/48/64    150   0      2   1  >=HARD; jogador passa de X=1104
+1F1A48 A    6 0A   REID        -40  200       40/48/64    150   0      3   1  >=HARDEST; jogador passa de X=1104
+1F1A62 B    0 08   GALSIA     -120  jog       24/24/32    100   0      0   0  >=NORMAL; tempo restante ate 80 ou no maximo 5 inimigos
+1F1A7A B    0 0A   DONOVAN     360  jog       40/48/64    150   0      0   0  >=HARD; tempo restante ate 75 ou no maximo 4 inimigos
+1F1A92 B    0 14   FOG        -120  176          8/8/8    100   1      0   0  >=HARDEST; tempo restante ate 83 ou no maximo 0 inimigos
+1F1AAA B    1 14   FOG           0  176          8/8/8    100   5      1   0  >=HARD; tempo restante ate 98 ou no maximo 5 inimigos
+1F1AC2 B    1 14   FROST         0  208          8/8/8    100   6      2   1  >=HARD; tempo restante ate 96 ou no maximo 5 inimigos
+1F1ADA B    1 0A   DONOVAN     -40  jog       40/48/64    150   0      1   0  >=EASY; tempo restante ate 95 ou no maximo 5 inimigos
+1F1AF2 B    1 14   STORM       360  jog          8/8/8    100   2      3   1  >=HARDEST; tempo restante ate 94 ou no maximo 4 inimigos
+1F1B0A B    1 08   GALSIA      -40  jog       24/24/32    100   0      1   0  >=NORMAL; tempo restante ate 85 ou no maximo 4 inimigos
+1F1B22 B    1 0A   DONOVAN     360  jog       40/48/64    150   0      2   0  >=HARD; tempo restante ate 75 ou no maximo 3 inimigos
+1F1B3A B    1 08   GALSIA      360  jog       24/24/32    100   0      2   0  >=HARDEST; tempo restante ate 65 ou no maximo 2 inimigos
+1F1B52 B    2 0A   DONOVAN     -40  jog       40/48/64    150   0      1   0  >=EASY; tempo restante ate 99 ou no maximo 5 inimigos
+1F1B6A B    2 14   GALE        360  176          8/8/8    100   1      1   0  todas; tempo restante ate 98 ou no maximo 5 inimigos
+1F1B82 B    2 14   GALE        -40  208          8/8/8    100   2      1   0  >=HARD; tempo restante ate 96 ou no maximo 5 inimigos
+1F1B9A B    2 14   FOG         360  192          8/8/8    100   4      1   0  >=HARDEST; tempo restante ate 94 ou no maximo 4 inimigos
+1F1BB2 B    2 14   FOG         360  208          8/8/8    100   2      1   0  >=HARD; tempo restante ate 90 ou no maximo 5 inimigos
+1F1BCA B    2 14   GALE        -40  192          8/8/8    100   4      1   0  >=HARDEST; tempo restante ate 88 ou no maximo 4 inimigos
+1F1BE2 B    2 14   FOG         360  176       40/48/64    100   3      1   0  >=EASY; tempo restante ate 86 ou no maximo 5 inimigos
+1F1BFA B    2 14   GALE        -40  208       40/48/64    100   3      1   0  >=EASY; tempo restante ate 84 ou no maximo 5 inimigos
+1F1C12 B    2 14   FOG         360  192          8/8/8    100   1      1   0  >=HARDEST; tempo restante ate 80 ou no maximo 4 inimigos
+1F1C2A B    3 14   GALE        -40  192          8/8/8    100   4      3   0  >=EASY; tempo restante ate 96 ou no maximo 3 inimigos
+1F1C42 B    3 14   FOG         -40  184          8/8/8    100   4      3   0  >=NORMAL; tempo restante ate 92 ou no maximo 3 inimigos
+1F1C5A B    5 08   GALSIA      360  176       32/32/40    100   0      4   0  todas; tempo restante ate 95 ou no maximo 5 inimigos
+1F1C72 B    5 0A   DONOVAN     360  192       48/56/80    150   0      4   0  >=EASY; tempo restante ate 90 ou no maximo 4 inimigos
+1F1C8A B    5 08   GALSIA      360  192       32/32/40    100   0      4   0  >=NORMAL; tempo restante ate 85 ou no maximo 3 inimigos
+1F1CA2 B    5 0A   DONOVAN     360  176       48/56/80    150   0      4   0  >=HARD; tempo restante ate 80 ou no maximo 2 inimigos
+1F1CBA B    5 12   R.SIGNAL    360  200      56/72/104    200   0      3   1  >=HARDEST; tempo restante ate 75 ou no maximo 2 inimigos
+1F1CD2 B    6 08   SURGER      360  168       24/24/32    100   0      0   1  >=EASY; restam no maximo 1 inimigos
+1F1CEA B    6 08   SURGER      -40  168       24/24/32    100   0      1   1  >=EASY; restam no maximo 1 inimigos
+1F1D02 B    6 08   SURGER      360  168       24/24/32    100   0      0   1  >=EASY; restam no maximo 1 inimigos
+1F1D1A B    6 08   SURGER      -40  168       24/24/32    100   0      1   1  >=EASY; restam no maximo 1 inimigos
+1F1D32 B    6 08   SURGER      360  216       24/24/32    100   0      2   1  >=NORMAL; restam no maximo 2 inimigos
+1F1D4A B    6 08   SURGER      -40  216       24/24/32    100   0      3   1  >=NORMAL; restam no maximo 2 inimigos
+1F1D62 B    6 08   SURGER      360  192       32/32/40    100   0      5   1  >=HARD; restam no maximo 3 inimigos
+1F1D7A B    6 08   SURGER      360  192       32/32/40    100   0      5   1  >=HARD; restam no maximo 3 inimigos
+1F1D92 B    6 08   SURGER      -40  jog       32/32/40    100   0      7   1  >=HARDEST; restam no maximo 4 inimigos
+1F1DAA B    6 08   SURGER      -40  jog       32/32/40    100   0      7   1  >=HARDEST; restam no maximo 4 inimigos

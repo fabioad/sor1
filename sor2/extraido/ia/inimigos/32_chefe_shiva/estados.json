@@ -1,0 +1,765 @@
+{
+ "id": "32",
+ "nome": "Shiva",
+ "tabela": "0x1F626",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x1F800",
+   "nome": "decide_e_anda",
+   "descricao": "Shiva. Aproxima (46), socos (0A, 0B), chute alto (0E), salto com chute (16, 1A), corrida (17-1B), defesa com contragolpe (12, 13).",
+   "quadros_vistos": 1633,
+   "duracao_mediana": 50,
+   "transicoes_vistas": {
+    "12": 12,
+    "01": 12,
+    "16": 7,
+    "0A": 7,
+    "04": 7,
+    "0E": 5,
+    "0B": 5,
+    "13": 3,
+    "17": 2,
+    "0D": 2,
+    "0C": 2
+   },
+   "transicoes_no_codigo": [
+    "12",
+    "17",
+    "16",
+    "05",
+    "06"
+   ],
+   "animacoes_vistas": [
+    "00",
+    "02",
+    "46"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "20",
+    "1A",
+    "04",
+    "0C",
+    "0E"
+   ],
+   "sons": [],
+   "velocidades": [
+    "Y +0.00",
+    "X +0.00"
+   ],
+   "tempos": [
+    "$d0=2",
+    "$d0=15"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "01",
+   "rom": "0x2076A",
+   "nome": "atingido",
+   "descricao": "Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 60,
+   "duracao_mediana": 14,
+   "transicoes_vistas": {
+    "00": 5,
+    "13": 4,
+    "04": 3,
+    "12": 1
+   },
+   "transicoes_no_codigo": [
+    "00",
+    "13",
+    "05"
+   ],
+   "animacoes_vistas": [
+    "12"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "3E",
+    "0C"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x0E7E0",
+   "nome": "morto_voando",
+   "descricao": "Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "20B"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x0E692",
+   "nome": "morto_piscando",
+   "descricao": "Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "217"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x1FF3C",
+   "nome": "derrubado",
+   "descricao": "Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 335,
+   "duracao_mediana": 108,
+   "transicoes_vistas": {
+    "00": 6,
+    "12": 2,
+    "0C": 1
+   },
+   "transicoes_no_codigo": [
+    "11",
+    "02",
+    "00"
+   ],
+   "animacoes_vistas": [
+    "14",
+    "18",
+    "16"
+   ],
+   "animacoes_no_codigo": [
+    "22",
+    "16",
+    "18",
+    "00"
+   ],
+   "sons": [
+    "422"
+   ],
+   "velocidades": [
+    "altura -0.00",
+    "Z -1.75",
+    "X +2.00",
+    "Z -1.50"
+   ],
+   "tempos": [
+    "$d0=20",
+    "$50=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x201DA",
+   "nome": "agarrado_de_frente",
+   "descricao": "Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00",
+    "07",
+    "13"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00",
+    "3E"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$50=25"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x20258",
+   "nome": "agarrado_por_tras",
+   "descricao": "Igual a 05, com o jogador as costas (0E). Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00",
+    "08",
+    "13"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00",
+    "3E"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$50=25"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "07",
+   "rom": "0x0EC9E",
+   "nome": "arremessado_a",
+   "descricao": "Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x0ED46",
+   "nome": "arremessado_b",
+   "descricao": "Segunda forma do arremesso (por cima ou para tras). Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "09",
+   "rom": "0x1F69A",
+   "nome": "entrada",
+   "descricao": "Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0F"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "42"
+   ],
+   "sons": [],
+   "velocidades": [
+    "altura +272.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x0F03A",
+   "nome": "soco",
+   "descricao": "Soco com rastro (30). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 48,
+   "duracao_mediana": 21,
+   "transicoes_vistas": {
+    "00": 7
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "30"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x0F03A",
+   "nome": "estocada",
+   "descricao": "Golpe de palma avancando (32). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 40,
+   "duracao_mediana": 22,
+   "transicoes_vistas": {
+    "00": 5
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "32"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x1FCBC",
+   "nome": "agarra_de_frente",
+   "descricao": "Segura $D0 quadros e bate 3 vezes (14).",
+   "quadros_vistos": 19,
+   "duracao_mediana": 21,
+   "transicoes_vistas": {
+    "14": 3
+   },
+   "transicoes_no_codigo": [
+    "14",
+    "00"
+   ],
+   "animacoes_vistas": [
+    "08"
+   ],
+   "animacoes_no_codigo": [
+    "3A",
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=3"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "0D",
+   "rom": "0x1FCFC",
+   "nome": "agarra_por_tras",
+   "descricao": "Segura (0A) e arremessa com grito 0x21D (10).",
+   "quadros_vistos": 28,
+   "duracao_mediana": 19,
+   "transicoes_vistas": {
+    "10": 4
+   },
+   "transicoes_no_codigo": [
+    "10",
+    "00"
+   ],
+   "animacoes_vistas": [
+    "0A"
+   ],
+   "animacoes_no_codigo": [
+    "40",
+    "00"
+   ],
+   "sons": [
+    "21D"
+   ],
+   "velocidades": [
+    "Z -3.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x0F03A",
+   "nome": "chute_alto",
+   "descricao": "Chute em pe (34). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 65,
+   "duracao_mediana": 40,
+   "transicoes_vistas": {
+    "00": 5
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "34"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0F",
+   "rom": "0x1FDFC",
+   "nome": "bracos_cruzados",
+   "descricao": "Ao lado do trono de Mr. X, invisivel para a mira, ate ele mandar ($CE diferente de 0).",
+   "quadros_vistos": 2246,
+   "duracao_mediana": 1626,
+   "transicoes_vistas": {
+    "1C": 4
+   },
+   "transicoes_no_codigo": [
+    "1C"
+   ],
+   "animacoes_vistas": [
+    "42"
+   ],
+   "animacoes_no_codigo": [
+    "44"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x1FD6E",
+   "nome": "arremessa",
+   "descricao": "Joga o jogador (40).",
+   "quadros_vistos": 95,
+   "duracao_mediana": 70,
+   "transicoes_vistas": {
+    "00": 4
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "40"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "11",
+   "rom": "0x1FF0C",
+   "nome": "pausa",
+   "descricao": "Espera $D0 quadros.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x20174",
+   "nome": "defesa",
+   "descricao": "Guarda com um braco (20): golpe so empurra 3 px e soma 10 quadros.",
+   "quadros_vistos": 149,
+   "duracao_mediana": 17,
+   "transicoes_vistas": {
+    "00": 17
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "20"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [
+    "X +3.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "13",
+   "rom": "0x207E6",
+   "nome": "contragolpe",
+   "descricao": "Chute flamejante (3E) 2 quadros invencivel, logo depois da defesa.",
+   "quadros_vistos": 103,
+   "duracao_mediana": 45,
+   "transicoes_vistas": {
+    "00": 5,
+    "12": 2
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "3E"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$50=2"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "14",
+   "rom": "0x202D8",
+   "nome": "golpes_no_agarrado",
+   "descricao": "Tres golpes (3A) no jogador preso; as vezes passa por cima dele (15).",
+   "quadros_vistos": 67,
+   "duracao_mediana": 78,
+   "transicoes_vistas": {
+    "15": 2,
+    "12": 1
+   },
+   "transicoes_no_codigo": [
+    "00",
+    "15"
+   ],
+   "animacoes_vistas": [
+    "3A"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "06"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "15",
+   "rom": "0x2034E",
+   "nome": "passa_por_cima",
+   "descricao": "Vira por cima do jogador agarrado (06) e fica as costas dele: segue em 0C ou 0D.",
+   "quadros_vistos": 17,
+   "duracao_mediana": 28,
+   "transicoes_vistas": {
+    "0D": 2
+   },
+   "transicoes_no_codigo": [
+    "0C"
+   ],
+   "animacoes_vistas": [
+    "06"
+   ],
+   "animacoes_no_codigo": [
+    "08"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$3a=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "16",
+   "rom": "0x2051E",
+   "nome": "salto",
+   "descricao": "Salta X 2, Z -5,5 (sons 0x421 e 0x422). A menos de 90 px joelhada (36), entre 90 e 100 voadora (38, grito 0x21D).",
+   "quadros_vistos": 15,
+   "duracao_mediana": 6,
+   "transicoes_vistas": {
+    "1A": 7
+   },
+   "transicoes_no_codigo": [
+    "00",
+    "1A"
+   ],
+   "animacoes_vistas": [
+    "04"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "36",
+    "38"
+   ],
+   "sons": [
+    "421",
+    "422",
+    "21D"
+   ],
+   "velocidades": [
+    "X +2.00",
+    "Z -5.50"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "17",
+   "rom": "0x203F4",
+   "nome": "toma_impulso",
+   "descricao": "Agacha (1A) e dispara a 7 px por quadro por 20 quadros (som 0x434).",
+   "quadros_vistos": 7,
+   "duracao_mediana": 11,
+   "transicoes_vistas": {
+    "18": 2
+   },
+   "transicoes_no_codigo": [
+    "18"
+   ],
+   "animacoes_vistas": [
+    "1A"
+   ],
+   "animacoes_no_codigo": [
+    "1C"
+   ],
+   "sons": [
+    "434"
+   ],
+   "velocidades": [
+    "X +7.00"
+   ],
+   "tempos": [
+    "$d0=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "18",
+   "rom": "0x20442",
+   "nome": "deslizada",
+   "descricao": "Desliza (1C). Se o alvo fica entre 90 e 110 px, solta o chute flamejante (1B, grito 0x22D); senao freia (19).",
+   "quadros_vistos": 5,
+   "duracao_mediana": 10,
+   "transicoes_vistas": {
+    "1B": 2
+   },
+   "transicoes_no_codigo": [
+    "1B",
+    "19"
+   ],
+   "animacoes_vistas": [
+    "1C"
+   ],
+   "animacoes_no_codigo": [
+    "3C",
+    "1E"
+   ],
+   "sons": [
+    "22D"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "19",
+   "rom": "0x204D0",
+   "nome": "freia",
+   "descricao": "Levanta da deslizada (1E).",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1A",
+   "rom": "0x2063A",
+   "nome": "chute_no_ar",
+   "descricao": "Ataque durante o salto; cai e volta a 00.",
+   "quadros_vistos": 127,
+   "duracao_mediana": 66,
+   "transicoes_vistas": {
+    "00": 5,
+    "01": 1
+   },
+   "transicoes_no_codigo": [
+    "00",
+    "1A"
+   ],
+   "animacoes_vistas": [
+    "38",
+    "36"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "36",
+    "38"
+   ],
+   "sons": [
+    "422",
+    "21D"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "1B",
+   "rom": "0x20672",
+   "nome": "chute_flamejante",
+   "descricao": "Mortal com a perna em fogo (3C): vira de lado, sobe Z -3 e fica 28 quadros invencivel.",
+   "quadros_vistos": 52,
+   "duracao_mediana": 79,
+   "transicoes_vistas": {
+    "00": 2
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "3C"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [
+    "X +0.50",
+    "Z -3.00"
+   ],
+   "tempos": [
+    "$50=28"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "1C",
+   "rom": "0x1FE38",
+   "nome": "desce_do_trono",
+   "descricao": "Pula para a arena (44) e comeca, 10 quadros invencivel.",
+   "quadros_vistos": 105,
+   "duracao_mediana": 81,
+   "transicoes_vistas": {
+    "00": 4
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "44"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [
+    "421",
+    "422"
+   ],
+   "velocidades": [
+    "X -1.00",
+    "Z -7.00"
+   ],
+   "tempos": [
+    "$50=10"
+   ],
+   "cria": []
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+efeito 455  sem uso encontrado
+cabecalho 0x55872  prioridade 9  canal FM2 ou FM3  duracao da sequencia 2152 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  558AC  F0 00                  instrumento 0
+  558AE  F1 13                  volume 19
+  558B0  F7 64 32 0A 14         canal3_especial 100 50 10 20
+  558B5  F2 00 00 00            desafinacao 0 0
+  558B9  F5 10 00               repete_inicio
+  558BC  F8 01                  panorama 1
+  558BE  02 26                  nota F#2 por 2 quadros
+  558C0  F8 02                  panorama 2
+  558C2  02 27                  nota G2 por 2 quadros
+  558C4  F2 EC FF 2B            desafinacao -20 43
+  558C8  F6 26 26 0F 00         repete_fim 38 vezes
+  558CD  F5 14 00               repete_inicio
+  558D0  F8 01                  panorama 1
+  558D2  02 26                  nota F#2 por 2 quadros
+  558D4  F8 02                  panorama 2
+  558D6  02 27                  nota G2 por 2 quadros
+  558D8  F8 01                  panorama 1
+  558DA  02 26                  nota F#2 por 2 quadros
+  558DC  F8 02                  panorama 2
+  558DE  02 27                  nota G2 por 2 quadros
+  558E0  F6 CA FA 13 00         repete_fim 250 vezes
+  558E5  00                     fim
+
+instrumento 0  (0x558EF)  algoritmo 0  realimentacao 2
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  4  6  7  1  38  2   1  3  1
+  2   31  4  5  7  1  40  2   0  3  1
+  3   31  9  5  7  1  13  0   0  3  1
+  4   31  4  3  7  1   0  0   1  3  1

@@ -1,0 +1,22 @@
+DEMONSTRACAO (MODO 08)
+======================
+
+ENTRADA   titulo sem apertar nada
+SAIDA     modo 28 (ranking); START volta ao titulo
+DURACAO   1901 quadros
+
+O jogo de verdade roda com os controles trocados por uma gravacao.
+ - 3 gravacoes, escolhidas por $FD28: fase e vidas do segundo jogador em 0x60B6, personagens
+   em 0x60D6, listas de comandos em 0x11E6 (jogador 1) e 0x1206 (jogador 2).
+ - Dificuldade sempre NORMAL ($FC6A = 4), para a gravacao dar sempre o mesmo resultado.
+ - 0x1226 le o controle, 0x1332 toca a gravacao, 0x15F4 grava (rotina de desenvolvimento).
+Formato da gravacao: pares (botoes, quadros); o numero aleatorio $FCDA parte sempre do mesmo valor.
+
+ARTE (compressor 0x30C0, salvo indicacao)
+  0x1BBE80  612 -> 800 bytes  VRAM 0xDC00
+
+MAPAS
+  0x0A59E  4x4  VRAM 0xD0A4  (word por bloco)
+
+PALETAS
+  0x0A5E0  cor 1  32 cores

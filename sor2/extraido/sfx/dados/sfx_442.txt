@@ -1,0 +1,24 @@
+efeito 442  sem uso encontrado
+cabecalho 0x54E8E  prioridade 3  canal FM2 ou FM3  duracao da sequencia 62 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  54EC8  FA 26 C6               registro 26 = C6
+  54ECB  F0 00                  instrumento 0
+  54ECD  F1 13                  volume 19
+  54ECF  F7 96 32 50 00         canal3_especial 150 50 80 0
+  54ED4  F4 00 01 01 8C 00 02   vibrato 0 1 1 140 2
+  54EDB  02 40                  nota C4 por 2 quadros
+  54EDD  F4 01                  vibrato 1
+  54EDF  F5 09 00               repete_inicio
+  54EE2  06 50                  nota C5 por 6 quadros
+  54EE4  FD                     ligadura
+  54EE5  FB FF                  volume_relativo -1
+  54EE7  F6 0A 0A 08 00         repete_fim 10 vezes
+  54EEC  00                     fim
+
+instrumento 0  (0x54EF6)  algoritmo 2  realimentacao 6
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   28 15  0  6 15  26  1   2  3  1
+  2   24 16  0  7 15  32  0   8  7  1
+  3   26 11  0  7 15  29  1   5  3  1
+  4   24  7  0  6 15   0  2   2  7  1

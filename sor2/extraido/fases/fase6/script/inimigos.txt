@@ -1,0 +1,102 @@
+FASE 6: posicao dos inimigos, na ordem do script
+
+Listas em 0x1F33F0 (A) e 0x1F3CC2 (B), 24 bytes por inimigo; leitor em 0xDF6E. As duas listas andam ao mesmo tempo.
+X: na condicao "ao entrar" e posicao no mapa; nas outras e relativo a borda esquerda da tela (acima de 320 = entra pela direita, negativo = pela esquerda).
+Y = "jog" usa a profundidade do jogador. Dif = dificuldade minima (cai um nivel com dois jogadores).
+Vida: pontos somados das barras em EASY / NORMAL / HARDEST. IA = indice de decisao ($CE); pressa = $DF.
+
+end    L cena tipo nome          X    Y     vida E/N/H pontos  IA pressa pal  Dif / condicao
+1F33F0 A    0 08   GALSIA      360  jog       24/24/32    100   0      4   0  todas; espera 60 quadros
+1F3408 A    0 16   UNSAI       142  216     80/104/160   1000   3      3   0  todas; ao entrar na cena
+1F3420 A    0 16   TENZEN      165  184     80/104/160   1000   3      3   0  >=HARD; ao entrar na cena
+1F3438 A    0 08   GALSIA      360  jog       24/24/32    100   0      0   0  todas; jogador passa de X=192
+1F3450 A    0 0A   DONOVAN    -120  jog       40/48/64    150   0      1   0  >=HARD; jogador passa de X=272
+1F3468 A    0 08   BRASH       360  jog       24/24/32    100   0      5   1  >=NORMAL; jogador passa de X=352
+1F3480 A    0 0A   MARTIN     -120  jog       40/48/64    150   0      5   1  >=HARD; jogador passa de X=432
+1F3498 A    0 08   GALSIA      360  jog       24/24/32    100   0      2   0  todas; jogador passa de X=480
+1F34B0 A    0 0A   MARTIN     -120  jog       40/48/64    150   0      5   1  todas; jogador passa de X=520
+1F34C8 A    0 34   GENYOSAI    360  jog     80/104/160   1000   0      4   1  todas; jogador passa de X=600
+1F34E0 A    1 08   GALSIA      360  jog       24/24/32    100   0      0   0  todas; jogador passa de X=704
+1F34F8 A    1 0A   DONOVAN     360  jog       40/48/64    150   0      1   0  todas; jogador passa de X=760
+1F3510 A    1 08   GARAM       360  jog       24/24/32    100   0      5   1  >=HARD; jogador passa de X=800
+1F3528 A    1 0A   GUDDEN      360  jog       40/48/64    150   0      5   1  todas; jogador passa de X=840
+1F3540 A    1 08   GALSIA      360  jog       24/24/32    100   0      2   0  >=NORMAL; jogador passa de X=880
+1F3558 A    1 0A   GUDDEN      360  jog       40/48/64    150   0      5   1  >=NORMAL; jogador passa de X=960
+1F3570 A    1 08   GALSIA      360  jog       24/24/32    100   0      2   0  todas; jogador passa de X=1040
+1F3588 A    1 0A   GUDDEN      360  jog       40/48/64    150   0      5   1  >=HARD; jogador passa de X=1152
+1F35A0 A    1 08   GALSIA      360  jog       24/24/32    100   0      4   0  todas; espera 240 quadros
+1F35B8 A    1 1E   CONDOR      -40  jog      64/80/120    800   0      3   0  todas; jogador passa de X=1344
+1F35D0 A    1 1E   FALCON      -40  jog      64/80/120    800   0      3   0  >=NORMAL; jogador passa de X=1344
+1F35E8 A    1 1E   BANTAM      360  jog      64/80/120    800   0      5   1  >=HARD; jogador passa de X=1344
+1F3600 A    1 1E   PHEASANT    360  jog      64/80/120    800   0      5   1  todas; jogador passa de X=1344
+1F3618 A    2 1A   HAKUYO      296  214      64/80/120    300   2      4   0  todas; ao entrar na cena
+1F3630 A    2 1A   KO-KAKU     496  256     80/104/160    300   2      5   1  todas; ao entrar na cena
+1F3648 A    2 1A   HAKUYO      704  352      64/80/120    300   2      4   0  >=NORMAL; ao entrar na cena
+1F3660 A    2 1A   KO-KAKU     971  448     80/104/160    300   2      5   1  >=HARD; ao entrar na cena
+1F3678 A    2 12   Y.SIGNAL   -120  jog      64/80/120    200   0      3   0  >=NORMAL; jogador passa de X=309
+1F3690 A    2 12   B.SIGNAL   -120  jog      64/80/120    200   0      5   1  todas; jogador passa de X=325
+1F36A8 A    2 12   Y.SIGNAL   -120  jog      64/80/120    200   0      3   0  >=NORMAL; jogador passa de X=336
+1F36C0 A    2 12   B.SIGNAL   -120  jog      64/80/120    200   0      5   1  todas; jogador passa de X=325
+1F36D8 A    2 12   Y.SIGNAL   -120  jog      64/80/120    200   0      3   0  >=HARD; jogador passa de X=336
+1F36F0 A    2 12   Y.SIGNAL   -120  jog      64/80/120    200   0      3   0  todas; jogador passa de X=309
+1F3708 A    3 18   GOURMAND   1216  432    160/208/312    600   1      5   1  todas; ao entrar na cena
+1F3720 A    3 18   GOLBA      1344  448    160/208/312    600   1      5   0  >=HARD; ao entrar na cena
+1F3738 A    3 14   FOG         360  408       32/40/56    100   0      0   0  todas; jogador passa de X=704
+1F3750 A    3 14   DEW         -40  440       32/40/56    100   0      1   1  >=HARD; jogador passa de X=784
+1F3768 A    3 14   FOG         360  408       32/40/56    100   0      0   0  >=NORMAL; jogador passa de X=880
+1F3780 A    3 14   DEW         -40  440       32/40/56    100   0      1   1  todas; jogador passa de X=1040
+1F3798 A    3 14   GUST        -40  456       32/40/56    100   0      1   1  todas; jogador passa de X=1280
+1F37B0 A    3 14   GALE        -40  456       32/40/56    100   0      1   0  >=NORMAL; jogador passa de X=1360
+1F37C8 A    3 14   DEW         -40  456       32/40/56    100   0      1   1  >=HARD; jogador passa de X=1200
+1F37E0 A    3 14   GUST        -40  jog       32/40/56    100   0      1   1  todas; jogador passa de X=1360
+1F37F8 A    4 08   GALSIA      360  jog       24/24/32    100   0      4   0  todas; espera 240 quadros
+1F3810 A    4 14   WANTER      360  432          8/8/8  10000   2      5   1  todas; jogador passa de X=8
+1F3828 A    4 14   FOG         360  456          8/8/8    100   2      5   0  >=HARD; jogador passa de X=8
+1F3840 A    4 08   GALSIA      360  jog       24/24/32    100   0      4   0  todas; espera 240 quadros
+1F3858 A    4 14   DEW         360  424          8/8/8    100   6      5   1  >=NORMAL; jogador passa de X=8
+1F3870 A    4 14   GALE        360  456          8/8/8    100   4      5   0  todas; jogador passa de X=8
+1F3888 A    4 14   FOG         360  464          8/8/8    100   2      5   0  >=NORMAL; jogador passa de X=8
+1F38A0 A    4 14   GALE        360  448          8/8/8    100 134      5   0  >=HARD; jogador passa de X=8
+1F38B8 A    4 14   DEW         360  416          8/8/8    100   2      5   1  todas; jogador passa de X=8
+1F38D0 A    4 14   FOG         360  432          8/8/8    100   2      5   0  >=HARD; jogador passa de X=8
+1F38E8 A    4 08   GALSIA      360  jog       24/24/32    100   0      4   0  todas; espera 240 quadros
+1F3900 A    4 14   GUST        360  416          8/8/8    100   2      5   1  todas; jogador passa de X=8
+1F3918 A    4 14   DEW         360  464          8/8/8    100   2      5   1  >=HARDEST; jogador passa de X=8
+1F3930 A    4 14   FOG         360  472          8/8/8    100   6      5   0  >=HARD; jogador passa de X=8
+1F3948 A    4 14   FOG         360  464          8/8/8    100   4      5   0  >=NORMAL; jogador passa de X=8
+1F3960 A    4 14   GALE        360  432          8/8/8    100   2      5   0  >=HARDEST; jogador passa de X=8
+1F3978 A    4 08   GALSIA      360  jog       24/24/32    100   0      4   0  todas; espera 240 quadros
+1F3990 A    4 14   FOG         360  456          8/8/8    100   2      5   0  todas; jogador passa de X=8
+1F39A8 A    4 14   GUST        360  424          8/8/8    100   6      5   1  >=HARD; jogador passa de X=8
+1F39C0 A    4 14   FOG         360  464          8/8/8    100   2      5   0  >=NORMAL; jogador passa de X=8
+1F39D8 A    4 14   GALE        360  464          8/8/8    100   2      5   0  todas; jogador passa de X=8
+1F39F0 A    4 14   GALE        360  448          8/8/8    100 134      5   0  todas; jogador passa de X=8
+1F3A08 A    4 14   DEW         360  416          8/8/8    100   2      5   1  >=HARDEST; jogador passa de X=8
+1F3A20 A    4 14   FOG         360  432          8/8/8    100   2      5   0  >=NORMAL; jogador passa de X=8
+1F3A38 A    4 14   GUST        360  416          8/8/8    100   2      5   1  >=HARD; jogador passa de X=8
+1F3A50 A    4 14   DEW         360  464          8/8/8    100   2      5   1  >=HARDEST; jogador passa de X=8
+1F3A68 A    4 14   GALE        360  472          8/8/8    100   1      5   0  todas; jogador passa de X=8
+1F3A80 A    4 14   GUST        360  416          8/8/8    100   1      5   1  todas; jogador passa de X=8
+1F3A98 A    4 10   CASKA       360  424     80/104/160    500   0      0   0  >=NORMAL; jogador passa de X=2176
+1F3AB0 A    4 10   REINE       360  456     80/104/160    500   0      6   1  todas; jogador passa de X=2176
+1F3AC8 A    4 14   GALE        -40  440          8/8/8    100   0      3   0  >=HARDEST; jogador passa de X=8
+1F3AE0 A    4 14   FOG         -40  456          8/8/8    100 128      3   0  todas; jogador passa de X=8
+1F3AF8 A    4 14   GUST        -40  jog       16/16/16    100   0      4   1  >=HARD; jogador passa de X=8
+1F3B10 A    4 14   FOG         -40  416          8/8/8    100   0      3   0  >=NORMAL; jogador passa de X=8
+1F3B28 A    4 14   GALE        -40  jog          8/8/8    100   0      3   0  todas; jogador passa de X=8
+1F3B40 A    4 14   FOG         -40  448          8/8/8    100 128      3   0  >=HARD; jogador passa de X=8
+1F3B58 A    4 14   DEW         -40  464       16/16/16    100   0      4   1  todas; jogador passa de X=8
+1F3B70 A    4 14   FOG         -40  440          8/8/8    100   0      3   0  >=NORMAL; jogador passa de X=8
+1F3B88 A    4 14   DEW         -40  jog       16/16/16    100   0      4   1  >=HARDEST; jogador passa de X=8
+1F3BA0 A    4 14   GUST        -40  408       16/16/16    100   0      4   1  >=NORMAL; jogador passa de X=8
+1F3BB8 A    4 14   GALE        -40  424          8/8/8    100   0      3   0  >=HARD; jogador passa de X=8
+1F3BD0 A    4 14   FOG         -40  432          8/8/8    100   0      3   0  todas; jogador passa de X=8
+1F3BE8 A    4 14   GALE        -40  440          8/8/8    100   0      3   0  todas; jogador passa de X=8
+1F3C00 A    4 14   GUST        -40  jog       16/16/16    100   0      4   1  >=HARD; jogador passa de X=8
+1F3C18 A    4 14   DEW         -40  408       16/16/16    100   0      4   1  >=NORMAL; jogador passa de X=8
+1F3C30 A    4 14   GALE        -40  424          8/8/8    100   0      3   0  >=HARDEST; jogador passa de X=8
+1F3C48 A    4 14   FOG         -40  432          8/8/8    100   0      3   0  todas; jogador passa de X=8
+1F3C60 A    5 22   SOUTHER    2848  447    160/208/312   4000   1      1   0  todas; ao entrar na cena
+1F3C78 A    5 20   STEALTH     -40  jog       56/64/88   3000   0      2   0  todas; jogador passa de X=2688
+1F3C90 A    5 20   BLITZ       360  jog       56/64/88   3000   0      3   0  >=MANIA; jogador passa de X=2688
+1F3CA8 A    5 20   KITE        -40  jog       56/64/88   3000   0      3   0  >=MANIA; jogador passa de X=2688

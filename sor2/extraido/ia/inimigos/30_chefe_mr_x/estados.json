@@ -1,0 +1,462 @@
+{
+ "id": "30",
+ "nome": "Mr. X",
+ "tabela": "0x1E674",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x1E8BC",
+   "nome": "decide_e_anda",
+   "descricao": "Mr. X. Anda com a metralhadora (00, 08) e escolhe coronhada (0A) ou rajada (11). Ri (0x230).",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "08",
+    "00"
+   ],
+   "sons": [
+    "230"
+   ],
+   "velocidades": [
+    "Y +0.00",
+    "X +0.00"
+   ],
+   "tempos": [
+    "$d0=2",
+    "$d0=100"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "01",
+   "rom": "0x0E908",
+   "nome": "atingido",
+   "descricao": "Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x1F37C",
+   "nome": "morto_voando",
+   "descricao": "Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "03"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "16",
+    "1A"
+   ],
+   "sons": [
+    "20B"
+   ],
+   "velocidades": [
+    "altura -0.00",
+    "Z -0.75"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x1F49C",
+   "nome": "morto_piscando",
+   "descricao": "Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "426"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x1F4FC",
+   "nome": "derrubado",
+   "descricao": "Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x0EBB0",
+   "nome": "agarrado_de_frente",
+   "descricao": "Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "07"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x0EC54",
+   "nome": "agarrado_por_tras",
+   "descricao": "Igual a 05, com o jogador as costas (0E). Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "08"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "07",
+   "rom": "0x0EC9E",
+   "nome": "arremessado_a",
+   "descricao": "Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x0ED46",
+   "nome": "arremessado_b",
+   "descricao": "Segunda forma do arremesso (por cima ou para tras). Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "09",
+   "rom": "0x1E6CC",
+   "nome": "entrada",
+   "descricao": "Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0B"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "32"
+   ],
+   "sons": [],
+   "velocidades": [
+    "altura +272.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x0F03A",
+   "nome": "coronhada",
+   "descricao": "Bate com a arma (30). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x1EBC0",
+   "nome": "no_trono",
+   "descricao": "Sentado no trono, assiste a tropa. Se nao ha jogador vivo, ri (0x230). Quando sobram 2 inimigos na ultima cena, chama Shiva (0C).",
+   "quadros_vistos": 3670,
+   "duracao_mediana": 3115,
+   "transicoes_vistas": {
+    "0C": 4
+   },
+   "transicoes_no_codigo": [
+    "0C"
+   ],
+   "animacoes_vistas": [
+    "52"
+   ],
+   "animacoes_no_codigo": [
+    "32",
+    "34"
+   ],
+   "sons": [
+    "232"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x1EC54",
+   "nome": "chama_shiva",
+   "descricao": "Estala os dedos (0x232), avisa Shiva somando 1 ao $CE dele e troca a musica para 0x10E.",
+   "quadros_vistos": 118,
+   "duracao_mediana": 87,
+   "transicoes_vistas": {
+    "0D": 4
+   },
+   "transicoes_no_codigo": [
+    "0D"
+   ],
+   "animacoes_vistas": [
+    "54"
+   ],
+   "animacoes_no_codigo": [
+    "32"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0D",
+   "rom": "0x1EC96",
+   "nome": "assiste_a_luta",
+   "descricao": "Assiste a luta com Shiva. Quando so resta ele, corta a musica e levanta (0E).",
+   "quadros_vistos": 2970,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0E"
+   ],
+   "animacoes_vistas": [
+    "52"
+   ],
+   "animacoes_no_codigo": [
+    "32",
+    "38"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x1ED60",
+   "nome": "levanta_do_trono",
+   "descricao": "Joga o charuto (cria 0F) e troca de lugar na memoria: vira o inimigo de $F100.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "10"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "04"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0F",
+   "rom": "0x1EE8C",
+   "nome": "charuto",
+   "descricao": "O charuto (3A): cai quicando, pisca e some.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$3a=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x1EEF6",
+   "nome": "pega_a_metralhadora",
+   "descricao": "Termina de levantar (04), fica atingivel, toca a musica 0x113.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$50=30"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "11",
+   "rom": "0x1EF74",
+   "nome": "rajada_reta",
+   "descricao": "Atira para a frente (1C). A cada 8 quadros cria uma bala (16) e uma capsula (14). Dura 32 quadros.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00",
+    "12"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00",
+    "1E"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=32"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x1EFCA",
+   "nome": "rajada_diagonal",
+   "descricao": "Atira em angulo intermediario (1E).",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "13",
+    "11"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "20",
+    "1C"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=32",
+    "$d0=24"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "13",
+   "rom": "0x1F03C",
+   "nome": "rajada_para_baixo",
+   "descricao": "Atira para o fundo/frente (20) e volta pelo caminho inverso: varre a tela em leque. O angulo anda na tabela de seno 0x1E646 (36 passos).",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "13",
+    "12"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "20",
+    "1E"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=24",
+    "$d0=32"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "14",
+   "rom": "0x1F0BE",
+   "nome": "capsulas",
+   "descricao": "Atualiza ate 13 capsulas de bala que caem e quicam.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "15",
+   "rom": "0x1F340",
+   "nome": "bala",
+   "descricao": "Bala: anda reto 40 quadros, dano 0x10; some ao acertar.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

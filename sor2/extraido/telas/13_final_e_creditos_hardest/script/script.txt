@@ -1,0 +1,39 @@
+FINAL E CREDITOS (MODO 1C)
+==========================
+
+ENTRADA   Mr. X derrotado na ultima cena da fase 8
+SAIDA     modo 28 (ranking)
+MUSICA    11B
+DURACAO   cerca de 7700 quadros
+
+MAQUINA DE ESTADOS   $FC44, rotinas a partir de 0x21FD4
+ 0 fecha a cortina (0x22AFE), troca a imagem    1 abre a cortina
+ 2 acende os textos                             3 mostra os textos
+ 5 apaga                                        4 e 6 ultima imagem e saida
+IMAGENS   seis, 18x12 blocos; nao sao fotos comprimidas, sao mapas com blocos proprios
+TEXTOS    listas de ponteiros 221DC-223C8, um grupo por funcao da equipe
+DICA      terminando em HARDEST ($FC6A = 8) aparece: FOR A SPECIAL CHALLENGE, WHEN SELECTING OPTIONS,
+          PRESS THE A AND B BUTTONS ON THE 2P CONTROL PAD  (compare com 13_final_e_creditos_hardest)
+
+ARTE (compressor 0x30C0, salvo indicacao)
+  0x28F56  4179 -> 6848 bytes  VRAM 0x5B80
+  0x29FAA  2649 -> 4704 bytes  VRAM 0x5B80
+  0x2AA04  4437 -> 6112 bytes  VRAM 0x5B80
+  0x2BB5A  4069 -> 5472 bytes  VRAM 0x5B80
+  0x2CB40  4721 -> 6272 bytes  VRAM 0x5B80
+  0x2DDB2  4371 -> 6368 bytes  VRAM 0x5B80
+
+MAPAS
+  0x2EEC6  18x12  VRAM (montado na RAM)  (comprimido, 432 bytes, word por bloco)
+  0x2F07C  18x12  VRAM (montado na RAM)  (comprimido, 432 bytes, word por bloco)
+  0x2F222  18x12  VRAM (montado na RAM)  (comprimido, 432 bytes, word por bloco)
+  0x2F3B2  18x12  VRAM (montado na RAM)  (comprimido, 432 bytes, word por bloco)
+  0x2F524  18x12  VRAM (montado na RAM)  (comprimido, 432 bytes, word por bloco)
+  0x2F6D2  18x12  VRAM (montado na RAM)  (comprimido, 432 bytes, word por bloco)
+
+PALETAS
+  0x22D7C  cor 0  16 cores
+  0x22D9E  cor 32  16 cores
+
+TEXTOS (VRAM, coluna, linha)
+  0x221C0  0xA000   0, 0  "`"

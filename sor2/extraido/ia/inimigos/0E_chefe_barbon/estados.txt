@@ -1,0 +1,152 @@
+Barbon (tipo 0E) - maquina de estados
+Tabela de estados: 0x14DB2 (ponteiro em 0x0DE0C); laco dos inimigos: 0xDD9E
+O word $0 do objeto e (estado+1)*2; zero = lugar livre. $E e a animacao (bit 0 = espelhado).
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico em todas as fases; "codigo" sao as trocas escritas na rotina.
+Estado sem linha "quadros vistos" existe no codigo mas nao apareceu na medicao.
+
+00  DECIDE E ANDA  (0x15058)
+    Chefe Barbon. Anda, soca (0A), chuta alto (0B), agarra (0C), da voadora giratoria (0E) e se defende (14).
+    quadros vistos: 5918; duracao mediana 57 quadros; animacoes: 02 04 00
+    vai para: 01 (39x), 14 (33x), 0A (33x), 04 (27x), 0E (21x), 0C (20x), 13 (17x), 05 (2x)
+    codigo: 14 05
+
+01  ATINGIDO  (0x1572E)
+    Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Este inimigo usa versao propria da rotina.
+    quadros vistos: 650; duracao mediana 30 quadros; animacoes: 12
+    vai para: 04 (28x), 13 (13x), 00 (6x), 02 (4x), 14 (1x), 0A (1x)
+    codigo: 00 05 13
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +3.00
+
+02  MORTO VOANDO  (0x0E7E0)
+    Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.
+    quadros vistos: 183; duracao mediana 80 quadros; animacoes: 14 16
+    vai para: 03 (6x)
+    sons: 20B
+
+03  MORTO PISCANDO  (0x0E692)
+    Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 210; animacoes: 16
+    sons: 217
+
+04  DERRUBADO  (0x0E964)
+    Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Rotina comum.
+    quadros vistos: 2214; duracao mediana 107 quadros; animacoes: 14 18 16
+    vai para: 00 (40x), 0E (7x), 14 (6x), 0C (4x), 01 (2x), 02 (1x)
+
+05  AGARRADO DE FRENTE  (0x0EBB0)
+    Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.
+    quadros vistos: 119; duracao mediana 180 quadros; animacoes: 0C
+    vai para: 04 (2x)
+    codigo: 07
+
+06  AGARRADO POR TRAS  (0x0EC54)
+    Igual a 05, com o jogador as costas (0E). Rotina comum.
+    codigo: 08
+
+07  ARREMESSADO A  (0x0EC9E)
+    Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.
+
+08  ARREMESSADO B  (0x0ED46)
+    Segunda forma do arremesso (por cima ou para tras). Rotina comum.
+
+09  ENTRADA  (0x14E16)
+    Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.
+    codigo: 00 15 10 16 17
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -256.00
+
+0A  SOCO  (0x0F03A)
+    Soco forte (3A). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 272; duracao mediana 29 quadros; animacoes: 3A
+    vai para: 00 (20x), 13 (5x), 01 (5x), 0E (2x), 04 (1x)
+
+0B  CHUTE ALTO  (0x0F03A)
+    Chute vertical (3C). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 7; duracao mediana 21 quadros; animacoes: 3C
+    vai para: 00 (1x)
+
+0C  AGARRA DE FRENTE  (0x15682)
+    Agarrou o jogador: segura por $D0 quadros com a animacao de segurar. Se o jogador se solta (marcas $49 dos dois), volta a decidir (00). Senao arremessa: grita 0x233 e passa a 0F.
+    quadros vistos: 119; duracao mediana 14 quadros; animacoes: 30 08
+    vai para: 0F (25x)
+    codigo: 0F 00
+    sons: 233
+
+0D  AGARRA POR TRAS  (0x15682)
+    Mesma rotina de 0C, com o jogador de costas.
+    codigo: 0F 00
+    sons: 233
+
+0E  CHUTE GIRATORIO  (0x1562A)
+    Gira o corpo (3E) e da um passo de 32 px no quadro 3 da animacao; derruba.
+    quadros vistos: 283; duracao mediana 36 quadros; animacoes: 3E
+    vai para: 00 (22x), 13 (7x), 01 (2x)
+    codigo: 00
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +32.00
+
+0F  ARREMESSA  (0x156DC)
+    Joga o jogador (30) e fica 30 quadros invencivel.
+    quadros vistos: 376; duracao mediana 45 quadros; animacoes: 30
+    vai para: 00 (25x)
+    codigo: 00
+
+10  BARMAN NO BALCAO  (0x1543A)
+    Atras do balcao, preparando bebidas (20). Espera o jogador entrar no bar.
+    quadros vistos: 5313; animacoes: 20
+
+11  APAGA  (0x1543C)
+    Apaga o objeto.
+
+12  TIRA A CAMISA  (0x154A8)
+    Tira o colete e a camisa (06). No quadro 5 cria 7 pedacos de pano (tipo 4A) que voam e caem.
+    quadros vistos: 96; duracao mediana 72 quadros; animacoes: 06
+    vai para: 00 (4x)
+    codigo: 00
+
+13  DEFESA RECUANDO  (0x157CA)
+    Bloqueou um golpe (1C): escorrega para tras freando 0x7000 por quadro e contra-ataca (tatica 7).
+    quadros vistos: 234; duracao mediana 8 quadros; animacoes: 1C
+    vai para: 00 (64x), 14 (18x), 01 (3x), 0C (1x), 04 (1x)
+    codigo: 00
+
+14  DEFESA  (0x15826)
+    Guarda levantada (1C) por $D0 quadros. Se leva golpe, vai para 13 sem perder energia.
+    quadros vistos: 264; duracao mediana 14 quadros; animacoes: 1C
+    vai para: 13 (45x), 00 (11x), 04 (2x)
+    codigo: 00 13
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +3.00
+
+15  DESAFIA  (0x15458)
+    Vira para o alvo e chama para a briga (1A, som 0x211).
+    quadros vistos: 364; duracao mediana 268 quadros; animacoes: 1A
+    vai para: 12 (4x)
+    codigo: 12
+    sons: 211
+
+16  ESPERA PARADO  (0x0E63E)
+    Espera parado fora da acao (invisivel para a mira) ate o jogador chegar perto ou a camera alcancar; ai fica ativo.
+    quadros vistos: 2648; duracao mediana 1139 quadros; animacoes: 00
+    vai para: 00 (3x)
+    codigo: 00
+
+17  PREPARA SALTO  (0x15882)
+    Liga o objeto e passa ao salto (18).
+    codigo: 18
+
+18  SALTA O BALCAO  (0x158AA)
+    Pula por cima do balcao (1E) e cai em pe.
+    quadros vistos: 72; duracao mediana 57 quadros; animacoes: 1E
+    vai para: 01 (2x), 0E (1x), 00 (1x)
+    codigo: 00
+
+Taticas do estado 00 ($CE) vistas, em % do tempo: 0: 32%, 1: 3%, 2: 5%, 3: 13%, 4: 5%, 5: 9%, 6: 4%, 8: 1%, 9: 1%, A: 1%, C: 26%
+
+Parametros por nivel de IA: 0x14E82, 32 bytes por nivel, niveis 0 a 5 (ver ../../parametros.txt).
+
+Golpes (tabela 0x4940): animacao.quadro, deslocamento X, altura, dano
+    3A.2: x   64  y   52  dano 8
+    3C.1: x   60  y   40  dano 16 derruba
+    3C.2: x   60  y  112  dano 16 derruba
+    3E.2: x   40  y   64  dano 16 derruba
+    3E.3: x    0  y   72  dano 16 derruba
+    3E.4: x  -56  y   68  dano 16 derruba
+    3E.5: x  -44  y   56  dano 16 derruba

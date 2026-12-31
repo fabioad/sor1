@@ -1,0 +1,127 @@
+Electra (chicote) (tipo 10) - maquina de estados
+Tabela de estados: 0x158F8 (ponteiro em 0x0DE10); laco dos inimigos: 0xDD9E
+O word $0 do objeto e (estado+1)*2; zero = lugar livre. $E e a animacao (bit 0 = espelhado).
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico em todas as fases; "codigo" sao as trocas escritas na rotina.
+Estado sem linha "quadros vistos" existe no codigo mas nao apareceu na medicao.
+
+00  DECIDE E ANDA  (0x15B04)
+    Electra. Anda com o chicote (1E). Escolhe chicote reto com choque (0D), chicotada (0C) ou voadora rasteira (0E). Foge da distancia curta.
+    quadros vistos: 2468; duracao mediana 75 quadros; animacoes: 02 1E 00
+    vai para: 0E (29x), 0D (16x), 0C (12x), 04 (6x), 01 (4x), 06 (1x), 02 (1x)
+    codigo: 0E 0D
+    sons: 208
+
+01  ATINGIDO  (0x0E908)
+    Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Rotina comum.
+    quadros vistos: 146; duracao mediana 31 quadros; animacoes: 12
+    vai para: 04 (5x), 02 (3x), 00 (3x), 0E (2x)
+    codigo: 00
+
+02  MORTO VOANDO  (0x0E7E0)
+    Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.
+    quadros vistos: 153; duracao mediana 66 quadros; animacoes: 14 16
+    vai para: 03 (8x)
+    sons: 20B
+
+03  MORTO PISCANDO  (0x0E692)
+    Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 159; animacoes: 16
+    sons: 217
+
+04  DERRUBADO  (0x0E964)
+    Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Rotina comum.
+    quadros vistos: 925; duracao mediana 120 quadros; animacoes: 14 18 16 28
+    vai para: 00 (15x), 0E (7x), 02 (1x)
+
+05  AGARRADO DE FRENTE  (0x0EBB0)
+    Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.
+    codigo: 07
+
+06  AGARRADO POR TRAS  (0x0EC54)
+    Igual a 05, com o jogador as costas (0E). Rotina comum.
+    quadros vistos: 2; duracao mediana 6 quadros; animacoes: 0E
+    vai para: 08 (1x)
+    codigo: 08
+
+07  ARREMESSADO A  (0x0EC9E)
+    Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.
+
+08  ARREMESSADO B  (0x0ED46)
+    Segunda forma do arremesso (por cima ou para tras). Rotina comum.
+    quadros vistos: 14; duracao mediana 39 quadros; animacoes: 28
+    vai para: 04 (1x)
+
+09  ENTRADA  (0x15950)
+    Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.
+    codigo: 00 0A 14 15
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -256.00
+
+0A  POSE ESPERA  (0x15E32)
+    Espera de casaco (04). Quando o jogador chega a 96 px joga o casaco (0B).
+    quadros vistos: 5279; animacoes: 04
+    codigo: 0B
+
+0B  JOGA O CASACO  (0x15E72)
+    Tira o casaco (06). Nos quadros 0C e 0D cria o casaco (estado 10) e a luva (estado 0F), que caem. Libera o parceiro no lugar $F100.
+    codigo: 00
+
+0C  CHICOTADA  (0x0F03A)
+    Chicotada por cima (36). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 185; duracao mediana 51 quadros; animacoes: 36
+    vai para: 00 (8x), 0E (3x), 01 (1x)
+
+0D  CHICOTE ELETRICO  (0x160E4)
+    Chicote reto com corrente (38). Quem encosta leva choque: a vitima recebe a animacao 1A (eletrocutado). A faisca do chicote sao objetos de efeito em $FA00.
+    quadros vistos: 312; duracao mediana 62 quadros; animacoes: 38
+    vai para: 00 (12x), 0E (2x), 02 (1x), 01 (1x)
+    codigo: 00
+
+0E  SALTO DESLIZANTE  (0x1603E)
+    Voadora rasteira (34): impulso X 2, Z -6, e volta a decidir no chao.
+    quadros vistos: 831; duracao mediana 61 quadros; animacoes: 34 32
+    vai para: 00 (28x), 04 (11x), 01 (7x), 02 (2x)
+    codigo: 00
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +2.00, Z -6.00
+
+0F  CASACO CAINDO  (0x15FA6)
+    Nao e a Electra: e o casaco (animacao 08), que cai devagar, pisca e some.
+
+10  LUVA CAINDO  (0x15FEE)
+    A luva (0A): cai com gravidade, quica 4 vezes, pisca e some.
+
+11  SOMBRA  (0x1622A)
+    Efeito ligado ao lugar $F900: copia as marcas dele e some junto.
+
+12  ELO DO CHICOTE  (0x1624A)
+    Um gomo do chicote eletrico; a posicao e calculada esticando a partir da mao.
+
+13  TREME  (0x1623E)
+    Objeto que oscila de posicao a cada quadro.
+
+14  ESPERA E ATACA  (0x162E0)
+    Espera o jogador a 64 px ou a borda da tela e entra ja com a voadora.
+    quadros vistos: 5454; duracao mediana 1079 quadros; animacoes: 00
+    vai para: 0E (5x)
+
+15  ENTRA COM SALTO  (0x16306)
+    Vira, grita 0x208 e comeca a voadora (0E).
+    codigo: 0E
+    sons: 208
+
+Taticas do estado 00 ($CE) vistas, em % do tempo: 0: 40%, 1: 1%, 2: 2%, 3: 4%, 4: 21%, 6: 22%, 8: 5%, 9: 4%
+
+Parametros por nivel de IA: 0x159CC, 32 bytes por nivel, niveis 0 a 6 (ver ../../parametros.txt).
+
+Golpes (tabela 0x4940): animacao.quadro, deslocamento X, altura, dano
+    34.1: x   54  y   24  dano 8 derruba
+    36.0: x   24  y  104  dano 8
+    36.1: x  -32  y   90  dano 8
+    36.3: x   24  y   80  dano 4
+    36.4: x   60  y   34  dano 8
+    36.5: x  114  y   34  dano 4
+    36.6: x   80  y   34  dano 4
+    38.5: x   80  y   44  dano 32 derruba
+    38.6: x  100  y   44  dano 24 derruba
+    38.7: x  120  y   44  dano 16 derruba
+    38.8: x  140  y   44  dano 12 derruba
+    38.9: x  170  y   44  dano 8 derruba

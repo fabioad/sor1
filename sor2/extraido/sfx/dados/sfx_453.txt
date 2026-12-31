@@ -1,0 +1,29 @@
+efeito 453  sem uso encontrado
+cabecalho 0x55748  prioridade 3  canal FM2 ou FM3  duracao da sequencia 57 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  55782  FA 26 C6               registro 26 = C6
+  55785  F0 00                  instrumento 0
+  55787  F1 13                  volume 19
+  55789  F7 64 32 50 00         canal3_especial 100 50 80 0
+  5578E  F4 00 0C 01 0E 00 03   vibrato 0 12 1 14 3
+  55795  03 27                  nota G2 por 3 quadros
+  55797  83                     pausa de 3 quadros
+  55798  F4 00 01 01 C1 00 FF   vibrato 0 1 1 193 255
+  5579F  03 1B                  nota B1 por 3 quadros
+  557A1  F4 00 0C 01 0E 00 03   vibrato 0 12 1 14 3
+  557A8  FD                     ligadura
+  557A9  F5 0D 00               repete_inicio
+  557AC  06 26                  nota F#2 por 6 quadros
+  557AE  FD                     ligadura
+  557AF  FB FE                  volume_relativo -2
+  557B1  F2 08 00 2B            desafinacao 8 43
+  557B5  F6 08 08 0C 00         repete_fim 8 vezes
+  557BA  00                     fim
+
+instrumento 0  (0x557C4)  algoritmo 2  realimentacao 6
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   28 15  0  6 15  26  1   2  3  1
+  2   24 16  0  7 15  32  0   8  7  1
+  3   26 11  0  7 15  29  1   5  3  1
+  4   24  7  0  6 15   0  2   2  7  1

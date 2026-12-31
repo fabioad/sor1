@@ -1,0 +1,983 @@
+musica 11B  creditos
+cabecalho 0x5342A   instrumentos 0x53BE3
+
+===== FM1  inicio 0x53462  volta 0x53488  3456 quadros  248 notas
+  53462  FA 26 C6               registro 26 = C6
+  53465  F5 06 00               repete_inicio
+  53468  EF                     pausa de 111 quadros
+  53469  A1                     pausa de 33 quadros
+  5346A  F6 07 07 05 00         repete_fim 7 vezes
+  5346F  F0 00                  instrumento 0
+  53471  F1 10                  volume 16
+  53473  F3 00                  quantizacao 0
+  53475  F2 0E 01 00            desafinacao 270 0
+  53479  F1 06                  volume 6
+  5347B  F5 09 00               repete_inicio
+  5347E  09 70                  nota C7 por 9 quadros
+  53480  89                     pausa de 9 quadros
+  53481  FB 01                  volume_relativo 1
+  53483  F6 08 08 08 00         repete_fim 8 vezes
+         -------- a musica volta para ca
+  53488  F5 82 00               repete_inicio
+  5348B  F0 00                  instrumento 0
+  5348D  F1 10                  volume 16
+  5348F  F3 00                  quantizacao 0
+  53491  F2 0E 01 00            desafinacao 270 0
+  53495  0B 70                  nota C7 por 11 quadros
+  53497  FB FE                  volume_relativo -2
+  53499  07 70                  nota C7 por 7 quadros
+  5349B  FB 02                  volume_relativo 2
+  5349D  0B 70                  nota C7 por 11 quadros
+  5349F  FB FE                  volume_relativo -2
+  534A1  07 70                  nota C7 por 7 quadros
+  534A3  FB 02                  volume_relativo 2
+  534A5  F0 01                  instrumento 1
+  534A7  F1 13                  volume 19
+  534A9  F2 00 00 00            desafinacao 0 0
+  534AD  F3 02                  quantizacao 2
+  534AF  0B 40                  nota C4 por 11 quadros
+  534B1  F0 00                  instrumento 0
+  534B3  F1 10                  volume 16
+  534B5  F3 00                  quantizacao 0
+  534B7  F2 0E 01 00            desafinacao 270 0
+  534BB  07 70                  nota C7 por 7 quadros
+  534BD  FB FE                  volume_relativo -2
+  534BF  0B 70                  nota C7 por 11 quadros
+  534C1  FB 02                  volume_relativo 2
+  534C3  07 70                  nota C7 por 7 quadros
+  534C5  FB FE                  volume_relativo -2
+  534C7  0B 70                  nota C7 por 11 quadros
+  534C9  FB 02                  volume_relativo 2
+  534CB  F0 01                  instrumento 1
+  534CD  F1 13                  volume 19
+  534CF  F2 00 00 00            desafinacao 0 0
+  534D3  F3 02                  quantizacao 2
+  534D5  07 40                  nota C4 por 7 quadros
+  534D7  F0 00                  instrumento 0
+  534D9  F1 10                  volume 16
+  534DB  F3 00                  quantizacao 0
+  534DD  F2 0E 01 00            desafinacao 270 0
+  534E1  0B 70                  nota C7 por 11 quadros
+  534E3  07 70                  nota C7 por 7 quadros
+  534E5  F0 01                  instrumento 1
+  534E7  F1 13                  volume 19
+  534E9  F2 00 00 00            desafinacao 0 0
+  534ED  F3 02                  quantizacao 2
+  534EF  0B 40                  nota C4 por 11 quadros
+  534F1  F0 00                  instrumento 0
+  534F3  F1 10                  volume 16
+  534F5  F3 00                  quantizacao 0
+  534F7  F2 0E 01 00            desafinacao 270 0
+  534FB  07 70                  nota C7 por 7 quadros
+  534FD  F0 02                  instrumento 2
+  534FF  F1 10                  volume 16
+  53501  F3 02                  quantizacao 2
+  53503  F2 0E 01 00            desafinacao 270 0
+  53507  12 70                  nota C7 por 18 quadros
+  53509  F6 10 10 81 00         repete_fim 16 vezes
+  5350E  00                     fim
+
+===== FM2  inicio 0x5350F  volta 0x53549  3456 quadros  49 notas
+  5350F  F0 03                  instrumento 3
+  53511  F1 0C                  volume 12
+  53513  F4 00 0C 01 08 00 04   vibrato 0 12 1 8 4
+  5351A  F3 06                  quantizacao 6
+  5351C  7F 39                  nota A3 por 127 quadros
+  5351E  FD                     ligadura
+  5351F  11 39                  nota A3 por 17 quadros
+  53521  F5 1A 00               repete_inicio
+  53524  48 40                  nota C4 por 72 quadros
+  53526  48 47                  nota G4 por 72 quadros
+  53528  FE 12 00               sai_na_ultima
+  5352B  7F 3A                  nota A#3 por 127 quadros
+  5352D  FD                     ligadura
+  5352E  11 3A                  nota A#3 por 17 quadros
+  53530  7F 40                  nota C4 por 127 quadros
+  53532  FD                     ligadura
+  53533  11 40                  nota C4 por 17 quadros
+  53535  7F 45                  nota F4 por 127 quadros
+  53537  FD                     ligadura
+  53538  11 45                  nota F4 por 17 quadros
+  5353A  F6 02 02 19 00         repete_fim 2 vezes
+  5353F  7F 3A                  nota A#3 por 127 quadros
+  53541  FD                     ligadura
+  53542  11 3A                  nota A#3 por 17 quadros
+  53544  7F 40                  nota C4 por 127 quadros
+  53546  FD                     ligadura
+  53547  11 40                  nota C4 por 17 quadros
+         -------- a musica volta para ca
+  53549  F0 03                  instrumento 3
+  5354B  F1 0E                  volume 14
+  5354D  F4 00 0C 01 08 00 04   vibrato 0 12 1 8 4
+  53554  F3 06                  quantizacao 6
+  53556  7F 39                  nota A3 por 127 quadros
+  53558  FD                     ligadura
+  53559  11 39                  nota A3 por 17 quadros
+  5355B  F5 1B 00               repete_inicio
+  5355E  48 40                  nota C4 por 72 quadros
+  53560  48 47                  nota G4 por 72 quadros
+  53562  FE 13 00               sai_na_ultima
+  53565  7E 3A                  nota A#3 por 126 quadros
+  53567  0B 40                  nota C4 por 11 quadros
+  53569  07 42                  nota D4 por 7 quadros
+  5356B  7F 40                  nota C4 por 127 quadros
+  5356D  FD                     ligadura
+  5356E  11 40                  nota C4 por 17 quadros
+  53570  7F 45                  nota F4 por 127 quadros
+  53572  FD                     ligadura
+  53573  11 45                  nota F4 por 17 quadros
+  53575  F6 02 02 1A 00         repete_fim 2 vezes
+  5357A  7E 3A                  nota A#3 por 126 quadros
+  5357C  0B 39                  nota A3 por 11 quadros
+  5357E  07 3A                  nota A#3 por 7 quadros
+  53580  6C 40                  nota C4 por 108 quadros
+  53582  24 3A                  nota A#3 por 36 quadros
+  53584  F8 02                  panorama 2
+  53586  F2 08 00 00            desafinacao 8 0
+  5358A  F3 00                  quantizacao 0
+  5358C  48 38                  nota G#3 por 72 quadros
+  5358E  24 33                  nota D#3 por 36 quadros
+  53590  24 38                  nota G#3 por 36 quadros
+  53592  7F 3A                  nota A#3 por 127 quadros
+  53594  FD                     ligadura
+  53595  11 3A                  nota A#3 por 17 quadros
+  53597  48 3A                  nota A#3 por 72 quadros
+  53599  24 38                  nota G#3 por 36 quadros
+  5359B  24 3A                  nota A#3 por 36 quadros
+  5359D  48 41                  nota C#4 por 72 quadros
+  5359F  12 47                  nota G4 por 18 quadros
+  535A1  12 48                  nota G#4 por 18 quadros
+  535A3  12 4A                  nota A#4 por 18 quadros
+  535A5  12 47                  nota G4 por 18 quadros
+  535A7  FB 01                  volume_relativo 1
+  535A9  F8 02                  panorama 2
+  535AB  F2 08 00 00            desafinacao 8 0
+  535AF  F3 05                  quantizacao 5
+  535B1  48 48                  nota G#4 por 72 quadros
+  535B3  24 43                  nota D#4 por 36 quadros
+  535B5  24 48                  nota G#4 por 36 quadros
+  535B7  6C 4A                  nota A#4 por 108 quadros
+  535B9  0C 50                  nota C5 por 12 quadros
+  535BB  12 51                  nota C#5 por 18 quadros
+  535BD  06 53                  nota D#5 por 6 quadros
+  535BF  FD                     ligadura
+  535C0  F3 00                  quantizacao 0
+  535C2  24 53                  nota D#5 por 36 quadros
+  535C4  24 55                  nota F5 por 36 quadros
+  535C6  24 56                  nota F#5 por 36 quadros
+  535C8  24 58                  nota G#5 por 36 quadros
+  535CA  48 55                  nota F5 por 72 quadros
+  535CC  FB FF                  volume_relativo -1
+  535CE  48 53                  nota D#5 por 72 quadros
+  535D0  F8 03                  panorama 3
+  535D2  00                     fim
+
+===== FM3  inicio 0x535D3  volta 0x5364A  3456 quadros  148 notas
+  535D3  F0 04                  instrumento 4
+  535D5  F1 0B                  volume 11
+  535D7  92                     pausa de 18 quadros
+  535D8  F3 03                  quantizacao 3
+  535DA  FF F3 01               reverberacao 243 1
+  535DD  A4                     pausa de 36 quadros
+  535DE  0B 49                  nota A4 por 11 quadros
+  535E0  07 4A                  nota A#4 por 7 quadros
+  535E2  89                     pausa de 9 quadros
+  535E3  2D 50                  nota C5 por 45 quadros
+  535E5  0B 50                  nota C5 por 11 quadros
+  535E7  07 55                  nota F5 por 7 quadros
+  535E9  FD                     ligadura
+  535EA  12 55                  nota F5 por 18 quadros
+  535EC  7E 57                  nota G5 por 126 quadros
+  535EE  0B 59                  nota A5 por 11 quadros
+  535F0  07 5A                  nota A#5 por 7 quadros
+  535F2  12 59                  nota A5 por 18 quadros
+  535F4  24 55                  nota F5 por 36 quadros
+  535F6  92                     pausa de 18 quadros
+  535F7  FB FA                  volume_relativo -6
+  535F9  12 59                  nota A5 por 18 quadros
+  535FB  12 55                  nota F5 por 18 quadros
+  535FD  FB 06                  volume_relativo 6
+  535FF  0B 50                  nota C5 por 11 quadros
+  53601  07 55                  nota F5 por 7 quadros
+  53603  89                     pausa de 9 quadros
+  53604  09 55                  nota F5 por 9 quadros
+  53606  FD                     ligadura
+  53607  2F 55                  nota F5 por 47 quadros
+  53609  07 50                  nota C5 por 7 quadros
+  5360B  F3 00                  quantizacao 0
+  5360D  03 50                  nota C5 por 3 quadros
+  5360F  06 52                  nota D5 por 6 quadros
+  53611  09 50                  nota C5 por 9 quadros
+  53613  FD                     ligadura
+  53614  F3 03                  quantizacao 3
+  53616  48 50                  nota C5 por 72 quadros
+  53618  A4                     pausa de 36 quadros
+  53619  0B 59                  nota A5 por 11 quadros
+  5361B  07 57                  nota G5 por 7 quadros
+  5361D  89                     pausa de 9 quadros
+  5361E  2D 55                  nota F5 por 45 quadros
+  53620  0B 59                  nota A5 por 11 quadros
+  53622  07 5A                  nota A#5 por 7 quadros
+  53624  89                     pausa de 9 quadros
+  53625  3F 60                  nota C6 por 63 quadros
+  53627  0B 59                  nota A5 por 11 quadros
+  53629  07 57                  nota G5 por 7 quadros
+  5362B  FD                     ligadura
+  5362C  48 57                  nota G5 por 72 quadros
+  5362E  A4                     pausa de 36 quadros
+  5362F  0B 5A                  nota A#5 por 11 quadros
+  53631  07 5A                  nota A#5 por 7 quadros
+  53633  FD                     ligadura
+  53634  12 5A                  nota A#5 por 18 quadros
+  53636  12 5A                  nota A#5 por 18 quadros
+  53638  09 59                  nota A5 por 9 quadros
+  5363A  89                     pausa de 9 quadros
+  5363B  09 55                  nota F5 por 9 quadros
+  5363D  89                     pausa de 9 quadros
+  5363E  09 52                  nota D5 por 9 quadros
+  53640  89                     pausa de 9 quadros
+  53641  36 55                  nota F5 por 54 quadros
+  53643  0B 57                  nota G5 por 11 quadros
+  53645  07 57                  nota G5 por 7 quadros
+  53647  FD                     ligadura
+  53648  36 57                  nota G5 por 54 quadros
+         -------- a musica volta para ca
+  5364A  F0 05                  instrumento 5
+  5364C  F3 02                  quantizacao 2
+  5364E  F1 13                  volume 19
+  53650  F5 43 00               repete_inicio
+  53653  12 25                  nota F2 por 18 quadros
+  53655  0A 25                  nota F2 por 10 quadros
+  53657  08 25                  nota F2 por 8 quadros
+  53659  92                     pausa de 18 quadros
+  5365A  12 25                  nota F2 por 18 quadros
+  5365C  8A                     pausa de 10 quadros
+  5365D  08 25                  nota F2 por 8 quadros
+  5365F  8A                     pausa de 10 quadros
+  53660  08 25                  nota F2 por 8 quadros
+  53662  A4                     pausa de 36 quadros
+  53663  12 24                  nota E2 por 18 quadros
+  53665  0A 24                  nota E2 por 10 quadros
+  53667  08 24                  nota E2 por 8 quadros
+  53669  92                     pausa de 18 quadros
+  5366A  12 24                  nota E2 por 18 quadros
+  5366C  92                     pausa de 18 quadros
+  5366D  36 24                  nota E2 por 54 quadros
+  5366F  12 2A                  nota A#2 por 18 quadros
+  53671  0A 2A                  nota A#2 por 10 quadros
+  53673  08 2A                  nota A#2 por 8 quadros
+  53675  92                     pausa de 18 quadros
+  53676  12 2A                  nota A#2 por 18 quadros
+  53678  8A                     pausa de 10 quadros
+  53679  08 2A                  nota A#2 por 8 quadros
+  5367B  8A                     pausa de 10 quadros
+  5367C  08 2A                  nota A#2 por 8 quadros
+  5367E  0B 29                  nota A2 por 11 quadros
+  53680  12 2A                  nota A#2 por 18 quadros
+  53682  07 30                  nota C3 por 7 quadros
+  53684  FD                     ligadura
+  53685  12 30                  nota C3 por 18 quadros
+  53687  0A 30                  nota C3 por 10 quadros
+  53689  08 30                  nota C3 por 8 quadros
+  5368B  92                     pausa de 18 quadros
+  5368C  12 30                  nota C3 por 18 quadros
+  5368E  92                     pausa de 18 quadros
+  5368F  12 30                  nota C3 por 18 quadros
+  53691  A4                     pausa de 36 quadros
+  53692  F6 02 02 42 00         repete_fim 2 vezes
+  53697  F5 35 00               repete_inicio
+  5369A  F5 06 00               repete_inicio
+  5369D  12 28                  nota G#2 por 18 quadros
+  5369F  F6 08 08 05 00         repete_fim 8 vezes
+  536A4  F5 06 00               repete_inicio
+  536A7  12 27                  nota G2 por 18 quadros
+  536A9  F6 08 08 05 00         repete_fim 8 vezes
+  536AE  F5 06 00               repete_inicio
+  536B1  12 26                  nota F#2 por 18 quadros
+  536B3  F6 08 08 05 00         repete_fim 8 vezes
+  536B8  FE 13 00               sai_na_ultima
+  536BB  12 25                  nota F2 por 18 quadros
+  536BD  12 25                  nota F2 por 18 quadros
+  536BF  12 25                  nota F2 por 18 quadros
+  536C1  12 25                  nota F2 por 18 quadros
+  536C3  12 27                  nota G2 por 18 quadros
+  536C5  12 27                  nota G2 por 18 quadros
+  536C7  12 27                  nota G2 por 18 quadros
+  536C9  12 27                  nota G2 por 18 quadros
+  536CB  F6 02 02 34 00         repete_fim 2 vezes
+  536D0  F5 06 00               repete_inicio
+  536D3  12 31                  nota C#3 por 18 quadros
+  536D5  F6 04 04 05 00         repete_fim 4 vezes
+  536DA  F5 06 00               repete_inicio
+  536DD  12 33                  nota D#3 por 18 quadros
+  536DF  F6 04 04 05 00         repete_fim 4 vezes
+  536E4  00                     fim
+
+===== PSG1  inicio 0x536E5  volta 0x5370A  3456 quadros  48 notas
+  536E5  F0 00                  envelope 0
+  536E7  F7 08                  modo_ruido 8
+  536E9  F2 F0 FF 00            desafinacao -16 0
+  536ED  F1 06                  volume 6
+  536EF  F5 17 00               repete_inicio
+  536F2  7F 39                  nota A3 por 127 quadros
+  536F4  FD                     ligadura
+  536F5  11 39                  nota A3 por 17 quadros
+  536F7  7F 37                  nota G3 por 127 quadros
+  536F9  FD                     ligadura
+  536FA  11 37                  nota G3 por 17 quadros
+  536FC  7F 35                  nota F3 por 127 quadros
+  536FE  FD                     ligadura
+  536FF  11 35                  nota F3 por 17 quadros
+  53701  48 35                  nota F3 por 72 quadros
+  53703  48 34                  nota E3 por 72 quadros
+  53705  F6 02 02 16 00         repete_fim 2 vezes
+         -------- a musica volta para ca
+  5370A  F0 00                  envelope 0
+  5370C  F7 08                  modo_ruido 8
+  5370E  F2 F0 FF 00            desafinacao -16 0
+  53712  F1 08                  volume 8
+  53714  F5 17 00               repete_inicio
+  53717  7F 39                  nota A3 por 127 quadros
+  53719  FD                     ligadura
+  5371A  11 39                  nota A3 por 17 quadros
+  5371C  7F 37                  nota G3 por 127 quadros
+  5371E  FD                     ligadura
+  5371F  11 37                  nota G3 por 17 quadros
+  53721  7F 35                  nota F3 por 127 quadros
+  53723  FD                     ligadura
+  53724  11 35                  nota F3 por 17 quadros
+  53726  48 35                  nota F3 por 72 quadros
+  53728  48 34                  nota E3 por 72 quadros
+  5372A  F6 02 02 16 00         repete_fim 2 vezes
+  5372F  A4                     pausa de 36 quadros
+  53730  F0 03                  envelope 3
+  53732  F7 08                  modo_ruido 8
+  53734  F4 00 10 01 19 00 04   vibrato 0 16 1 25 4
+  5373B  F1 0C                  volume 12
+  5373D  F3 02                  quantizacao 2
+  5373F  0B 38                  nota G#3 por 11 quadros
+  53741  12 38                  nota G#3 por 18 quadros
+  53743  19 38                  nota G#3 por 25 quadros
+  53745  09 38                  nota G#3 por 9 quadros
+  53747  89                     pausa de 9 quadros
+  53748  09 38                  nota G#3 por 9 quadros
+  5374A  89                     pausa de 9 quadros
+  5374B  09 38                  nota G#3 por 9 quadros
+  5374D  89                     pausa de 9 quadros
+  5374E  7F 3A                  nota A#3 por 127 quadros
+  53750  FD                     ligadura
+  53751  11 3A                  nota A#3 por 17 quadros
+  53753  A4                     pausa de 36 quadros
+  53754  0B 3A                  nota A#3 por 11 quadros
+  53756  12 3A                  nota A#3 por 18 quadros
+  53758  19 3A                  nota A#3 por 25 quadros
+  5375A  09 3A                  nota A#3 por 9 quadros
+  5375C  89                     pausa de 9 quadros
+  5375D  09 3A                  nota A#3 por 9 quadros
+  5375F  89                     pausa de 9 quadros
+  53760  5A 35                  nota F3 por 90 quadros
+  53762  48 37                  nota G3 por 72 quadros
+  53764  A4                     pausa de 36 quadros
+  53765  0B 38                  nota G#3 por 11 quadros
+  53767  12 38                  nota G#3 por 18 quadros
+  53769  19 38                  nota G#3 por 25 quadros
+  5376B  09 38                  nota G#3 por 9 quadros
+  5376D  89                     pausa de 9 quadros
+  5376E  09 38                  nota G#3 por 9 quadros
+  53770  89                     pausa de 9 quadros
+  53771  09 38                  nota G#3 por 9 quadros
+  53773  89                     pausa de 9 quadros
+  53774  7F 3A                  nota A#3 por 127 quadros
+  53776  FD                     ligadura
+  53777  11 3A                  nota A#3 por 17 quadros
+  53779  A4                     pausa de 36 quadros
+  5377A  0B 3A                  nota A#3 por 11 quadros
+  5377C  12 3A                  nota A#3 por 18 quadros
+  5377E  19 3A                  nota A#3 por 25 quadros
+  53780  09 3A                  nota A#3 por 9 quadros
+  53782  89                     pausa de 9 quadros
+  53783  09 3A                  nota A#3 por 9 quadros
+  53785  89                     pausa de 9 quadros
+  53786  5A 35                  nota F3 por 90 quadros
+  53788  48 37                  nota G3 por 72 quadros
+  5378A  00                     fim
+
+===== PSG2  inicio 0x5378B  volta 0x537B1  3456 quadros  44 notas
+  5378B  F0 00                  envelope 0
+  5378D  F7 08                  modo_ruido 8
+  5378F  F2 F0 FF 00            desafinacao -16 0
+  53793  F1 06                  volume 6
+  53795  F5 18 00               repete_inicio
+  53798  7F 35                  nota F3 por 127 quadros
+  5379A  FD                     ligadura
+  5379B  11 35                  nota F3 por 17 quadros
+  5379D  7F 34                  nota E3 por 127 quadros
+  5379F  FD                     ligadura
+  537A0  11 34                  nota E3 por 17 quadros
+  537A2  7F 30                  nota C3 por 127 quadros
+  537A4  FD                     ligadura
+  537A5  11 30                  nota C3 por 17 quadros
+  537A7  7F 30                  nota C3 por 127 quadros
+  537A9  FD                     ligadura
+  537AA  11 30                  nota C3 por 17 quadros
+  537AC  F6 02 02 17 00         repete_fim 2 vezes
+         -------- a musica volta para ca
+  537B1  F0 00                  envelope 0
+  537B3  F7 08                  modo_ruido 8
+  537B5  F2 F0 FF 00            desafinacao -16 0
+  537B9  F1 08                  volume 8
+  537BB  F5 18 00               repete_inicio
+  537BE  7F 35                  nota F3 por 127 quadros
+  537C0  FD                     ligadura
+  537C1  11 35                  nota F3 por 17 quadros
+  537C3  7F 34                  nota E3 por 127 quadros
+  537C5  FD                     ligadura
+  537C6  11 34                  nota E3 por 17 quadros
+  537C8  7F 30                  nota C3 por 127 quadros
+  537CA  FD                     ligadura
+  537CB  11 30                  nota C3 por 17 quadros
+  537CD  7F 30                  nota C3 por 127 quadros
+  537CF  FD                     ligadura
+  537D0  11 30                  nota C3 por 17 quadros
+  537D2  F6 02 02 17 00         repete_fim 2 vezes
+  537D7  A4                     pausa de 36 quadros
+  537D8  F0 03                  envelope 3
+  537DA  F7 08                  modo_ruido 8
+  537DC  F4 00 10 01 19 00 04   vibrato 0 16 1 25 4
+  537E3  F1 0C                  volume 12
+  537E5  F3 02                  quantizacao 2
+  537E7  0B 33                  nota D#3 por 11 quadros
+  537E9  12 33                  nota D#3 por 18 quadros
+  537EB  19 33                  nota D#3 por 25 quadros
+  537ED  09 33                  nota D#3 por 9 quadros
+  537EF  89                     pausa de 9 quadros
+  537F0  09 33                  nota D#3 por 9 quadros
+  537F2  89                     pausa de 9 quadros
+  537F3  09 33                  nota D#3 por 9 quadros
+  537F5  89                     pausa de 9 quadros
+  537F6  7F 33                  nota D#3 por 127 quadros
+  537F8  FD                     ligadura
+  537F9  11 33                  nota D#3 por 17 quadros
+  537FB  A4                     pausa de 36 quadros
+  537FC  0B 36                  nota F#3 por 11 quadros
+  537FE  12 36                  nota F#3 por 18 quadros
+  53800  19 36                  nota F#3 por 25 quadros
+  53802  09 36                  nota F#3 por 9 quadros
+  53804  89                     pausa de 9 quadros
+  53805  09 36                  nota F#3 por 9 quadros
+  53807  89                     pausa de 9 quadros
+  53808  5A 31                  nota C#3 por 90 quadros
+  5380A  48 33                  nota D#3 por 72 quadros
+  5380C  A4                     pausa de 36 quadros
+  5380D  0B 33                  nota D#3 por 11 quadros
+  5380F  12 33                  nota D#3 por 18 quadros
+  53811  19 33                  nota D#3 por 25 quadros
+  53813  09 33                  nota D#3 por 9 quadros
+  53815  89                     pausa de 9 quadros
+  53816  09 33                  nota D#3 por 9 quadros
+  53818  89                     pausa de 9 quadros
+  53819  09 33                  nota D#3 por 9 quadros
+  5381B  89                     pausa de 9 quadros
+  5381C  7F 33                  nota D#3 por 127 quadros
+  5381E  FD                     ligadura
+  5381F  11 33                  nota D#3 por 17 quadros
+  53821  A4                     pausa de 36 quadros
+  53822  0B 36                  nota F#3 por 11 quadros
+  53824  12 36                  nota F#3 por 18 quadros
+  53826  19 36                  nota F#3 por 25 quadros
+  53828  09 36                  nota F#3 por 9 quadros
+  5382A  89                     pausa de 9 quadros
+  5382B  09 36                  nota F#3 por 9 quadros
+  5382D  89                     pausa de 9 quadros
+  5382E  5A 31                  nota C#3 por 90 quadros
+  53830  48 33                  nota D#3 por 72 quadros
+  53832  00                     fim
+
+===== PSG3  inicio 0x53833  volta 0x53841  3456 quadros  34 notas
+  53833  F0 00                  envelope 0
+  53835  F7 08                  modo_ruido 8
+  53837  F5 06 00               repete_inicio
+  5383A  EF                     pausa de 111 quadros
+  5383B  A1                     pausa de 33 quadros
+  5383C  F6 08 08 05 00         repete_fim 8 vezes
+         -------- a musica volta para ca
+  53841  F0 00                  envelope 0
+  53843  F7 08                  modo_ruido 8
+  53845  F5 06 00               repete_inicio
+  53848  EF                     pausa de 111 quadros
+  53849  A1                     pausa de 33 quadros
+  5384A  F6 08 08 05 00         repete_fim 8 vezes
+  5384F  A4                     pausa de 36 quadros
+  53850  F0 00                  envelope 0
+  53852  F7 08                  modo_ruido 8
+  53854  F1 0B                  volume 11
+  53856  F3 02                  quantizacao 2
+  53858  0B 50                  nota C5 por 11 quadros
+  5385A  12 50                  nota C5 por 18 quadros
+  5385C  19 50                  nota C5 por 25 quadros
+  5385E  09 4A                  nota A#4 por 9 quadros
+  53860  89                     pausa de 9 quadros
+  53861  09 4A                  nota A#4 por 9 quadros
+  53863  89                     pausa de 9 quadros
+  53864  09 48                  nota G#4 por 9 quadros
+  53866  89                     pausa de 9 quadros
+  53867  24 53                  nota D#5 por 36 quadros
+  53869  FD                     ligadura
+  5386A  0B 53                  nota D#5 por 11 quadros
+  5386C  12 50                  nota C5 por 18 quadros
+  5386E  07 4A                  nota A#4 por 7 quadros
+  53870  FD                     ligadura
+  53871  48 4A                  nota A#4 por 72 quadros
+  53873  A4                     pausa de 36 quadros
+  53874  0B 51                  nota C#5 por 11 quadros
+  53876  12 51                  nota C#5 por 18 quadros
+  53878  19 51                  nota C#5 por 25 quadros
+  5387A  09 50                  nota C5 por 9 quadros
+  5387C  89                     pausa de 9 quadros
+  5387D  09 4A                  nota A#4 por 9 quadros
+  5387F  89                     pausa de 9 quadros
+  53880  36 48                  nota G#4 por 54 quadros
+  53882  FD                     ligadura
+  53883  0B 48                  nota G#4 por 11 quadros
+  53885  07 4A                  nota A#4 por 7 quadros
+  53887  0B 50                  nota C5 por 11 quadros
+  53889  07 4A                  nota A#4 por 7 quadros
+  5388B  FD                     ligadura
+  5388C  48 4A                  nota A#4 por 72 quadros
+  5388E  A4                     pausa de 36 quadros
+  5388F  0B 50                  nota C5 por 11 quadros
+  53891  12 50                  nota C5 por 18 quadros
+  53893  19 50                  nota C5 por 25 quadros
+  53895  09 4A                  nota A#4 por 9 quadros
+  53897  89                     pausa de 9 quadros
+  53898  09 4A                  nota A#4 por 9 quadros
+  5389A  89                     pausa de 9 quadros
+  5389B  09 48                  nota G#4 por 9 quadros
+  5389D  89                     pausa de 9 quadros
+  5389E  24 53                  nota D#5 por 36 quadros
+  538A0  FD                     ligadura
+  538A1  0B 53                  nota D#5 por 11 quadros
+  538A3  12 55                  nota F5 por 18 quadros
+  538A5  07 53                  nota D#5 por 7 quadros
+  538A7  FD                     ligadura
+  538A8  48 53                  nota D#5 por 72 quadros
+  538AA  A4                     pausa de 36 quadros
+  538AB  0B 51                  nota C#5 por 11 quadros
+  538AD  12 51                  nota C#5 por 18 quadros
+  538AF  19 51                  nota C#5 por 25 quadros
+  538B1  09 50                  nota C5 por 9 quadros
+  538B3  89                     pausa de 9 quadros
+  538B4  09 4A                  nota A#4 por 9 quadros
+  538B6  89                     pausa de 9 quadros
+  538B7  5A 48                  nota G#4 por 90 quadros
+  538B9  48 4A                  nota A#4 por 72 quadros
+  538BB  00                     fim
+
+===== FM4  inicio 0x538BD  volta 0x53935  3456 quadros  107 notas
+  538BD  F0 04                  instrumento 4
+  538BF  F1 0F                  volume 15
+  538C1  F3 03                  quantizacao 3
+  538C3  FF F3 01               reverberacao 243 1
+  538C6  A4                     pausa de 36 quadros
+  538C7  0B 49                  nota A4 por 11 quadros
+  538C9  07 4A                  nota A#4 por 7 quadros
+  538CB  89                     pausa de 9 quadros
+  538CC  2D 50                  nota C5 por 45 quadros
+  538CE  0B 50                  nota C5 por 11 quadros
+  538D0  07 55                  nota F5 por 7 quadros
+  538D2  FD                     ligadura
+  538D3  12 55                  nota F5 por 18 quadros
+  538D5  7E 57                  nota G5 por 126 quadros
+  538D7  0B 59                  nota A5 por 11 quadros
+  538D9  07 5A                  nota A#5 por 7 quadros
+  538DB  12 59                  nota A5 por 18 quadros
+  538DD  24 55                  nota F5 por 36 quadros
+  538DF  92                     pausa de 18 quadros
+  538E0  FB FA                  volume_relativo -6
+  538E2  12 59                  nota A5 por 18 quadros
+  538E4  12 55                  nota F5 por 18 quadros
+  538E6  FB 06                  volume_relativo 6
+  538E8  0B 50                  nota C5 por 11 quadros
+  538EA  07 55                  nota F5 por 7 quadros
+  538EC  89                     pausa de 9 quadros
+  538ED  09 55                  nota F5 por 9 quadros
+  538EF  FD                     ligadura
+  538F0  2F 55                  nota F5 por 47 quadros
+  538F2  07 50                  nota C5 por 7 quadros
+  538F4  F3 00                  quantizacao 0
+  538F6  03 50                  nota C5 por 3 quadros
+  538F8  06 52                  nota D5 por 6 quadros
+  538FA  09 50                  nota C5 por 9 quadros
+  538FC  FD                     ligadura
+  538FD  F3 03                  quantizacao 3
+  538FF  48 50                  nota C5 por 72 quadros
+  53901  A4                     pausa de 36 quadros
+  53902  0B 59                  nota A5 por 11 quadros
+  53904  07 57                  nota G5 por 7 quadros
+  53906  89                     pausa de 9 quadros
+  53907  2D 55                  nota F5 por 45 quadros
+  53909  0B 59                  nota A5 por 11 quadros
+  5390B  07 5A                  nota A#5 por 7 quadros
+  5390D  89                     pausa de 9 quadros
+  5390E  3F 60                  nota C6 por 63 quadros
+  53910  03 58                  nota G#5 por 3 quadros
+  53912  06 59                  nota A5 por 6 quadros
+  53914  09 57                  nota G5 por 9 quadros
+  53916  FD                     ligadura
+  53917  48 57                  nota G5 por 72 quadros
+  53919  A4                     pausa de 36 quadros
+  5391A  0B 5A                  nota A#5 por 11 quadros
+  5391C  07 5A                  nota A#5 por 7 quadros
+  5391E  FD                     ligadura
+  5391F  12 5A                  nota A#5 por 18 quadros
+  53921  12 5A                  nota A#5 por 18 quadros
+  53923  09 59                  nota A5 por 9 quadros
+  53925  89                     pausa de 9 quadros
+  53926  09 55                  nota F5 por 9 quadros
+  53928  89                     pausa de 9 quadros
+  53929  09 52                  nota D5 por 9 quadros
+  5392B  89                     pausa de 9 quadros
+  5392C  36 55                  nota F5 por 54 quadros
+  5392E  0B 57                  nota G5 por 11 quadros
+  53930  07 57                  nota G5 por 7 quadros
+  53932  FD                     ligadura
+  53933  48 57                  nota G5 por 72 quadros
+         -------- a musica volta para ca
+  53935  F0 06                  instrumento 6
+  53937  F1 0F                  volume 15
+  53939  F4 00 0C 01 08 00 04   vibrato 0 12 1 8 4
+  53940  F3 03                  quantizacao 3
+  53942  FF F3 01               reverberacao 243 1
+  53945  A4                     pausa de 36 quadros
+  53946  0B 49                  nota A4 por 11 quadros
+  53948  07 4A                  nota A#4 por 7 quadros
+  5394A  89                     pausa de 9 quadros
+  5394B  2D 50                  nota C5 por 45 quadros
+  5394D  0B 50                  nota C5 por 11 quadros
+  5394F  07 55                  nota F5 por 7 quadros
+  53951  FD                     ligadura
+  53952  12 55                  nota F5 por 18 quadros
+  53954  7E 57                  nota G5 por 126 quadros
+  53956  0B 59                  nota A5 por 11 quadros
+  53958  07 5A                  nota A#5 por 7 quadros
+  5395A  12 59                  nota A5 por 18 quadros
+  5395C  24 55                  nota F5 por 36 quadros
+  5395E  92                     pausa de 18 quadros
+  5395F  FB FA                  volume_relativo -6
+  53961  12 59                  nota A5 por 18 quadros
+  53963  12 55                  nota F5 por 18 quadros
+  53965  FB 06                  volume_relativo 6
+  53967  0B 50                  nota C5 por 11 quadros
+  53969  07 55                  nota F5 por 7 quadros
+  5396B  89                     pausa de 9 quadros
+  5396C  09 55                  nota F5 por 9 quadros
+  5396E  FD                     ligadura
+  5396F  2F 55                  nota F5 por 47 quadros
+  53971  07 50                  nota C5 por 7 quadros
+  53973  0B 52                  nota D5 por 11 quadros
+  53975  07 50                  nota C5 por 7 quadros
+  53977  FD                     ligadura
+  53978  48 50                  nota C5 por 72 quadros
+  5397A  A4                     pausa de 36 quadros
+  5397B  0B 59                  nota A5 por 11 quadros
+  5397D  07 57                  nota G5 por 7 quadros
+  5397F  89                     pausa de 9 quadros
+  53980  2D 55                  nota F5 por 45 quadros
+  53982  0B 59                  nota A5 por 11 quadros
+  53984  07 5A                  nota A#5 por 7 quadros
+  53986  89                     pausa de 9 quadros
+  53987  3F 60                  nota C6 por 63 quadros
+  53989  0B 59                  nota A5 por 11 quadros
+  5398B  07 57                  nota G5 por 7 quadros
+  5398D  FD                     ligadura
+  5398E  48 57                  nota G5 por 72 quadros
+  53990  A4                     pausa de 36 quadros
+  53991  0B 5A                  nota A#5 por 11 quadros
+  53993  07 5A                  nota A#5 por 7 quadros
+  53995  FD                     ligadura
+  53996  12 5A                  nota A#5 por 18 quadros
+  53998  12 5A                  nota A#5 por 18 quadros
+  5399A  09 59                  nota A5 por 9 quadros
+  5399C  89                     pausa de 9 quadros
+  5399D  09 55                  nota F5 por 9 quadros
+  5399F  89                     pausa de 9 quadros
+  539A0  09 52                  nota D5 por 9 quadros
+  539A2  89                     pausa de 9 quadros
+  539A3  36 55                  nota F5 por 54 quadros
+  539A5  0B 57                  nota G5 por 11 quadros
+  539A7  07 57                  nota G5 por 7 quadros
+  539A9  FD                     ligadura
+  539AA  48 57                  nota G5 por 72 quadros
+  539AC  A4                     pausa de 36 quadros
+  539AD  0B 50                  nota C5 por 11 quadros
+  539AF  12 50                  nota C5 por 18 quadros
+  539B1  19 50                  nota C5 por 25 quadros
+  539B3  09 4A                  nota A#4 por 9 quadros
+  539B5  89                     pausa de 9 quadros
+  539B6  09 4A                  nota A#4 por 9 quadros
+  539B8  89                     pausa de 9 quadros
+  539B9  09 48                  nota G#4 por 9 quadros
+  539BB  89                     pausa de 9 quadros
+  539BC  24 53                  nota D#5 por 36 quadros
+  539BE  FD                     ligadura
+  539BF  0B 53                  nota D#5 por 11 quadros
+  539C1  07 4A                  nota A#4 por 7 quadros
+  539C3  FD                     ligadura
+  539C4  0B 50                  nota C5 por 11 quadros
+  539C6  07 4A                  nota A#4 por 7 quadros
+  539C8  FD                     ligadura
+  539C9  48 4A                  nota A#4 por 72 quadros
+  539CB  A4                     pausa de 36 quadros
+  539CC  0B 51                  nota C#5 por 11 quadros
+  539CE  12 51                  nota C#5 por 18 quadros
+  539D0  19 51                  nota C#5 por 25 quadros
+  539D2  09 50                  nota C5 por 9 quadros
+  539D4  89                     pausa de 9 quadros
+  539D5  09 4A                  nota A#4 por 9 quadros
+  539D7  89                     pausa de 9 quadros
+  539D8  36 48                  nota G#4 por 54 quadros
+  539DA  FD                     ligadura
+  539DB  0B 48                  nota G#4 por 11 quadros
+  539DD  07 4A                  nota A#4 por 7 quadros
+  539DF  0B 50                  nota C5 por 11 quadros
+  539E1  07 4A                  nota A#4 por 7 quadros
+  539E3  FD                     ligadura
+  539E4  48 4A                  nota A#4 por 72 quadros
+  539E6  A4                     pausa de 36 quadros
+  539E7  0B 50                  nota C5 por 11 quadros
+  539E9  12 50                  nota C5 por 18 quadros
+  539EB  19 50                  nota C5 por 25 quadros
+  539ED  09 4A                  nota A#4 por 9 quadros
+  539EF  89                     pausa de 9 quadros
+  539F0  09 4A                  nota A#4 por 9 quadros
+  539F2  89                     pausa de 9 quadros
+  539F3  09 48                  nota G#4 por 9 quadros
+  539F5  89                     pausa de 9 quadros
+  539F6  24 53                  nota D#5 por 36 quadros
+  539F8  FD                     ligadura
+  539F9  0B 53                  nota D#5 por 11 quadros
+  539FB  12 55                  nota F5 por 18 quadros
+  539FD  07 53                  nota D#5 por 7 quadros
+  539FF  FD                     ligadura
+  53A00  48 53                  nota D#5 por 72 quadros
+  53A02  A4                     pausa de 36 quadros
+  53A03  0B 51                  nota C#5 por 11 quadros
+  53A05  12 51                  nota C#5 por 18 quadros
+  53A07  19 51                  nota C#5 por 25 quadros
+  53A09  09 50                  nota C5 por 9 quadros
+  53A0B  89                     pausa de 9 quadros
+  53A0C  09 4A                  nota A#4 por 9 quadros
+  53A0E  89                     pausa de 9 quadros
+  53A0F  5A 48                  nota G#4 por 90 quadros
+  53A11  48 4A                  nota A#4 por 72 quadros
+  53A13  00                     fim
+
+===== FM5  inicio 0x53A14  volta 0x53A9C  3456 quadros  280 notas
+  53A14  F0 03                  instrumento 3
+  53A16  F1 08                  volume 8
+  53A18  F4 00 0C 01 08 00 04   vibrato 0 12 1 8 4
+  53A1F  F3 04                  quantizacao 4
+  53A21  F5 6F 00               repete_inicio
+  53A24  F5 10 00               repete_inicio
+  53A27  0A 45                  nota F4 por 10 quadros
+  53A29  FB FE                  volume_relativo -2
+  53A2B  08 40                  nota C4 por 8 quadros
+  53A2D  0A 42                  nota D4 por 10 quadros
+  53A2F  08 40                  nota C4 por 8 quadros
+  53A31  FB 02                  volume_relativo 2
+  53A33  F6 02 04 0F 00         repete_fim 4 vezes
+  53A38  F5 10 00               repete_inicio
+  53A3B  0A 47                  nota G4 por 10 quadros
+  53A3D  FB FE                  volume_relativo -2
+  53A3F  08 40                  nota C4 por 8 quadros
+  53A41  0A 42                  nota D4 por 10 quadros
+  53A43  08 40                  nota C4 por 8 quadros
+  53A45  FB 02                  volume_relativo 2
+  53A47  F6 04 04 0F 00         repete_fim 4 vezes
+  53A4C  F5 10 00               repete_inicio
+  53A4F  0A 45                  nota F4 por 10 quadros
+  53A51  FB FE                  volume_relativo -2
+  53A53  08 40                  nota C4 por 8 quadros
+  53A55  0A 42                  nota D4 por 10 quadros
+  53A57  08 40                  nota C4 por 8 quadros
+  53A59  FB 02                  volume_relativo 2
+  53A5B  F6 04 04 0F 00         repete_fim 4 vezes
+  53A60  F5 10 00               repete_inicio
+  53A63  0A 45                  nota F4 por 10 quadros
+  53A65  FB FE                  volume_relativo -2
+  53A67  08 40                  nota C4 por 8 quadros
+  53A69  0A 42                  nota D4 por 10 quadros
+  53A6B  08 40                  nota C4 por 8 quadros
+  53A6D  FB 02                  volume_relativo 2
+  53A6F  F6 02 02 0F 00         repete_fim 2 vezes
+  53A74  0A 47                  nota G4 por 10 quadros
+  53A76  FB FE                  volume_relativo -2
+  53A78  08 40                  nota C4 por 8 quadros
+  53A7A  0A 42                  nota D4 por 10 quadros
+  53A7C  08 40                  nota C4 por 8 quadros
+  53A7E  FB 02                  volume_relativo 2
+  53A80  FE 0F 00               sai_na_ultima
+  53A83  0A 47                  nota G4 por 10 quadros
+  53A85  FB FE                  volume_relativo -2
+  53A87  08 40                  nota C4 por 8 quadros
+  53A89  0A 42                  nota D4 por 10 quadros
+  53A8B  08 40                  nota C4 por 8 quadros
+  53A8D  FB 02                  volume_relativo 2
+  53A8F  F6 02 02 6E 00         repete_fim 2 vezes
+  53A94  0A 44                  nota E4 por 10 quadros
+  53A96  08 40                  nota C4 por 8 quadros
+  53A98  0A 47                  nota G4 por 10 quadros
+  53A9A  08 50                  nota C5 por 8 quadros
+         -------- a musica volta para ca
+  53A9C  F1 0F                  volume 15
+  53A9E  F4 00 0C 01 08 00 04   vibrato 0 12 1 8 4
+  53AA5  F3 04                  quantizacao 4
+  53AA7  F5 6F 00               repete_inicio
+  53AAA  F5 10 00               repete_inicio
+  53AAD  0A 45                  nota F4 por 10 quadros
+  53AAF  FB FE                  volume_relativo -2
+  53AB1  08 40                  nota C4 por 8 quadros
+  53AB3  0A 42                  nota D4 por 10 quadros
+  53AB5  08 40                  nota C4 por 8 quadros
+  53AB7  FB 02                  volume_relativo 2
+  53AB9  F6 04 04 0F 00         repete_fim 4 vezes
+  53ABE  F5 10 00               repete_inicio
+  53AC1  0A 47                  nota G4 por 10 quadros
+  53AC3  FB FE                  volume_relativo -2
+  53AC5  08 40                  nota C4 por 8 quadros
+  53AC7  0A 42                  nota D4 por 10 quadros
+  53AC9  08 40                  nota C4 por 8 quadros
+  53ACB  FB 02                  volume_relativo 2
+  53ACD  F6 04 04 0F 00         repete_fim 4 vezes
+  53AD2  F5 10 00               repete_inicio
+  53AD5  0A 45                  nota F4 por 10 quadros
+  53AD7  FB FE                  volume_relativo -2
+  53AD9  08 40                  nota C4 por 8 quadros
+  53ADB  0A 42                  nota D4 por 10 quadros
+  53ADD  08 40                  nota C4 por 8 quadros
+  53ADF  FB 02                  volume_relativo 2
+  53AE1  F6 04 04 0F 00         repete_fim 4 vezes
+  53AE6  F5 10 00               repete_inicio
+  53AE9  0A 45                  nota F4 por 10 quadros
+  53AEB  FB FE                  volume_relativo -2
+  53AED  08 40                  nota C4 por 8 quadros
+  53AEF  0A 42                  nota D4 por 10 quadros
+  53AF1  08 40                  nota C4 por 8 quadros
+  53AF3  FB 02                  volume_relativo 2
+  53AF5  F6 02 02 0F 00         repete_fim 2 vezes
+  53AFA  0A 47                  nota G4 por 10 quadros
+  53AFC  FB FE                  volume_relativo -2
+  53AFE  08 40                  nota C4 por 8 quadros
+  53B00  0A 42                  nota D4 por 10 quadros
+  53B02  08 40                  nota C4 por 8 quadros
+  53B04  FB 02                  volume_relativo 2
+  53B06  FE 0F 00               sai_na_ultima
+  53B09  0A 47                  nota G4 por 10 quadros
+  53B0B  FB FE                  volume_relativo -2
+  53B0D  08 40                  nota C4 por 8 quadros
+  53B0F  0A 42                  nota D4 por 10 quadros
+  53B11  08 40                  nota C4 por 8 quadros
+  53B13  FB 02                  volume_relativo 2
+  53B15  F6 02 02 6E 00         repete_fim 2 vezes
+  53B1A  0A 44                  nota E4 por 10 quadros
+  53B1C  08 40                  nota C4 por 8 quadros
+  53B1E  0A 47                  nota G4 por 10 quadros
+  53B20  08 50                  nota C5 por 8 quadros
+  53B22  F8 01                  panorama 1
+  53B24  F2 00 00 00            desafinacao 0 0
+  53B28  F3 00                  quantizacao 0
+  53B2A  49 48                  nota G#4 por 73 quadros
+  53B2C  23 43                  nota D#4 por 35 quadros
+  53B2E  25 48                  nota G#4 por 37 quadros
+  53B30  7F 4A                  nota A#4 por 127 quadros
+  53B32  FD                     ligadura
+  53B33  10 4A                  nota A#4 por 16 quadros
+  53B35  49 4A                  nota A#4 por 73 quadros
+  53B37  23 48                  nota G#4 por 35 quadros
+  53B39  25 4A                  nota A#4 por 37 quadros
+  53B3B  47 51                  nota C#5 por 71 quadros
+  53B3D  13 57                  nota G5 por 19 quadros
+  53B3F  11 58                  nota G#5 por 17 quadros
+  53B41  13 5A                  nota A#5 por 19 quadros
+  53B43  11 57                  nota G5 por 17 quadros
+  53B45  FB 01                  volume_relativo 1
+  53B47  F8 01                  panorama 1
+  53B49  F2 00 00 00            desafinacao 0 0
+  53B4D  F3 05                  quantizacao 5
+  53B4F  49 58                  nota G#5 por 73 quadros
+  53B51  23 53                  nota D#5 por 35 quadros
+  53B53  25 58                  nota G#5 por 37 quadros
+  53B55  6B 5A                  nota A#5 por 107 quadros
+  53B57  0C 60                  nota C6 por 12 quadros
+  53B59  12 61                  nota C#6 por 18 quadros
+  53B5B  06 63                  nota D#6 por 6 quadros
+  53B5D  FD                     ligadura
+  53B5E  F3 00                  quantizacao 0
+  53B60  24 63                  nota D#6 por 36 quadros
+  53B62  24 65                  nota F6 por 36 quadros
+  53B64  24 66                  nota F#6 por 36 quadros
+  53B66  24 68                  nota G#6 por 36 quadros
+  53B68  48 65                  nota F6 por 72 quadros
+  53B6A  FB FF                  volume_relativo -1
+  53B6C  48 63                  nota D#6 por 72 quadros
+  53B6E  F8 03                  panorama 3
+  53B70  00                     fim
+
+===== DAC  inicio 0x53B72  volta 0x53B8D  3456 quadros  141 notas
+  53B72  F5 06 00               repete_inicio
+  53B75  EF                     pausa de 111 quadros
+  53B76  A1                     pausa de 33 quadros
+  53B77  F6 07 07 05 00         repete_fim 7 vezes
+  53B7C  DA                     pausa de 90 quadros
+  53B7D  F1 68                  volume 104
+  53B7F  F0 02                  amostra 2
+  53B81  12 00                  toca a amostra por 18 quadros
+  53B83  0B 00                  toca a amostra por 11 quadros
+  53B85  07 00                  toca a amostra por 7 quadros
+  53B87  F0 01                  amostra 1
+  53B89  0B 00                  toca a amostra por 11 quadros
+  53B8B  07 00                  toca a amostra por 7 quadros
+         -------- a musica volta para ca
+  53B8D  F5 50 00               repete_inicio
+  53B90  F3 00                  quantizacao 0
+  53B92  F0 01                  amostra 1
+  53B94  1D 00                  toca a amostra por 29 quadros
+  53B96  07 00                  toca a amostra por 7 quadros
+  53B98  F3 07                  quantizacao 7
+  53B9A  F0 02                  amostra 2
+  53B9C  0C 00                  toca a amostra por 12 quadros
+  53B9E  86                     pausa de 6 quadros
+  53B9F  F3 00                  quantizacao 0
+  53BA1  F0 01                  amostra 1
+  53BA3  24 00                  toca a amostra por 36 quadros
+  53BA5  12 00                  toca a amostra por 18 quadros
+  53BA7  F3 07                  quantizacao 7
+  53BA9  F0 02                  amostra 2
+  53BAB  0C 00                  toca a amostra por 12 quadros
+  53BAD  98                     pausa de 24 quadros
+  53BAE  F3 00                  quantizacao 0
+  53BB0  F0 01                  amostra 1
+  53BB2  1E 00                  toca a amostra por 30 quadros
+  53BB4  06 00                  toca a amostra por 6 quadros
+  53BB6  F3 07                  quantizacao 7
+  53BB8  F0 02                  amostra 2
+  53BBA  0C 00                  toca a amostra por 12 quadros
+  53BBC  86                     pausa de 6 quadros
+  53BBD  F3 03                  quantizacao 3
+  53BBF  F0 01                  amostra 1
+  53BC1  0C 00                  toca a amostra por 12 quadros
+  53BC3  06 00                  toca a amostra por 6 quadros
+  53BC5  0C 00                  toca a amostra por 12 quadros
+  53BC7  F0 02                  amostra 2
+  53BC9  06 00                  toca a amostra por 6 quadros
+  53BCB  F0 01                  amostra 1
+  53BCD  12 00                  toca a amostra por 18 quadros
+  53BCF  F0 02                  amostra 2
+  53BD1  0C 00                  toca a amostra por 12 quadros
+  53BD3  86                     pausa de 6 quadros
+  53BD4  F0 01                  amostra 1
+  53BD6  0C 00                  toca a amostra por 12 quadros
+  53BD8  F0 02                  amostra 2
+  53BDA  06 00                  toca a amostra por 6 quadros
+  53BDC  F6 08 08 4F 00         repete_fim 8 vezes
+  53BE1  00                     fim

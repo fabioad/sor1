@@ -1,0 +1,40 @@
+ABERTURA COM A HISTORIA (MODO 24)
+=================================
+
+ENTRADA   SEGA
+SAIDA     modo 04 (titulo), no fim ou com START
+MUSICA    10A
+DURACAO   4212 quadros; cena atual em $FC44, tabela de sub-telas em 0x22F96
+
+ cena  quadro*  rotina   o que acontece
+  0       0     230F4    monta tudo com a tela apagada
+  1      55     23136    foto antiga (0x27A90, mapa 0x28CCA, 20x14) e "um ano depois"
+  2     396     23446    texto da historia sobre a cidade
+  3     996     2345A    as maos do Mr. X aparecem atras da cidade
+  4    1660     2349E    passagem
+  5    1720     22FB2    rosto do Mr. X (0x25FE0, mapa 0x275C0, 40x32), texto longo
+  6    3672     2342C    apaga e vai para o titulo
+ (*) contado a partir do inicio da abertura.
+
+TEXTO     o interpretador 0x23934 segue uma lista de estados (2393E abre linha, 23B38 escreve,
+          23B66 espera, 23C46 sobe, 23D50 apaga). Historia em ingles em 0x2496E e em japones
+          em 0x24682; a fonte japonesa e propria (0x2F950 e 0x2FF80).
+CIDADE    blocos 0x25722 e 0x25000; os predios sao sprites montados em 232FA, 23350 e 233A6
+          (posicoes em 233FC). As janelas piscam por troca de cor (0x237A8), nao por animacao.
+
+ARTE (compressor 0x30C0, salvo indicacao)
+  0x25000  1826 -> 3840 bytes  VRAM 0x49A0
+  0x25722  2237 -> 4480 bytes  VRAM 0x7500
+  0x25FE0  5599 -> 10400 bytes  VRAM 0x5B80
+  0x27A90  4665 -> 7616 bytes  VRAM 0x5B80
+
+MAPAS
+  0x275C0  40x32  VRAM (montado na RAM)  (comprimido, 2560 bytes, word por bloco)
+  0x28CCA  20x14  VRAM (montado na RAM)  (comprimido, 560 bytes, word por bloco)
+
+PALETAS
+  0x28EF6  cor 16  16 cores
+  0x28EF6  cor 16  48 cores
+  0x27A70  cor 16  16 cores
+  0x2454C  cor 33  15 cores
+  0x2458E  cor 33  1 cores

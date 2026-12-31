@@ -1,0 +1,86 @@
+PARAMETROS: BLAZE
+
+andar X (0xC0EA), px por quadro     1.500
+andar Y (metade)                    0.750
+impulso do pulo (0xBDF4)            -5.00
+impulso do A + direcao (0xAE86)     0.00
+voz do ataque no ar (0xC256)        224
+voz da morte (0xBC78)               217
+voz do arremesso (0xCDAA)           227
+som do A parado (0xAE0E)            432
+
+GOLPES (alcance a partir do centro; * derruba)
+
+anim  quadro  alcance altura dano  som   nome / estados
+34       2       48     24   24*  202   golpe_aereo_neutro / 0B
+36       1       64     44    8*  425   voadora / 0B
+36       2       64     44    8*  425   voadora / 0B
+36       3       64     44    8*  425   voadora / 0B
+36       4       64     44    8*  425   voadora / 0B
+36       5       64     44    8*  425   voadora / 0B
+36       6       64     44    8*  425   voadora / 0B
+36       7       64     44    8*  425   voadora / 0B
+36       8       64     44    8*  425   voadora / 0B
+36       9       64     44    8*  425   voadora / 0B
+36      10       64     44    8*  425   voadora / 0B
+36      11       64     44    8*  425   voadora / 0B
+36      12       64     44    8*  425   voadora / 0B
+38       0       36     24    12  202   golpe_aereo_para_baixo / 0B
+3A       2       56     52     4  200   combo_1 / 09
+3C       0      -16     48     6  201   combo_2 / 09
+3C       1       40     56     6  202   combo_2 / 09
+3C       2       72     52     6  201   combo_2 / 09
+3E       2       16     44   10*  201   combo_3 / 09
+3E       3       56     48     8  202   combo_3 / 09
+3E       4       28     60    8*  203   combo_3 / 09
+40       2       16     44   10*  201   combo_final / 09
+40       3       56     48     8  202   combo_final / 09
+40       4       28     60    8*  203   combo_final / 09
+42       0       28     52     8  200   golpe_agarrado_preparo
+44       2       40     60   16*  202   golpe_agarrado
+46       2       32      8   24*  203   especial_defensivo / 0C, 0D, 11
+46       3       40     56   24*  203   especial_defensivo / 0C, 0D, 11
+46       4       -8     88   24*  203   especial_defensivo / 0C, 0D, 11
+46       6      -48     40   24*  203   especial_defensivo / 0C, 0D, 11
+46       7        8      8   24*  203   especial_defensivo / 0C, 0D, 11
+48       5       32     80   40*  426   golpe_de_avanco / 00, 12
+48       6       48     32    16  456   golpe_de_avanco / 00, 12
+48       7       32     16   24*  426   golpe_de_avanco / 00, 12
+4A       6       68     40   44*  203   especial_ofensivo / 0C, 13
+4A       7       88     40   36*  203   especial_ofensivo / 0C, 13
+4A       8      100     40   28*  202   especial_ofensivo / 0C, 13
+4A       9      112     40   20*  202   especial_ofensivo / 0C, 13
+4A      10      126     40    12  201   especial_ofensivo / 0C, 13
+4C       1       40      4    8*  202   golpe_para_tras / 00, 09
+4C       2      -48      8    8*  202   golpe_para_tras / 00, 09
+4C       3      -44     16    8*  202   golpe_para_tras / 00, 09
+54       1       36     44    16  42F   faca / 17
+54       2       72     48     4  42F   faca / 17
+54       6       40     80   16*  42F   faca / 17
+54       7       72     48   16*  42F   faca / 17
+56       2       68    100   24*  204   cano / 17
+56       3      104     44   24*  204   cano / 17
+58       2       68    100   24*  204   arma_58 / 00, 16
+58       3      104     44   24*  204   arma_58 / 00, 16
+5A       2       68    100   38*  42F   arma_5A / 17
+5A       3      104     44   38*  42F   arma_5A / 17
+5C       2       40     80   16*  42F   arma_5C / 17
+5C       3       72     48   16*  42F   arma_5C / 17
+5E       2       68    100   24*  204   arma_5E
+5E       3      104     44   24*  204   arma_5E
+60       2       68    100   38*  42F   arma_60
+60       3      104     44   38*  42F   arma_60
+62       2       16     44   15*  201   chute_carregado / 00
+62       3       40     48    12  202   chute_carregado / 00
+62       4       28     60   12*  203   chute_carregado / 00
+
+Comandos (rotina do estado 00, 0x0BD06):
+  B                      combo: 3A, 3A, 3C, 3E e, se o ritmo for rapido, o final 40
+  segurar B e soltar     golpe carregado 62 (0xBD8A, aviso $59)
+  B+C                    golpe para tras (4C); com arma, arremessa (58)
+  dois toques em frente + B   golpe de avanco (48)
+  A                      especial defensivo (46): gasta 8 so se acertar
+  A + direcao            especial ofensivo (4A): gasta sempre 8
+  C                      pulo; B no ar: 34 parado, 36 com direcao, 38 com baixo
+
+Estados com rotina propria (ou dividida com poucos): 0E arremesso 0x0C900, 0F arremesso_por_tras 0x0C9B4, 10 passa_por_cima 0x0CF68, 11 especial_defensivo 0x0AFF8, 12 golpe_de_avanco 0x0B0AA, 13 especial_ofensivo 0x0B148, 14 golpe_final_no_agarrado 0x0C5E6

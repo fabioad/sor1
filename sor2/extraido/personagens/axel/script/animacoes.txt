@@ -1,0 +1,306 @@
+SCRIPT DE ANIMACAO: AXEL  (tipo 02 em $C; tabela 0x0FAD02, 50 animacoes)
+
+Interpretador: 0x20DF4 (avanca a duracao) e 0x20D0E (desenha). Ver motor/interpretadores/05.
+dur = quadros de video (1/60 s); dma = origem dos tiles na ROM; golpe = alcance, altura, dano (* derruba) e som.
+"estados" = onde a animacao e usada (medicao no emulador e codigo); ver ../../codigo/estados.txt.
+
+animacao 00  parado  em 0x0FA518  estados: 00 livre, 01 atingido, 04 derrubado, 05 agarrado, 06 agarrado_por_tras, 09 combo, 0A golpe_no_agarrado, 0B pulo, 0C segurando_de_frente, 0D segurando_por_tras, 0E arremesso, 0F arremesso_por_tras, 10 passa_por_cima, 11 especial_defensivo, 12 golpe_de_avanco, 13 especial_ofensivo, 14 golpe_final_no_agarrado, 15 pega_item, 16 arremessa_arma, 17 usa_arma, 18 entra_em_cena
+   0: mapa 080000  dur  12  dma 081770 (42 tiles)
+   1: mapa 080036  dur   8  dma 081CB0 (43 tiles)
+   2: mapa 080066  dur   8  dma 082210 (43 tiles)
+   3: mapa 080036  dur   8  dma 081CB0 (43 tiles)
+
+animacao 02  andando  em 0x0FA54A  estados: 00 livre
+   0: mapa 080096  dur   8  dma 082770 (31 tiles)
+   1: mapa 0800CC  dur   8  dma 082B50 (37 tiles)
+   2: mapa 080102  dur   8  dma 082FF0 (43 tiles)
+   3: mapa 08013E  dur   8  dma 083550 (35 tiles)
+   4: mapa 08017A  dur   8  dma 0839B0 (37 tiles)
+   5: mapa 0801B0  dur   8  dma 083E50 (41 tiles)
+
+animacao 04  pulo_vertical  em 0x0FA594  estados: 00 livre, 0B pulo
+   0: mapa 0801E6  dur   4  dma 084370 (35 tiles)
+   1: mapa 080216  dur  25  dma 0847D0 (40 tiles)
+   2: mapa 080252  dur  40  dma 084CD0 (33 tiles)
+
+animacao 06  giro_por_cima  em 0x0FA5BA  estados: 0C segurando_de_frente, 0D segurando_por_tras
+   0: mapa 080282  dur   4  dma 0850F0 (35 tiles)
+   1: mapa 0802E2  dur   6  dma 085550 (35 tiles)
+   2: mapa 080372  dur   8  dma 0859B0 (39 tiles)
+   3: mapa 08032A  dur   6  dma 085550 (35 tiles)
+   4: mapa 0802B2  dur   4  dma 0850F0 (35 tiles)
+
+animacao 08  agarrando  em 0x0FA5F8  estados: 0A golpe_no_agarrado, 0C segurando_de_frente, 10 passa_por_cima
+   0: mapa 0803A8  dur  12  dma 085E90 (43 tiles)
+
+animacao 0A  segurando  em 0x0FA606  estados: 0D segurando_por_tras
+   0: mapa 0803D8  dur  12  dma 0863F0 (33 tiles)
+
+animacao 0C  agarrado_dano  em 0x0FA614  estados: 01 atingido, 05 agarrado
+   0: mapa 08040E  dur  12  dma 086810 (36 tiles)
+
+animacao 0E  agarrado_erguido  em 0x0FA622  estados: 06 agarrado_por_tras
+   0: mapa 08042C  dur  12  dma 086C90 (33 tiles)
+
+animacao 10  dano_1  em 0x0FA630  estados: 01 atingido
+   0: mapa 08045C  dur   3  dma 0870B0 (32 tiles)
+   1: mapa 080492  dur   3  dma 0870B0 (32 tiles)
+   2: mapa 08045C  dur   3  dma 0870B0 (32 tiles)
+   3: mapa 080492  dur   3  dma 0870B0 (32 tiles)
+
+animacao 12  dano_2  em 0x0FA662  estados: 01 atingido
+   0: mapa 0804FE  dur   3  dma 0874B0 (41 tiles)
+   1: mapa 080540  dur   3  dma 0874B0 (41 tiles)
+   2: mapa 0804FE  dur   3  dma 0874B0 (41 tiles)
+   3: mapa 080540  dur   3  dma 0874B0 (41 tiles)
+
+animacao 14  queda  em 0x0FA694  estados: 04 derrubado
+   0: mapa 080582  dur  12  dma 0879D0 (38 tiles)
+
+animacao 16  caido  em 0x0FA6A2  estados: 02 morto_caindo, 04 derrubado
+   0: mapa 0805CA  dur  40  dma 087E90 (34 tiles)
+
+animacao 18  levantando  em 0x0FA6B0  estados: 04 derrubado
+   0: mapa 0805EE  dur   8  dma 0882D0 (33 tiles)
+   1: mapa 0805CA  dur   8  dma 087E90 (34 tiles)
+   2: mapa 0805EE  dur  10  dma 0882D0 (33 tiles)
+   3: mapa 080618  dur  10  dma 0886F0 (31 tiles)
+
+animacao 1A  eletrocutado  em 0x0FA6E2  estados: 04 derrubado
+   0: mapa 080654  dur   4  dma 088AD0 (44 tiles)
+   1: mapa 080582  dur   4  dma 0879D0 (38 tiles)
+
+animacao 1C  apoiado_no_chao  em 0x0FA6FC  estados: 00 livre, 15 pega_item
+   0: mapa 080618  dur  12  dma 0886F0 (31 tiles)
+
+animacao 1E  agachado  em 0x0FA70A  estados: 0B pulo, 18 entra_em_cena
+   0: mapa 0801E6  dur   3  dma 084370 (35 tiles)
+
+animacao 20  agachado_pegar  em 0x0FA70A  estados: 0B pulo
+   0: mapa 0801E6  dur   3  dma 084370 (35 tiles)
+
+animacao 22  no_ar  em 0x0FA718  estados: 18 entra_em_cena
+   0: mapa 080252  dur  40  dma 084CD0 (33 tiles)
+
+animacao 24  arremessado_a  em 0x0FA726  estados: 04 derrubado, 07 arremessado_a
+   0: mapa 08045C  dur  16  dma 0870B0 (32 tiles)
+   1: mapa 08045C  dur   4  dma 0870B0 (32 tiles)
+   2: mapa 0805A6  dur   6  dma 0879D0 (38 tiles)
+   3: mapa 0804C8  dur  20  dma 0870B0 (32 tiles)
+   4: mapa 0804C8  dur  99  dma 0870B0 (32 tiles)
+
+animacao 26  arremessado_b  em 0x0FA764  estados: 08 arremessado_b
+   0: mapa 08045C  dur  16  dma 0870B0 (32 tiles)
+   1: mapa 08045C  dur   4  dma 0870B0 (32 tiles)
+   2: mapa 08045C  dur   6  dma 0870B0 (32 tiles)
+   3: mapa 080582  dur   3  dma 0879D0 (38 tiles)
+   4: mapa 0805CA  dur  99  dma 087E90 (34 tiles)
+
+animacao 28  arremessado_c  em 0x0FA7A2  estados: 08 arremessado_b
+   0: mapa 08045C  dur  16  dma 0870B0 (32 tiles)
+   1: mapa 08045C  dur   4  dma 0870B0 (32 tiles)
+   2: mapa 0804C8  dur  20  dma 0870B0 (32 tiles)
+   3: mapa 0804C8  dur  99  dma 0870B0 (32 tiles)
+
+animacao 2A  arremessado_d  em 0x0FA7D4  estados: -
+   0: mapa 0804FE  dur  16  dma 0874B0 (41 tiles)
+   1: mapa 080582  dur   8  dma 0879D0 (38 tiles)
+   2: mapa 0805CA  dur  99  dma 087E90 (34 tiles)
+
+animacao 2C  arremessado_e  em 0x0FA7FA  estados: -
+   0: mapa 0805A6  dur  10  dma 0879D0 (38 tiles)
+   1: mapa 08045C  dur  99  dma 0870B0 (32 tiles)
+
+animacao 2E  arremessado_f  em 0x0FA814  estados: -
+   0: mapa 08045C  dur  99  dma 0870B0 (32 tiles)
+
+animacao 30  arremesso_para_tras  em 0x0FA822  estados: 0C segurando_de_frente
+   0: mapa 080E64  dur  16  dma 093E30 (33 tiles)
+   1: mapa 080E9A  dur   4  dma 094250 (33 tiles)
+   2: mapa 080EDC  dur   6  dma 094670 (37 tiles)
+   3: mapa 080F0C  dur  20  dma 094B10 (36 tiles)
+   4: mapa 080E9A  dur   4  dma 094250 (33 tiles)
+
+animacao 32  arremesso_com_giro  em 0x0FA860  estados: 0D segurando_por_tras, 0F arremesso_por_tras
+   0: mapa 080E64  dur  16  dma 093E30 (33 tiles)
+   1: mapa 080E9A  dur   4  dma 094250 (33 tiles)
+   2: mapa 080F30  dur   6  dma 094F90 (44 tiles)
+   3: mapa 080F72  dur   3  dma 095510 (46 tiles)
+   4: mapa 080FD2  dur  16  dma 095AD0 (46 tiles)
+   5: mapa 080DDA  dur  10  dma 0930D0 (31 tiles)
+   6: mapa 080DFE  dur   6  dma 0934B0 (36 tiles)
+   7: mapa 080E34  dur  15  dma 093930 (40 tiles)
+
+animacao 34  golpe_aereo_neutro  em 0x0FA8C2  estados: 0B pulo
+   0: mapa 08113A  dur   1  dma 097AD0 (41 tiles)
+   1: mapa 081176  dur   2  dma 097FF0 (34 tiles)  golpe 32 30 10 201
+   2: mapa 081452  dur   8  dma 09BD30 (42 tiles)  golpe 50 34 20* 202
+   3: mapa 081176  dur  10  dma 097FF0 (34 tiles)  golpe 32 52 10* 201
+   4: mapa 08113A  dur   4  dma 097AD0 (41 tiles)
+   5: mapa 080252  dur  99  dma 084CD0 (33 tiles)
+
+animacao 36  voadora  em 0x0FA90C  estados: 0B pulo
+   0: mapa 080696  dur   6  dma 089050 (44 tiles)
+   1: mapa 0806C6  dur  40  dma 0895D0 (47 tiles)  golpe 64 32 8* 425
+
+animacao 38  golpe_aereo_para_baixo  em 0x0FA926  estados: 0B pulo
+   0: mapa 081104  dur  40  dma 0975D0 (40 tiles)  golpe 16 0 12 202
+
+animacao 3A  combo_1  em 0x0FA934  estados: 09 combo
+   0: mapa 080000  dur   3  dma 081770 (42 tiles)
+   1: mapa 080708  dur   3  dma 089BB0 (44 tiles)  golpe 40 64 6 200
+
+animacao 3C  combo_2  em 0x0FA94E  estados: 09 combo
+   0: mapa 080000  dur   4  dma 081770 (42 tiles)
+   1: mapa 080744  dur   3  dma 08A130 (36 tiles)
+   2: mapa 08077A  dur   4  dma 08A5B0 (39 tiles)  golpe 48 64 8 201
+   3: mapa 080744  dur   3  dma 08A130 (36 tiles)
+
+animacao 3E  combo_3  em 0x0FA980  estados: 09 combo
+   0: mapa 0807BC  dur   4  dma 08AA90 (42 tiles)
+   1: mapa 080804  dur   4  dma 08AFD0 (37 tiles)
+   2: mapa 080840  dur   8  dma 08B470 (48 tiles)  golpe 56 48 10* 202
+   3: mapa 0807BC  dur   4  dma 08AA90 (42 tiles)
+
+animacao 40  combo_final  em 0x0FA9B2  estados: 09 combo
+   0: mapa 0807BC  dur   4  dma 08AA90 (42 tiles)
+   1: mapa 080804  dur   4  dma 08AFD0 (37 tiles)
+   2: mapa 080840  dur   4  dma 08B470 (48 tiles)  golpe 56 48 10 202
+   3: mapa 080804  dur   4  dma 08AFD0 (37 tiles)
+   4: mapa 080882  dur   8  dma 08BA70 (44 tiles)  golpe 56 56 14* 203
+   5: mapa 0807BC  dur   4  dma 08AA90 (42 tiles)
+
+animacao 42  golpe_agarrado_preparo  em 0x0FA9FC  estados: 0A golpe_no_agarrado
+   0: mapa 0808CA  dur  12  dma 08BFF0 (35 tiles)  golpe 40 48 8 200
+
+animacao 44  golpe_agarrado  em 0x0FAA0A  estados: -
+   0: mapa 0808CA  dur   6  dma 08BFF0 (35 tiles)  golpe 40 48 8 201
+   1: mapa 081014  dur   2  dma 096090 (41 tiles)
+   2: mapa 081050  dur   8  dma 0965B0 (40 tiles)  golpe 48 48 10* 202
+   3: mapa 081014  dur   4  dma 096090 (41 tiles)
+
+animacao 46  especial_defensivo  em 0x0FAA3C  estados: 0C segurando_de_frente, 0D segurando_por_tras, 11 especial_defensivo
+   0: mapa 0811AC  dur   4  dma 098430 (41 tiles)
+   1: mapa 0811E2  dur   4  dma 098950 (60 tiles)  golpe 64 52 16* 200
+   2: mapa 08123C  dur   4  dma 0990D0 (73 tiles)  golpe 32 88 16* 200
+   3: mapa 08128A  dur   4  dma 0999F0 (60 tiles)  golpe -32 88 16* 200
+   4: mapa 0812F0  dur   4  dma 09A170 (69 tiles)  golpe -64 56 16* 200
+   5: mapa 081344  dur   4  dma 09AA10 (53 tiles)  golpe 64 32 16* 200
+   6: mapa 08149A  dur   3  dma 09C270 (52 tiles)
+   7: mapa 0814EE  dur   4  dma 09C8F0 (47 tiles)
+
+animacao 48  golpe_de_avanco  em 0x0FAA9E  estados: 00 livre, 12 golpe_de_avanco
+   0: mapa 0801E6  dur   4  dma 084370 (35 tiles)
+   1: mapa 080A4A  dur   2  dma 08DDF0 (42 tiles)  golpe 44 12 24 456
+   2: mapa 080A7A  dur   2  dma 08E330 (42 tiles)
+   3: mapa 080A4A  dur   2  dma 08DDF0 (42 tiles)  golpe 44 12 4 456
+   4: mapa 080A7A  dur   2  dma 08E330 (42 tiles)
+   5: mapa 080AAA  dur   4  dma 08E870 (55 tiles)  golpe 56 52 20* 426
+   6: mapa 080AFE  dur   4  dma 08EF50 (61 tiles)  golpe 52 76 20* 426
+   7: mapa 0809E4  dur   5  dma 08D670 (60 tiles)  golpe 16 108 20* 426
+   8: mapa 081536  dur   2  dma 09CED0 (60 tiles)  golpe 16 116 20* 426
+   9: mapa 08159C  dur  15  dma 09D650 (55 tiles)
+
+animacao 4A  especial_ofensivo  em 0x0FAB18  estados: 0C segurando_de_frente, 13 especial_ofensivo
+   0: mapa 080B58  dur   4  dma 08F6F0 (40 tiles)  golpe 40 56 6 201
+   1: mapa 080B94  dur   4  dma 08FBF0 (37 tiles)
+   2: mapa 080BD0  dur   4  dma 090090 (47 tiles)  golpe 40 64 8 201
+   3: mapa 080C12  dur   4  dma 090670 (41 tiles)
+   4: mapa 080C42  dur   4  dma 090B90 (49 tiles)  golpe 32 48 8 201
+   5: mapa 080C78  dur   4  dma 0911B0 (40 tiles)
+   6: mapa 080CA8  dur   4  dma 0916B0 (36 tiles)
+   7: mapa 080CDE  dur   4  dma 091B30 (44 tiles)  golpe 40 56 10 202
+   8: mapa 080D0E  dur   4  dma 0920B0 (44 tiles)
+   9: mapa 080D5C  dur   4  dma 092630 (50 tiles)
+  10: mapa 080B58  dur   4  dma 08F6F0 (40 tiles)  golpe 40 56 6 202
+  11: mapa 080B94  dur   4  dma 08FBF0 (37 tiles)
+  12: mapa 080BD0  dur   4  dma 090090 (47 tiles)  golpe 40 64 8 202
+  13: mapa 080C12  dur   4  dma 090670 (41 tiles)
+  14: mapa 080C42  dur   4  dma 090B90 (49 tiles)  golpe 32 48 8 202
+  15: mapa 080C78  dur   4  dma 0911B0 (40 tiles)
+  16: mapa 080CA8  dur   4  dma 0916B0 (36 tiles)
+  17: mapa 080CDE  dur   4  dma 091B30 (44 tiles)  golpe 40 56 20* 203
+  18: mapa 080D0E  dur   4  dma 0920B0 (44 tiles)
+  19: mapa 080DAA  dur  20  dma 092C70 (35 tiles)  golpe 4 96 24* 203
+  20: mapa 080DDA  dur   6  dma 0930D0 (31 tiles)
+  21: mapa 080DFE  dur   6  dma 0934B0 (36 tiles)
+  22: mapa 080E34  dur  10  dma 093930 (40 tiles)
+
+animacao 4C  golpe_para_tras  em 0x0FAC2E  estados: 00 livre, 09 combo
+   0: mapa 08108C  dur   4  dma 096AB0 (40 tiles)
+   1: mapa 0810B6  dur   4  dma 096FB0 (49 tiles)  golpe -36 60 8 201
+   2: mapa 08138C  dur   6  dma 09B0B0 (54 tiles)  golpe -60 60 12* 202
+   3: mapa 0813F8  dur   4  dma 09B770 (46 tiles)
+   4: mapa 0810B6  dur   2  dma 096FB0 (49 tiles)
+
+animacao 4E  golpe_agarrado_final  em 0x0FAC6C  estados: 0A golpe_no_agarrado, 0C segurando_de_frente
+   0: mapa 08090C  dur   4  dma 08C450 (46 tiles)
+   1: mapa 08095A  dur  10  dma 08CA10 (52 tiles)
+   2: mapa 08099C  dur  14  dma 08D090 (47 tiles)  golpe 32 56 22* 203
+
+animacao 50  arremesso_a  em 0x0FA822  estados: -
+   0: mapa 080E64  dur  16  dma 093E30 (33 tiles)
+   1: mapa 080E9A  dur   4  dma 094250 (33 tiles)
+   2: mapa 080EDC  dur   6  dma 094670 (37 tiles)
+   3: mapa 080F0C  dur  20  dma 094B10 (36 tiles)
+   4: mapa 080E9A  dur   4  dma 094250 (33 tiles)
+
+animacao 52  arremesso_b  em 0x0FA822  estados: 10 passa_por_cima
+   0: mapa 080E64  dur  16  dma 093E30 (33 tiles)
+   1: mapa 080E9A  dur   4  dma 094250 (33 tiles)
+   2: mapa 080EDC  dur   6  dma 094670 (37 tiles)
+   3: mapa 080F0C  dur  20  dma 094B10 (36 tiles)
+   4: mapa 080E9A  dur   4  dma 094250 (33 tiles)
+
+animacao 54  faca  em 0x0FAC92  estados: 17 usa_arma
+   0: mapa 080000  dur   5  dma 081770 (42 tiles)
+   1: mapa 0815FC  dur   2  dma 09DD30 (37 tiles)  golpe 36 52 16* 42F
+   2: mapa 081626  dur   8  dma 09E1D0 (40 tiles)  golpe 60 52 16* 42F
+   3: mapa 0815FC  dur   2  dma 09DD30 (37 tiles)
+
+animacao 56  cano  em 0x0FACC4  estados: 17 usa_arma
+   0: mapa 080000  dur   5  dma 081770 (42 tiles)
+   1: mapa 081668  dur   6  dma 09E6D0 (42 tiles)
+   2: mapa 0816A4  dur   2  dma 09EC10 (38 tiles)  golpe 60 84 24* 204
+   3: mapa 0816EC  dur   4  dma 09F0D0 (42 tiles)  golpe 88 32 24* 204
+   4: mapa 081728  dur   8  dma 09F610 (50 tiles)
+
+animacao 58  arma_58  em 0x0FAC92  estados: 00 livre, 16 arremessa_arma
+   0: mapa 080000  dur   5  dma 081770 (42 tiles)
+   1: mapa 0815FC  dur   2  dma 09DD30 (37 tiles)  golpe 36 52 16* 42F
+   2: mapa 081626  dur   8  dma 09E1D0 (40 tiles)  golpe 60 52 16* 42F
+   3: mapa 0815FC  dur   2  dma 09DD30 (37 tiles)
+
+animacao 5A  arma_5A  em 0x0FACC4  estados: 17 usa_arma
+   0: mapa 080000  dur   5  dma 081770 (42 tiles)
+   1: mapa 081668  dur   6  dma 09E6D0 (42 tiles)
+   2: mapa 0816A4  dur   2  dma 09EC10 (38 tiles)  golpe 60 84 38* 42F
+   3: mapa 0816EC  dur   4  dma 09F0D0 (42 tiles)  golpe 88 32 38* 42F
+   4: mapa 081728  dur   8  dma 09F610 (50 tiles)
+
+animacao 5C  arma_5C  em 0x0FAC92  estados: 17 usa_arma
+   0: mapa 080000  dur   5  dma 081770 (42 tiles)
+   1: mapa 0815FC  dur   2  dma 09DD30 (37 tiles)  golpe 36 52 16* 42F
+   2: mapa 081626  dur   8  dma 09E1D0 (40 tiles)  golpe 60 52 16* 42F
+   3: mapa 0815FC  dur   2  dma 09DD30 (37 tiles)
+
+animacao 5E  arma_5E  em 0x0FAC92  estados: -
+   0: mapa 080000  dur   5  dma 081770 (42 tiles)
+   1: mapa 0815FC  dur   2  dma 09DD30 (37 tiles)  golpe 36 52 16* 42F
+   2: mapa 081626  dur   8  dma 09E1D0 (40 tiles)  golpe 60 52 16* 42F
+   3: mapa 0815FC  dur   2  dma 09DD30 (37 tiles)
+
+animacao 60  arma_60  em 0x0FACC4  estados: -
+   0: mapa 080000  dur   5  dma 081770 (42 tiles)
+   1: mapa 081668  dur   6  dma 09E6D0 (42 tiles)
+   2: mapa 0816A4  dur   2  dma 09EC10 (38 tiles)  golpe 60 84 38* 42F
+   3: mapa 0816EC  dur   4  dma 09F0D0 (42 tiles)  golpe 88 32 38* 42F
+   4: mapa 081728  dur   8  dma 09F610 (50 tiles)
+
+animacao 62  chute_carregado  em 0x0FA9B2  estados: 00 livre
+   0: mapa 0807BC  dur   4  dma 08AA90 (42 tiles)
+   1: mapa 080804  dur   4  dma 08AFD0 (37 tiles)
+   2: mapa 080840  dur   4  dma 08B470 (48 tiles)  golpe 56 48 15 202
+   3: mapa 080804  dur   4  dma 08AFD0 (37 tiles)
+   4: mapa 080882  dur   8  dma 08BA70 (44 tiles)  golpe 56 56 21* 203
+   5: mapa 0807BC  dur   4  dma 08AA90 (42 tiles)

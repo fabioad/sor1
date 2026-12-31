@@ -1,0 +1,21 @@
+efeito 42A  arma batendo em algo ou golpe defendido
+cabecalho 0x54198  prioridade 1  canal FM2 ou FM3  duracao da sequencia 18 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  541D2  F0 00                  instrumento 0
+  541D4  F7 64 F3 00 00         canal3_especial 100 243 0 0
+  541D9  F1 10                  volume 16
+  541DB  F4 00 01 01 0C FE 90   vibrato 0 1 1 -500 144
+  541E2  F5 09 00               repete_inicio
+  541E5  06 1B                  nota B1 por 6 quadros
+  541E7  83                     pausa de 3 quadros
+  541E8  FB F8                  volume_relativo -8
+  541EA  F6 02 02 08 00         repete_fim 2 vezes
+  541EF  00                     fim
+
+instrumento 0  (0x541F9)  algoritmo 3  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  4  4  7 15  33  3  12  6  1
+  2   31  5  4  7  0  34  0   9  6  1
+  3   31  4  4  7  1   7  0   0  6  1
+  4   31  1  2 12 10   0  3   1  6  1

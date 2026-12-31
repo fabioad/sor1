@@ -1,0 +1,254 @@
+{
+ "arte": [
+  {
+   "rom": "0x34A98",
+   "fim": "0x35FA1",
+   "comprimido": 5385,
+   "tamanho": 7424,
+   "destino_vram": "0x6000"
+  },
+  {
+   "rom": "0x32BE0",
+   "fim": "0x335E0",
+   "comprimido": 2560,
+   "tamanho": 2560,
+   "destino_vram": "0xA000",
+   "formato": "sem compressao"
+  },
+  {
+   "rom": "0x35FA8",
+   "fim": "0x360A8",
+   "comprimido": 256,
+   "tamanho": 256,
+   "destino_vram": "0xB000",
+   "formato": "sem compressao"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x0748E",
+   "largura": 26,
+   "altura": 2,
+   "destino_vram": "0xE08E",
+   "formato": "byte por bloco + 0x0500"
+  },
+  {
+   "rom": "0x34998",
+   "largura": 8,
+   "altura": 8,
+   "destino_vram": "0xE288",
+   "formato": "byte por bloco + 0x2300"
+  },
+  {
+   "rom": "0x349D8",
+   "largura": 8,
+   "altura": 8,
+   "destino_vram": "0xE298",
+   "formato": "byte por bloco + 0x2300"
+  },
+  {
+   "rom": "0x34A18",
+   "largura": 8,
+   "altura": 8,
+   "destino_vram": "0xE2A8",
+   "formato": "byte por bloco + 0x2300"
+  },
+  {
+   "rom": "0x34A58",
+   "largura": 8,
+   "altura": 8,
+   "destino_vram": "0xE2B8",
+   "formato": "byte por bloco + 0x2300"
+  },
+  {
+   "rom": "0x073DA",
+   "largura": 10,
+   "altura": 2,
+   "destino_vram": "0xE784",
+   "formato": "byte por bloco + 0x0500"
+  },
+  {
+   "rom": "0x073DA",
+   "largura": 10,
+   "altura": 2,
+   "destino_vram": "0xE7BA",
+   "formato": "byte por bloco + 0x0500"
+  },
+  {
+   "rom": "0x34998",
+   "largura": 8,
+   "altura": 8,
+   "destino_vram": "0xE288",
+   "formato": "byte por bloco + 0x4300"
+  },
+  {
+   "rom": "0x349D8",
+   "largura": 8,
+   "altura": 8,
+   "destino_vram": "0xE298",
+   "formato": "byte por bloco + 0x4300"
+  },
+  {
+   "rom": "0x34A18",
+   "largura": 8,
+   "altura": 8,
+   "destino_vram": "0xE2A8",
+   "formato": "byte por bloco + 0x4300"
+  },
+  {
+   "rom": "0x34A58",
+   "largura": 8,
+   "altura": 8,
+   "destino_vram": "0xE2B8",
+   "formato": "byte por bloco + 0x4300"
+  }
+ ],
+ "textos": [
+  {
+   "rom": "0x07608",
+   "vram": "0xE71C",
+   "coluna": 14,
+   "linha": 14,
+   "texto": "              "
+  },
+  {
+   "rom": "0x0761C",
+   "vram": "0xE79E",
+   "coluna": 15,
+   "linha": 15,
+   "texto": "           "
+  },
+  {
+   "rom": "0x075E4",
+   "vram": "0xE71C",
+   "coluna": 14,
+   "linha": 14,
+   "texto": "PRESS B BUTTON"
+  },
+  {
+   "rom": "0x075F8",
+   "vram": "0xE79E",
+   "coluna": 15,
+   "linha": 15,
+   "texto": "  TO EXIT  "
+  },
+  {
+   "rom": "0x075B8",
+   "vram": "0xE7A2",
+   "coluna": 17,
+   "linha": 15,
+   "texto": "STAGE "
+  },
+  {
+   "rom": "0x075D4",
+   "vram": "0xE79E",
+   "coluna": 15,
+   "linha": 15,
+   "texto": "SPECIAL OFF"
+  },
+  {
+   "rom": "0x074E4",
+   "vram": "0xE20E",
+   "coluna": 7,
+   "linha": 4,
+   "texto": "MAX    AXEL    BLAZE   SAMMY"
+  },
+  {
+   "rom": "0x07506",
+   "vram": "0xE8A4",
+   "coluna": 18,
+   "linha": 17,
+   "texto": "POWER"
+  },
+  {
+   "rom": "0x07510",
+   "vram": "0xE9A0",
+   "coluna": 16,
+   "linha": 19,
+   "texto": "TECHNIQUE"
+  },
+  {
+   "rom": "0x0751E",
+   "vram": "0xEAA4",
+   "coluna": 18,
+   "linha": 21,
+   "texto": "SPEED"
+  },
+  {
+   "rom": "0x07528",
+   "vram": "0xEBA4",
+   "coluna": 18,
+   "linha": 23,
+   "texto": "JUMP"
+  },
+  {
+   "rom": "0x07532",
+   "vram": "0xECA2",
+   "coluna": 17,
+   "linha": 25,
+   "texto": "STAMINA"
+  }
+ ],
+ "paletas": [
+  {
+   "rom": "0x0A5E0",
+   "primeira_cor": 0,
+   "cores": [
+    "0000",
+    "0EEE",
+    "0222",
+    "06AE",
+    "026A",
+    "0026",
+    "002E",
+    "0008",
+    "0EAA",
+    "0C66",
+    "0842",
+    "0AAA",
+    "0666",
+    "00EE",
+    "008E",
+    "0000"
+   ]
+  },
+  {
+   "rom": "0x07540",
+   "primeira_cor": 16,
+   "cores": [
+    "0000",
+    "0AAA",
+    "0000",
+    "0468",
+    "0224",
+    "0002",
+    "0026",
+    "0004",
+    "0000",
+    "0842",
+    "0420",
+    "068A",
+    "0422",
+    "048A",
+    "0046",
+    "0246",
+    "0000",
+    "0EEE",
+    "0222",
+    "08AE",
+    "046A",
+    "0248",
+    "044E",
+    "0228",
+    "0226",
+    "0C66",
+    "0842",
+    "0ACE",
+    "0644",
+    "06CE",
+    "008A",
+    "068C"
+   ]
+  }
+ ]
+}

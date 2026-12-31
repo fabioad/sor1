@@ -1,0 +1,27 @@
+efeito 425  voadora acertando; corpo arremessado batendo em outro
+cabecalho 0x53F10  prioridade 2  canal FM2 ou FM3  duracao da sequencia 28 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  53F4A  F0 00                  instrumento 0
+  53F4C  F7 64 F3 00 00         canal3_especial 100 243 0 0
+  53F51  F1 11                  volume 17
+  53F53  F4 00 01 01 9C FF C8   vibrato 0 1 1 -100 200
+  53F5A  F5 13 00               repete_inicio
+  53F5D  02 27                  nota G2 por 2 quadros
+  53F5F  02 00                  nota C0 por 2 quadros
+  53F61  FD                     ligadura
+  53F62  02 1B                  nota B1 por 2 quadros
+  53F64  FD                     ligadura
+  53F65  04 2B                  nota B2 por 4 quadros
+  53F67  84                     pausa de 4 quadros
+  53F68  FB F8                  volume_relativo -8
+  53F6A  F8 02                  panorama 2
+  53F6C  F6 02 02 12 00         repete_fim 2 vezes
+  53F71  00                     fim
+
+instrumento 0  (0x53F7B)  algoritmo 3  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  4  4  7 15  33  3  12  6  1
+  2   31  5  4  7  0  34  0   9  6  1
+  3   31  4  4  7  1   7  0   0  6  1
+  4   31  1  2 12 10   0  3   1  6  1

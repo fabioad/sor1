@@ -1,0 +1,93 @@
+PARAMETROS: SKATE
+
+andar X (0xC0EA), px por quadro     1.625
+andar Y (metade)                    0.812
+impulso do pulo (0xBDF4)            -5.00
+impulso do A + direcao (0xAE86)     -8.00
+voz do ataque no ar (0xC256)        207
+voz da morte (0xBC78)               218
+voz do arremesso (0xCDAA)           207
+som do A parado (0xAE0E)            433
+
+GOLPES (alcance a partir do centro; * derruba)
+
+anim  quadro  alcance altura dano  som   nome / estados
+30       2       40     40    16  202   arremesso_para_tras / 0C
+30       3       52     64   24*  203   arremesso_para_tras / 0C
+32       2       16     24    16  201   arremesso_com_giro / 0D, 0F
+32       5       16     24     4  21B   arremesso_com_giro / 0D, 0F
+32       8       16     24     4  21B   arremesso_com_giro / 0D, 0F
+32      11       16     24     4  21B   arremesso_com_giro / 0D, 0F
+32      14       16     24     4  21B   arremesso_com_giro / 0D, 0F
+32      17       16     24   16*  21A   arremesso_com_giro / 0D, 0F
+34       1       48     32   24*  425   golpe_aereo_neutro / 0B
+36       1       52     32   16*  202   voadora / 0B
+38       0        0      1    24  204   golpe_aereo_para_baixo / 0B
+3A       2       38     48     4  21B   combo_1 / 09
+3C       1       40     36     4  201   combo_2 / 09
+3E       0      -40     28     8  201   combo_3 / 09
+3E       1       52     36   16*  202   combo_3 / 09
+3E       2       28     48   16*  203   combo_3 / 09
+40       0      -40     28     8  201   combo_final / 09
+40       1       52     36   16*  202   combo_final / 09
+40       2       28     48   16*  203   combo_final / 09
+42       1       24     48     6  201   golpe_agarrado_preparo / 0A
+44       1       32     56   16*  203   golpe_agarrado / 0A
+46       1        8     48   16*  203   especial_defensivo / 0C, 0D, 11
+46       2      -36     16   16*  203   especial_defensivo / 0C, 0D, 11
+46       3        8     12   16*  203   especial_defensivo / 0C, 0D, 11
+46       4       44     24   16*  203   especial_defensivo / 0C, 0D, 11
+46       5        8     48   16*  203   especial_defensivo / 0C, 0D, 11
+46       6      -36     16   16*  203   especial_defensivo / 0C, 0D, 11
+46       7        8     12   16*  203   especial_defensivo / 0C, 0D, 11
+46       8       44     24   16*  203   especial_defensivo / 0C, 0D, 11
+48       1       28     52   40*  201   golpe_de_avanco / 00, 12
+48       2       16     32   24*  202   golpe_de_avanco / 00, 12
+48       3       16     32   24*  201   golpe_de_avanco / 00, 12
+48       4       16     32   24*  202   golpe_de_avanco / 00, 12
+48       5       16     32   24*  201   golpe_de_avanco / 00, 12
+48       6       16     32   24*  202   golpe_de_avanco / 00, 12
+48       7       16     32   24*  203   golpe_de_avanco / 00, 12
+48       8       16     32   24*  201   golpe_de_avanco / 00, 12
+48       9       16     32   24*  203   golpe_de_avanco / 00, 12
+4A       3       36      4     8  42A   especial_ofensivo / 0C, 13
+4A       4       36      4     8  42A   especial_ofensivo / 0C, 13
+4A       5       36      4     8  42A   especial_ofensivo / 0C, 13
+4A       6       36      4     8  42A   especial_ofensivo / 0C, 13
+4A       7       36      4     8  42A   especial_ofensivo / 0C, 13
+4A       8       36      4   24*  426   especial_ofensivo / 0C, 13
+4C       2      -14     32    16  201   golpe_para_tras / 00, 09
+4C       3      -20     58   24*  202   golpe_para_tras / 00, 09
+4C       4      -52     52   24*  202   golpe_para_tras / 00, 09
+4C       5      -32     32   24*  202   golpe_para_tras / 00, 09
+4E       2       40     40    16  202   golpe_agarrado_final / 0C
+4E       3       52     64   24*  203   golpe_agarrado_final / 0C
+54       1       32     44   16*  42F   faca / 17
+54       2       60     48   16*  42F   faca / 17
+56       1      -36    104   24*  204   cano / 17
+56       2       68     40   24*  204   cano / 17
+58       1       32     44   16*  42F   arma_58 / 00, 16
+58       2       60     48   16*  42F   arma_58 / 00, 16
+5A       1      -36    104   38*  42F   arma_5A / 17
+5A       2       68     40   38*  42F   arma_5A / 17
+5C       1       32     44   16*  42F   arma_5C
+5C       2       60     48   16*  42F   arma_5C
+5E       1       32     44   16*  42F   arma_5E
+5E       2       60     48   16*  42F   arma_5E
+60       1      -36    104   38*  42F   arma_60
+60       2       68     40   38*  42F   arma_60
+62       0      -40     28    12  201   chute_carregado / 00
+62       1       52     36   12*  202   chute_carregado / 00
+62       2       28     48   12*  203   chute_carregado / 00
+
+Comandos (rotina do estado 00, 0x0BD06):
+  B                      combo: 3A, 3A, 3C, 3E e, se o ritmo for rapido, o final 40
+  segurar B e soltar     golpe carregado 62 (0xBD8A, aviso $59)
+  B+C                    golpe para tras (4C); com arma, arremessa (58)
+  dois toques em frente + B   golpe de avanco (48)
+  A                      especial defensivo (46): gasta 8 so se acertar
+  A + direcao            especial ofensivo (4A): gasta sempre 8
+  C                      pulo; B no ar: 34 parado, 36 com direcao, 38 com baixo
+  dois toques e segurar  corre (50), 3,25 px por quadro: so o Skate tem
+
+Estados com rotina propria (ou dividida com poucos): 0E arremesso 0x0C5E6, 0F arremesso_por_tras 0x0C750, 10 passa_por_cima 0x0CF68, 11 especial_defensivo 0x0B2B4, 12 golpe_de_avanco 0x0B30C, 13 especial_ofensivo 0x0B3A6, 14 golpe_final_no_agarrado 0x0C97C

@@ -1,0 +1,488 @@
+{
+ "id": "1A",
+ "nome": "Hakuyo (lutador de artes marciais)",
+ "tabela": "0x184D2",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x18752",
+   "nome": "decide_e_anda",
+   "descricao": "Hakuyo. Aproxima com guarda baixa (04, 08) e escolhe palma forte (0C), chute (0D), soco (0A) ou salto (0E).",
+   "quadros_vistos": 12069,
+   "duracao_mediana": 46,
+   "transicoes_vistas": {
+    "0C": 150,
+    "01": 92,
+    "0E": 51,
+    "04": 28,
+    "0D": 17,
+    "0A": 17,
+    "02": 11,
+    "05": 4,
+    "0B": 1,
+    "06": 1
+   },
+   "transicoes_no_codigo": [
+    "0D",
+    "0E"
+   ],
+   "animacoes_vistas": [
+    "04",
+    "02",
+    "00",
+    "08"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "36",
+    "06"
+   ],
+   "sons": [],
+   "velocidades": [
+    "Y +0.00",
+    "X +0.00"
+   ],
+   "tempos": [
+    "$d0=2"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "01",
+   "rom": "0x0E908",
+   "nome": "atingido",
+   "descricao": "Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Rotina comum.",
+   "quadros_vistos": 1491,
+   "duracao_mediana": 30,
+   "transicoes_vistas": {
+    "04": 54,
+    "00": 34,
+    "02": 28,
+    "05": 7,
+    "0E": 2,
+    "0D": 2
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "12"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x0E7E0",
+   "nome": "morto_voando",
+   "descricao": "Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.",
+   "quadros_vistos": 1052,
+   "duracao_mediana": 66,
+   "transicoes_vistas": {
+    "03": 48
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "14",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "20B"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x0E692",
+   "nome": "morto_piscando",
+   "descricao": "Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.",
+   "quadros_vistos": 982,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "217"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x0E964",
+   "nome": "derrubado",
+   "descricao": "Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Rotina comum.",
+   "quadros_vistos": 4290,
+   "duracao_mediana": 111,
+   "transicoes_vistas": {
+    "00": 105,
+    "0E": 3,
+    "0D": 3,
+    "02": 2,
+    "01": 2
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "14",
+    "18",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x0EBB0",
+   "nome": "agarrado_de_frente",
+   "descricao": "Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.",
+   "quadros_vistos": 122,
+   "duracao_mediana": 34,
+   "transicoes_vistas": {
+    "01": 7,
+    "04": 3,
+    "07": 1
+   },
+   "transicoes_no_codigo": [
+    "07"
+   ],
+   "animacoes_vistas": [
+    "0C"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x0EC54",
+   "nome": "agarrado_por_tras",
+   "descricao": "Igual a 05, com o jogador as costas (0E). Rotina comum.",
+   "quadros_vistos": 2,
+   "duracao_mediana": 5,
+   "transicoes_vistas": {
+    "08": 1
+   },
+   "transicoes_no_codigo": [
+    "08"
+   ],
+   "animacoes_vistas": [
+    "0E"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "07",
+   "rom": "0x0EC9E",
+   "nome": "arremessado_a",
+   "descricao": "Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.",
+   "quadros_vistos": 8,
+   "duracao_mediana": 23,
+   "transicoes_vistas": {
+    "02": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "2A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x0ED46",
+   "nome": "arremessado_b",
+   "descricao": "Segunda forma do arremesso (por cima ou para tras). Rotina comum.",
+   "quadros_vistos": 15,
+   "duracao_mediana": 42,
+   "transicoes_vistas": {
+    "04": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "28"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "09",
+   "rom": "0x1851E",
+   "nome": "entrada",
+   "descricao": "Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00",
+    "10",
+    "11",
+    "12"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00",
+    "08"
+   ],
+   "sons": [],
+   "velocidades": [
+    "altura -256.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x0F03A",
+   "nome": "soco_reto",
+   "descricao": "Soco (30). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 176,
+   "duracao_mediana": 38,
+   "transicoes_vistas": {
+    "00": 9,
+    "01": 5,
+    "04": 2,
+    "02": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "30"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x0F03A",
+   "nome": "cotovelada",
+   "descricao": "Golpe (32). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 9,
+   "duracao_mediana": 32,
+   "transicoes_vistas": {
+    "00": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "32"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x18B7C",
+   "nome": "palma_de_energia",
+   "descricao": "Passo a frente com a palma (34), som 0x43A; e o golpe que mais usa.",
+   "quadros_vistos": 3162,
+   "duracao_mediana": 65,
+   "transicoes_vistas": {
+    "00": 124,
+    "04": 10,
+    "01": 8,
+    "0E": 2,
+    "0D": 1,
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "34"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [
+    "43A"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0D",
+   "rom": "0x0F03A",
+   "nome": "chute_alto",
+   "descricao": "Chute (36). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 95,
+   "duracao_mediana": 9,
+   "transicoes_vistas": {
+    "00": 10,
+    "01": 8,
+    "04": 6
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "36"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x18A54",
+   "nome": "salto",
+   "descricao": "Impulso X 2, Z -5,5 (1C, 06). Perto do alvo vira voadora (0F).",
+   "quadros_vistos": 748,
+   "duracao_mediana": 16,
+   "transicoes_vistas": {
+    "0F": 74,
+    "00": 17,
+    "01": 5,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "0F",
+    "00"
+   ],
+   "animacoes_vistas": [
+    "1C",
+    "06"
+   ],
+   "animacoes_no_codigo": [
+    "38",
+    "00"
+   ],
+   "sons": [
+    "21F"
+   ],
+   "velocidades": [
+    "X +2.00",
+    "Z -5.50"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0F",
+   "rom": "0x18B44",
+   "nome": "voadora_deslizante",
+   "descricao": "Voadora com a perna esticada (38), grito 0x21F.",
+   "quadros_vistos": 1304,
+   "duracao_mediana": 52,
+   "transicoes_vistas": {
+    "00": 67,
+    "04": 10,
+    "02": 4,
+    "0D": 1
+   },
+   "transicoes_no_codigo": [
+    "0F",
+    "00"
+   ],
+   "animacoes_vistas": [
+    "38"
+   ],
+   "animacoes_no_codigo": [
+    "38",
+    "00"
+   ],
+   "sons": [
+    "21F"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x0E63E",
+   "nome": "espera_parado",
+   "descricao": "Espera parado fora da acao (invisivel para a mira) ate o jogador chegar perto ou a camera alcancar; ai fica ativo.",
+   "quadros_vistos": 10436,
+   "duracao_mediana": 616,
+   "transicoes_vistas": {
+    "00": 6
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "08"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "11",
+   "rom": "0x18BCE",
+   "nome": "espera_e_pula",
+   "descricao": "Espera o jogador perto ou a camera.",
+   "quadros_vistos": 41344,
+   "duracao_mediana": 9109,
+   "transicoes_vistas": {
+    "0E": 14,
+    "0F": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "08"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x18BF4",
+   "nome": "entra_saltando",
+   "descricao": "Vira e entra pelo salto (0E).",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0E"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "1C"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

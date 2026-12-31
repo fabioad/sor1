@@ -1,0 +1,607 @@
+ROTINAS E TABELAS
+000200 reset
+00046A laco_principal
+00049A vblank
+0007C8 controles_do_jogo
+00089E controles_da_demonstracao
+00093E vblank_do_jogo
+00118C tabela_modos
+0011B8 tabela_vblank
+001226 demo_grava
+001332 demo_le_controle
+0015F4 demo_toca
+0017AE desenha_mapa_de_bytes
+0017D0 desenha_mapa_de_tiles
+001808 paleta_carrega_linha
+001824 paleta_fade_para_preto
+001884 paleta_fade_do_preto
+0018D0 paleta_fade_linha
+00191C dma_da_paleta
+0019AE le_controles
+001A18 espera_quadros
+001A5E soma_pontos
+001AF2 escreve_texto
+001BB8 soma_pontos_bcd
+001DAE barra_de_energia_do_inimigo
+0030C0 descomprime_tiles
+003162 rolagem_do_fundo
+00385C camera
+0048E6 le_caixa_de_golpe
+004940 tabela_de_golpes
+00497C procura_objeto_no_chao
+004B92 golpe_de_projetil
+004FB2 aplica_golpe
+00513A golpe_do_corpo_arremessado
+00541A recebe_golpe
+00552C confere_agarrao
+00570A apaga_elos
+00574C modo_sega
+005A42 modo_titulo
+005DB4 modo_demonstracao
+006264 modo_ranking
+00670A modo_menu
+0069BE modo_selecao
+00762C modo_jogo
+0077D4 barra_de_energia_do_jogador
+007802 pausa
+007986 time_over
+007AA4 game_over
+007B20 treme_a_tela
+007BD8 monta_o_jogo
+008188 seta_go
+0081B2 tabela_fim_de_cena
+0081DA fim_de_cena
+008812 fade_sai
+0088C4 fade_entra
+00897E stage_clear
+00907C letras_voando
+00910C carrega_cena
+00ACC0 tab_estados_max
+00ACFC tab_estados_axel
+00AD38 tab_estados_blaze
+00AD74 tab_estados_skate
+00AE96 jog_especial_defensivo_axel
+00AEF4 jog_golpe_de_avanco_axel
+00AF6E jog_especial_ofensivo_axel
+00AFF8 jog_especial_defensivo_blaze
+00B0AA jog_golpe_de_avanco_blaze
+00B148 jog_especial_ofensivo_blaze
+00B18A jog_especial_defensivo_max
+00B1E2 jog_golpe_de_avanco_max
+00B256 jog_especial_ofensivo_max
+00B2B4 jog_especial_defensivo_skate
+00B30C jog_golpe_de_avanco_skate
+00B3A6 jog_especial_ofensivo_skate
+00B4CC laco_do_jogador
+00B522 jog_fim_piscando
+00B558 jog_aperte_start
+00B5E0 jog_escolhe_personagem
+00B742 jog_continuar
+00B83E jog_digita_iniciais
+00BB62 jog_morto_piscando
+00BBA0 jog_morto_caindo
+00BC80 jog_entra_em_cena
+00BD06 jog_livre
+00C0F2 jog_pulo
+00C25E jog_atingido
+00C2B6 jog_derrubado
+00C468 jog_combo
+00C58E jog_golpe_no_agarrado
+00C5E6 jog_usa_arma
+00C61E jog_pega_item
+00C656 jog_arremessa_arma
+00C750 jog_golpe_final_no_agarrado_max_skate
+00C77C jog_agarrado
+00C86C jog_agarrado_por_tras
+00C900 jog_arremesso_axel_blaze_max
+00C97C jog_golpe_final_no_agarrado_skate
+00C9B4 jog_arremesso_por_tras_axel_blaze_max
+00CA26 jog_segurando_de_frente
+00CC48 jog_segurando_por_tras
+00CDB2 jog_passa_por_cima_max
+00CF68 jog_passa_por_cima_axel_blaze_skate
+00D132 jog_arremessado_a
+00D356 jog_arremessado_b
+00DD8A fase_e_inimigos
+00DD9E laco_dos_inimigos
+00DE6A interpretador_da_fase
+00DF6E leitor_de_inimigos
+00E21A leitor_de_objetos
+00E356 aloca_efeito
+00E390 conta_efeitos_livres
+00E3B4 aloca_inimigo
+00E410 cria_inimigo
+00E44C cria_inimigo_grande
+00E508 conta_inimigos_vivos
+00E610 jogador1_vivo
+00E624 jogador2_vivo
+00E63E estado_espera_jogador
+00E692 estado_morto_piscando
+00E752 mata_todos_os_inimigos
+00E7E0 estado_morto_voando
+00E908 estado_atingido
+00E964 estado_derrubado
+00EBB0 estado_agarrado_frente
+00EC22 solta_agarrado
+00EC54 estado_agarrado_costas
+00EC9E estado_arremessado_a
+00ED46 estado_arremessado_b
+00EDDC limites_do_cenario
+00EFA0 anda_na_direcao
+00F03A estado_golpe_simples
+00F056 fim_do_golpe
+00F06A vira_para_o_alvo
+00F088 volta_para_a_tela
+00F0E0 sorteia_tatica
+00F11A tatica_0_parado
+00F130 tatica_1_sem_rumo
+00F162 tatica_2
+00F182 tatica_3_distancia
+00F1B4 tatica_4_circunda
+00F1E8 tatica_5_foge
+00F212 tatica_6_aproxima
+00F234 alvo_mais_proximo
+00F342 alvo_vulneravel_mais_proximo
+00F496 direcao_para_o_alvo
+00F520 direcao_circundando
+00F5B2 direcao_mantendo_distancia
+00F618 mira_no_alvo
+00F686 aleatorio_mais_menos
+00F6A0 aleatorio_ate
+00F6B8 aleatorio
+00F6D0 descomprime_e_envia_vram
+00F736 quebravel_a_frente
+00F7AC chuta_quebravel
+00F830 modo_opcoes
+01010E modo_duelo
+01099A tab_estados_8C
+0109BA tab_estados_3C
+0109DA tab_estados_3E
+0109FA tab_estados_46
+010A1A tab_estados_4A
+010A1E tab_estados_4C
+010A36 tab_estados_4E
+010A4E limpa_objetos
+010AF0 laco_dos_objetos
+010C06 obj_estado_00_10C06
+010C08 obj_estado_00_10C08
+010C28 obj_estado_19
+010D0C obj_estado_1a
+010DB8 obj_estado_03
+010DFE obj_estado_04
+010E2E obj_estado_01
+010E7E obj_estado_02
+010F3E testa_parede
+010F6C aloca_objeto
+010FC8 posiciona_objeto_na_mao
+011004 define_sombra
+01101A arma_acompanha_a_mao
+011BA2 pega_objeto
+011BEC obj_estado_18
+011C62 obj_estado_17
+011C7A obj_estado_10
+011CA6 obj_estado_11
+011CF8 obj_estado_12
+011D86 obj_estado_21
+011DB0 tab_estados_24
+011E0C ia24_entrada
+01201A ia24_decide_e_anda
+01236A ia24_agarra_de_frente
+0123EE ia24_aperta
+012462 ia24_soca_agarrado
+0124A2 ia24_jabs
+012560 ia24_agarrado_por_tras
+0125AA ia24_investida_com_gancho
+01265A ia24_salto_e_sentada
+0127EC ia24_gancho_saltando
+01288A ia24_espera_parado
+0128BE ia24_entra_no_ringue
+0128E6 ia24_cai_no_ringue
+012948 tab_estados_26
+0129B0 ia26_flexiona_os_musculos
+0129DA ia26_entrada
+012C00 ia26_decide_e_anda
+013180 ia26_atingido
+01323A ia26_vira_o_agarrado
+013306 ia26_puxa_para_soco
+01339C ia26_socos_no_agarrado
+013400 ia26_soco_forte
+01342A ia26_socos_em_serie
+0134CC ia26_corrida_com_braco
+0135BA ia26_gancho_flamejante
+0135F6 ia26_salto_de_peito
+0137A4 ia26_agarrado_de_frente
+013826 ia26_agarrado_por_tras
+0138C0 ia26_espera_parado
+0138F6 ia26_agarra_de_frente
+013954 ia26_arremessa
+0139AA ia26_entra_na_arena
+0139D2 ia26_cai_na_arena
+013A5A tab_estados_08
+013AB2 ia08_entrada
+013DAA ia08_decide_e_anda
+01409A ia08_quebra_e_salta
+014194 ia08_salto
+0141E2 ia08_ataque_com_faca
+0142E8 ia08_deitado_esperando
+014336 ia08_levanta_da_espera
+01438E ia08_dentro_do_bueiro
+0143B4 ia08_sobe_do_bueiro
+0143DC ia08_espera_parado
+014426 tab_estados_0C
+01446A ia0C_entrada
+014664 ia0C_decide_e_anda
+014A42 ia0C_abertura_paleta
+014AD6 ia0C_abaixa_e_ataca
+014B28 ia0C_arremessa_faca
+014C98 ia0C_corrida_com_facada
+014CF0 ia0C_facada_forte
+014DB2 tab_estados_0E
+014E16 ia0E_entrada
+015058 ia0E_decide_e_anda
+01543A ia0E_barman_no_balcao
+01543C ia0E_apaga
+015458 ia0E_desafia
+0154A8 ia0E_tira_a_camisa
+01562A ia0E_chute_giratorio
+015682 ia0E_agarra_de_frente
+0156DC ia0E_arremessa
+01572E ia0E_atingido
+0157CA ia0E_defesa_recuando
+015826 ia0E_defesa
+015882 ia0E_prepara_salto
+0158AA ia0E_salta_o_balcao
+0158F8 tab_estados_10
+015950 ia10_entrada
+015B04 ia10_decide_e_anda
+015E32 ia10_pose_espera
+015E72 ia10_joga_o_casaco
+015FA6 ia10_casaco_caindo
+015FEE ia10_luva_caindo
+01603E ia10_salto_deslizante
+0160E4 ia10_chicote_eletrico
+01622A ia10_sombra
+01623E ia10_treme
+01624A ia10_elo_do_chicote
+0162E0 ia10_espera_e_ataca
+016306 ia10_entra_com_salto
+016350 tab_estados_12
+01639C ia12_entrada
+0165B2 ia12_decide_e_anda
+016958 ia12_desce_de_cima
+0169B0 ia12_cai_no_chao
+0169F2 ia12_agarra_de_frente
+016A4C ia12_arremessa
+016A9C ia12_carrinho
+016B20 ia12_espera_andando
+016B6A tab_estados_18
+016BBE ia18_entrada
+016DD6 ia18_decide_e_anda
+0170F4 ia18_enche_o_peito
+017132 ia18_cospe_fogo
+01722A ia18_controla_labaredas
+0172EA ia18_corre_e_mergulha
+0173DC ia18_barrigada
+01744A ia18_espera_e_pula
+017470 ia18_comeca_a_barrigada
+0174BA ia18_barrigada_de_entrada
+01751C tab_estados_22
+01759C ia22_entrada
+01783C ia22_decide_e_corre
+017BAC ia22_espera_parado
+017BF2 ia22_agarra_de_frente
+017C4A ia22_derrubado
+017E30 ia22_arremessa
+017E7C ia22_atingido
+017F10 ia22_defesa
+017FC4 ia22_prepara_o_salto
+018040 ia22_salto_em_bola
+01804A ia22_garra_saltando
+018116 ia22_aterrissa
+01812E ia22_investida
+0181A2 ia22_toma_impulso
+0181D4 ia22_giro_com_garras
+01823E ia22_garra_para_o_alto
+01830E ia22_entrada_no_navio
+018364 ia22_entrada_salto
+0183A4 ia22_entrada_aterrissa
+0183C6 ia22_entrada_pausa
+0183D8 ia22_entrada_muda_de_cor
+01845A ia22_entrada_simples
+01847A ia22_entrada_simples_salto
+0184C6 ia22_entrada_simples_cai
+0184D2 tab_estados_1A
+01851E ia1A_entrada
+018752 ia1A_decide_e_anda
+018A54 ia1A_salto
+018B44 ia1A_voadora_deslizante
+018B7C ia1A_palma_de_energia
+018BCE ia1A_espera_e_pula
+018BF4 ia1A_entra_saltando
+018C30 tab_estados_38
+018C44 cria_explosao_a
+018C54 cria_explosao_b
+018DC2 ia38_derrubado
+018DF8 ia38_morto_voando
+018E74 ia38_morto_piscando
+018E90 ia38_atingido
+018E96 ia38_explosao_ou_fumaca
+01907E tab_estados_1E
+0190D6 ia1E_entrada
+01930A ia1E_decide_e_anda
+01968E ia1E_joelhada_voadora
+0197F6 ia1E_agarra_de_frente
+019866 ia1E_segura_e_da_joelhadas
+0198BE ia1E_defesa
+019924 ia1E_espera_deitado
+01994A ia1E_levanta_num_salto
+019972 ia1E_termina_o_salto
+0199C0 tab_estados_20
+019A2C ia20_entrada
+019CE8 ia20_decide_e_voa
+01A060 jet_flutua
+01A0C6 ia20_derrubado
+01A26E ia20_atingido_no_ar
+01A314 ia20_acerta_altura
+01A376 ia20_mergulho
+01A3FE ia20_cai
+01A420 ia20_desce_para_atacar
+01A45C ia20_impulso
+01A4A8 ia20_rasante
+01A4FA ia20_tenta_agarrar
+01A5CE ia20_agarrou_e_segura
+01A624 ia20_sobe_com_o_jogador
+01A65E ia20_desce_e_solta
+01A722 ia20_vai_embora_subindo
+01A77E ia20_flutua_longe
+01A798 ia20_agarrado_por_tras
+01A86E ia20_sobe_atacando
+01A8CC ia20_entrada_subindo
+01A904 ia20_entrada_como_chefe
+01A94C fora_da_tela
+01A976 tab_estados_16
+01AA0E ia16_entrada
+01AD20 ia16_decide_e_anda
+01BA28 ia16_agarra_de_frente
+01BA82 ia16_arremessa
+01BAD4 ia16_arremessa_kunai
+01BBD0 ia16_kunai_voando
+01BC46 ia16_kunai_solta
+01BC86 ia16_kunai_quica
+01BCB6 ia16_kunai_some
+01BCE6 ia16_salto_mortal
+01BD34 ia16_girando_no_ar
+01BDA6 ia16_cai_em_pe
+01BDBE ia16_voadora
+01BE08 ia16_salta_e_joga_kunais
+01BF84 ia16_sombra
+01BFD6 ia16_prepara_giro
+01C004 ia16_giro_com_katana
+01C07A ia16_para_o_giro
+01C092 ia16_pendurado
+01C0B8 ia16_solta_se
+01C0E6 ia16_levanta_do_giro
+01C110 tab_estados_14
+01C2EA ia14_entrada
+01C5CA ia14_decide_e_anda
+01CA04 ia14_monta_na_moto
+01CB72 ia14_moto_acoplada
+01CB80 ia14_moto_sai_da_tela
+01CBDA ia14_moto_freia
+01CC2C ia14_moto_ataca
+01CCEE ia14_moto_passa_e_salta
+01CD88 ia14_moto_com_granada
+01CE98 ia14_moto_atravessa
+01CEE0 ia14_moto_no_ar
+01CF2E ia14_moto_aterrissa
+01CFEC ia14_atingido
+01CFF8 ia14_morto_voando
+01D004 ia14_derrubado
+01D0E8 ia14_moto_batendo
+01D206 ia14_salta_da_moto
+01D276 ia14_na_rampa_espera
+01D2EE ia14_cai_do_fundo
+01D30E ia14_joga_do_fundo
+01D436 ia14_agarra_por_tras
+01D49A ia14_torcida_a
+01D4C2 ia14_sentado_na_moto_parada
+01D52A ia14_pega_ou_chuta
+01D58E tab_estados_2C
+01D5DE ia2C_entrada
+01D812 ia2C_decide_e_anda
+01DD7E ia2C_morto_piscando
+01DDBC ia2C_derrubado
+01DF60 ia2C_atira
+01E050 ia2C_projetil
+01E08A ia2C_braco_de_mola_reto
+01E100 ia2C_braco_de_mola_diagonal
+01E230 ia2C_bola_giratoria
+01E3F8 ia2C_agarrado_de_frente
+01E476 ia2C_agarrado_por_tras
+01E540 ia2C_choque
+01E576 ia2C_espera_na_esteira
+01E59C ia2C_acorda
+01E5C4 ia2C_cai
+01E674 tab_estados_30
+01E6CC ia30_entrada
+01E8BC ia30_decide_e_anda
+01EBC0 ia30_no_trono
+01EC54 ia30_chama_shiva
+01EC96 ia30_assiste_a_luta
+01ED60 ia30_levanta_do_trono
+01EE8C ia30_charuto
+01EEF6 ia30_pega_a_metralhadora
+01EF74 ia30_rajada_reta
+01EFCA ia30_rajada_diagonal
+01F03C ia30_rajada_para_baixo
+01F0BE ia30_capsulas
+01F340 ia30_bala
+01F37C ia30_morto_voando
+01F49C ia30_morto_piscando
+01F4FC ia30_derrubado
+01F626 tab_estados_32
+01F69A ia32_entrada
+01F800 ia32_decide_e_anda
+01FCBC ia32_agarra_de_frente
+01FCFC ia32_agarra_por_tras
+01FD6E ia32_arremessa
+01FDFC ia32_bracos_cruzados
+01FE38 ia32_desce_do_trono
+01FF0C ia32_pausa
+01FF3C ia32_derrubado
+020174 ia32_defesa
+0201DA ia32_agarrado_de_frente
+020258 ia32_agarrado_por_tras
+0202D8 ia32_golpes_no_agarrado
+02034E ia32_passa_por_cima
+0203F4 ia32_toma_impulso
+020442 ia32_deslizada
+0204D0 ia32_freia
+02051E ia32_salto
+02063A ia32_chute_no_ar
+020672 ia32_chute_flamejante
+02076A ia32_atingido
+0207E6 ia32_contragolpe
+0207F2 tab_estados_3A
+020822 ia3A_monta_o_corpo
+020934 ia3A_fora_da_tela
+02099C ia3A_voa_e_ataca
+020A7A ia3A_atingido
+020B16 ia3A_recupera
+020B94 ia3A_morrendo
+020BDC desenha_objetos
+020D0E monta_sprite
+020DF4 avanca_animacao
+020EAC tabela_de_animacoes
+021DD8 desenha_sombra
+021E98 faisca_de_impacto
+021F6A ordena_por_profundidade
+021FD4 modo_final
+0229FE creditos_cortina
+022F34 modo_intro
+040000 som_quadro_a
+040004 som_quadro_b
+040008 som_toca
+04000C som_inicia
+040060 som_canais_da_musica
+040132 som_canais_do_efeito
+040192 som_recebe_pedido
+040488 som_comeca_musica
+04068C som_efeito_fm
+0407FA som_efeito_ruido
+04085E fm_abre_canal
+0408DE psg_abre_canal
+04095C dac_abre_canal
+0409AC som_voz_pcm
+0409F6 som_silencia_tudo
+040C2E som_monta
+040D80 som_carrega_z80
+040E08 vibrato_passo
+040E46 fm_canal
+041646 fm_solta_nota
+041B74 tab_comandos_fm
+041BF4 fm_F0_instrumento
+041C02 fm_F1_volume
+041C3C fm_F2_desafinacao
+041C5E cmd_F3_quantizacao
+041C66 fm_F8_panorama
+041C74 fm_FA_registro
+041C9C cmd_FD_ligadura
+041CA4 fm_00_fim
+041DC0 fm_FB_volume_relativo
+041DEC cmd_F5_repete_inicio
+041E0C cmd_F6_repete_fim
+041E50 cmd_FE_sai_na_ultima
+041E78 cmd_F4_vibrato
+041F0E fm_FC_lfo
+042002 fm_F7_canal3_especial
+042030 psg_canal
+0423E8 tab_comandos_psg
+04245C psg_F0_envelope
+042494 psg_F1_volume
+0424E4 psg_F7_modo_ruido
+042560 psg_F8_freq_ruido
+0425A0 psg_00_fim
+04262E dac_canal
+04285A tab_comandos_dac
+04291A tab_volume_fm
+04293E tab_notas_fm
+042956 tab_notas_psg
+04296E tab_envelopes_psg
+0429CE tab_sons
+
+VARIAVEIS (RAM $FFxxxx)
+FC00 modo pedido
+FC02 modo atual (bit 15 = ja montado)
+FC04 temporizador das telas
+FC08 botoes segurados P1 (7 START, 6 A, 5 C, 4 B, 3 dir, 2 esq, 1 baixo, 0 cima)
+FC09 botoes apertados P1
+FC0A segurados P2
+FC0B apertados P2
+FC10 avisos do VBlank
+FC11 contador de quadros
+FC12 base dos blocos de texto
+FC18 opcao do menu
+FC1A X do plano de fundo
+FC1E Y do plano de fundo
+FC22 X da camera
+FC26 Y da camera
+FC3C tempo (BCD)
+FC3F jogo parado (pausa)
+FC42 fase x 2
+FC44 cena x 2
+FC4A cena concluida
+FC4C tremor da tela
+FC6A dificuldade x 2
+FCCA proximo registro de objeto
+FCD2 proximo registro da lista A de inimigos
+FCD6 proximo registro da lista B
+FCDA semente do sorteio
+FD04 LEVEL
+FD06 PLAYERS
+FD0E fase inicial
+FD11 mesmo personagem para os dois
+FD12 arena do duelo
+FD14 SPECIAL do duelo
+FD28 numero da demonstracao
+FD30 ranking (10 x 16 bytes)
+EC00 paleta a enviar
+EC80 tabela de sprites a enviar
+EF00 jogador 1
+F000 jogador 2
+F100 inimigos (6 x 100h)
+F700 objetos (6 x 80h)
+FA60 efeitos (13 x 20h)
+A000 driver de som: globais
+A014 driver: canais da musica (9 x A0h)
+A5B4 driver: canais de efeito (4 x A0h)
+
+CAMPOS DOS OBJETOS (deslocamento a partir de a2)
+00 estado: (n+1) x 2; zero = livre
+0C tipo
+0E animacao (bit 0 = espelhado)
+18 quadro da animacao
+1E avisos (bit 5 = arte por DMA)
+20 X (32 bits)
+24 Y, profundidade (32 bits)
+2A velocidade X
+2E velocidade da altura
+32 bit 0 = segurando arma
+34 objeto ligado
+3A temporizador do estado
+48 avisos de estado
+49 avisos de golpe (bit 7 = pode ser atingido)
+50 invencivel
+5E altura (negativa = no ar)
+62 alcance do golpe X
+64 altura do golpe
+66 meia largura da caixa
+68 altura da caixa
+80 energia
+82 vidas ou barras extras
+8E dano recebido
+92 recuo
+CE tatica da IA
+D0 temporizador da IA
+DF nivel da IA
+E0-FF parametros da IA

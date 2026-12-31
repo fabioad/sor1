@@ -1,0 +1,31 @@
+LOGOTIPO SEGA E TRAVA REGIONAL (MODO 00)
+========================================
+
+ENTRADA   ligar o console, RESET ou fim do ranking no ciclo de atracao
+SAIDA     modo 24 (abertura) quando o contador $FC04 chega a zero
+DURACAO   460 quadros no total (contador comeca em 300)
+
+ 1. Apaga VRAM, planos e sprites; silencia o som.
+ 2. Trava regional (0x57A6-0x5802): le $A10001. Se o console for PAL (bit 6) ou japones
+    (bit 7 zerado) mostra os quatro textos 59A8, 59D2, 59F6, 5A20 e para para sempre.
+ 3. Copia 0x3A4A8 (620h bytes, sem compressao) por DMA para a VRAM 0020: blocos do logotipo.
+ 4. Desenha o mapa 0x3AAC8, 12x4 blocos, no meio do plano A (comando VDP 461C0003).
+ 5. Carrega a paleta 0x5846 e faz o brilho azul correr pelas letras: a rotina 0x584C gira
+    as cores da paleta, sem mudar nenhum bloco.
+ 6. START pula para o titulo quando ja passou pela primeira vez.
+
+ARTE (compressor 0x30C0, salvo indicacao)
+  0x3A4A8  1568 -> 1568 bytes sem compressao  VRAM 0x0020
+
+MAPAS
+  0x3AAC8  12x4  VRAM 0xC61C  (word por bloco)
+
+PALETAS
+  0x0A5E0  cor 0  32 cores
+  0x05848  cor 0  13 cores
+
+TEXTOS (VRAM, coluna, linha)
+  0x059A8  0xC484   2, 9  "THIS CARTRIDGE HAS BEEN DEVELOPED FOR"
+  0x059D2  0xC584   2,11  "USE IN NORTH AND SOUTH AMERICA."
+  0x059F6  0xC684   2,13  "IT CANNOT BE USED WITH HARDWARE UNITS"
+  0x05A20  0xC784   2,15  "FOR SALE OUTSIDE THESE AREAS."

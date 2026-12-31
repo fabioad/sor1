@@ -1,0 +1,940 @@
+musica 100  fase1
+cabecalho 0x42BCE   instrumentos 0x43462
+
+===== FM1  inicio 0x42C06  volta 0x42C06  5376 quadros  328 notas
+         -------- a musica volta para ca
+  42C06  F0 00                  instrumento 0
+  42C08  F1 0D                  volume 13
+  42C0A  FC 05 04 00            lfo_do_chip 5 4 0
+  42C0E  F3 05                  quantizacao 5
+  42C10  FF F3 01               reverberacao 243 1
+  42C13  F5 42 00               repete_inicio
+  42C16  F8 01                  panorama 1
+  42C18  FA 40 08               registro 40 = 08
+  42C1B  07 45                  nota F4 por 7 quadros
+  42C1D  0E 45                  nota F4 por 14 quadros
+  42C1F  F8 02                  panorama 2
+  42C21  07 45                  nota F4 por 7 quadros
+  42C23  0E 45                  nota F4 por 14 quadros
+  42C25  F8 03                  panorama 3
+  42C27  07 40                  nota C4 por 7 quadros
+  42C29  15 40                  nota C4 por 21 quadros
+  42C2B  0E 40                  nota C4 por 14 quadros
+  42C2D  0E 40                  nota C4 por 14 quadros
+  42C2F  0E 40                  nota C4 por 14 quadros
+  42C31  F8 02                  panorama 2
+  42C33  07 43                  nota D#4 por 7 quadros
+  42C35  0E 43                  nota D#4 por 14 quadros
+  42C37  F8 01                  panorama 1
+  42C39  07 43                  nota D#4 por 7 quadros
+  42C3B  0E 43                  nota D#4 por 14 quadros
+  42C3D  F8 03                  panorama 3
+  42C3F  07 46                  nota F#4 por 7 quadros
+  42C41  0E 46                  nota F#4 por 14 quadros
+  42C43  FA 40 0C               registro 40 = 0C
+  42C46  07 46                  nota F#4 por 7 quadros
+  42C48  0E 46                  nota F#4 por 14 quadros
+  42C4A  FA 40 0B               registro 40 = 0B
+  42C4D  0E 46                  nota F#4 por 14 quadros
+  42C4F  FA 40 0A               registro 40 = 0A
+  42C52  0E 46                  nota F#4 por 14 quadros
+  42C54  F6 08 08 41 00         repete_fim 8 vezes
+  42C59  F5 28 00               repete_inicio
+  42C5C  FA 40 08               registro 40 = 08
+  42C5F  15 45                  nota F4 por 21 quadros
+  42C61  15 45                  nota F4 por 21 quadros
+  42C63  1C 40                  nota C4 por 28 quadros
+  42C65  0E 40                  nota C4 por 14 quadros
+  42C67  0E 40                  nota C4 por 14 quadros
+  42C69  0E 40                  nota C4 por 14 quadros
+  42C6B  15 43                  nota D#4 por 21 quadros
+  42C6D  15 43                  nota D#4 por 21 quadros
+  42C6F  15 46                  nota F#4 por 21 quadros
+  42C71  FA 40 0C               registro 40 = 0C
+  42C74  15 46                  nota F#4 por 21 quadros
+  42C76  FA 40 0B               registro 40 = 0B
+  42C79  0E 46                  nota F#4 por 14 quadros
+  42C7B  FA 40 0A               registro 40 = 0A
+  42C7E  0E 46                  nota F#4 por 14 quadros
+  42C80  F6 08 08 27 00         repete_fim 8 vezes
+  42C85  F0 01                  instrumento 1
+  42C87  F1 0F                  volume 15
+  42C89  F3 00                  quantizacao 0
+  42C8B  FC 00 00 00            lfo_do_chip 0 0 0
+  42C8F  F2 03 00 00            desafinacao 3 0
+  42C93  F5 54 00               repete_inicio
+  42C96  FB 01                  volume_relativo 1
+  42C98  0E 2A                  nota A#2 por 14 quadros
+  42C9A  FB FF                  volume_relativo -1
+  42C9C  0E 45                  nota F4 por 14 quadros
+  42C9E  FB 01                  volume_relativo 1
+  42CA0  07 3A                  nota A#3 por 7 quadros
+  42CA2  FB FF                  volume_relativo -1
+  42CA4  15 45                  nota F4 por 21 quadros
+  42CA6  0E 45                  nota F4 por 14 quadros
+  42CA8  FB 01                  volume_relativo 1
+  42CAA  07 2A                  nota A#2 por 7 quadros
+  42CAC  FB FF                  volume_relativo -1
+  42CAE  0E 45                  nota F4 por 14 quadros
+  42CB0  FB 01                  volume_relativo 1
+  42CB2  07 2A                  nota A#2 por 7 quadros
+  42CB4  FB FF                  volume_relativo -1
+  42CB6  0E 45                  nota F4 por 14 quadros
+  42CB8  FB 01                  volume_relativo 1
+  42CBA  0E 33                  nota D#3 por 14 quadros
+  42CBC  FB FF                  volume_relativo -1
+  42CBE  0E 41                  nota C#4 por 14 quadros
+  42CC0  FB 01                  volume_relativo 1
+  42CC2  07 33                  nota D#3 por 7 quadros
+  42CC4  FB FF                  volume_relativo -1
+  42CC6  0E 41                  nota C#4 por 14 quadros
+  42CC8  FB 01                  volume_relativo 1
+  42CCA  07 33                  nota D#3 por 7 quadros
+  42CCC  FB FF                  volume_relativo -1
+  42CCE  0E 43                  nota D#4 por 14 quadros
+  42CD0  FB 01                  volume_relativo 1
+  42CD2  07 35                  nota F3 por 7 quadros
+  42CD4  FB FF                  volume_relativo -1
+  42CD6  0E 43                  nota D#4 por 14 quadros
+  42CD8  FB 01                  volume_relativo 1
+  42CDA  07 35                  nota F3 por 7 quadros
+  42CDC  FB FF                  volume_relativo -1
+  42CDE  07 43                  nota D#4 por 7 quadros
+  42CE0  FB 01                  volume_relativo 1
+  42CE2  07 35                  nota F3 por 7 quadros
+  42CE4  FB FF                  volume_relativo -1
+  42CE6  F6 04 04 53 00         repete_fim 4 vezes
+  42CEB  F5 06 00               repete_inicio
+  42CEE  EF                     pausa de 111 quadros
+  42CEF  81                     pausa de 1 quadros
+  42CF0  F6 08 08 05 00         repete_fim 8 vezes
+  42CF5  00                     fim
+
+===== FM2  inicio 0x42CF6  volta 0x42CF6  5376 quadros  272 notas
+         -------- a musica volta para ca
+  42CF6  F0 00                  instrumento 0
+  42CF8  F1 0D                  volume 13
+  42CFA  FC 05 04 00            lfo_do_chip 5 4 0
+  42CFE  F3 05                  quantizacao 5
+  42D00  FF F3 01               reverberacao 243 1
+  42D03  F5 28 00               repete_inicio
+  42D06  F8 01                  panorama 1
+  42D08  15 41                  nota C#4 por 21 quadros
+  42D0A  F8 02                  panorama 2
+  42D0C  15 41                  nota C#4 por 21 quadros
+  42D0E  F8 03                  panorama 3
+  42D10  1C 38                  nota G#3 por 28 quadros
+  42D12  0E 38                  nota G#3 por 14 quadros
+  42D14  0E 38                  nota G#3 por 14 quadros
+  42D16  0E 38                  nota G#3 por 14 quadros
+  42D18  F8 02                  panorama 2
+  42D1A  15 3B                  nota B3 por 21 quadros
+  42D1C  F8 01                  panorama 1
+  42D1E  15 3B                  nota B3 por 21 quadros
+  42D20  F8 03                  panorama 3
+  42D22  15 4A                  nota A#4 por 21 quadros
+  42D24  15 4A                  nota A#4 por 21 quadros
+  42D26  0E 4A                  nota A#4 por 14 quadros
+  42D28  0E 4A                  nota A#4 por 14 quadros
+  42D2A  F6 08 08 27 00         repete_fim 8 vezes
+  42D2F  F5 1C 00               repete_inicio
+  42D32  15 41                  nota C#4 por 21 quadros
+  42D34  15 41                  nota C#4 por 21 quadros
+  42D36  1C 38                  nota G#3 por 28 quadros
+  42D38  0E 38                  nota G#3 por 14 quadros
+  42D3A  0E 38                  nota G#3 por 14 quadros
+  42D3C  0E 38                  nota G#3 por 14 quadros
+  42D3E  15 3B                  nota B3 por 21 quadros
+  42D40  15 3B                  nota B3 por 21 quadros
+  42D42  15 4A                  nota A#4 por 21 quadros
+  42D44  15 4A                  nota A#4 por 21 quadros
+  42D46  0E 4A                  nota A#4 por 14 quadros
+  42D48  0E 4A                  nota A#4 por 14 quadros
+  42D4A  F6 08 08 1B 00         repete_fim 8 vezes
+  42D4F  F0 01                  instrumento 1
+  42D51  F1 0F                  volume 15
+  42D53  F3 00                  quantizacao 0
+  42D55  FC 00 00 00            lfo_do_chip 0 0 0
+  42D59  F2 02 00 00            desafinacao 2 0
+  42D5D  F5 54 00               repete_inicio
+  42D60  FB 01                  volume_relativo 1
+  42D62  0E 1A                  nota A#1 por 14 quadros
+  42D64  FB FF                  volume_relativo -1
+  42D66  0E 41                  nota C#4 por 14 quadros
+  42D68  FB 01                  volume_relativo 1
+  42D6A  07 1A                  nota A#1 por 7 quadros
+  42D6C  FB FF                  volume_relativo -1
+  42D6E  15 41                  nota C#4 por 21 quadros
+  42D70  0E 41                  nota C#4 por 14 quadros
+  42D72  FB 01                  volume_relativo 1
+  42D74  07 1A                  nota A#1 por 7 quadros
+  42D76  FB FF                  volume_relativo -1
+  42D78  0E 41                  nota C#4 por 14 quadros
+  42D7A  FB 01                  volume_relativo 1
+  42D7C  07 1A                  nota A#1 por 7 quadros
+  42D7E  FB FF                  volume_relativo -1
+  42D80  0E 41                  nota C#4 por 14 quadros
+  42D82  FB 01                  volume_relativo 1
+  42D84  0E 23                  nota D#2 por 14 quadros
+  42D86  FB FF                  volume_relativo -1
+  42D88  0E 3A                  nota A#3 por 14 quadros
+  42D8A  FB 01                  volume_relativo 1
+  42D8C  07 23                  nota D#2 por 7 quadros
+  42D8E  FB FF                  volume_relativo -1
+  42D90  0E 3A                  nota A#3 por 14 quadros
+  42D92  FB 01                  volume_relativo 1
+  42D94  07 23                  nota D#2 por 7 quadros
+  42D96  FB FF                  volume_relativo -1
+  42D98  0E 40                  nota C4 por 14 quadros
+  42D9A  FB 01                  volume_relativo 1
+  42D9C  07 25                  nota F2 por 7 quadros
+  42D9E  FB FF                  volume_relativo -1
+  42DA0  0E 40                  nota C4 por 14 quadros
+  42DA2  FB 01                  volume_relativo 1
+  42DA4  07 25                  nota F2 por 7 quadros
+  42DA6  FB FF                  volume_relativo -1
+  42DA8  07 40                  nota C4 por 7 quadros
+  42DAA  FB 01                  volume_relativo 1
+  42DAC  07 25                  nota F2 por 7 quadros
+  42DAE  FB FF                  volume_relativo -1
+  42DB0  F6 04 04 53 00         repete_fim 4 vezes
+  42DB5  F5 06 00               repete_inicio
+  42DB8  EF                     pausa de 111 quadros
+  42DB9  81                     pausa de 1 quadros
+  42DBA  F6 08 08 05 00         repete_fim 8 vezes
+  42DBF  00                     fim
+
+===== FM3  inicio 0x42DC0  volta 0x42DC0  5376 quadros  468 notas
+         -------- a musica volta para ca
+  42DC0  F5 06 00               repete_inicio
+  42DC3  EF                     pausa de 111 quadros
+  42DC4  81                     pausa de 1 quadros
+  42DC5  F6 08 08 05 00         repete_fim 8 vezes
+  42DCA  F5 38 00               repete_inicio
+  42DCD  F0 02                  instrumento 2
+  42DCF  F1 0F                  volume 15
+  42DD1  F2 0E 01 00            desafinacao 270 0
+  42DD5  07 70                  nota C7 por 7 quadros
+  42DD7  07 70                  nota C7 por 7 quadros
+  42DD9  F0 03                  instrumento 3
+  42DDB  F1 0F                  volume 15
+  42DDD  F2 0E 01 00            desafinacao 270 0
+  42DE1  0E 70                  nota C7 por 14 quadros
+  42DE3  F0 04                  instrumento 4
+  42DE5  F1 13                  volume 19
+  42DE7  F2 00 00 00            desafinacao 0 0
+  42DEB  07 40                  nota C4 por 7 quadros
+  42DED  F0 02                  instrumento 2
+  42DEF  F1 0F                  volume 15
+  42DF1  F2 0E 01 00            desafinacao 270 0
+  42DF5  07 70                  nota C7 por 7 quadros
+  42DF7  F0 03                  instrumento 3
+  42DF9  F1 0F                  volume 15
+  42DFB  F2 0E 01 00            desafinacao 270 0
+  42DFF  0E 70                  nota C7 por 14 quadros
+  42E01  F6 0E 0E 37 00         repete_fim 14 vezes
+  42E06  EF                     pausa de 111 quadros
+  42E07  81                     pausa de 1 quadros
+  42E08  F5 38 00               repete_inicio
+  42E0B  F0 02                  instrumento 2
+  42E0D  F1 0F                  volume 15
+  42E0F  F2 0E 01 00            desafinacao 270 0
+  42E13  07 70                  nota C7 por 7 quadros
+  42E15  07 70                  nota C7 por 7 quadros
+  42E17  F0 03                  instrumento 3
+  42E19  F1 0F                  volume 15
+  42E1B  F2 0E 01 00            desafinacao 270 0
+  42E1F  0E 70                  nota C7 por 14 quadros
+  42E21  F0 04                  instrumento 4
+  42E23  F1 13                  volume 19
+  42E25  F2 00 00 00            desafinacao 0 0
+  42E29  07 40                  nota C4 por 7 quadros
+  42E2B  F0 02                  instrumento 2
+  42E2D  F1 0F                  volume 15
+  42E2F  F2 0E 01 00            desafinacao 270 0
+  42E33  07 70                  nota C7 por 7 quadros
+  42E35  F0 03                  instrumento 3
+  42E37  F1 0F                  volume 15
+  42E39  F2 0E 01 00            desafinacao 270 0
+  42E3D  0E 70                  nota C7 por 14 quadros
+  42E3F  F6 1F 20 37 00         repete_fim 32 vezes
+  42E44  F5 38 00               repete_inicio
+  42E47  F0 02                  instrumento 2
+  42E49  F1 0F                  volume 15
+  42E4B  F2 0E 01 00            desafinacao 270 0
+  42E4F  07 70                  nota C7 por 7 quadros
+  42E51  07 70                  nota C7 por 7 quadros
+  42E53  F0 03                  instrumento 3
+  42E55  F1 0F                  volume 15
+  42E57  F2 0E 01 00            desafinacao 270 0
+  42E5B  0E 70                  nota C7 por 14 quadros
+  42E5D  F0 04                  instrumento 4
+  42E5F  F1 13                  volume 19
+  42E61  F2 00 00 00            desafinacao 0 0
+  42E65  07 40                  nota C4 por 7 quadros
+  42E67  F0 02                  instrumento 2
+  42E69  F1 0F                  volume 15
+  42E6B  F2 0E 01 00            desafinacao 270 0
+  42E6F  07 70                  nota C7 por 7 quadros
+  42E71  F0 03                  instrumento 3
+  42E73  F1 0F                  volume 15
+  42E75  F2 0E 01 00            desafinacao 270 0
+  42E79  0E 70                  nota C7 por 14 quadros
+  42E7B  F6 20 20 37 00         repete_fim 32 vezes
+  42E80  00                     fim
+
+===== PSG1  inicio 0x42E81  volta 0x42E81  5376 quadros  320 notas
+         -------- a musica volta para ca
+  42E81  F0 00                  envelope 0
+  42E83  F7 08                  modo_ruido 8
+  42E85  F2 F6 FF 00            desafinacao -10 0
+  42E89  F1 08                  volume 8
+  42E8B  F4 00 01 01 F6 FF 04   vibrato 0 1 1 -10 4
+  42E92  F3 05                  quantizacao 5
+  42E94  FF F3 01               reverberacao 243 1
+  42E97  F5 1C 00               repete_inicio
+  42E9A  15 3A                  nota A#3 por 21 quadros
+  42E9C  15 3A                  nota A#3 por 21 quadros
+  42E9E  1C 35                  nota F3 por 28 quadros
+  42EA0  0E 35                  nota F3 por 14 quadros
+  42EA2  0E 35                  nota F3 por 14 quadros
+  42EA4  0E 35                  nota F3 por 14 quadros
+  42EA6  15 38                  nota G#3 por 21 quadros
+  42EA8  15 37                  nota G3 por 21 quadros
+  42EAA  15 43                  nota D#4 por 21 quadros
+  42EAC  15 43                  nota D#4 por 21 quadros
+  42EAE  0E 42                  nota D4 por 14 quadros
+  42EB0  0E 43                  nota D#4 por 14 quadros
+  42EB2  F6 08 08 1B 00         repete_fim 8 vezes
+  42EB7  F5 1C 00               repete_inicio
+  42EBA  15 3A                  nota A#3 por 21 quadros
+  42EBC  15 3A                  nota A#3 por 21 quadros
+  42EBE  1C 35                  nota F3 por 28 quadros
+  42EC0  0E 35                  nota F3 por 14 quadros
+  42EC2  0E 35                  nota F3 por 14 quadros
+  42EC4  0E 35                  nota F3 por 14 quadros
+  42EC6  15 38                  nota G#3 por 21 quadros
+  42EC8  15 37                  nota G3 por 21 quadros
+  42ECA  15 43                  nota D#4 por 21 quadros
+  42ECC  15 43                  nota D#4 por 21 quadros
+  42ECE  0E 42                  nota D4 por 14 quadros
+  42ED0  0E 43                  nota D#4 por 14 quadros
+  42ED2  F6 08 08 1B 00         repete_fim 8 vezes
+  42ED7  F4 01                  vibrato 1
+  42ED9  F0 00                  envelope 0
+  42EDB  F7 08                  modo_ruido 8
+  42EDD  F1 0A                  volume 10
+  42EDF  F2 F6 FF 00            desafinacao -10 0
+  42EE3  F3 02                  quantizacao 2
+  42EE5  F5 56 00               repete_inicio
+  42EE8  F5 38 00               repete_inicio
+  42EEB  F5 1F 00               repete_inicio
+  42EEE  07 38                  nota G#3 por 7 quadros
+  42EF0  07 3A                  nota A#3 por 7 quadros
+  42EF2  FB FC                  volume_relativo -4
+  42EF4  07 38                  nota G#3 por 7 quadros
+  42EF6  FB 04                  volume_relativo 4
+  42EF8  FE 11 00               sai_na_ultima
+  42EFB  07 38                  nota G#3 por 7 quadros
+  42EFD  FB FC                  volume_relativo -4
+  42EFF  07 3A                  nota A#3 por 7 quadros
+  42F01  FB 04                  volume_relativo 4
+  42F03  07 3A                  nota A#3 por 7 quadros
+  42F05  07 38                  nota G#3 por 7 quadros
+  42F07  07 3A                  nota A#3 por 7 quadros
+  42F09  F6 04 04 1E 00         repete_fim 4 vezes
+  42F0E  FE 11 00               sai_na_ultima
+  42F11  07 35                  nota F3 por 7 quadros
+  42F13  FB FC                  volume_relativo -4
+  42F15  07 3A                  nota A#3 por 7 quadros
+  42F17  FB 04                  volume_relativo 4
+  42F19  07 35                  nota F3 por 7 quadros
+  42F1B  07 33                  nota D#3 por 7 quadros
+  42F1D  07 35                  nota F3 por 7 quadros
+  42F1F  F6 02 02 37 00         repete_fim 2 vezes
+  42F24  07 43                  nota D#4 por 7 quadros
+  42F26  FB FC                  volume_relativo -4
+  42F28  07 35                  nota F3 por 7 quadros
+  42F2A  FB 04                  volume_relativo 4
+  42F2C  07 45                  nota F4 por 7 quadros
+  42F2E  FB FC                  volume_relativo -4
+  42F30  07 43                  nota D#4 por 7 quadros
+  42F32  FB 04                  volume_relativo 4
+  42F34  FB FC                  volume_relativo -4
+  42F36  07 45                  nota F4 por 7 quadros
+  42F38  FB 04                  volume_relativo 4
+  42F3A  F6 02 02 55 00         repete_fim 2 vezes
+  42F3F  FF F5 00               reverberacao_liga 245 0
+  42F42  F5 06 00               repete_inicio
+  42F45  EF                     pausa de 111 quadros
+  42F46  81                     pausa de 1 quadros
+  42F47  F6 08 08 05 00         repete_fim 8 vezes
+  42F4C  00                     fim
+
+===== PSG2  inicio 0x42F4D  volta 0x42F4D  5376 quadros  428 notas
+         -------- a musica volta para ca
+  42F4D  F5 06 00               repete_inicio
+  42F50  EF                     pausa de 111 quadros
+  42F51  81                     pausa de 1 quadros
+  42F52  F6 04 04 05 00         repete_fim 4 vezes
+  42F57  F0 00                  envelope 0
+  42F59  F7 08                  modo_ruido 8
+  42F5B  F4 00 01 01 48 03 FA   vibrato 0 1 1 840 250
+  42F62  F1 0B                  volume 11
+  42F64  F5 08 00               repete_inicio
+  42F67  1C 6A                  nota A#6 por 28 quadros
+  42F69  FB FE                  volume_relativo -2
+  42F6B  F6 04 04 07 00         repete_fim 4 vezes
+  42F70  EF                     pausa de 111 quadros
+  42F71  EF                     pausa de 111 quadros
+  42F72  EF                     pausa de 111 quadros
+  42F73  83                     pausa de 3 quadros
+  42F74  F4 00 01 01 D0 07 FA   vibrato 0 1 1 2000 250
+  42F7B  F0 00                  envelope 0
+  42F7D  F7 08                  modo_ruido 8
+  42F7F  F2 EC FF 00            desafinacao -20 0
+  42F83  F1 0A                  volume 10
+  42F85  F5 1C 00               repete_inicio
+  42F88  F5 08 00               repete_inicio
+  42F8B  07 6A                  nota A#6 por 7 quadros
+  42F8D  FB FF                  volume_relativo -1
+  42F8F  F6 08 08 07 00         repete_fim 8 vezes
+  42F94  F5 08 00               repete_inicio
+  42F97  07 6A                  nota A#6 por 7 quadros
+  42F99  FB 01                  volume_relativo 1
+  42F9B  F6 08 08 07 00         repete_fim 8 vezes
+  42FA0  F6 07 07 1B 00         repete_fim 7 vezes
+  42FA5  F5 0C 00               repete_inicio
+  42FA8  07 6A                  nota A#6 por 7 quadros
+  42FAA  F2 38 FF 2B            desafinacao -200 43
+  42FAE  FB FF                  volume_relativo -1
+  42FB0  F6 06 06 0B 00         repete_fim 6 vezes
+  42FB5  F5 0C 00               repete_inicio
+  42FB8  07 6A                  nota A#6 por 7 quadros
+  42FBA  F2 38 FF 2B            desafinacao -200 43
+  42FBE  FB 01                  volume_relativo 1
+  42FC0  F6 0A 0A 0B 00         repete_fim 10 vezes
+  42FC5  F2 EC FF 00            desafinacao -20 0
+  42FC9  F3 04                  quantizacao 4
+  42FCB  F1 0B                  volume 11
+  42FCD  F4 01                  vibrato 1
+  42FCF  F5 63 00               repete_inicio
+  42FD2  F5 3B 00               repete_inicio
+  42FD5  07 38                  nota G#3 por 7 quadros
+  42FD7  07 3A                  nota A#3 por 7 quadros
+  42FD9  FB FC                  volume_relativo -4
+  42FDB  07 38                  nota G#3 por 7 quadros
+  42FDD  FB 04                  volume_relativo 4
+  42FDF  07 3A                  nota A#3 por 7 quadros
+  42FE1  07 3A                  nota A#3 por 7 quadros
+  42FE3  FB FC                  volume_relativo -4
+  42FE5  07 3A                  nota A#3 por 7 quadros
+  42FE7  FB 04                  volume_relativo 4
+  42FE9  FE 23 00               sai_na_ultima
+  42FEC  07 35                  nota F3 por 7 quadros
+  42FEE  07 35                  nota F3 por 7 quadros
+  42FF0  FB FC                  volume_relativo -4
+  42FF2  07 35                  nota F3 por 7 quadros
+  42FF4  FB 04                  volume_relativo 4
+  42FF6  07 38                  nota G#3 por 7 quadros
+  42FF8  07 38                  nota G#3 por 7 quadros
+  42FFA  FB FC                  volume_relativo -4
+  42FFC  07 38                  nota G#3 por 7 quadros
+  42FFE  FB 04                  volume_relativo 4
+  43000  07 33                  nota D#3 por 7 quadros
+  43002  FB FC                  volume_relativo -4
+  43004  07 38                  nota G#3 por 7 quadros
+  43006  FB 04                  volume_relativo 4
+  43008  07 35                  nota F3 por 7 quadros
+  4300A  07 33                  nota D#3 por 7 quadros
+  4300C  F6 02 02 3A 00         repete_fim 2 vezes
+  43011  07 3A                  nota A#3 por 7 quadros
+  43013  07 3A                  nota A#3 por 7 quadros
+  43015  FB FC                  volume_relativo -4
+  43017  07 3A                  nota A#3 por 7 quadros
+  43019  FB 04                  volume_relativo 4
+  4301B  07 3A                  nota A#3 por 7 quadros
+  4301D  07 38                  nota G#3 por 7 quadros
+  4301F  FB FC                  volume_relativo -4
+  43021  07 3A                  nota A#3 por 7 quadros
+  43023  FB 04                  volume_relativo 4
+  43025  07 3A                  nota A#3 por 7 quadros
+  43027  FB FC                  volume_relativo -4
+  43029  07 38                  nota G#3 por 7 quadros
+  4302B  FB 04                  volume_relativo 4
+  4302D  07 38                  nota G#3 por 7 quadros
+  4302F  07 3A                  nota A#3 por 7 quadros
+  43031  F6 08 08 62 00         repete_fim 8 vezes
+  43036  F0 04                  envelope 4
+  43038  F7 08                  modo_ruido 8
+  4303A  F4 00 10 01 19 00 04   vibrato 0 16 1 25 4
+  43041  F1 0D                  volume 13
+  43043  F3 01                  quantizacao 1
+  43045  F5 1C 00               repete_inicio
+  43048  8E                     pausa de 14 quadros
+  43049  0E 2A                  nota A#2 por 14 quadros
+  4304B  87                     pausa de 7 quadros
+  4304C  15 2A                  nota A#2 por 21 quadros
+  4304E  15 28                  nota G#2 por 21 quadros
+  43050  15 2A                  nota A#2 por 21 quadros
+  43052  0E 2A                  nota A#2 por 14 quadros
+  43054  8E                     pausa de 14 quadros
+  43055  0E 26                  nota F#2 por 14 quadros
+  43057  87                     pausa de 7 quadros
+  43058  15 26                  nota F#2 por 21 quadros
+  4305A  15 28                  nota G#2 por 21 quadros
+  4305C  15 28                  nota G#2 por 21 quadros
+  4305E  0E 28                  nota G#2 por 14 quadros
+  43060  F6 04 04 1B 00         repete_fim 4 vezes
+  43065  F5 06 00               repete_inicio
+  43068  EF                     pausa de 111 quadros
+  43069  81                     pausa de 1 quadros
+  4306A  F6 08 08 05 00         repete_fim 8 vezes
+  4306F  00                     fim
+
+===== PSG3  inicio 0x43070  volta 0x43070  5376 quadros  400 notas
+         -------- a musica volta para ca
+  43070  F5 06 00               repete_inicio
+  43073  EF                     pausa de 111 quadros
+  43074  81                     pausa de 1 quadros
+  43075  F6 04 04 05 00         repete_fim 4 vezes
+  4307A  F0 00                  envelope 0
+  4307C  F7 08                  modo_ruido 8
+  4307E  F4 00 01 01 48 03 FA   vibrato 0 1 1 840 250
+  43085  F1 09                  volume 9
+  43087  8E                     pausa de 14 quadros
+  43088  F5 08 00               repete_inicio
+  4308B  1C 6A                  nota A#6 por 28 quadros
+  4308D  FB FE                  volume_relativo -2
+  4308F  F6 03 03 07 00         repete_fim 3 vezes
+  43094  EF                     pausa de 111 quadros
+  43095  EF                     pausa de 111 quadros
+  43096  EF                     pausa de 111 quadros
+  43097  91                     pausa de 17 quadros
+  43098  F0 00                  envelope 0
+  4309A  F7 08                  modo_ruido 8
+  4309C  F2 EC FF 00            desafinacao -20 0
+  430A0  F4 00 0C 01 F4 01 C8   vibrato 0 12 1 500 200
+  430A7  F5 14 00               repete_inicio
+  430AA  F1 0A                  volume 10
+  430AC  F5 08 00               repete_inicio
+  430AF  15 3A                  nota A#3 por 21 quadros
+  430B1  FB FE                  volume_relativo -2
+  430B3  F6 04 04 07 00         repete_fim 4 vezes
+  430B8  EF                     pausa de 111 quadros
+  430B9  9D                     pausa de 29 quadros
+  430BA  F6 04 04 13 00         repete_fim 4 vezes
+  430BF  95                     pausa de 21 quadros
+  430C0  F1 0A                  volume 10
+  430C2  F4 01                  vibrato 1
+  430C4  F5 66 00               repete_inicio
+  430C7  F5 3B 00               repete_inicio
+  430CA  07 48                  nota G#4 por 7 quadros
+  430CC  07 4A                  nota A#4 por 7 quadros
+  430CE  FB FC                  volume_relativo -4
+  430D0  07 48                  nota G#4 por 7 quadros
+  430D2  FB 04                  volume_relativo 4
+  430D4  07 4A                  nota A#4 por 7 quadros
+  430D6  07 4A                  nota A#4 por 7 quadros
+  430D8  FB FC                  volume_relativo -4
+  430DA  07 4A                  nota A#4 por 7 quadros
+  430DC  FB 04                  volume_relativo 4
+  430DE  FE 23 00               sai_na_ultima
+  430E1  07 45                  nota F4 por 7 quadros
+  430E3  07 45                  nota F4 por 7 quadros
+  430E5  FB FC                  volume_relativo -4
+  430E7  07 45                  nota F4 por 7 quadros
+  430E9  FB 04                  volume_relativo 4
+  430EB  07 48                  nota G#4 por 7 quadros
+  430ED  07 48                  nota G#4 por 7 quadros
+  430EF  FB FC                  volume_relativo -4
+  430F1  07 48                  nota G#4 por 7 quadros
+  430F3  FB 04                  volume_relativo 4
+  430F5  07 43                  nota D#4 por 7 quadros
+  430F7  FB FC                  volume_relativo -4
+  430F9  07 48                  nota G#4 por 7 quadros
+  430FB  FB 04                  volume_relativo 4
+  430FD  07 45                  nota F4 por 7 quadros
+  430FF  07 43                  nota D#4 por 7 quadros
+  43101  F6 02 02 3A 00         repete_fim 2 vezes
+  43106  07 4A                  nota A#4 por 7 quadros
+  43108  07 4A                  nota A#4 por 7 quadros
+  4310A  FB FC                  volume_relativo -4
+  4310C  07 4A                  nota A#4 por 7 quadros
+  4310E  FB 04                  volume_relativo 4
+  43110  07 4A                  nota A#4 por 7 quadros
+  43112  07 48                  nota G#4 por 7 quadros
+  43114  FB FC                  volume_relativo -4
+  43116  07 4A                  nota A#4 por 7 quadros
+  43118  FB 04                  volume_relativo 4
+  4311A  07 4A                  nota A#4 por 7 quadros
+  4311C  FE 0D 00               sai_na_ultima
+  4311F  FB FC                  volume_relativo -4
+  43121  07 48                  nota G#4 por 7 quadros
+  43123  FB 04                  volume_relativo 4
+  43125  07 48                  nota G#4 por 7 quadros
+  43127  07 4A                  nota A#4 por 7 quadros
+  43129  F6 08 08 65 00         repete_fim 8 vezes
+  4312E  F4 01                  vibrato 1
+  43130  F0 00                  envelope 0
+  43132  F7 08                  modo_ruido 8
+  43134  F1 0A                  volume 10
+  43136  F2 F0 FF 00            desafinacao -16 0
+  4313A  F3 02                  quantizacao 2
+  4313C  F5 56 00               repete_inicio
+  4313F  F5 38 00               repete_inicio
+  43142  F5 1F 00               repete_inicio
+  43145  07 48                  nota G#4 por 7 quadros
+  43147  07 4A                  nota A#4 por 7 quadros
+  43149  FB FC                  volume_relativo -4
+  4314B  07 48                  nota G#4 por 7 quadros
+  4314D  FB 04                  volume_relativo 4
+  4314F  FE 11 00               sai_na_ultima
+  43152  07 48                  nota G#4 por 7 quadros
+  43154  FB FC                  volume_relativo -4
+  43156  07 4A                  nota A#4 por 7 quadros
+  43158  FB 04                  volume_relativo 4
+  4315A  07 4A                  nota A#4 por 7 quadros
+  4315C  07 48                  nota G#4 por 7 quadros
+  4315E  07 4A                  nota A#4 por 7 quadros
+  43160  F6 04 04 1E 00         repete_fim 4 vezes
+  43165  FE 11 00               sai_na_ultima
+  43168  07 45                  nota F4 por 7 quadros
+  4316A  FB FC                  volume_relativo -4
+  4316C  07 4A                  nota A#4 por 7 quadros
+  4316E  FB 04                  volume_relativo 4
+  43170  07 45                  nota F4 por 7 quadros
+  43172  07 43                  nota D#4 por 7 quadros
+  43174  07 45                  nota F4 por 7 quadros
+  43176  F6 02 02 37 00         repete_fim 2 vezes
+  4317B  07 53                  nota D#5 por 7 quadros
+  4317D  FB FC                  volume_relativo -4
+  4317F  07 45                  nota F4 por 7 quadros
+  43181  FB 04                  volume_relativo 4
+  43183  07 55                  nota F5 por 7 quadros
+  43185  FB FC                  volume_relativo -4
+  43187  07 53                  nota D#5 por 7 quadros
+  43189  FB 04                  volume_relativo 4
+  4318B  FB FC                  volume_relativo -4
+  4318D  07 55                  nota F5 por 7 quadros
+  4318F  FB 04                  volume_relativo 4
+  43191  F6 02 02 55 00         repete_fim 2 vezes
+  43196  F5 06 00               repete_inicio
+  43199  EF                     pausa de 111 quadros
+  4319A  81                     pausa de 1 quadros
+  4319B  F6 08 08 05 00         repete_fim 8 vezes
+  431A0  00                     fim
+
+===== FM4  inicio 0x431A2  volta 0x431A2  5376 quadros  399 notas
+         -------- a musica volta para ca
+  431A2  F5 06 00               repete_inicio
+  431A5  EF                     pausa de 111 quadros
+  431A6  81                     pausa de 1 quadros
+  431A7  F6 04 04 05 00         repete_fim 4 vezes
+  431AC  F0 05                  instrumento 5
+  431AE  F1 0F                  volume 15
+  431B0  F5 1B 00               repete_inicio
+  431B3  F8 02                  panorama 2
+  431B5  0E 1A                  nota A#1 por 14 quadros
+  431B7  FD                     ligadura
+  431B8  F8 03                  panorama 3
+  431BA  0E 1A                  nota A#1 por 14 quadros
+  431BC  FD                     ligadura
+  431BD  F8 01                  panorama 1
+  431BF  0E 1A                  nota A#1 por 14 quadros
+  431C1  FD                     ligadura
+  431C2  F8 03                  panorama 3
+  431C4  FE 06 00               sai_na_ultima
+  431C7  0E 1A                  nota A#1 por 14 quadros
+  431C9  FD                     ligadura
+  431CA  F6 01 08 1A 00         repete_fim 8 vezes
+  431CF  0E 1A                  nota A#1 por 14 quadros
+  431D1  F0 06                  instrumento 6
+  431D3  F2 04 00 00            desafinacao 4 0
+  431D7  F4 00 0C 01 BA FF C8   vibrato 0 12 1 -70 200
+  431DE  F5 14 00               repete_inicio
+  431E1  F1 0E                  volume 14
+  431E3  F5 08 00               repete_inicio
+  431E6  15 5A                  nota A#5 por 21 quadros
+  431E8  FB FD                  volume_relativo -3
+  431EA  F6 04 04 07 00         repete_fim 4 vezes
+  431EF  EF                     pausa de 111 quadros
+  431F0  9D                     pausa de 29 quadros
+  431F1  F6 04 04 13 00         repete_fim 4 vezes
+  431F6  F3 03                  quantizacao 3
+  431F8  F1 0F                  volume 15
+  431FA  F0 07                  instrumento 7
+  431FC  F2 00 00 00            desafinacao 0 0
+  43200  F5 63 00               repete_inicio
+  43203  F5 3B 00               repete_inicio
+  43206  07 38                  nota G#3 por 7 quadros
+  43208  07 3A                  nota A#3 por 7 quadros
+  4320A  FB FC                  volume_relativo -4
+  4320C  07 38                  nota G#3 por 7 quadros
+  4320E  FB 04                  volume_relativo 4
+  43210  07 3A                  nota A#3 por 7 quadros
+  43212  07 3A                  nota A#3 por 7 quadros
+  43214  FB FC                  volume_relativo -4
+  43216  07 3A                  nota A#3 por 7 quadros
+  43218  FB 04                  volume_relativo 4
+  4321A  FE 23 00               sai_na_ultima
+  4321D  07 35                  nota F3 por 7 quadros
+  4321F  07 35                  nota F3 por 7 quadros
+  43221  FB FC                  volume_relativo -4
+  43223  07 35                  nota F3 por 7 quadros
+  43225  FB 04                  volume_relativo 4
+  43227  07 38                  nota G#3 por 7 quadros
+  43229  07 38                  nota G#3 por 7 quadros
+  4322B  FB FC                  volume_relativo -4
+  4322D  07 38                  nota G#3 por 7 quadros
+  4322F  FB 04                  volume_relativo 4
+  43231  07 33                  nota D#3 por 7 quadros
+  43233  FB FC                  volume_relativo -4
+  43235  07 38                  nota G#3 por 7 quadros
+  43237  FB 04                  volume_relativo 4
+  43239  07 35                  nota F3 por 7 quadros
+  4323B  07 33                  nota D#3 por 7 quadros
+  4323D  F6 02 02 3A 00         repete_fim 2 vezes
+  43242  07 3A                  nota A#3 por 7 quadros
+  43244  07 3A                  nota A#3 por 7 quadros
+  43246  FB FC                  volume_relativo -4
+  43248  07 3A                  nota A#3 por 7 quadros
+  4324A  FB 04                  volume_relativo 4
+  4324C  07 3A                  nota A#3 por 7 quadros
+  4324E  07 38                  nota G#3 por 7 quadros
+  43250  FB FC                  volume_relativo -4
+  43252  07 3A                  nota A#3 por 7 quadros
+  43254  FB 04                  volume_relativo 4
+  43256  07 3A                  nota A#3 por 7 quadros
+  43258  FB FC                  volume_relativo -4
+  4325A  07 38                  nota G#3 por 7 quadros
+  4325C  FB 04                  volume_relativo 4
+  4325E  07 38                  nota G#3 por 7 quadros
+  43260  07 3A                  nota A#3 por 7 quadros
+  43262  F6 08 08 62 00         repete_fim 8 vezes
+  43267  F4 01                  vibrato 1
+  43269  FC 04 03 00            lfo_do_chip 4 3 0
+  4326D  F0 08                  instrumento 8
+  4326F  F1 12                  volume 18
+  43271  F3 05                  quantizacao 5
+  43273  F5 70 00               repete_inicio
+  43276  F5 42 00               repete_inicio
+  43279  F5 29 00               repete_inicio
+  4327C  07 58                  nota G#5 por 7 quadros
+  4327E  07 5A                  nota A#5 por 7 quadros
+  43280  FB FC                  volume_relativo -4
+  43282  07 58                  nota G#5 por 7 quadros
+  43284  FB 04                  volume_relativo 4
+  43286  FE 1B 00               sai_na_ultima
+  43289  F8 03                  panorama 3
+  4328B  07 58                  nota G#5 por 7 quadros
+  4328D  F8 02                  panorama 2
+  4328F  FB FC                  volume_relativo -4
+  43291  07 5A                  nota A#5 por 7 quadros
+  43293  FB 04                  volume_relativo 4
+  43295  F8 03                  panorama 3
+  43297  07 5A                  nota A#5 por 7 quadros
+  43299  F8 01                  panorama 1
+  4329B  07 58                  nota G#5 por 7 quadros
+  4329D  F8 03                  panorama 3
+  4329F  07 5A                  nota A#5 por 7 quadros
+  432A1  F6 04 04 28 00         repete_fim 4 vezes
+  432A6  FE 11 00               sai_na_ultima
+  432A9  07 55                  nota F5 por 7 quadros
+  432AB  FB FC                  volume_relativo -4
+  432AD  07 5A                  nota A#5 por 7 quadros
+  432AF  FB 04                  volume_relativo 4
+  432B1  07 55                  nota F5 por 7 quadros
+  432B3  07 53                  nota D#5 por 7 quadros
+  432B5  07 55                  nota F5 por 7 quadros
+  432B7  F6 02 02 41 00         repete_fim 2 vezes
+  432BC  F8 03                  panorama 3
+  432BE  07 63                  nota D#6 por 7 quadros
+  432C0  F8 02                  panorama 2
+  432C2  FB FC                  volume_relativo -4
+  432C4  07 55                  nota F5 por 7 quadros
+  432C6  FB 04                  volume_relativo 4
+  432C8  F8 03                  panorama 3
+  432CA  07 65                  nota F6 por 7 quadros
+  432CC  FD                     ligadura
+  432CD  F4 00 01 01 D1 FF FF   vibrato 0 1 1 -47 255
+  432D4  07 65                  nota F6 por 7 quadros
+  432D6  F4 01                  vibrato 1
+  432D8  F8 01                  panorama 1
+  432DA  FB FC                  volume_relativo -4
+  432DC  F8 03                  panorama 3
+  432DE  07 65                  nota F6 por 7 quadros
+  432E0  FB 04                  volume_relativo 4
+  432E2  F6 02 02 6F 00         repete_fim 2 vezes
+  432E7  F5 06 00               repete_inicio
+  432EA  EF                     pausa de 111 quadros
+  432EB  81                     pausa de 1 quadros
+  432EC  F6 08 08 05 00         repete_fim 8 vezes
+  432F1  00                     fim
+
+===== FM5  inicio 0x432F2  volta 0x432F2  5376 quadros  575 notas
+         -------- a musica volta para ca
+  432F2  F0 09                  instrumento 9
+  432F4  F1 08                  volume 8
+  432F6  F5 1C 00               repete_inicio
+  432F9  15 65                  nota F6 por 21 quadros
+  432FB  15 65                  nota F6 por 21 quadros
+  432FD  1C 60                  nota C6 por 28 quadros
+  432FF  0E 60                  nota C6 por 14 quadros
+  43301  0E 60                  nota C6 por 14 quadros
+  43303  0E 60                  nota C6 por 14 quadros
+  43305  15 63                  nota D#6 por 21 quadros
+  43307  15 63                  nota D#6 por 21 quadros
+  43309  15 6A                  nota A#6 por 21 quadros
+  4330B  15 6A                  nota A#6 por 21 quadros
+  4330D  0E 6A                  nota A#6 por 14 quadros
+  4330F  0E 6A                  nota A#6 por 14 quadros
+  43311  F6 02 02 1B 00         repete_fim 2 vezes
+  43316  F0 0A                  instrumento 10
+  43318  F0 0B                  instrumento 11
+  4331A  F1 12                  volume 18
+  4331C  F5 2F 00               repete_inicio
+  4331F  F3 01                  quantizacao 1
+  43321  07 28                  nota G#2 por 7 quadros
+  43323  0E 2A                  nota A#2 por 14 quadros
+  43325  07 28                  nota G#2 por 7 quadros
+  43327  0E 2A                  nota A#2 por 14 quadros
+  43329  07 28                  nota G#2 por 7 quadros
+  4332B  07 2A                  nota A#2 por 7 quadros
+  4332D  FB FC                  volume_relativo -4
+  4332F  07 28                  nota G#2 por 7 quadros
+  43331  FB 04                  volume_relativo 4
+  43333  07 2A                  nota A#2 por 7 quadros
+  43335  F4 00 01 01 D9 FF FF   vibrato 0 1 1 -39 255
+  4333C  07 2A                  nota A#2 por 7 quadros
+  4333E  F4 01                  vibrato 1
+  43340  07 25                  nota F2 por 7 quadros
+  43342  F3 02                  quantizacao 2
+  43344  0E 2A                  nota A#2 por 14 quadros
+  43346  07 28                  nota G#2 por 7 quadros
+  43348  07 29                  nota A2 por 7 quadros
+  4334A  F6 0B 0B 2E 00         repete_fim 11 vezes
+  4334F  EF                     pausa de 111 quadros
+  43350  81                     pausa de 1 quadros
+  43351  F1 13                  volume 19
+  43353  F5 31 00               repete_inicio
+  43356  F3 01                  quantizacao 1
+  43358  07 28                  nota G#2 por 7 quadros
+  4335A  0E 2A                  nota A#2 por 14 quadros
+  4335C  07 28                  nota G#2 por 7 quadros
+  4335E  0E 2A                  nota A#2 por 14 quadros
+  43360  07 28                  nota G#2 por 7 quadros
+  43362  07 2A                  nota A#2 por 7 quadros
+  43364  FB FC                  volume_relativo -4
+  43366  07 28                  nota G#2 por 7 quadros
+  43368  FB 04                  volume_relativo 4
+  4336A  07 2A                  nota A#2 por 7 quadros
+  4336C  F3 00                  quantizacao 0
+  4336E  F4 00 01 01 D9 FF FF   vibrato 0 1 1 -39 255
+  43375  07 2A                  nota A#2 por 7 quadros
+  43377  F4 01                  vibrato 1
+  43379  07 25                  nota F2 por 7 quadros
+  4337B  F3 02                  quantizacao 2
+  4337D  0E 2A                  nota A#2 por 14 quadros
+  4337F  07 28                  nota G#2 por 7 quadros
+  43381  07 2A                  nota A#2 por 7 quadros
+  43383  F6 10 10 30 00         repete_fim 16 vezes
+  43388  F1 13                  volume 19
+  4338A  F5 49 00               repete_inicio
+  4338D  F3 01                  quantizacao 1
+  4338F  07 28                  nota G#2 por 7 quadros
+  43391  0E 2A                  nota A#2 por 14 quadros
+  43393  07 28                  nota G#2 por 7 quadros
+  43395  0E 2A                  nota A#2 por 14 quadros
+  43397  07 28                  nota G#2 por 7 quadros
+  43399  07 2A                  nota A#2 por 7 quadros
+  4339B  FB FC                  volume_relativo -4
+  4339D  07 28                  nota G#2 por 7 quadros
+  4339F  FB 04                  volume_relativo 4
+  433A1  07 2A                  nota A#2 por 7 quadros
+  433A3  F3 00                  quantizacao 0
+  433A5  F4 00 01 01 D9 FF FF   vibrato 0 1 1 -39 255
+  433AC  07 2A                  nota A#2 por 7 quadros
+  433AE  F4 01                  vibrato 1
+  433B0  07 25                  nota F2 por 7 quadros
+  433B2  F3 02                  quantizacao 2
+  433B4  0E 2A                  nota A#2 por 14 quadros
+  433B6  07 28                  nota G#2 por 7 quadros
+  433B8  07 2A                  nota A#2 por 7 quadros
+  433BA  07 21                  nota C#2 por 7 quadros
+  433BC  0E 23                  nota D#2 por 14 quadros
+  433BE  07 21                  nota C#2 por 7 quadros
+  433C0  0E 23                  nota D#2 por 14 quadros
+  433C2  07 21                  nota C#2 por 7 quadros
+  433C4  07 23                  nota D#2 por 7 quadros
+  433C6  07 23                  nota D#2 por 7 quadros
+  433C8  0E 25                  nota F2 por 14 quadros
+  433CA  07 23                  nota D#2 por 7 quadros
+  433CC  0E 25                  nota F2 por 14 quadros
+  433CE  07 23                  nota D#2 por 7 quadros
+  433D0  07 25                  nota F2 por 7 quadros
+  433D2  F6 08 08 48 00         repete_fim 8 vezes
+  433D7  00                     fim
+
+===== DAC  inicio 0x433D9  volta 0x433E8  6272 quadros  259 notas
+  433D9  FA 26 C6               registro 26 = C6
+  433DC  F5 06 00               repete_inicio
+  433DF  EF                     pausa de 111 quadros
+  433E0  81                     pausa de 1 quadros
+  433E1  F6 08 08 05 00         repete_fim 8 vezes
+  433E6  F1 68                  volume 104
+         -------- a musica volta para ca
+  433E8  F5 18 00               repete_inicio
+  433EB  F0 01                  amostra 1
+  433ED  1C 00                  toca a amostra por 28 quadros
+  433EF  F0 03                  amostra 3
+  433F1  15 00                  toca a amostra por 21 quadros
+  433F3  F0 02                  amostra 2
+  433F5  07 00                  toca a amostra por 7 quadros
+  433F7  F0 01                  amostra 1
+  433F9  1C 00                  toca a amostra por 28 quadros
+  433FB  F0 03                  amostra 3
+  433FD  1C 00                  toca a amostra por 28 quadros
+  433FF  F6 07 07 17 00         repete_fim 7 vezes
+  43404  EF                     pausa de 111 quadros
+  43405  81                     pausa de 1 quadros
+  43406  F5 4A 00               repete_inicio
+  43409  F5 18 00               repete_inicio
+  4340C  F0 01                  amostra 1
+  4340E  1C 00                  toca a amostra por 28 quadros
+  43410  F0 03                  amostra 3
+  43412  15 00                  toca a amostra por 21 quadros
+  43414  F0 02                  amostra 2
+  43416  07 00                  toca a amostra por 7 quadros
+  43418  F0 01                  amostra 1
+  4341A  1C 00                  toca a amostra por 28 quadros
+  4341C  F0 03                  amostra 3
+  4341E  1C 00                  toca a amostra por 28 quadros
+  43420  F6 07 07 17 00         repete_fim 7 vezes
+  43425  F0 03                  amostra 3
+  43427  07 00                  toca a amostra por 7 quadros
+  43429  F0 02                  amostra 2
+  4342B  0E 00                  toca a amostra por 14 quadros
+  4342D  07 00                  toca a amostra por 7 quadros
+  4342F  F0 03                  amostra 3
+  43431  0E 00                  toca a amostra por 14 quadros
+  43433  F0 02                  amostra 2
+  43435  07 00                  toca a amostra por 7 quadros
+  43437  07 00                  toca a amostra por 7 quadros
+  43439  F0 01                  amostra 1
+  4343B  07 00                  toca a amostra por 7 quadros
+  4343D  F0 02                  amostra 2
+  4343F  07 00                  toca a amostra por 7 quadros
+  43441  07 00                  toca a amostra por 7 quadros
+  43443  07 00                  toca a amostra por 7 quadros
+  43445  F0 03                  amostra 3
+  43447  07 00                  toca a amostra por 7 quadros
+  43449  F0 02                  amostra 2
+  4344B  0E 00                  toca a amostra por 14 quadros
+  4344D  07 00                  toca a amostra por 7 quadros
+  4344F  F6 04 04 49 00         repete_fim 4 vezes
+  43454  F0 01                  amostra 1
+  43456  F5 06 00               repete_inicio
+  43459  1C 00                  toca a amostra por 28 quadros
+  4345B  F6 20 20 05 00         repete_fim 32 vezes
+  43460  00                     fim

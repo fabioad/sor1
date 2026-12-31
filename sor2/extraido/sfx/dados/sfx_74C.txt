@@ -1,0 +1,18 @@
+efeito 74C  golpe no vazio (leve)
+cabecalho 0x553DE  prioridade 0  canal PSG4 (ruido)  duracao da sequencia 9 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  55419  F0 00                  envelope 0
+  5541B  F7 08                  modo_ruido 8
+  5541D  F7 01                  modo_ruido 1
+  5541F  F8 00                  frequencia_ruido 0
+  55421  F1 0D                  volume 13
+  55423  F5 08 00               repete_inicio
+  55426  01 50                  nota C5 por 1 quadros
+  55428  FB 01                  volume_relativo 1
+  5542A  F6 02 02 07 00         repete_fim 2 vezes
+  5542F  F5 08 00               repete_inicio
+  55432  01 50                  nota C5 por 1 quadros
+  55434  FB FE                  volume_relativo -2
+  55436  F6 07 07 07 00         repete_fim 7 vezes
+  5543B  00                     fim

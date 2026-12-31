@@ -1,0 +1,62 @@
+instrumento 0  (0x50A52)  algoritmo 4  realimentacao 0
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31 22 15  9  2  50  0   3  7  1
+  2   31 21 15  9  2  37  0   3  4  1
+  3   31 21 13  9  3  50  0   2  0  1
+  4   31 19 16  9  2   0  0   3  3  1
+
+instrumento 1  (0x50A6B)  algoritmo 2  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   21 18  5  8  1  11  0   3  3  1
+  2   31  0  0  8 15 127  3  10  4  1
+  3   31  0  0  8  0  24  0   0  4  1
+  4   21  0  0  8  3   0  2   0  3  1
+
+instrumento 2  (0x50A84)  algoritmo 6  realimentacao 6
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31 10 14  8 15  23  2   0  7  1
+  2   31  4  4  8  4   8  0   0  7  1
+  3   31 17 14  8 15   7  2   0  3  1
+  4   31  4  4  8 15  16  0   0  3  1
+
+instrumento 3  (0x50A9D)  algoritmo 4  realimentacao 0
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  9  0  51  2   0  7  1
+  2   31  0  0  9  0   8  0   0  7  1
+  3   31 31 18  9  0   8  2   0  3  1
+  4   31 14  0  9  0  16  0   1  3  1
+
+instrumento 4  (0x50AB6)  algoritmo 2  realimentacao 6
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   28 15  0  6 15  26  1   2  3  1
+  2   24 16  0  7 15  32  0   8  7  1
+  3   26 11  0  7 15  29  1   5  3  1
+  4   24  7  0  6 15   0  2   2  7  1
+
+instrumento 5  (0x50ACF)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0 15  3   0  0   2  3  1
+  2   31 17 18 15  2   0  0   2  3  1
+  3   31  0 31 15  2   0  0   3  7  1
+  4   31 17 18 15  4   0  0   3  7  1
+
+instrumento 6  (0x50AE8)  algoritmo 2  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   28 31  0  2  1  26  1   2  4  1
+  2   19 21  0 15  3 127  1  10  4  1
+  3   28 31  0 15  1  72  1   2  3  1
+  4   13  0  0  8  0   0  1   2  4  1
+
+instrumento 7  (0x50B01)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0 15  3   0  0   2  3  1
+  2   31 11 16 15  2   0  0   2  3  1
+  3   31  0 31 15  2   0  0   3  7  1
+  4   31 10 15 15  4   0  0   3  7  1
+
+instrumento 8  (0x50B1A)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  8  0  14  0  15  3  1
+  2   31 15 17 12  2  17  0   0  3  1
+  3   31 24  0  8 11  19  0   0  3  1
+  4   31 19 16 12  2   0  0   0  3  1

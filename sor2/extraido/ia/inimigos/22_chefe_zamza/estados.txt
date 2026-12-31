@@ -1,0 +1,206 @@
+Zamza / Souther (tipo 22) - maquina de estados
+Tabela de estados: 0x1751C (ponteiro em 0x0DE34); laco dos inimigos: 0xDD9E
+O word $0 do objeto e (estado+1)*2; zero = lugar livre. $E e a animacao (bit 0 = espelhado).
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico em todas as fases; "codigo" sao as trocas escritas na rotina.
+Estado sem linha "quadros vistos" existe no codigo mas nao apareceu na medicao.
+
+00  DECIDE E CORRE  (0x1783C)
+    Zamza (Souther). Corre de quatro (04) muito rapido e escolhe salto (0E), garras em serie (0B), garra em giro (14), golpe alto (16, 17), investida (13).
+    quadros vistos: 207; duracao mediana 3 quadros; animacoes: 00 02 04
+    vai para: 0E (45x), 0B (26x), 0D (10x), 17 (8x), 14 (8x), 13 (5x), 01 (3x), 16 (2x)
+    codigo: 0E
+
+01  ATINGIDO  (0x17E7C)
+    Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Este inimigo usa versao propria da rotina.
+    quadros vistos: 260; duracao mediana 12 quadros; animacoes: 12
+    vai para: 04 (13x), 11 (10x), 0E (1x), 02 (1x)
+    codigo: 00 05 11
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +3.00
+
+02  MORTO VOANDO  (0x0E7E0)
+    Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.
+    quadros vistos: 94; duracao mediana 66 quadros; animacoes: 14 16
+    vai para: 03 (4x)
+    sons: 20B
+
+03  MORTO PISCANDO  (0x0E692)
+    Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 81; animacoes: 16
+    sons: 217
+
+04  DERRUBADO  (0x17C4A)
+    Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Este inimigo usa versao propria da rotina.
+    quadros vistos: 1773; duracao mediana 113 quadros; animacoes: 14 18 16
+    vai para: 00 (20x), 0E (11x), 17 (7x), 0D (6x), 0B (3x)
+    codigo: 02 00
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -0.00, Z -1.75, X +2.00, Z -4.00
+
+05  AGARRADO DE FRENTE  (0x0EBB0)
+    Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.
+    codigo: 07
+
+06  AGARRADO POR TRAS  (0x0EC54)
+    Igual a 05, com o jogador as costas (0E). Rotina comum.
+    quadros vistos: 2; duracao mediana 4 quadros; animacoes: 0E
+    vai para: 08 (1x)
+    codigo: 08
+
+07  ARREMESSADO A  (0x0EC9E)
+    Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.
+
+08  ARREMESSADO B  (0x0ED46)
+    Segunda forma do arremesso (por cima ou para tras). Rotina comum.
+    quadros vistos: 11; duracao mediana 29 quadros; animacoes: 26
+    vai para: 04 (1x)
+
+09  ENTRADA  (0x1759C)
+    Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.
+    codigo: 00 0A 18 1D
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -256.00
+
+0A  ESPERA PARADO  (0x17BAC)
+    Espera o jogador a 160 px.
+    quadros vistos: 5088; animacoes: 00
+    codigo: 00
+
+0B  GARRAS EM SERIE  (0x0F03A)
+    Arranha varias vezes (32). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 473; duracao mediana 42 quadros; animacoes: 32
+    vai para: 0E (17x), 11 (6x), 04 (5x), 01 (5x), 00 (4x), 16 (1x), 02 (1x)
+
+0C  AGARRA DE FRENTE  (0x17BF2)
+    Segura $D0 quadros (08) e joga o jogador para tras (12).
+    codigo: 12 00
+    sons: 20F
+
+0D  AGARRA POR TRAS  (0x17BF2)
+    Mesma rotina de 0C (0A).
+    quadros vistos: 42; duracao mediana 6 quadros; animacoes: 0A
+    vai para: 12 (22x)
+    codigo: 12 00
+    sons: 20F
+
+0E  PREPARA O SALTO  (0x17FC4)
+    Agacha (1E); no segundo quadro ja sai do chao.
+    quadros vistos: 1070; duracao mediana 20 quadros; animacoes: 1E
+    vai para: 0F (154x), 04 (3x), 06 (1x), 02 (1x)
+    codigo: 0F
+
+0F  SALTO EM BOLA  (0x18040)
+    Gira no ar (20) e cai perto do alvo.
+    quadros vistos: 1276; duracao mediana 25 quadros; animacoes: 20
+    vai para: 10 (147x), 04 (6x), 11 (1x)
+
+10  ATERRISSA  (0x18116)
+    Agachado (1A) por 16 quadros: e a melhor hora de bater nele.
+    quadros vistos: 818; duracao mediana 16 quadros; animacoes: 1A
+    vai para: 0E (56x), 00 (55x), 14 (9x), 13 (9x), 17 (7x), 11 (6x), 0B (6x), 01 (6x)
+    codigo: 00
+
+11  DEFESA  (0x17F10)
+    Cobre-se (1C) e desliza para tras.
+    quadros vistos: 133; duracao mediana 11 quadros; animacoes: 1C
+    vai para: 00 (14x), 0D (5x), 0B (4x), 17 (2x), 01 (2x), 0E (1x), 04 (1x)
+    codigo: 00
+
+12  ARREMESSA  (0x17E30)
+    Joga o jogador com o corpo para tras (30), som 0x20F.
+    quadros vistos: 378; duracao mediana 51 quadros; animacoes: 30
+    vai para: 0E (18x), 00 (4x)
+    codigo: 00
+
+13  INVESTIDA  (0x1812E)
+    Avanca rente ao chao com as duas garras (38), freando.
+    quadros vistos: 242; duracao mediana 57 quadros; animacoes: 38
+    vai para: 0E (5x), 00 (5x), 01 (2x), 17 (1x), 02 (1x)
+    codigo: 00
+
+14  TOMA IMPULSO  (0x181A2)
+    Encolhe (22) antes do giro.
+    quadros vistos: 59; duracao mediana 11 quadros; animacoes: 22
+    vai para: 15 (17x)
+    codigo: 15
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -8.00
+
+15  GIRO COM GARRAS  (0x181D4)
+    Gira a 8 px do chao com as garras abertas (34), som 0x420, por $D0 quadros.
+    quadros vistos: 221; duracao mediana 40 quadros; animacoes: 34
+    vai para: 10 (11x), 04 (6x)
+    codigo: 10
+    sons: 420
+
+16  GARRA SALTANDO  (0x1804A)
+    Salto curto X 1,25, Z -4,5 com garra (3A).
+    quadros vistos: 122; duracao mediana 76 quadros; animacoes: 3A
+    vai para: 00 (4x), 0E (1x)
+    codigo: 00
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +1.25, Z -4.50
+
+17  GARRA PARA O ALTO  (0x1823E)
+    Sobe com a garra (36), X 1,75, Z -4; e o golpe contra quem pula. Som 0x20F.
+    quadros vistos: 547; duracao mediana 56 quadros; animacoes: 36
+    vai para: 04 (10x), 11 (5x), 01 (5x), 0E (3x), 00 (3x)
+    codigo: 00
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +1.75, Z -4.00
+
+18  ENTRADA NO NAVIO  (0x1830E)
+    Espera o jogador, para a musica e salta para a cena.
+    quadros vistos: 175; animacoes: 00
+    codigo: 19
+
+19  ENTRADA SALTO  (0x18364)
+    Voa em bola ate o chao.
+    codigo: 1A
+
+1A  ENTRADA ATERRISSA  (0x183A4)
+    Agacha ao cair.
+    codigo: 1B
+
+1B  ENTRADA PAUSA  (0x183C6)
+    Parado 60 quadros.
+    codigo: 1C
+
+1C  ENTRADA MUDA DE COR  (0x183D8)
+    A paleta muda em 8 passos de 10 quadros; toca a musica de chefe (0x102).
+    codigo: 00
+
+1D  ENTRADA SIMPLES  (0x1845A)
+    Entrada das aparicoes seguintes: ja salta.
+    codigo: 1E
+
+1E  ENTRADA SIMPLES SALTO  (0x1847A)
+    Salto em bola.
+    quadros vistos: 62; duracao mediana 48 quadros; animacoes: 20
+    vai para: 1F (4x)
+    codigo: 1F
+
+1F  ENTRADA SIMPLES CAI  (0x184C6)
+    Cai e comeca.
+    quadros vistos: 27; duracao mediana 20 quadros; animacoes: 1A
+    vai para: 01 (2x), 17 (1x), 0E (1x)
+    codigo: 00
+
+Taticas do estado 00 ($CE) vistas, em % do tempo: 0: 77%, 2: 16%, 8: 7%
+
+Parametros por nivel de IA: 0x17610, 32 bytes por nivel, niveis 0 a 6 (ver ../../parametros.txt).
+
+Golpes (tabela 0x4940): animacao.quadro, deslocamento X, altura, dano
+    32.1: x   80  y   32  dano 8
+    32.3: x   24  y   80  dano 4
+    32.4: x   88  y   40  dano 8 derruba
+    34.0: x   44  y   40  dano 12 derruba
+    34.1: x   32  y   16  dano 12 derruba
+    34.2: x   -8  y    4  dano 12 derruba
+    34.3: x  -40  y   16  dano 12 derruba
+    34.4: x  -44  y   56  dano 12 derruba
+    34.5: x  -32  y   80  dano 12 derruba
+    34.6: x    8  y   92  dano 12 derruba
+    34.7: x   40  y   80  dano 12 derruba
+    36.1: x   40  y   32  dano 16
+    36.2: x   44  y   60  dano 16 derruba
+    36.3: x  -48  y   72  dano 16 derruba
+    36.4: x  -20  y  120  dano 16 derruba
+    36.5: x    4  y  127  dano 16 derruba
+    38.2: x   40  y    4  dano 8 derruba
+    3A.2: x   40  y    8  dano 12 derruba
+    3C.0: x   16  y   48  dano 8 derruba

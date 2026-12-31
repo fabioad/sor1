@@ -1,0 +1,44 @@
+efeito 426  corpo caindo no chao
+cabecalho 0x53F94  prioridade 3  canal FM2 ou FM3  duracao da sequencia 38 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  53FCE  F0 00                  instrumento 0
+  53FD0  F1 13                  volume 19
+  53FD2  F7 B4 F6 00 00         canal3_especial 180 246 0 0
+  53FD7  F4 00 01 01 F6 FF FA   vibrato 0 1 1 -10 250
+  53FDE  F1 13                  volume 19
+  53FE0  F1 13                  volume 19
+  53FE2  F2 70 FE 00            desafinacao -400 0
+  53FE6  01 26                  nota F#2 por 1 quadros
+  53FE8  FD                     ligadura
+  53FE9  01 12                  nota D1 por 1 quadros
+  53FEB  FD                     ligadura
+  53FEC  01 14                  nota E1 por 1 quadros
+  53FEE  FD                     ligadura
+  53FEF  FB FF                  volume_relativo -1
+  53FF1  01 12                  nota D1 por 1 quadros
+  53FF3  FD                     ligadura
+  53FF4  01 09                  nota A0 por 1 quadros
+  53FF6  F1 13                  volume 19
+  53FF8  01 26                  nota F#2 por 1 quadros
+  53FFA  FD                     ligadura
+  53FFB  F5 14 00               repete_inicio
+  53FFE  01 12                  nota D1 por 1 quadros
+  54000  FD                     ligadura
+  54001  01 14                  nota E1 por 1 quadros
+  54003  FD                     ligadura
+  54004  FB FF                  volume_relativo -1
+  54006  01 12                  nota D1 por 1 quadros
+  54008  FD                     ligadura
+  54009  01 11                  nota C#1 por 1 quadros
+  5400B  FD                     ligadura
+  5400C  FB FF                  volume_relativo -1
+  5400E  F6 08 08 13 00         repete_fim 8 vezes
+  54013  00                     fim
+
+instrumento 0  (0x5401D)  algoritmo 3  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  7  0  33  3  10  6  1
+  2   31  5  4  7  0  34  0   9  6  1
+  3   31  4  4  7  1   7  0   0  6  1
+  4   31  1  2 12 10   0  3   1  6  1

@@ -1,0 +1,436 @@
+{
+ "id": "0C",
+ "nome": "Jack",
+ "tabela": "0x14426",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x14664",
+   "nome": "decide_e_anda",
+   "descricao": "Chefe Jack. Pula de um pe para o outro (38), anda (02, 04) e escolhe: soco (0A), facada (0B), malabarismo e arremesso (0C), corrida (0D), facada forte (0E). As vezes grita (som 0x213).",
+   "quadros_vistos": 3271,
+   "duracao_mediana": 33,
+   "transicoes_vistas": {
+    "0D": 60,
+    "0C": 33,
+    "0A": 22,
+    "01": 20,
+    "04": 14,
+    "0B": 13,
+    "0E": 9,
+    "10": 7,
+    "05": 1
+   },
+   "transicoes_no_codigo": [
+    "10"
+   ],
+   "animacoes_vistas": [
+    "38",
+    "00",
+    "02",
+    "04"
+   ],
+   "animacoes_no_codigo": [
+    "38",
+    "00",
+    "0A"
+   ],
+   "sons": [
+    "213"
+   ],
+   "velocidades": [
+    "Y +0.00",
+    "X +0.00"
+   ],
+   "tempos": [
+    "$d0=2",
+    "$d0=20"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "01",
+   "rom": "0x0E908",
+   "nome": "atingido",
+   "descricao": "Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Rotina comum.",
+   "quadros_vistos": 711,
+   "duracao_mediana": 44,
+   "transicoes_vistas": {
+    "04": 21,
+    "00": 14,
+    "02": 3,
+    "05": 2,
+    "0B": 1
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "12"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x0E7E0",
+   "nome": "morto_voando",
+   "descricao": "Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.",
+   "quadros_vistos": 97,
+   "duracao_mediana": 67,
+   "transicoes_vistas": {
+    "03": 3
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "14",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "20B"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x0E692",
+   "nome": "morto_piscando",
+   "descricao": "Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.",
+   "quadros_vistos": 60,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "217"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x0E964",
+   "nome": "derrubado",
+   "descricao": "Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Rotina comum.",
+   "quadros_vistos": 2122,
+   "duracao_mediana": 115,
+   "transicoes_vistas": {
+    "00": 43,
+    "10": 2,
+    "0B": 2,
+    "01": 2
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "14",
+    "18",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x0EBB0",
+   "nome": "agarrado_de_frente",
+   "descricao": "Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.",
+   "quadros_vistos": 29,
+   "duracao_mediana": 22,
+   "transicoes_vistas": {
+    "07": 2,
+    "04": 1,
+    "01": 1,
+    "00": 1
+   },
+   "transicoes_no_codigo": [
+    "07"
+   ],
+   "animacoes_vistas": [
+    "0C"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x0EC54",
+   "nome": "agarrado_por_tras",
+   "descricao": "Igual a 05, com o jogador as costas (0E). Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "08"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "07",
+   "rom": "0x0EC9E",
+   "nome": "arremessado_a",
+   "descricao": "Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.",
+   "quadros_vistos": 16,
+   "duracao_mediana": 24,
+   "transicoes_vistas": {
+    "04": 2
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "2A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x0ED46",
+   "nome": "arremessado_b",
+   "descricao": "Segunda forma do arremesso (por cima ou para tras). Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "09",
+   "rom": "0x1446A",
+   "nome": "entrada",
+   "descricao": "Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00",
+    "0F"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00",
+    "06"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x0F03A",
+   "nome": "soco",
+   "descricao": "Soco (3A). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 99,
+   "duracao_mediana": 14,
+   "transicoes_vistas": {
+    "00": 18,
+    "01": 3,
+    "04": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "3A"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x0F03A",
+   "nome": "facada",
+   "descricao": "Facada curta (3C). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 77,
+   "duracao_mediana": 18,
+   "transicoes_vistas": {
+    "00": 7,
+    "04": 4,
+    "01": 4,
+    "02": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "3C"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x14B28",
+   "nome": "arremessa_faca",
+   "descricao": "Malabarismo (08): num quadro certo cria um objeto 3C (faca) que voa reto. Som 0x436.",
+   "quadros_vistos": 663,
+   "duracao_mediana": 57,
+   "transicoes_vistas": {
+    "00": 34
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "08"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [
+    "436"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": [
+    "3C"
+   ]
+  },
+  {
+   "estado": "0D",
+   "rom": "0x14C98",
+   "nome": "corrida_com_facada",
+   "descricao": "Avanca muito rapido com a faca no alto (3E) e da a facada no fim.",
+   "quadros_vistos": 987,
+   "duracao_mediana": 57,
+   "transicoes_vistas": {
+    "00": 40,
+    "04": 9,
+    "01": 9,
+    "05": 2
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "3E"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [
+    "X -88.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x14CF0",
+   "nome": "facada_forte",
+   "descricao": "Estocada com o braco esticado (40), som 0x424.",
+   "quadros_vistos": 109,
+   "duracao_mediana": 35,
+   "transicoes_vistas": {
+    "00": 9
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "40"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [
+    "424"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0F",
+   "rom": "0x14A42",
+   "nome": "abertura_paleta",
+   "descricao": "Entrada do chefe: anda enquanto a paleta clareia em 8 passos (0x18D0), 15 quadros cada. So depois a barra e a luta comecam.",
+   "quadros_vistos": 83,
+   "duracao_mediana": 128,
+   "transicoes_vistas": {
+    "0C": 2
+   },
+   "transicoes_no_codigo": [
+    "0C"
+   ],
+   "animacoes_vistas": [
+    "06"
+   ],
+   "animacoes_no_codigo": [
+    "06",
+    "08"
+   ],
+   "sons": [],
+   "velocidades": [
+    "Y +0.50"
+   ],
+   "tempos": [
+    "$d0=15"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x14AD6",
+   "nome": "abaixa_e_ataca",
+   "descricao": "Agacha (0A) por alguns quadros; se o ultimo golpe foi a facada, volta a 00, senao emenda a estocada (0E).",
+   "quadros_vistos": 52,
+   "duracao_mediana": 25,
+   "transicoes_vistas": {
+    "00": 5,
+    "01": 3,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "00",
+    "0E"
+   ],
+   "animacoes_vistas": [
+    "0A"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "40"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [
+    "$d0=7"
+   ],
+   "cria": []
+  }
+ ]
+}

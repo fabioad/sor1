@@ -1,0 +1,550 @@
+{
+ "id": "24",
+ "nome": "R. Bear",
+ "tabela": "0x11DB0",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x1201A",
+   "nome": "decide_e_anda",
+   "descricao": "R. Bear. Jabs em serie (0A), gancho corrido (0F), sentada (10), salto (11) e agarrao (0C).",
+   "quadros_vistos": 1824,
+   "duracao_mediana": 10,
+   "transicoes_vistas": {
+    "0F": 27,
+    "10": 13,
+    "0A": 13,
+    "11": 7,
+    "01": 7,
+    "0C": 5,
+    "04": 2
+   },
+   "transicoes_no_codigo": [
+    "11",
+    "05"
+   ],
+   "animacoes_vistas": [
+    "04",
+    "02",
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "3A",
+    "0C"
+   ],
+   "sons": [
+    "74D"
+   ],
+   "velocidades": [
+    "Y +0.00",
+    "X +0.00"
+   ],
+   "tempos": [
+    "$d0=2",
+    "$d0=16"
+   ],
+   "cria": []
+  },
+  {
+   "estado": "01",
+   "rom": "0x0E908",
+   "nome": "atingido",
+   "descricao": "Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Rotina comum.",
+   "quadros_vistos": 95,
+   "duracao_mediana": 13,
+   "transicoes_vistas": {
+    "00": 19,
+    "0C": 2,
+    "04": 2,
+    "11": 1
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "12"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x0E7E0",
+   "nome": "morto_voando",
+   "descricao": "Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "20B"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x0E692",
+   "nome": "morto_piscando",
+   "descricao": "Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [
+    "217"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x0E964",
+   "nome": "derrubado",
+   "descricao": "Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Rotina comum.",
+   "quadros_vistos": 425,
+   "duracao_mediana": 108,
+   "transicoes_vistas": {
+    "00": 10,
+    "0C": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "14",
+    "18",
+    "16"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x0EBB0",
+   "nome": "agarrado_de_frente",
+   "descricao": "Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "07"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x12560",
+   "nome": "agarrado_por_tras",
+   "descricao": "Igual a 05, com o jogador as costas (0E). Este inimigo usa versao propria da rotina.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "15"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "3C"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "07",
+   "rom": "0x0EC9E",
+   "nome": "arremessado_a",
+   "descricao": "Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x0ED46",
+   "nome": "arremessado_b",
+   "descricao": "Segunda forma do arremesso (por cima ou para tras). Rotina comum.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "09",
+   "rom": "0x11E0C",
+   "nome": "entrada",
+   "descricao": "Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "00",
+    "12",
+    "13"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [
+    "altura -256.00"
+   ],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x124A2",
+   "nome": "jabs",
+   "descricao": "Jab repetido (32), sons 0x74C e 0x74D; no fim direto (0B) ou volta a 00.",
+   "quadros_vistos": 43,
+   "duracao_mediana": 8,
+   "transicoes_vistas": {
+    "00": 6,
+    "11": 3,
+    "0B": 2,
+    "04": 1,
+    "01": 1
+   },
+   "transicoes_no_codigo": [
+    "0A",
+    "0B",
+    "00"
+   ],
+   "animacoes_vistas": [
+    "32"
+   ],
+   "animacoes_no_codigo": [
+    "32",
+    "34",
+    "00"
+   ],
+   "sons": [
+    "74C",
+    "74D"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x0F03A",
+   "nome": "direto",
+   "descricao": "Soco direto com o corpo todo (34). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 9,
+   "duracao_mediana": 16,
+   "transicoes_vistas": {
+    "00": 2
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "34"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x1236A",
+   "nome": "agarra_de_frente",
+   "descricao": "Abraca o jogador $D0 quadros e aperta (16).",
+   "quadros_vistos": 54,
+   "duracao_mediana": 17,
+   "transicoes_vistas": {
+    "16": 7
+   },
+   "transicoes_no_codigo": [
+    "16",
+    "00"
+   ],
+   "animacoes_vistas": [
+    "08"
+   ],
+   "animacoes_no_codigo": [
+    "30",
+    "00"
+   ],
+   "sons": [
+    "22F"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0D",
+   "rom": "0x1236A",
+   "nome": "agarra_por_tras",
+   "descricao": "Mesma rotina de 0C.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "16",
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "30",
+    "00"
+   ],
+   "sons": [
+    "22F"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x0F03A",
+   "nome": "soco_que_solta",
+   "descricao": "Soco que joga o jogador longe depois do aperto (38). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.",
+   "quadros_vistos": 51,
+   "duracao_mediana": 27,
+   "transicoes_vistas": {
+    "00": 6
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "38"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "0F",
+   "rom": "0x125AA",
+   "nome": "investida_com_gancho",
+   "descricao": "Mira o alvo, triplica a velocidade e corre com o gancho (36). Para no contato.",
+   "quadros_vistos": 261,
+   "duracao_mediana": 29,
+   "transicoes_vistas": {
+    "00": 17,
+    "01": 7,
+    "11": 2,
+    "04": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "36"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x1265A",
+   "nome": "salto_e_sentada",
+   "descricao": "Pula com impulso Z -5 mirando em 41 quadros (06); a menos de 32 px do alvo vira sentada (3E) e cai em cima.",
+   "quadros_vistos": 167,
+   "duracao_mediana": 26,
+   "transicoes_vistas": {
+    "01": 6,
+    "04": 3,
+    "00": 3
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "06",
+    "3E"
+   ],
+   "animacoes_no_codigo": [],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "11",
+   "rom": "0x127EC",
+   "nome": "gancho_saltando",
+   "descricao": "Uppercut que tira o corpo do chao (3A); usado contra quem pula.",
+   "quadros_vistos": 177,
+   "duracao_mediana": 45,
+   "transicoes_vistas": {
+    "00": 10,
+    "01": 2
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "3A"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x1288A",
+   "nome": "espera_parado",
+   "descricao": "Espera na plateia do ringue ate o jogador chegar.",
+   "quadros_vistos": 2382,
+   "duracao_mediana": 2060,
+   "transicoes_vistas": {
+    "00": 3
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "00"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "13",
+   "rom": "0x128BE",
+   "nome": "entra_no_ringue",
+   "descricao": "Salta para o ringue (3E).",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "14"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "3E"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "14",
+   "rom": "0x128E6",
+   "nome": "cai_no_ringue",
+   "descricao": "Cai com estrondo (0x426) e comeca.",
+   "quadros_vistos": 69,
+   "duracao_mediana": 53,
+   "transicoes_vistas": {
+    "00": 2,
+    "04": 1,
+    "01": 1
+   },
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "animacoes_vistas": [
+    "3E"
+   ],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [
+    "426"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "15",
+   "rom": "0x12462",
+   "nome": "soca_agarrado",
+   "descricao": "Se solta do agarrao com um golpe.",
+   "quadros_vistos": 0,
+   "duracao_mediana": null,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "06",
+    "00"
+   ],
+   "animacoes_vistas": [],
+   "animacoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  },
+  {
+   "estado": "16",
+   "rom": "0x123EE",
+   "nome": "aperta",
+   "descricao": "Aperto (30): cada volta da animacao tira energia e toca 0x22F, por $D0 voltas; depois 0E.",
+   "quadros_vistos": 153,
+   "duracao_mediana": 63,
+   "transicoes_vistas": {
+    "0E": 6,
+    "04": 1
+   },
+   "transicoes_no_codigo": [
+    "00",
+    "0E"
+   ],
+   "animacoes_vistas": [
+    "30"
+   ],
+   "animacoes_no_codigo": [
+    "00",
+    "38"
+   ],
+   "sons": [
+    "22F"
+   ],
+   "velocidades": [],
+   "tempos": [],
+   "cria": []
+  }
+ ]
+}

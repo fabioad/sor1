@@ -1,0 +1,27 @@
+FASE 1: objetos do cenario e itens; lista em 0x1F00CE, 18 bytes por objeto; leitor em 0xE21A
+
+end    cena tipo     X    Y alt  tile  conteudo
+1F00CE    0 90      24  216   0  05BF  
+1F00E0    0 4C     356  152   0  05BF  saco de dinheiro (registro 05, tipo 8C)
+1F00F2    1 4C    1132  336   0  05BF  maca (registro 08, tipo 92)
+1F0104    1 4C    1160  349   0  05BF  maca (registro 08, tipo 92) ; bit 7 ligado
+1F0116    1 4C    1387  408   0  05BF  faca (registro 00, tipo 3C)
+1F0128    2 4E    1656  416  80  4000  
+1F013A    2 4C    1855  408   0  05BF  saco de dinheiro (registro 05, tipo 8C)
+1F014C    2 4E    1912  416  80  4000  
+1F015E    2 4C    1889  408   0  05BF  maca (registro 08, tipo 92)
+1F0170    3 50    2912  456 -120  6000  
+1F0182    3 52    2912  416   0  4000  frango (registro 09, tipo 94)
+1F0194    3 52    2992  456   0  4000  frango (registro 09, tipo 94) ; bit 7 ligado
+1F01A6    4 5A     151  182   0  45BF  saco de dinheiro (registro 05, tipo 8C)
+1F01B8    4 5C     188  180   0  4000  maca (registro 08, tipo 92)
+1F01CA    4 5A     495  194   0  45BF  maca (registro 08, tipo 92) ; bit 7 ligado
+1F01DC    4 5C     529  183   0  4000  saco de dinheiro (registro 05, tipo 8C)
+1F01EE    5 5A     925  190   0  45BF  saco de dinheiro (registro 05, tipo 8C)
+1F0200    5 5C     967  179   0  4000  saco de dinheiro (registro 05, tipo 8C) ; bit 7 ligado
+1F0212    5 5A    1136  208   0  45BF  saco de dinheiro (registro 05, tipo 8C) ; bit 7 ligado
+1F0224    5 5C    1174  204   0  4000  saco de dinheiro (registro 05, tipo 8C)
+1F0236    5 5A    1326  200   0  45BF  maca (registro 08, tipo 92)
+1F0248    5 5C    1359  188   0  4000  maca (registro 08, tipo 92) ; bit 7 ligado
+1F025A    6 5E     240  168   0  45BF  frango (registro 09, tipo 94) ; bit 7 ligado
+1F026C    6 5E     272  168   0  45BF  frango (registro 09, tipo 94)

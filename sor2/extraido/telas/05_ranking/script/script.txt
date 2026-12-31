@@ -1,0 +1,21 @@
+RANKING THE BEST 10 PLAYERS (MODO 28)
+=====================================
+
+ENTRADA   demonstracao, GAME OVER ou fim dos creditos
+SAIDA     modo 00 (SEGA) depois de 0x278 quadros ou com START
+MUSICA    10B
+
+ - 10 entradas de 16 bytes em $FD30, copiadas da tabela inicial em 0x360.
+ - Colunas RANK, SCORE, RD, NAME e LEVEL. O botao A troca LEVEL por K.O. ($FCA0).
+ - Nomes dos personagens em 0x666A (SKATE); no console japones usa 0x664A (SAMMY).
+ - A letra do nome e digitada na propria fase, antes do GAME OVER (ver tela 11).
+
+PALETAS
+  0x0668A  cor 0  64 cores
+
+TEXTOS (VRAM, coluna, linha)
+  0x06578  0xE114  10, 2  "THE BEST 10 PLAYERS"
+  0x06590  0xE194  10, 3  "*******************"
+  0x065A8  0xE286   3, 5  "RANK  SCORE RD     NAME      LEVEL"
+  0x065D0  0xE286   3, 5  "RANK  SCORE RD     NAME       K.O."
+  0x065F8  0xE388   4, 7  "1ST"

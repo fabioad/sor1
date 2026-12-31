@@ -1,0 +1,36 @@
+efeito 434  arrancada (golpe de avanco do Max e de chefes)
+cabecalho 0x54722  prioridade 1  canal FM2 ou FM3  duracao da sequencia 68 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  5475C  F0 00                  instrumento 0
+  5475E  FA 6E 00               registro 6E = 00
+  54761  FA 7E 00               registro 7E = 00
+  54764  FA 8E 0F               registro 8E = 0F
+  54767  F1 0F                  volume 15
+  54769  03 10                  nota C1 por 3 quadros
+  5476B  83                     pausa de 3 quadros
+  5476C  F5 09 00               repete_inicio
+  5476F  03 10                  nota C1 por 3 quadros
+  54771  FD                     ligadura
+  54772  FB 01                  volume_relativo 1
+  54774  F6 04 04 08 00         repete_fim 4 vezes
+  54779  F5 09 00               repete_inicio
+  5477C  01 10                  nota C1 por 1 quadros
+  5477E  FD                     ligadura
+  5477F  FB FF                  volume_relativo -1
+  54781  F6 04 04 08 00         repete_fim 4 vezes
+  54786  06 10                  nota C1 por 6 quadros
+  54788  FD                     ligadura
+  54789  F5 09 00               repete_inicio
+  5478C  02 10                  nota C1 por 2 quadros
+  5478E  82                     pausa de 2 quadros
+  5478F  FB FF                  volume_relativo -1
+  54791  F6 0A 0A 08 00         repete_fim 10 vezes
+  54796  00                     fim
+
+instrumento 0  (0x547A0)  algoritmo 0  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  0  0   0  0  15  0  1
+  2   31  0  0  0  0   0  0  13  0  1
+  3   31  0  0  0  0   0  0  10  0  1
+  4   31 18 15  7 10  16  0   1  0  1

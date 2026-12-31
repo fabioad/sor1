@@ -1,0 +1,31 @@
+OPCOES (MODO 10)
+================
+
+ENTRADA   menu
+SAIDA     menu, pela linha EXIT ou START
+
+ linha      variavel  valores
+ LEVEL      $FD04     EASY, NORMAL, HARD, HARDEST (com o codigo: VERY EASY e MANIA)
+ PLAYERS    $FD06     1 a 5 vidas (com o codigo: ate 9)
+ BGM        $FD08     00-19, toca 100+n (pula 10C e 110)
+ SE         $FD0A     00-31, toca 420+n (acima de 2B soma 4; acima de 34 mais 1)
+ VOICE      $FD0C     00-34, toca 200+n
+ ROUND      $FD0E     so com o codigo: fase inicial
+ EXIT
+
+INTERPRETADOR  tabela de linhas em 0xF906: cada linha tem rotina propria para esquerda, direita e botao.
+SEGREDO        0xFC58: segurar A e B no controle 2 ao entrar em OPTIONS. Liga $A902.
+
+PALETAS
+  0x0FEFE  cor 0  64 cores
+
+TEXTOS (VRAM, coluna, linha)
+  0x0FE2C  0xC2A2  17, 5  "OPTIONS"
+  0x0FE38  0xC418  12, 8  "  LEVEL"
+  0x0FE9E  0xC42C  22, 8  "VERY EASY  "
+  0x0FE44  0xC518  12,10  "PLAYERS"
+  0x0FE50  0xC618  12,12  "    BGM"
+  0x0FE5C  0xC718  12,14  "     SE"
+  0x0FE68  0xC818  12,16  "  VOICE"
+  0x0FE74  0xC918  12,18  "  ROUND"
+  0x0FE80  0xCA24  18,20  "EXIT"

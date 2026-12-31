@@ -1,0 +1,24 @@
+DUELO (MODO 20)
+===============
+
+ENTRADA   selecao, vindo de DUEL
+SAIDA     modo 18 (selecao)
+
+ - Arena em $FD12; as arenas sao cenas comuns, sem inimigos (../../../fases/arenas_duelo).
+ - Melhor de duas vitorias: contadores $EF56 e $F056, mostrados como estrelas no painel.
+ - A rodada acaba quando a energia de um chega ao fim ou o tempo zera (vence quem tem mais).
+ - Letras voando: 103CA PLAYER 1 WINS, 10418 PLAYER 2 WINS, 10466 DRAW.
+ - Se os dois escolhem o mesmo personagem o segundo usa a paleta alternativa 1090A.
+ - Itens e armas aparecem pela tabela em 1098A.
+ - Arena 6: pocas e chuva animadas por escrita direta no mapa (0x10204).
+
+ARTE (compressor 0x30C0, salvo indicacao)
+  0x341E0  1971 -> 7680 bytes  VRAM 0x8320
+  0x1BBE80  612 -> 800 bytes  VRAM 0xDC00
+  0x360A8  384 -> 384 bytes sem compressao  VRAM 0xD680
+  0x36228  544 -> 544 bytes sem compressao  VRAM 0xFBE0
+  0x36448  384 -> 384 bytes sem compressao  VRAM 0xD280
+  0x365C8  992 -> 992 bytes sem compressao  VRAM 0xB400
+
+MAPAS
+  0x0A59E  4x4  VRAM 0xD0A4  (word por bloco)

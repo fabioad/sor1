@@ -1,0 +1,145 @@
+{
+ "arte": [
+  {
+   "rom": "0x28F56",
+   "fim": "0x29FA9",
+   "comprimido": 4179,
+   "tamanho": 6848,
+   "destino_vram": "0x5B80"
+  },
+  {
+   "rom": "0x29FAA",
+   "fim": "0x2AA03",
+   "comprimido": 2649,
+   "tamanho": 4704,
+   "destino_vram": "0x5B80"
+  },
+  {
+   "rom": "0x2AA04",
+   "fim": "0x2BB59",
+   "comprimido": 4437,
+   "tamanho": 6112,
+   "destino_vram": "0x5B80"
+  },
+  {
+   "rom": "0x2BB5A",
+   "fim": "0x2CB3F",
+   "comprimido": 4069,
+   "tamanho": 5472,
+   "destino_vram": "0x5B80"
+  },
+  {
+   "rom": "0x2CB40",
+   "fim": "0x2DDB1",
+   "comprimido": 4721,
+   "tamanho": 6272,
+   "destino_vram": "0x5B80"
+  },
+  {
+   "rom": "0x2DDB2",
+   "fim": "0x2EEC5",
+   "comprimido": 4371,
+   "tamanho": 6368,
+   "destino_vram": "0x5B80"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x2EEC6",
+   "largura": 18,
+   "altura": 12,
+   "destino_vram": "A definir em RAM",
+   "formato": "comprimido, 432 bytes, word por bloco"
+  },
+  {
+   "rom": "0x2F07C",
+   "largura": 18,
+   "altura": 12,
+   "destino_vram": "A definir em RAM",
+   "formato": "comprimido, 432 bytes, word por bloco"
+  },
+  {
+   "rom": "0x2F222",
+   "largura": 18,
+   "altura": 12,
+   "destino_vram": "A definir em RAM",
+   "formato": "comprimido, 432 bytes, word por bloco"
+  },
+  {
+   "rom": "0x2F3B2",
+   "largura": 18,
+   "altura": 12,
+   "destino_vram": "A definir em RAM",
+   "formato": "comprimido, 432 bytes, word por bloco"
+  },
+  {
+   "rom": "0x2F524",
+   "largura": 18,
+   "altura": 12,
+   "destino_vram": "A definir em RAM",
+   "formato": "comprimido, 432 bytes, word por bloco"
+  },
+  {
+   "rom": "0x2F6D2",
+   "largura": 18,
+   "altura": 12,
+   "destino_vram": "A definir em RAM",
+   "formato": "comprimido, 432 bytes, word por bloco"
+  }
+ ],
+ "textos": [
+  {
+   "rom": "0x221C0",
+   "vram": "0xA000",
+   "coluna": 0,
+   "linha": 0,
+   "texto": "`"
+  }
+ ],
+ "paletas": [
+  {
+   "rom": "0x22D7C",
+   "primeira_cor": 0,
+   "cores": [
+    "0000",
+    "0EEE",
+    "0EEE",
+    "0EEE",
+    "0EEE",
+    "0EEE",
+    "000E",
+    "0EEE",
+    "0EEE",
+    "0EEE",
+    "0EEE",
+    "0EEE",
+    "0EEE",
+    "0EEE",
+    "0EEE",
+    "0444"
+   ]
+  },
+  {
+   "rom": "0x22D9E",
+   "primeira_cor": 32,
+   "cores": [
+    "0000",
+    "00EE",
+    "00EE",
+    "00EE",
+    "00EE",
+    "00EE",
+    "000E",
+    "00EE",
+    "00EE",
+    "00EE",
+    "00EE",
+    "00EE",
+    "00EE",
+    "00EE",
+    "00EE",
+    "0044"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "arte": [
+  {
+   "rom": "0x341E0",
+   "fim": "0x34993",
+   "comprimido": 1971,
+   "tamanho": 7680,
+   "destino_vram": "0x7EC0"
+  }
+ ],
+ "mapas": [
+  {
+   "rom": "0x0A5BE",
+   "largura": 4,
+   "altura": 4,
+   "destino_vram": "0xD0A4",
+   "formato": "word por bloco"
+  },
+  {
+   "rom": "0x0A59E",
+   "largura": 4,
+   "altura": 4,
+   "destino_vram": "0xD0A4",
+   "formato": "word por bloco"
+  }
+ ],
+ "textos": [
+  {
+   "rom": "0x08F8E",
+   "vram": "0xC610",
+   "coluna": 8,
+   "linha": 12,
+   "texto": "CLEAR BONUS 000000 PTS"
+  },
+  {
+   "rom": "0x08FAA",
+   "vram": "0xE712",
+   "coluna": 9,
+   "linha": 14,
+   "texto": "TIME BONUS 000000 PTS"
+  },
+  {
+   "rom": "0x08FC4",
+   "vram": "0xC810",
+   "coluna": 8,
+   "linha": 16,
+   "texto": "LEVEL BONUS 000000 PTS"
+  }
+ ],
+ "paletas": [
+  {
+   "rom": "0x0A5E0",
+   "primeira_cor": 0,
+   "cores": [
+    "0000",
+    "0EEE",
+    "0222",
+    "06AE",
+    "026A",
+    "0026",
+    "002E",
+    "0008",
+    "0EAA",
+    "0C66",
+    "0842",
+    "0AAA",
+    "0666",
+    "00EE",
+    "008E",
+    "0000"
+   ]
+  },
+  {
+   "rom": "0x0A5E0",
+   "primeira_cor": 0,
+   "cores": [
+    "0000"
+   ]
+  },
+  {
+   "rom": "0x0A5E2",
+   "primeira_cor": 1,
+   "cores": [
+    "0EEE",
+    "0222",
+    "06AE",
+    "026A",
+    "0026",
+    "002E",
+    "0008",
+    "0EAA",
+    "0C66",
+    "0842",
+    "0AAA",
+    "0666",
+    "00EE",
+    "008E",
+    "0000"
+   ]
+  },
+  {
+   "rom": "0x1090A",
+   "primeira_cor": 16,
+   "cores": [
+    "0001",
+    "091A",
+    "0001",
+    "093A",
+    "0001",
+    "095A",
+    "0001",
+    "097A",
+    "0666",
+    "0EEE",
+    "0002",
+    "06AE",
+    "026A",
+    "0026",
+    "0640",
+    "0220"
+   ]
+  },
+  {
+   "rom": "0x0983C",
+   "primeira_cor": 32,
+   "cores": [
+    "0012",
+    "001E",
+    "002A",
+    "003A",
+    "0050",
+    "005A",
+    "0064",
+    "0076",
+    "0080",
+    "0DB2",
+    "0DB0",
+    "0DEE",
+    "0E2C",
+    "0E6A",
+    "0E68",
+    "0EA6",
+    "0EE4",
+    "0EE2",
+    "0EE0",
+    "0EDE",
+    "0F1C",
+    "0F5A",
+    "0F58",
+    "0F96",
+    "0FD4",
+    "0FD2",
+    "0FD0",
+    "100E",
+    "0F8C",
+    "104A",
+    "1048",
+    "1046"
+   ]
+  },
+  {
+   "rom": "0x0983C",
+   "primeira_cor": 0,
+   "cores": [
+    "0012"
+   ]
+  },
+  {
+   "rom": "0x0A5E0",
+   "primeira_cor": 16,
+   "cores": [
+    "0000",
+    "0EEE",
+    "0222",
+    "06AE",
+    "026A",
+    "0026",
+    "002E",
+    "0008",
+    "0EAA",
+    "0C66",
+    "0842",
+    "0AAA",
+    "0666",
+    "00EE",
+    "008E",
+    "0000"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+MODULOS DO CODIGO
+
+arquivo                                   faixa             conteudo
+
+00_vetores_e_inicializacao                00200-00469       Inicializacao, conferencia da soma da ROM, ranking inicial
+01_laco_principal_e_vblank                0046A-011E3       Laco principal, tabela de modos, VBlank e envio de sprites, paletas e DMA
+02_demonstracao_e_utilidades              011E4-030BF       Gravacao e leitura da demonstracao, textos, mapas, paletas, pontos, controles
+03_descompressor_e_rolagem                030C0-048E5       Descompressor 0x30C0, rolagem das fases, camera, limites e mapas
+04_colisao_e_golpes                       048E6-0574B       Caixas de golpe, dano, agarrao, corpos arremessados, itens no chao
+05_telas_sega_titulo_demo_ranking         0574C-06709       SEGA e trava regional, titulo, demonstracao, ranking
+06_menu_e_selecao                         0670A-0762B       Menu principal e selecao de personagem
+07_jogo_pausa_fim_de_cena                 0762C-0910B       Laco do jogo, pausa, TIME OVER, GAME OVER, fim de cena, STAGE CLEAR, letras voando
+08_carga_das_cenas                        0910C-0ACBF       Montagem de cada cena e rotinas de troca
+09_jogadores                              0ACC0-0DD9D       Max, Axel, Blaze e Skate: tabelas de estados, comandos e golpes
+10_fase_inimigos_e_ia_comum               0DD9E-0F7FF       Laco dos inimigos, interpretador da fase, leitores, estados comuns, taticas da IA
+11_opcoes_e_duelo                         0F800-10A4D       Opcoes, SOUND TEST e modo DUEL
+12_objetos_armas_itens                    10A4E-11DAF       Armas, itens, quebraveis
+13_ia_r_bear_24                           11DB0-12947       IA: r bear 24
+14_ia_abadede_26                          12948-13A59       IA: abadede 26
+15_ia_galsia_donovan_08_0A                13A5A-14425       IA: galsia donovan 08 0A
+16_ia_jack_0C                             14426-14DB1       IA: jack 0C
+17_ia_barbon_0E                           14DB2-158F7       IA: barbon 0E
+18_ia_electra_10                          158F8-1634F       IA: electra 10
+19_ia_signal_12                           16350-16B69       IA: signal 12
+20_ia_big_ben_18                          16B6A-1751B       IA: big ben 18
+21_ia_zamza_22                            1751C-184D1       IA: zamza 22
+22_ia_hakuyo_e_explosoes_1A_38            184D2-1907D       IA: hakuyo e explosoes 1A 38
+23_ia_eagle_1E                            1907E-199BF       IA: eagle 1E
+24_ia_jet_20                              199C0-1A975       IA: jet 20
+25_ia_ninjas_16_34_36                     1A976-1C10F       IA: ninjas 16 34 36
+26_ia_fog_14                              1C110-1D58D       IA: fog 14
+27_ia_particle_2C                         1D58E-1E673       IA: particle 2C
+28_ia_mr_x_30                             1E674-1F625       IA: mr x 30
+29_ia_shiva_32                            1F626-207F1       IA: shiva 32
+30_ia_vehelits_3A                         207F2-20BDB       IA: vehelits 3A
+31_animacao_e_sprites                     20BDC-20EA7       Desenho do quadro: laco 0x20BDC, avanco da animacao e montagem dos sprites
+32_sombras_e_profundidade                 21DD8-21FD3       Sombras, faisca de impacto e ordenacao por profundidade
+33_final_e_creditos                       21FD4-22F33       Final e creditos
+34_abertura                               22F34-24681       Abertura e texto da historia
+35_driver_de_som                          40000-429CD       mucom-MD: FM, PSG e DAC
+36_driver_z80                             559C2-579C1       Z80: amostras digitais
+
+O que nao aparece aqui sao dados: mapas, paletas, tabelas, textos e arte (24682-40000 e 429CE em diante).
+c/  versao em C de cada modulo, feita pelo Ghidra. Serve de apoio; a referencia e o .asm.

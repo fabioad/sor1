@@ -1,0 +1,320 @@
+EFEITOS SONOROS E VOZES
+
+wav/    som gravado no emulador (YM2612, SN76489 e PCM), um arquivo por ID, 44100 Hz
+pcm/    amostras digitais decodificadas direto dos bytes da ROM (8 bits, na taxa do Z80)
+dados/  sequencia do driver de cada efeito: .bin (bytes da ROM), .txt (comentada) e .json
+
+O jogo pede um som com d0 = ID e JSR $40008. Faixa do ID:
+  2xx  voz ou batida digital: indice da amostra; toca no DAC (canal 6 do YM2612)
+  4xx  efeito em um canal FM (FM2 ou FM3, conforme d1); tira o canal da musica enquanto toca
+  7xx  efeito de ruido no canal PSG 4 (SN76489)
+Prioridade: um efeito so entra se a prioridade for igual ou maior que a do que esta tocando.
+Tabela de ponteiros: 0x429CE (a mesma das musicas; 32 bits, relativos a ela mesma).
+
+"uso" foi deduzido da rotina ou da tabela de golpes que pede o som. Os nomes nao sao oficiais.
+"golpes" traz personagem e animacoes (hex) em que a tabela 0x4940 usa aquele som ao acertar.
+
+EFEITOS (FM e PSG)
+
+420  SE 00        239 ms  prior.  0  golpe dos jogadores no ar (combo, giro)
+       pedido por: jogadores: livre; Zamza / Souther: giro_com_garras; Ninja (Izayoi, Unsai, Kanzou), Ninja (variante 34), Ninja (variante 36): giro_com_katana
+       codigo: 0BDAA 0C036 0FB08 18236 1C072
+421  SE 01        345 ms  prior.  0  pulo
+       pedido por: jogadores: livre; Particle / Molecule (robo) (rotina 1DC8C); Shiva: desce_do_trono; Shiva: salto
+       codigo: 0BDEE 1DD36 1FE72 20564
+422  SE 02        109 ms  prior.  0  pes tocando o chao
+       pedido por: Axel: especial_ofensivo; Blaze: especial_defensivo; Blaze: golpe_de_avanco; Skate: golpe_de_avanco; jogadores: entra_em_cena; jogadores: pulo; jogadores: derrubado; jogadores: combo; Max: passa_por_cima; Shiva: desce_do_trono; Shiva: derrubado; Shiva: salto
+       codigo: 0AFEC 0B09E 0B13C 0B39A 0BCBE 0C206 0C342 0C556 0CEF8 1FED6 1FFC2 205C6
+423  SE 03        357 ms  prior.  0  golpe com cano (no ar)
+       pedido por: jogadores: livre; Donovan, Galsia: decide_e_anda; Fog (motoqueiro): decide_e_anda
+       codigo: 0BFD8 14092 1C82E
+424  SE 04        209 ms  prior.  1  arma arremessada
+       pedido por: jogadores: livre; jogadores: arremessa_arma; Jack: facada_forte; Ninja (Izayoi, Unsai, Kanzou), Ninja (variante 34), Ninja (variante 36): arremessa_kunai; Ninja (Izayoi, Unsai, Kanzou), Ninja (variante 34), Ninja (variante 36): salta_e_joga_kunais
+       codigo: 0BD58 0BF78 0C6FE 14D96 1BBAA 1BE9E
+425  SE 05        461 ms  prior.  2  voadora acertando; corpo arremessado batendo em outro
+       pedido por: golpe do corpo arremessado
+       golpes: Axel 36, Blaze 36, Hakuyo (lutador de artes marciais) 38, Max 36, Skate 34
+       codigo: 051FE
+426  SE 06        683 ms  prior.  3  corpo caindo no chao
+       pedido por: jogadores: derrubado; Max: passa_por_cima; inimigos comuns (rotina 0EAEA); R. Bear: cai_no_ringue; Abadede: cai_na_arena; Big Ben (gordo que cospe fogo): barrigada_de_entrada; Particle / Molecule (robo): cai; Mr. X: morto_piscando
+       golpes: Axel 48, Blaze 48, Skate 4A
+       codigo: 0C35A 0CF3C 0EB06 12940 13A2C 17514 1E61E 1F4D0
+427  SE 07        362 ms  prior.  7  comida (maca e frango)
+       pedido por: procura objeto no chao
+       codigo: 04AF6 04B0A
+428  SE 08       1660 ms  prior. 10  vida extra
+       pedido por: procura objeto no chao
+       codigo: 01BF6 04AD4
+429  SE 09       1128 ms  prior.  7  dinheiro e ouro
+       pedido por: procura objeto no chao
+       codigo: 04AA8 04ABE
+42A  SE 0A        332 ms  prior.  1  arma batendo em algo ou golpe defendido
+       pedido por: armas e itens: estado 02; Granada: estado 0B; armas e itens: estado 0A; armas e itens: estado 23; Projetil/efeito do chefe Barbon (codigo em 0x1550A): estado 03; Cano: estado 13; armas e itens: estado 12; armas e itens: estado 1B
+       golpes: Skate 4A
+       codigo: 10F04
+42B  SE 0B        424 ms  prior.  1  chicote da Electra estala no ar
+       pedido por: Electra (chicote): decide_e_anda
+       codigo: 15C4A
+42C  SE 0C       1633 ms  prior.  2  choque eletrico
+       golpes: Electra (chicote) 38, Particle / Molecule (robo) 38
+42D  SE 0D        326 ms  prior.  1  chicote acerta
+       golpes: Electra (chicote) 36
+42E  SE 0E       1363 ms  prior.  3  arma caindo no chao
+       pedido por: arma caindo no chao ou sumindo
+       codigo: 10CAA
+42F  SE 0F        220 ms  prior.  1  corte de lamina
+       pedido por: golpe de projetil
+       golpes: Axel 54/58/5A/5C/5E/60, Blaze 54/5A/5C/60, Donovan 38, Galsia 38, Jack 3E, Max 54/58/5A/5C/5E/60, Ninja (Izayoi, Unsai, Kanzou) 32/34/3C/42/44/46, Ninja (variante 34) 32/34/3C/42/44/46, Ninja (variante 36) 32/34/3C/42/44/46, Shiva 3A, Skate 54/58/5A/5C/5E/60, Zamza / Souther 32/36
+       codigo: 04CAE
+430  SE 10       1598 ms  prior.  4  especial de avanco do Axel
+       pedido por: Axel: especial de avanco (botao A)
+       codigo: 0AE04
+431  SE 11       1008 ms  prior.  4  especial de avanco do Max
+       pedido por: Max: especial de avanco (botao A)
+       codigo: 0AE04
+432  SE 12        744 ms  prior.  4  especial de avanco da Blaze
+       pedido por: Blaze: especial de avanco (botao A)
+       codigo: 0AE04
+433  SE 13        960 ms  prior.  4  especial de avanco do Skate
+       pedido por: Skate: especial de avanco (botao A)
+       codigo: 0AE04
+434  SE 14       1161 ms  prior.  1  arrancada (golpe de avanco do Max e de chefes)
+       pedido por: jogadores: livre; Signal: decide_e_anda; Zamza / Souther: decide_e_corre; Shiva: toma_impulso
+       golpes: Granada 32
+       codigo: 0BE64 1683E 17A58 2043A
+435  SE 15        960 ms  prior.  3  passo da corrida do Skate
+       pedido por: jogadores: livre
+       codigo: 0BEC6 0BF0A
+436  SE 16        644 ms  prior.  2  Jack arremessa a faca
+       pedido por: Jack: arremessa_faca
+       codigo: 14BEA
+437  SE 17        132 ms  prior.  0  cursor dos menus
+       pedido por: menu; selecao de personagem; jogadores: escolhe_personagem; jogadores (rotina 0B776); jogadores: digita_iniciais
+       codigo: 0679E 067C4 067F4 06822 06A8E 06AD6 06B78 06B98 06BEA 0B620 0B65A 0B7E6 0B86A 0B88E ...
+438  SE 18       1192 ms  prior.  0  confirma
+       pedido por: menu; selecao de personagem; jogadores: digita_iniciais
+       codigo: 06880 06B1E 06BB0 06C02 0B8BC
+439  SE 19        511 ms  prior.  5  seta GO
+       pedido por: seta GO
+       codigo: 081AC
+43A  SE 1A       1103 ms  prior.  1  palma de energia do Hakuyo
+       pedido por: Hakuyo (lutador de artes marciais): palma_de_energia
+       codigo: 18BB2
+43B  SE 1B       1399 ms  prior.  3  mochila a jato
+       pedido por: Jet (mochila a jato): entrada; Jet (mochila a jato): acerta_altura; Jet (mochila a jato): impulso; Particle / Molecule (robo) (rotina 1DC8C)
+       codigo: 19CB2 1A36E 1A4A0 1DD76
+43C  SE 1C       1027 ms  prior.  1  explosao
+       pedido por: Big Ben (gordo que cospe fogo) (rotina 17190)
+       golpes: Granada 32
+       codigo: 17222
+43D  SE 1D        569 ms  prior.  2  barrigada do Big Ben; moto com granada
+       pedido por: Big Ben (gordo que cospe fogo): comeca_a_barrigada; Fog (motoqueiro): moto_com_granada; Fog (motoqueiro) (rotina 1D34E)
+       codigo: 174B2 1CDE4 1D42E
+43E  SE 1E        866 ms  prior.  2  robo atira
+       pedido por: Particle / Molecule (robo): atira
+       golpes: Granada 32
+       codigo: 1E02A
+43F  SE 1F        473 ms  prior.  3  golpe pesado de chefe
+       golpes: Abadede 40, R. Bear 30, Shiva 3C
+440  SE 20        371 ms  prior.  1  robo (articulacao)
+       pedido por: Particle / Molecule (robo) (rotina 1D9F0)
+       codigo: 1DA4E 1DAB6
+441  SE 21       1111 ms  prior.  3  robo explode em partes
+       pedido por: Particle / Molecule (robo) (rotina 1E33E)
+       codigo: 1E3E2
+442  SE 22       1093 ms  prior.  3  sem uso encontrado
+443  SE 23       1013 ms  prior.  3  sem uso encontrado
+444  SE 24        571 ms  prior.  2  metralhadora do Mr. X
+       pedido por: Mr. X (rotina 1F0FE)
+       codigo: 1F158
+445  SE 25        162 ms  prior.  0  contagem dos bonus
+       pedido por: STAGE CLEAR
+       codigo: 08F20
+446  SE 26        953 ms  prior. 10  TIME OVER
+       pedido por: TIME OVER; duelo
+       codigo: 0798E 1055E
+447  SE 27        858 ms  prior.  2  golpe final do Shiva
+       golpes: Shiva 3C
+448  SE 28       4071 ms  prior.  6  elevador em movimento (carga da cena)
+       pedido por: carga de cena
+       codigo: 0A22A 0A25C
+449  SE 29        934 ms  prior.  6  elevador para
+       codigo: 037E8
+44A  SE 2A       2561 ms  prior.  6  elevador ou plataforma liga
+       pedido por: carga de cena
+       codigo: 09B80
+44B  SE 2B        789 ms  prior.  6  plataforma chega
+       codigo: 037AC
+74C  -            208 ms  prior.  0  golpe no vazio (leve)
+       pedido por: R. Bear: decide_e_anda; R. Bear: jabs; Donovan, Galsia: decide_e_anda; Jack: decide_e_anda; Eagle (kickboxer): decide_e_anda; Fog (motoqueiro): decide_e_anda; Shiva: decide_e_anda
+       codigo: 12194 12504 13F40 13F78 14814 19498 194E6 1C75E 1C7AC 1C7EC 1F98E
+74D  -            204 ms  prior.  0  golpe no vazio (forte)
+       pedido por: R. Bear: decide_e_anda; R. Bear: jabs; Donovan, Galsia: decide_e_anda; Jack: decide_e_anda; Barbon: decide_e_anda; Eagle (kickboxer): decide_e_anda; Ninja (Izayoi, Unsai, Kanzou), Ninja (variante 34), Ninja (variante 36): decide_e_anda; Shiva: decide_e_anda
+       codigo: 121DC 12536 13FDA 14846 151C4 15204 19526 19630 1AEF2 1AF32 1F9CC 1FA0C
+74E  -            297 ms  prior.  0  golpe no vazio (grave)
+       pedido por: Particle / Molecule (robo): decide_e_anda; Shiva: decide_e_anda
+       codigo: 1D968 1D9AC 1FA3C
+74F  -           4657 ms  prior.  0  jaula: ruido de fundo na entrada do Abadede
+       pedido por: Abadede (rotina 13A34)
+       codigo: 13A52
+450  SE 2C       2653 ms  prior.  6  jaula: trava (entrada do Abadede)
+       pedido por: Abadede (rotina 13A34)
+       codigo: 13A44
+451  SE 2D       2281 ms  prior.  6  voo do Vehelits
+       pedido por: Vehelits (alienigena mecanico): fora_da_tela; Vehelits (alienigena mecanico): voa_d; Vehelits (alienigena mecanico): voa_e_ataca; Vehelits (alienigena mecanico): voa_c; Vehelits (alienigena mecanico): voa_b; Vehelits (alienigena mecanico): voa_e
+       codigo: 20954 209C8
+452  SE 2E        943 ms  prior.  7  Vehelits atingido e explodindo
+       pedido por: Vehelits (alienigena mecanico): atingido; Vehelits (alienigena mecanico): atingido_b; Vehelits (alienigena mecanico) (rotina 20B4C); Vehelits (alienigena mecanico): morrendo; Vehelits (alienigena mecanico): morrendo_b
+       codigo: 20AD8 20B84 20BD4
+453  SE 2F       1010 ms  prior.  3  sem uso encontrado
+454  SE 30        664 ms  prior.  3  sem uso encontrado
+455  -          35990 ms  prior.  9  sem uso encontrado
+456  SE 31        461 ms  prior.  3  golpe de avanco acertando (Axel e Blaze)
+       golpes: Axel 48, Blaze 48
+
+VOZES E BATIDAS (amostras digitais)
+
+200  VOICE 00     393 ms  0x60064  golpe muito leve
+       golpes: Abadede 32, Axel 3A/42/46, Blaze 3A/42, Donovan 40, Eagle (kickboxer) 34/36, Galsia 40, Max 3A/42/4A
+       codigo: 0FB80
+201  VOICE 01     430 ms  0x60064  golpe leve
+       golpes: Abadede 34/38/3A/3C, Axel 34/3C/44/4A/4C, Blaze 3C/3E/40/4A/62, Hakuyo (lutador de artes marciais) 34, Jet (mochila a jato) 34, Max 3C/44/4A/4C/4E, Ninja (Izayoi, Unsai, Kanzou) 3C, Ninja (variante 34) 3C, Ninja (variante 36) 3C, Skate 32/3C/3E/40/42/48/4C/62, Zamza / Souther 3C
+202  VOICE 02     466 ms  0x60064  golpe medio
+       golpes: Abadede 3A/3E/42, Axel 34/38/3E/40/44/4A/4C/62, Blaze 34/38/3C/3E/40/44/4A/4C/62, Max 38/3C/3E/40/44/48/4A/62, Ninja (Izayoi, Unsai, Kanzou) 36/48, Ninja (variante 34) 36/48, Ninja (variante 36) 36/48, Skate 30/36/3E/40/48/4C/4E/62, Zamza / Souther 38
+203  VOICE 03     503 ms  0x60064  golpe forte e queda por arremesso
+       pedido por: golpe do corpo arremessado
+       golpes: Abadede 34/3A, Axel 40/4A/4E/62, Blaze 3E/40/46/4A/62, Donovan 40, Explosao e fumaca 30, Galsia 40, Max 34/3E/40/46/4A/62, Mr. X 30, R. Bear 3A, Signal 36, Skate 30/3E/40/44/46/48/4E/62, Zamza / Souther 34
+       codigo: 04F62 052A4
+204  VOICE 04     686 ms  0x60064  golpe que derruba
+       golpes: Axel 56, Blaze 56/58/5E, Donovan 3E, Eagle (kickboxer) 36, Electra (chicote) 34, Fog (motoqueiro) 30/32/34/36/3C/3E/40/44, Galsia 3E, Hakuyo (lutador de artes marciais) 36, Jet (mochila a jato) 34, Max 52/56, Mr. X 30, R. Bear 3A, Skate 38/56, Zamza / Souther 3A
+205  VOICE 05     832 ms  0x60064  golpe mais forte
+       golpes: Abadede 3E, Big Ben (gordo que cospe fogo) 38, Jet (mochila a jato) 32/36, Shiva 34/38, Vehelits (alienigena mecanico) 30
+206  VOICE 06     666 ms  0x60A2F  Axel: grito do pulo e do arremesso
+       pedido por: Axel: pulo (golpe no ar); Axel: arremesso
+       codigo: 0C18A 0CA8C
+207  VOICE 07     562 ms  0x613C9  Skate: grito do pulo e do arremesso; explosao da granada
+       pedido por: Skate: pulo (golpe no ar); Skate: arremesso
+       golpes: Granada 30
+       codigo: 0C18A 0CA8C
+208  VOICE 08     326 ms  0x61BBE  Electra: risada
+       pedido por: Electra (chicote): decide_e_anda; Electra (chicote): entra_com_salto
+       codigo: 15D44 16348
+209  VOICE 09     337 ms  0x61F96  sem uso encontrado
+20A  VOICE 0A     746 ms  0x623C6  morte de inimigo comum (A)
+       pedido por: inimigos comuns: morto_piscando
+       codigo: 0E6E2
+20B  VOICE 0B     942 ms  0x62E80  morte de inimigo comum (B)
+       pedido por: inimigos comuns: morto_voando; Mr. X: morto_voando
+       codigo: 0E808 1F39A
+20C  VOICE 0C     427 ms  0x63C58  Signal agarra
+       pedido por: Signal: agarra_de_frente; Signal: agarra_por_tras
+       codigo: 16A44
+20D  VOICE 0D     253 ms  0x64267  Jet agarra
+       pedido por: Jet (mochila a jato): agarrou_por_tras; Jet (mochila a jato): agarrou_e_segura
+       codigo: 1A61C
+20E  VOICE 0E     408 ms  0x64547  sem uso encontrado
+20F  VOICE 0F     583 ms  0x64A7E  Zamza agarra ou corre
+       pedido por: Zamza / Souther: decide_e_corre; Zamza / Souther: agarra_de_frente; Zamza / Souther: agarra_por_tras
+       codigo: 17A00 17C42
+210  VOICE 10     242 ms  0x652BC  ninja agarra
+       pedido por: Ninja (Izayoi, Unsai, Kanzou), Ninja (variante 34), Ninja (variante 36): agarra_de_frente; Ninja (Izayoi, Unsai, Kanzou), Ninja (variante 34), Ninja (variante 36): agarra_por_tras
+       codigo: 1BA7A
+211  VOICE 11     596 ms  0x655B2  Barbon desafia
+       pedido por: Barbon: desafia
+       codigo: 154A0
+212  VOICE 12     928 ms  0x65DE8  fogo do Big Ben
+       golpes: Big Ben (gordo que cospe fogo) 36
+213  VOICE 13    1007 ms  0x66BD0  Jack ri ou provoca
+       pedido por: Jack: decide_e_anda
+       codigo: 1471E
+214  VOICE 14    1186 ms  0x6803C  moto: motor acelerando
+       pedido por: Fog (motoqueiro): monta_na_moto; Fog (motoqueiro): moto_sai_da_tela; Fog (motoqueiro): moto_freia; Fog (motoqueiro): moto_passa_e_salta
+       codigo: 1CB3A 1CBD2 1CC24 1CD42
+215  VOICE 15     500 ms  0x6925A  Max: arremesso
+       pedido por: Max: arremesso
+       codigo: 0CA8C
+216  VOICE 16    1117 ms  0x69989  Axel: golpe de avanco (Grand Upper)
+       pedido por: jogadores: livre
+       codigo: 0BE82
+217  VOICE 17    1046 ms  0x6A9FB  Blaze: morte
+       pedido por: Blaze: morto_caindo
+       codigo: 0BC70
+218  VOICE 18     534 ms  0x6B9F4  Skate: morte
+       pedido por: Skate: morto_caindo
+       codigo: 0BC70
+219  VOICE 19     697 ms  0x6C1B6  explosao ou batida de moto
+       pedido por: Explosao e fumaca (rotina 18EDE); Fog (motoqueiro): moto_batendo
+       codigo: 18F14 1D13E
+21A  VOICE 1A     433 ms  0x6CC09  soco (B)
+       golpes: Barbon 3A/3E, Big Ben (gordo que cospe fogo) 30, Donovan 3C, Eagle (kickboxer) 30/34/38, Galsia 3C, Hakuyo (lutador de artes marciais) 32, R. Bear 34/36/38/3C/3E, Shiva 34/3E, Skate 32
+21B  VOICE 1B     368 ms  0x6D1D8  soco (A)
+       golpes: Big Ben (gordo que cospe fogo) 32/3A, Donovan 3A, Eagle (kickboxer) 32, Fog (motoqueiro) 38, Galsia 3A, Hakuyo (lutador de artes marciais) 30, Jack 3A, Ninja (Izayoi, Unsai, Kanzou) 3A, Ninja (variante 34) 3A, Ninja (variante 36) 3A, R. Bear 32, Shiva 30, Signal 34, Skate 32/3A
+21C  VOICE 1C     512 ms  0x6D65F  katana no ar
+       pedido por: jogadores: livre; Ninja (Izayoi, Unsai, Kanzou), Ninja (variante 34), Ninja (variante 36) (rotina 1B648)
+       codigo: 0BFEC 1B812
+21D  VOICE 1D     800 ms  0x6DDC1  Shiva: salto e agarrao
+       pedido por: Shiva: agarra_por_tras; Shiva: salto
+       codigo: 1FD54 20632
+21E  VOICE 1E     413 ms  0x6E9CB  soco (C)
+       golpes: Barbon 3C, Fog (motoqueiro) 3A, Hakuyo (lutador de artes marciais) 34, Jack 3C, Ninja (Izayoi, Unsai, Kanzou) 3E, Ninja (variante 34) 3E, Ninja (variante 36) 3E, R. Bear 36, Shiva 32/36, Signal 34
+21F  VOICE 1F     859 ms  0x6EF76  Hakuyo: salto
+       pedido por: Hakuyo (lutador de artes marciais): salto
+       codigo: 18B1C
+220  VOICE 20     412 ms  0x70037  motoqueiro com granada
+       pedido por: Fog (motoqueiro): moto_com_granada; Fog (motoqueiro) (rotina 1D34E)
+       codigo: 1CDD6 1D420
+221  VOICE 21    1071 ms  0x705FF  Big Ben: risada
+       pedido por: Big Ben (gordo que cospe fogo): decide_e_anda
+       codigo: 16EA0
+222  VOICE 22     436 ms  0x7161F  sem uso encontrado
+223  VOICE 23     687 ms  0x71C3B  Max: morte
+       pedido por: Max: morto_caindo
+       codigo: 0BC70
+224  VOICE 24     397 ms  0x7267A  Blaze: pulo
+       pedido por: Blaze: pulo (golpe no ar)
+       codigo: 0C18A
+225  VOICE 25    1005 ms  0x72BB3  Blaze: golpe de avanco
+       pedido por: jogadores: livre
+       codigo: 0BEA0
+226  VOICE 26     806 ms  0x73AAC  Blaze: especial defensivo
+       codigo: 0AE5E
+227  VOICE 27     389 ms  0x74653  Blaze: arremesso
+       pedido por: Blaze: arremesso
+       codigo: 0CA8C
+228  VOICE 28    1031 ms  0x74BB5  Max: pulo
+       pedido por: Max: pulo (golpe no ar)
+       codigo: 0C18A
+229  VOICE 29    1048 ms  0x75B1B  Max: especial defensivo
+       codigo: 0AE46
+22A  VOICE 2A    1194 ms  0x76A73  Skate: especial defensivo
+       codigo: 0AE7C
+22B  VOICE 2B     410 ms  0x78041  Skate sobe nas costas do inimigo
+       pedido por: jogadores: segurando_de_frente
+       codigo: 0CB0E
+22C  VOICE 2C     437 ms  0x785C6  passa por cima do inimigo agarrado
+       pedido por: Axel, Blaze, Skate: passa_por_cima
+       codigo: 0D048
+22D  VOICE 2D    1368 ms  0x78B87  Shiva: deslizada
+       pedido por: Shiva: deslizada
+       codigo: 204AC
+22E  VOICE 2E    1274 ms  0x7A02B  Abadede: grito
+       pedido por: Abadede: atingido; Abadede: agarrado_por_tras; Abadede: agarra_de_frente; Abadede: agarra_por_tras
+       codigo: 1321E 138B8 1394C
+22F  VOICE 2F     630 ms  0x7B25F  R. Bear: risada ou esforco
+       pedido por: R. Bear: agarra_de_frente; R. Bear: agarra_por_tras; R. Bear: aperta
+       codigo: 123B6 12434
+230  VOICE 30    1910 ms  0x7BAE7  Mr. X: risada
+       pedido por: Mr. X: decide_e_anda; Mr. X (rotina 1ECF8)
+       codigo: 1E98E 1ED56
+231  VOICE 31    1131 ms  0x7D2D8  ninja: grito de ataque
+       pedido por: Ninja (Izayoi, Unsai, Kanzou), Ninja (variante 34), Ninja (variante 36): decide_e_anda
+       codigo: 1B272
+232  VOICE 32     392 ms  0x7E2D1  Mr. X: ordem
+       pedido por: Mr. X: decide_e_anda; Mr. X: no_trono
+       codigo: 1EB16 1EC3C
+233  VOICE 33     385 ms  0x7E77B  Barbon agarra
+       pedido por: Barbon: agarra_de_frente; Barbon: agarra_por_tras
+       codigo: 156D4
+234  VOICE 34     673 ms  0x7EC73  Axel: morte
+       pedido por: Axel: morto_caindo
+       codigo: 0BC70

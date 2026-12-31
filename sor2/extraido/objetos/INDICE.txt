@@ -1,0 +1,56 @@
+OBJETOS, ARMAS, ITENS E HUD
+
+tipo  pasta                 descricao; VRAM/tile base; onde aparece
+
+3C    faca                  Faca; tile 0220, 0x14040E (0x30C0) -> VRAM 4400; fases duelo
+3E    cano                  Cano; tile 022E, 0x1402B8 (0x30C0) -> VRAM 45C0; fases duelo
+42    katana                Katana; tile 025A, 0x1BBB52 (0x30C0) -> VRAM 4B40; fases duelo
+44    kunai                 Kunai; tile 0252, 0x1BB8E4 (0x30C0) -> VRAM 4A40; fases duelo
+46    granada               Granada; tile 024A, 0x1BBD68 (0x30C0) -> VRAM 4940; criado por codigo
+4A    projetil_4A           Projetil/efeito do chefe Barbon (codigo em 0x1550A); tile 252A, 0x1612D8 (0x30C0) -> VRAM A540; criado por codigo
+4C    telefone              Cabine/telefone de rua; tile 05BF, 0x106AE0 (0x30C0) -> VRAM B7E0; fases 1,3,4
+4E    tampa_de_bueiro       Tampa de bueiro (fase 1, de onde saem dois Donovans); tile 4000, cenario da fase; fases 1
+50    luminaria             Luminaria de parede; tile 6000, cenario da fase; fases 1
+52    placa                 Placa de calcada; tile 4000, cenario da fase; fases 1
+5A    mesa                  Mesa redonda; tile 45BF, 0x107068 (0x30C0) -> VRAM B7E0; fases 1
+5C    cadeira               Cadeira; tile 4000, cenario da fase; fases 1
+5E    lata_de_lixo          Lata de lixo; tile 45BF, 0x107478 (0x30C0) -> VRAM B7E0; fases 1
+60    barril                Barril de madeira; tile 05BF, 0x10E878 (0x30C0) -> VRAM B7E0; fases 2
+64    estilhacos            Estilhacos (fase 2, cena 4; criados pelo evento 0x8626/0x8742); tile E000, cenario da fase; criado por codigo
+66    armario_cinza         Armario/caixa eletrica cinza; tile 6000, cenario da fase; fases 2
+68    armario_marrom        Armario/caixa eletrica marrom; tile 4000, cenario da fase; fases 2
+6A    cavalete              Cavalete de obra; tile 05BF, 0x10ED68 (0x30C0) -> VRAM B7E0; fases 2
+6C    lampada               Lampada pendurada; tile 05BF, 0x10ED68 (0x30C0) -> VRAM B7E0; fases 2
+6E    fliperama             Fliperama BARE KNUCKLE; tile 65BF, 0x117F98 (0x30C0) -> VRAM B7E0; fases 3
+70    poste                 Poste do carrossel; tile 4000, cenario da fase; fases 3
+7E    sacos_de_areia        Sacos de areia; tile 4118, cenario da fase; fases 6
+80    caixote               Caixote de madeira; tile 05BF, 0x100000 (0x30C0) -> VRAM B7E0; fases 3,4,5
+86    tambor_metal          Tambor de metal; tile 05BF, 0x1005B8 (0x30C0) -> VRAM B7E0; fases 7
+88    vaso                  Vaso de porcelana; tile 05BF, 0x100B20 (0x30C0) -> VRAM B7E0; fases 8
+8A    ovo_alienigena        Ovo/esfera azul da fase 3; tile 45BF, 0x1188D0 (0x30C0) -> VRAM B7E0; fases 3
+8C    item_dinheiro         Saco de dinheiro; tile 05A0, 0x365C8 (sem compressao) -> VRAM B400; criado por codigo
+8E    item_ouro             Barra de ouro; tile 05A0, 0x365C8 (sem compressao) -> VRAM B400; criado por codigo
+90    item_1up              Vida extra; tile 05A0, 0x365C8 (sem compressao) -> VRAM B400; fases 1,2,3
+92    item_maca             Maca; tile 05A0, 0x365C8 (sem compressao) -> VRAM B400; criado por codigo
+94    item_frango           Frango; tile 05A0, 0x365C8 (sem compressao) -> VRAM B400; criado por codigo
+96    hud_cursor            Cursor dos menus; tile 0780, 0x32020 (fonte, sem compressao) -> VRAM F020; criado por codigo
+98    hud_1P                Marca 1P; tile 0580, 0x35FA8 (sem compressao) -> VRAM B000; criado por codigo
+9A    hud_2P                Marca 2P; tile 0580, 0x35FA8 (sem compressao) -> VRAM B000; criado por codigo
+9C    hud_GO                Seta GO; tile 05A0, 0x365C8 (sem compressao) -> VRAM B400; criado por codigo
+9E    hud_stage_clear       Letras STAGE CLEAR e abertura de fase; tile 03F6, 0x341E0 (0x30C0) -> VRAM 7EC0; criado por codigo
+A0    hud_pause             PAUSE, TIME OVER e GAME OVER; tile 0780, 0x32020 (fonte, sem compressao) -> VRAM F020; criado por codigo
+
+Tipos com tabela de animacao mas sem uso encontrado nas listas das fases nem no codigo (restos do desenvolvimento): 40 48 54 56 58 62 72 74 76 78 7A 7C 82 84
+
+Conteudo dos objetos quebraveis: byte 10 do registro do objeto, indice em 0x1F0CEE (18 bytes por item).
+  00: tipo 3C  Faca
+  01: tipo 3E  Cano
+  02: tipo 40  (nao usado)
+  03: tipo 42  Katana
+  04: tipo 44  Kunai
+  05: tipo 8C  Saco de dinheiro
+  06: tipo 8E  Barra de ouro
+  07: tipo 90  Vida extra
+  08: tipo 92  Maca
+  09: tipo 94  Frango
+  0A: tipo 46  Granada

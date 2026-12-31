@@ -1,0 +1,87 @@
+{
+ "id": "74E",
+ "cabecalho": "0x554AA",
+ "prioridade": 0,
+ "tipo": "PSG",
+ "sequencia": [
+  {
+   "rom": "0x554E5",
+   "bytes": "F0 00",
+   "comando": "envelope",
+   "args": [
+    0
+   ]
+  },
+  {
+   "rom": "0x554E7",
+   "bytes": "F7 08",
+   "comando": "modo_ruido",
+   "args": [
+    8
+   ]
+  },
+  {
+   "rom": "0x554E9",
+   "bytes": "F7 01",
+   "comando": "modo_ruido",
+   "args": [
+    1
+   ]
+  },
+  {
+   "rom": "0x554EB",
+   "bytes": "F8 1E",
+   "comando": "frequencia_ruido",
+   "args": [
+    30
+   ]
+  },
+  {
+   "rom": "0x554ED",
+   "bytes": "F1 0F",
+   "comando": "volume",
+   "args": [
+    15
+   ]
+  },
+  {
+   "rom": "0x554EF",
+   "bytes": "F5 08 00",
+   "comando": "repete_inicio",
+   "args": []
+  },
+  {
+   "rom": "0x554F2",
+   "bytes": "01 50",
+   "comando": "nota",
+   "args": [
+    1,
+    5,
+    0
+   ]
+  },
+  {
+   "rom": "0x554F4",
+   "bytes": "FB FF",
+   "comando": "volume_relativo",
+   "args": [
+    -1
+   ]
+  },
+  {
+   "rom": "0x554F6",
+   "bytes": "F6 0F 0F 07 00",
+   "comando": "repete_fim",
+   "args": [
+    15
+   ]
+  },
+  {
+   "rom": "0x554FB",
+   "bytes": "00",
+   "comando": "fim",
+   "args": []
+  }
+ ],
+ "instrumentos": {}
+}

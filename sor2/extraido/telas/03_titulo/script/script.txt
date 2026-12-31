@@ -1,0 +1,26 @@
+TITULO (MODO 04)
+================
+
+ENTRADA   abertura, ranking ou START durante o ciclo de atracao
+SAIDA     modo 0C (menu) com START; modo 08 (demonstracao) depois de 0x278 (632) quadros
+
+ 1. Conforme a regiao, carrega "Streets of Rage 2" (0x39018, mapa 0x38B94, 34x17) ou
+    "Bare Knuckle II" (0x36EB4, mapa 0x369A8, 38x17).
+ 2. Escreve os creditos (5D0A, 5D1A) e pisca PRESS START (5CE2 liga, 5CF6 desliga).
+ 3. Brilho nas letras do logotipo por rodizio de cores (5B90, 5BB0, 5BC0).
+SEGREDO   0x5AC2: jogador 1 segura direita+B e jogador 2 segura esquerda+A+C ao apertar START.
+          Liga $FD11 e os dois jogadores podem escolher o mesmo personagem.
+
+ARTE (compressor 0x30C0, salvo indicacao)
+  0x39018  5258 -> 11648 bytes  VRAM 0x0000
+
+MAPAS
+  0x38B94  34x17  VRAM 0xE106  (word por bloco)
+  0x369A8  38x17  VRAM 0xE104  (word por bloco)
+
+PALETAS
+  0x05D34  cor 0  32 cores
+
+TEXTOS (VRAM, coluna, linha)
+  0x05D0A  0xCC22  17,24  "@ 1992 #$%&"
+  0x05D1A  0xCD16  11,26  "MUSIC @ YUZO KOSHIRO"

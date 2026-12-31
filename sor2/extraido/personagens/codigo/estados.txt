@@ -1,0 +1,333 @@
+JOGADORES - maquina de estados
+Uma tabela de 30 estados por personagem: Max 0x0ACC0, Axel 0x0ACFC, Blaze 0x0AD38, Skate 0x0AD74
+Tipo do objeto: 0 Max, 2 Axel, 4 Blaze, 6 Skate. P1 em $EF00, P2 em $F000. $0 = (estado+1)*2.
+"Quadros vistos" foram medidos no emulador com um jogador automatico, nas oito fases com os quatro personagens.
+
+00  LIVRE
+    Parado ou andando. Le o controle ($D7 do registrador d7: byte baixo = apertado agora, byte alto = segurado) e decide o golpe, nesta ordem: B+C juntos; soltar B depois de segurar; C pula; dois toques para a frente + B; B perto de um item pega; B com arma usa a arma; B sozinho entra no combo; A gasta energia; direcional anda.
+    rotina: 0x0BD06 (igual para todos)
+    Max    quadros 35336; animacoes 02 00; vai para 09 (1153x), 0B (299x), 12 (278x), 17 (128x), 04 (56x), 01 (40x)
+    Axel   quadros 36773; animacoes 02 00; vai para 09 (1860x), 12 (336x), 0B (283x), 04 (62x), 01 (52x), 17 (37x)
+    Blaze  quadros 33842; animacoes 02 00; vai para 09 (1431x), 12 (314x), 0B (284x), 17 (63x), 04 (43x), 01 (41x)
+    Skate  quadros 29852; animacoes 02 00 50; vai para 09 (2141x), 12 (306x), 0B (249x), 11 (61x), 17 (49x), 01 (49x)
+    sons: 424 420 421 434 216 225 435 423 21C
+
+01  ATINGIDO
+    Levou golpe: recua, animacao 10 ou 12; sem energia vai para 02, golpe forte vai para 04.
+    rotina: 0x0C25E (igual para todos)
+    Max    quadros 449; animacoes 12 10; vai para 00 (83x), 04 (18x), 13 (2x), 05 (2x), 11 (2x)
+    Axel   quadros 504; animacoes 12 10; vai para 00 (78x), 04 (33x), 05 (8x), 11 (3x), 13 (1x), 06 (1x)
+    Blaze  quadros 416; animacoes 12 10; vai para 00 (70x), 04 (15x), 05 (13x), 11 (4x), 06 (3x), 13 (1x)
+    Skate  quadros 622; animacoes 12 10; vai para 00 (108x), 04 (16x), 05 (11x), 11 (4x), 13 (2x)
+
+02  MORTO CAINDO
+    Sem energia: voa para tras, quica e cai (14, 16), com o grito de cada um (tabela 0xBC78: 223 Max, 234 Axel, 217 Blaze, 218 Skate).
+    rotina: 0x0BBA0 (igual para todos)
+
+03  MORTO PISCANDO
+    Pisca 60 quadros. Com vidas, tira uma ($82) e renasce em 18; sem vidas vai para a tela de continuar.
+    rotina: 0x0BB62 (igual para todos)
+
+04  DERRUBADO
+    Voa, quica, fica no chao e levanta. Segurando cima + C no momento de tocar o chao cai de pe (sons 425/203).
+    rotina: 0x0C2B6 (igual para todos)
+    Max    quadros 7236; animacoes 14 16 18 24 1A 28; vai para 00 (162x), 11 (4x), 13 (2x)
+    Axel   quadros 8418; animacoes 14 16 18 24 1A 28; vai para 00 (193x), 13 (2x), 05 (1x), 11 (1x)
+    Blaze  quadros 7363; animacoes 14 18 16 24 28 26; vai para 00 (178x), 05 (7x), 11 (4x)
+    Skate  quadros 8459; animacoes 16 14 18 24 1A 28; vai para 00 (198x), 13 (2x)
+    sons: 425 203 422 426
+
+05  AGARRADO
+    Preso por um inimigo ou parceiro. Apertar botoes desconta o tempo $3A e solta mais cedo; do tipo 20 (Jet) nao da para se soltar.
+    rotina: 0x0C77C (igual para todos)
+    Max    quadros 98; animacoes 0C; vai para 07 (13x), 01 (3x), 04 (1x)
+    Axel   quadros 250; animacoes 0C; vai para 07 (16x), 01 (12x), 04 (4x), 11 (1x)
+    Blaze  quadros 286; animacoes 0C; vai para 07 (31x), 01 (16x), 00 (3x), 04 (2x)
+    Skate  quadros 383; animacoes 0C; vai para 07 (21x), 01 (15x), 04 (6x), 00 (2x), 13 (1x), 11 (1x)
+
+06  AGARRADO POR TRAS
+    Igual a 05, de costas.
+    rotina: 0x0C86C (igual para todos)
+    Max    quadros 52; animacoes 0E; vai para 08 (8x), 01 (1x), 00 (1x)
+    Axel   quadros 99; animacoes 0E; vai para 08 (6x), 00 (5x)
+    Blaze  quadros 146; animacoes 0E; vai para 08 (13x), 00 (5x)
+    Skate  quadros 126; animacoes 0E; vai para 08 (12x), 00 (6x), 04 (1x)
+
+07  ARREMESSADO A
+    Posicao dada pela tabela do golpe de quem arremessa.
+    rotina: 0x0D132 (igual para todos)
+    Max    quadros 108; animacoes 24; vai para 04 (13x)
+    Axel   quadros 124; animacoes 24; vai para 04 (16x)
+    Blaze  quadros 227; animacoes 24; vai para 04 (31x)
+    Skate  quadros 165; animacoes 24; vai para 04 (21x)
+
+08  ARREMESSADO B
+    Segunda forma do arremesso.
+    rotina: 0x0D356 (igual para todos)
+    Max    quadros 104; animacoes 28; vai para 04 (8x)
+    Axel   quadros 81; animacoes 28 26; vai para 04 (6x)
+    Blaze  quadros 166; animacoes 28 26; vai para 04 (13x)
+    Skate  quadros 163; animacoes 28; vai para 04 (12x)
+
+09  COMBO
+    Golpe do combo ou golpe para tras. O contador $9C (0, 2, 4, 6) so avanca se o golpe acertou ($9F) e o proximo B vem em ate 16 quadros ($9E): 3A, 3A, 3C, 3E; no quarto, se $9E ainda e 14 ou mais, sai o final 40.
+    rotina: 0x0C468 (igual para todos)
+    Max    quadros 7973; animacoes 3A 3C 3E 4C 40; vai para 00 (996x), 01 (47x), 04 (45x), 11 (39x), 13 (14x), 05 (7x)
+    Axel   quadros 4713; animacoes 3A 4C 3C 3E 40; vai para 00 (1711x), 11 (50x), 04 (37x), 01 (35x), 13 (19x), 05 (7x)
+    Blaze  quadros 6975; animacoes 3A 3C 4C 3E 40; vai para 00 (1260x), 11 (59x), 01 (41x), 04 (34x), 13 (16x), 05 (14x)
+    Skate  quadros 10956; animacoes 3A 3C 4C 40 3E; vai para 00 (1906x), 11 (70x), 01 (67x), 04 (60x), 05 (17x), 06 (11x)
+    sons: 422
+
+0A  GOLPE NO AGARRADO
+    Bate no inimigo que esta segurando (42, 42, 44) ou o golpe final (4E).
+    rotina: 0x0C58E (igual para todos)
+    Axel   quadros 194; animacoes 4E 42; vai para 00 (13x), 0C (3x), 13 (1x), 04 (1x)
+    Skate  quadros 328; animacoes 42 44; vai para 0C (29x), 00 (11x), 04 (2x), 11 (2x), 05 (1x), 13 (1x)
+    sons: 42A 203
+
+0B  PULO
+    Subida e queda com gravidade 0,25. O B no ar escolhe: sem direcao 34, com direcao 36, com baixo 38. Direcao no ar acelera 0,25 ate 2 px por quadro. Cai com o som 422.
+    rotina: 0x0C0F2 (igual para todos)
+    Max    quadros 4783; animacoes 04 34 36 1E 20 38; vai para 00 (280x), 04 (15x), 0C (1x), 13 (1x), 11 (1x)
+    Axel   quadros 4342; animacoes 04 34 36 1E 20 38; vai para 00 (258x), 04 (17x), 01 (3x), 11 (2x), 13 (1x), 05 (1x)
+    Blaze  quadros 4539; animacoes 04 36 34 1E 38 20; vai para 00 (257x), 04 (22x), 01 (2x), 11 (2x), 13 (1x)
+    Skate  quadros 4041; animacoes 04 34 36 1E 38 20; vai para 00 (237x), 04 (8x), 11 (3x), 01 (1x)
+    sons: 422
+
+0C  SEGURANDO DE FRENTE
+    Agarrou de frente. Para a frente + B bate; para tras + B arremessa (30); B sem direcao da o golpe forte (4E; em Skate, golpe normal); C passa por cima (10); A solta um especial. Apertando para tras por 20 quadros, larga.
+    rotina: 0x0CA26 (igual para todos)
+    Max    quadros 27; animacoes 08; vai para 14 (16x), 10 (1x)
+    Axel   quadros 82; animacoes 08; vai para 0A (18x), 00 (1x)
+    Blaze  quadros 93; animacoes 08; vai para 0E (18x), 00 (1x), 11 (1x)
+    Skate  quadros 146; animacoes 08; vai para 0A (47x), 10 (2x), 00 (1x)
+    sons: 22B
+
+0D  SEGURANDO POR TRAS
+    Agarrou por tras: B da o arremesso com o corpo (32), C passa por cima, A da o especial.
+    rotina: 0x0CC48 (igual para todos)
+    Max    quadros 8; animacoes 0A; vai para 0F (4x)
+    Axel   quadros 4; animacoes 0A; vai para 0F (4x)
+    Blaze  quadros 12; animacoes 0A; vai para 0F (9x)
+    Skate  quadros 12; animacoes 0A; vai para 0F (6x)
+
+0E  ARREMESSO
+    Animacao do arremesso; a tabela de 0x1BB8 move o inimigo quadro a quadro.
+    rotina: Max 0x0C900, Axel 0x0C900, Blaze 0x0C900, Skate 0x0C5E6
+    Blaze  quadros 429; animacoes 4E; vai para 00 (18x)
+    sons: 42A 203
+
+0F  ARREMESSO POR TRAS
+    Suplex ou equivalente (32).
+    rotina: Max 0x0C9B4, Axel 0x0C9B4, Blaze 0x0C9B4, Skate 0x0C750
+    Max    quadros 69; animacoes 32; vai para 00 (4x)
+    Axel   quadros 97; animacoes 32; vai para 00 (3x), 05 (1x)
+    Blaze  quadros 152; animacoes 32; vai para 00 (8x), 11 (1x)
+    Skate  quadros 88; animacoes 32; vai para 00 (5x), 11 (1x)
+    sons: 42A 203
+
+10  PASSA POR CIMA
+    Usa o inimigo como apoio, da a volta e agarra do outro lado (0C ou 0D). Max salta com o inimigo preso e faz o golpe aereo (50, 52).
+    rotina: Max 0x0CDB2, Axel 0x0CF68, Blaze 0x0CF68, Skate 0x0CF68
+    Max    quadros 12; animacoes 50 06; vai para 00 (1x)
+    Skate  quadros 13; animacoes 06; vai para 14 (2x)
+    sons: 42A 203 422 426 22C
+
+11  ESPECIAL DEFENSIVO
+    Botao A parado (46). Fica invencivel (bit 7 de $49 apagado) e so gasta 8 de energia se acertar alguem ($A6).
+    rotina: Max 0x0B18A, Axel 0x0AE96, Blaze 0x0AFF8, Skate 0x0B2B4
+    Max    quadros 1641; animacoes 46; vai para 00 (102x), 13 (1x), 01 (1x)
+    Axel   quadros 1130; animacoes 46; vai para 00 (87x), 06 (1x), 13 (1x)
+    Blaze  quadros 2454; animacoes 46; vai para 00 (120x), 01 (2x), 13 (1x), 04 (1x)
+    Skate  quadros 2328; animacoes 46; vai para 00 (157x), 04 (1x)
+    sons: 422
+
+12  GOLPE DE AVANCO
+    Dois toques para a frente + B (48). Impulso X 5, Z -4 iniciais.
+    rotina: Max 0x0B1E2, Axel 0x0AEF4, Blaze 0x0B0AA, Skate 0x0B30C
+    Max    quadros 3669; animacoes 48; vai para 00 (247x), 11 (18x), 04 (7x), 13 (2x), 01 (2x), 05 (1x)
+    Axel   quadros 5779; animacoes 48; vai para 00 (300x), 01 (14x), 04 (10x), 13 (4x), 06 (3x), 05 (3x)
+    Blaze  quadros 6237; animacoes 48; vai para 00 (278x), 04 (23x), 11 (10x), 13 (2x)
+    Skate  quadros 4751; animacoes 48; vai para 00 (260x), 04 (24x), 11 (13x), 01 (6x), 06 (1x), 13 (1x)
+    sons: 422
+
+13  ESPECIAL OFENSIVO
+    A + direcao (4A). Gasta sempre 8 de energia no fim.
+    rotina: Max 0x0B256, Axel 0x0AF6E, Blaze 0x0B148, Skate 0x0B3A6
+    Max    quadros 523; animacoes 4A; vai para 00 (32x), 06 (1x), 01 (1x), 04 (1x), 11 (1x)
+    Axel   quadros 1807; animacoes 4A; vai para 00 (34x), 04 (11x), 01 (4x)
+    Blaze  quadros 761; animacoes 4A; vai para 00 (35x), 04 (3x), 11 (2x), 01 (1x)
+    Skate  quadros 995; animacoes 4A; vai para 00 (37x), 04 (2x), 11 (2x), 06 (1x)
+    sons: 422
+
+14  GOLPE FINAL NO AGARRADO
+    Golpe forte com o inimigo preso (4E).
+    rotina: Max 0x0C750, Axel 0x0C5E6, Blaze 0x0C5E6, Skate 0x0C97C
+    Max    quadros 460; animacoes 4E; vai para 00 (11x), 01 (3x), 04 (1x), 11 (1x)
+    Skate  quadros 17; animacoes 52; vai para 00 (2x)
+    sons: 42A 203
+
+15  PEGA ITEM
+    Abaixa e pega arma ou comida (1C); a coleta e feita em 0x497C.
+    rotina: 0x0C61E (igual para todos)
+    Max    quadros 128; animacoes 1C; vai para 00 (28x), 11 (4x), 04 (2x), 05 (1x)
+    Axel   quadros 48; animacoes 1C; vai para 00 (13x)
+    Blaze  quadros 131; animacoes 1C; vai para 00 (31x), 13 (1x), 11 (1x)
+    Skate  quadros 82; animacoes 1C; vai para 00 (22x)
+
+16  ARREMESSA ARMA
+    B+C com arma (58): no quadro 2 solta a arma com a velocidade da tabela 0xC718.
+    rotina: 0x0C656 (igual para todos)
+    Max    quadros 22; animacoes 58; vai para 00 (2x), 11 (1x)
+    Axel   quadros 6; animacoes 58; vai para 00 (1x)
+    Blaze  quadros 18; animacoes 58; vai para 01 (1x), 04 (1x), 00 (1x)
+    Skate  quadros 23; animacoes 58; vai para 00 (4x), 11 (1x), 01 (1x), 13 (1x)
+    sons: 424
+
+17  USA ARMA
+    Golpe com arma: animacao = tipo da arma + 18 (faca 54, cano 56, katana 5A, kunai 5C, granada joga).
+    rotina: 0x0C5E6 (igual para todos)
+    Max    quadros 1034; animacoes 56 5C 5A 54; vai para 00 (110x), 01 (9x), 11 (6x), 04 (2x), 13 (1x)
+    Axel   quadros 270; animacoes 5C 54 5A 56; vai para 00 (29x), 01 (4x), 11 (2x), 13 (1x), 04 (1x)
+    Blaze  quadros 684; animacoes 5A 5C 54 56; vai para 00 (56x), 01 (3x), 04 (2x), 05 (1x), 06 (1x)
+    Skate  quadros 331; animacoes 54 5A 56; vai para 00 (46x), 04 (1x), 01 (1x), 06 (1x)
+    sons: 42A 203
+
+18  ENTRA EM CENA
+    Cai do alto ao comecar ou renascer e fica 120 quadros invencivel.
+    rotina: 0x0BC80 (igual para todos)
+    Max    quadros 434; animacoes 22; vai para 00 (9x)
+    Axel   quadros 437; animacoes 22 1E; vai para 00 (9x)
+    Blaze  quadros 438; animacoes 22 1E; vai para 00 (9x)
+    Skate  quadros 433; animacoes 22 1E; vai para 00 (9x)
+    sons: 422
+
+19  ESCOLHE PERSONAGEM
+    Depois de continuar: esquerda e direita trocam o personagem (som 437), botao confirma; volta com energia 104.
+    rotina: 0x0B5E0 (igual para todos)
+    sons: 437
+
+1A  APERTE START
+    Segundo jogador fora: pisca PRESS START e entra se apertar.
+    rotina: 0x0B558 (igual para todos)
+
+1B  CONTINUAR
+    Escolha de continuar: cima e baixo mudam o cursor, botao confirma.
+    rotina: 0x0B742 (igual para todos)
+    sons: 437
+
+1C  FIM PISCANDO
+    Mensagem de fim piscando a cada 16 quadros.
+    rotina: 0x0B522 (igual para todos)
+
+1D  DIGITA INICIAIS
+    Tres letras do recorde: esquerda e direita trocam (33 simbolos), C confirma, B volta. Desiste em 0x708 quadros (30 s).
+    rotina: 0x0B83E (igual para todos)
+    sons: 437 438
+
+VALORES POR PERSONAGEM
+                              Max     Axel    Blaze    Skate
+andar X (0xC0EA)            1.000    1.250    1.500    1.625  px/quadro; em Y e a metade
+impulso do pulo (0xBDF4)    -4.75    -4.75    -5.00    -5.00
+impulso do A+dir (0xAE86)    0.00    -4.00     0.00    -8.00
+voz do ataque no ar           228      206      224      207
+voz da morte                  223      234      217      218
+voz do arremesso              215      206      227      207
+som do A parado               431      430      432      433
+Skate corre com dois toques e segurando para a frente (3,25 px por quadro, animacao 50). So ele tem esse movimento.
+
+DANO DOS GOLPES (tabela 0x4940; dano com * derruba)
+  Max
+    34: q0 20*, q1 20*, q2 32*
+    36: q1 12*
+    38: q1 16
+    3A: q2 16, q3 8
+    3C: q0 14, q1 10, q2 14, q3 10
+    3E: q1 32*, q2 16*, q3 16*
+    40: q1 32*, q2 16*, q3 16*
+    42: q0 10
+    44: q1 12, q2 16*
+    46: q1 24*, q2 24*, q3 24*, q4 24*, q5 24*, q6 24*, q7 24*, q8 24*
+    48: q0 16*, q1 16
+    4A: q1 16, q2 30*, q3 16, q4 30*, q5 16, q6 30*, q7 16, q8 30*, q9 16, q10 30*, q11 16, q12 30*, q15 16*, q16 16*
+    4C: q0 8, q2 16*
+    4E: q1 16, q3 16, q5 16, q7 16, q9 16*
+    52: q0 70*
+    54: q2 16*
+    56: q1 24*, q2 24*
+    58: q2 16*
+    5A: q1 38*, q2 38*
+    5C: q2 16*
+    5E: q2 16*
+    60: q2 16*
+    62: q1 48*, q2 24*, q3 24*
+  Axel
+    34: q1 10, q2 20*, q3 10*
+    36: q1 8*
+    38: q0 12
+    3A: q1 6
+    3C: q2 8
+    3E: q2 10*
+    40: q2 10, q4 14*
+    42: q0 8
+    44: q0 8, q2 10*
+    46: q1 16*, q2 16*, q3 16*, q4 16*, q5 16*
+    48: q1 24, q3 4, q5 20*, q6 20*, q7 20*, q8 20*
+    4A: q0 6, q2 8, q4 8, q7 10, q10 6, q12 8, q14 8, q17 20*, q19 24*
+    4C: q1 8, q2 12*
+    4E: q2 22*
+    54: q1 16*, q2 16*
+    56: q2 24*, q3 24*
+    58: q1 16*, q2 16*
+    5A: q2 38*, q3 38*
+    5C: q1 16*, q2 16*
+    5E: q1 16*, q2 16*
+    60: q2 38*, q3 38*
+    62: q2 15, q4 21*
+  Blaze
+    34: q2 24*
+    36: q1 8*, q2 8*, q3 8*, q4 8*, q5 8*, q6 8*, q7 8*, q8 8*, q9 8*, q10 8*, q11 8*, q12 8*
+    38: q0 12
+    3A: q2 4
+    3C: q0 6, q1 6, q2 6
+    3E: q2 10*, q3 8, q4 8*
+    40: q2 10*, q3 8, q4 8*
+    42: q0 8
+    44: q2 16*
+    46: q2 24*, q3 24*, q4 24*, q6 24*, q7 24*
+    48: q5 40*, q6 16, q7 24*
+    4A: q6 44*, q7 36*, q8 28*, q9 20*, q10 12
+    4C: q1 8*, q2 8*, q3 8*
+    54: q1 16, q2 4, q6 16*, q7 16*
+    56: q2 24*, q3 24*
+    58: q2 24*, q3 24*
+    5A: q2 38*, q3 38*
+    5C: q2 16*, q3 16*
+    5E: q2 24*, q3 24*
+    60: q2 38*, q3 38*
+    62: q2 15*, q3 12, q4 12*
+  Skate
+    30: q2 16, q3 24*
+    32: q2 16, q5 4, q8 4, q11 4, q14 4, q17 16*
+    34: q1 24*
+    36: q1 16*
+    38: q0 24
+    3A: q2 4
+    3C: q1 4
+    3E: q0 8, q1 16*, q2 16*
+    40: q0 8, q1 16*, q2 16*
+    42: q1 6
+    44: q1 16*
+    46: q1 16*, q2 16*, q3 16*, q4 16*, q5 16*, q6 16*, q7 16*, q8 16*
+    48: q1 40*, q2 24*, q3 24*, q4 24*, q5 24*, q6 24*, q7 24*, q8 24*, q9 24*
+    4A: q3 8, q4 8, q5 8, q6 8, q7 8, q8 24*
+    4C: q2 16, q3 24*, q4 24*, q5 24*
+    4E: q2 16, q3 24*
+    54: q1 16*, q2 16*
+    56: q1 24*, q2 24*
+    58: q1 16*, q2 16*
+    5A: q1 38*, q2 38*
+    5C: q1 16*, q2 16*
+    5E: q1 16*, q2 16*
+    60: q1 38*, q2 38*
+    62: q0 12, q1 12*, q2 12*

@@ -1,0 +1,41 @@
+instrumento 0  (0x53393)  algoritmo 4  realimentacao 0
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31 10  3 10  3  23  2   0  0  1
+  2   31 10  2 10  1   8  0   0  0  1
+  3   31 19 14 10 15   7  2   0  0  1
+  4   31 20  8 10  7  16  0   2  0  1
+
+instrumento 1  (0x533AC)  algoritmo 2  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   25 10  0  5  1  29  1   1  4  1
+  2   25 11  0  8  5  15  1   5  4  1
+  3   28 13  0  7  2  48  1   1  3  1
+  4   14  4  0  6  0   0  1   1  4  1
+
+instrumento 2  (0x533C5)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0 15  3   0  0   2  3  1
+  2   31 17 18 15  2   0  0   2  3  1
+  3   31  0 31 15  2   0  0   3  7  1
+  4   31 17 18 15  4   0  0   3  7  1
+
+instrumento 3  (0x533DE)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0 15  3   0  0   2  3  1
+  2   31 11 16 15  2   0  0   2  3  1
+  3   31  0 31 15  2   0  0   3  7  1
+  4   31 10 15 15  4   0  0   3  7  1
+
+instrumento 4  (0x533F7)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  8  0  14  0  15  3  1
+  2   31 15 17 12  2  17  0   0  3  1
+  3   31 24  0  8 11  19  0   0  3  1
+  4   31 19 16 12  2   0  0   0  3  1
+
+instrumento 5  (0x53410)  algoritmo 4  realimentacao 7
+  op  AR DR SR RR SL  TL KS MUL DT AM
+  1   31  0  0  0  0  33  0   8  7  1
+  2   16  5  0  7  3  16  0   8  7  1
+  3   31  0  0  0  0  24  0   4  3  1
+  4   16  5  0  7  3   7  0   4  3  1

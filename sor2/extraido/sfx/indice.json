@@ -1,0 +1,1646 @@
+[
+ {
+  "id": "420",
+  "sound_test": "SE 00",
+  "ms": 239,
+  "nome": "golpe dos jogadores no ar (combo, giro)",
+  "pedido_por": [
+   "jogadores: livre",
+   "Zamza / Souther: giro_com_garras",
+   "Ninja (Izayoi, Unsai, Kanzou), Ninja (variante 34), Ninja (variante 36): giro_com_katana"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0BDAA",
+   "0x0C036",
+   "0x0FB08",
+   "0x18236",
+   "0x1C072"
+  ]
+ },
+ {
+  "id": "421",
+  "sound_test": "SE 01",
+  "ms": 345,
+  "nome": "pulo",
+  "pedido_por": [
+   "jogadores: livre",
+   "Particle / Molecule (robo) (rotina 1DC8C)",
+   "Shiva: desce_do_trono",
+   "Shiva: salto"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0BDEE",
+   "0x1DD36",
+   "0x1FE72",
+   "0x20564"
+  ]
+ },
+ {
+  "id": "422",
+  "sound_test": "SE 02",
+  "ms": 109,
+  "nome": "pes tocando o chao",
+  "pedido_por": [
+   "Axel: especial_ofensivo",
+   "Blaze: especial_defensivo",
+   "Blaze: golpe_de_avanco",
+   "Skate: golpe_de_avanco",
+   "jogadores: entra_em_cena",
+   "jogadores: pulo",
+   "jogadores: derrubado",
+   "jogadores: combo",
+   "Max: passa_por_cima",
+   "Shiva: desce_do_trono",
+   "Shiva: derrubado",
+   "Shiva: salto"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0AFEC",
+   "0x0B09E",
+   "0x0B13C",
+   "0x0B39A",
+   "0x0BCBE",
+   "0x0C206",
+   "0x0C342",
+   "0x0C556",
+   "0x0CEF8",
+   "0x1FED6",
+   "0x1FFC2",
+   "0x205C6"
+  ]
+ },
+ {
+  "id": "423",
+  "sound_test": "SE 03",
+  "ms": 357,
+  "nome": "golpe com cano (no ar)",
+  "pedido_por": [
+   "jogadores: livre",
+   "Donovan, Galsia: decide_e_anda",
+   "Fog (motoqueiro): decide_e_anda"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0BFD8",
+   "0x14092",
+   "0x1C82E"
+  ]
+ },
+ {
+  "id": "424",
+  "sound_test": "SE 04",
+  "ms": 209,
+  "nome": "arma arremessada",
+  "pedido_por": [
+   "jogadores: livre",
+   "jogadores: arremessa_arma",
+   "Jack: facada_forte",
+   "Ninja (Izayoi, Unsai, Kanzou), Ninja (variante 34), Ninja (variante 36): arremessa_kunai",
+   "Ninja (Izayoi, Unsai, Kanzou), Ninja (variante 34), Ninja (variante 36): salta_e_joga_kunais"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0BD58",
+   "0x0BF78",
+   "0x0C6FE",
+   "0x14D96",
+   "0x1BBAA",
+   "0x1BE9E"
+  ]
+ },
+ {
+  "id": "425",
+  "sound_test": "SE 05",
+  "ms": 461,
+  "nome": "voadora acertando; corpo arremessado batendo em outro",
+  "pedido_por": [
+   "golpe do corpo arremessado"
+  ],
+  "golpes": [
+   "Axel 36",
+   "Blaze 36",
+   "Hakuyo (lutador de artes marciais) 38",
+   "Max 36",
+   "Skate 34"
+  ],
+  "codigo": [
+   "0x051FE"
+  ]
+ },
+ {
+  "id": "426",
+  "sound_test": "SE 06",
+  "ms": 683,
+  "nome": "corpo caindo no chao",
+  "pedido_por": [
+   "jogadores: derrubado",
+   "Max: passa_por_cima",
+   "inimigos comuns (rotina 0EAEA)",
+   "R. Bear: cai_no_ringue",
+   "Abadede: cai_na_arena",
+   "Big Ben (gordo que cospe fogo): barrigada_de_entrada",
+   "Particle / Molecule (robo): cai",
+   "Mr. X: morto_piscando"
+  ],
+  "golpes": [
+   "Axel 48",
+   "Blaze 48",
+   "Skate 4A"
+  ],
+  "codigo": [
+   "0x0C35A",
+   "0x0CF3C",
+   "0x0EB06",
+   "0x12940",
+   "0x13A2C",
+   "0x17514",
+   "0x1E61E",
+   "0x1F4D0"
+  ]
+ },
+ {
+  "id": "427",
+  "sound_test": "SE 07",
+  "ms": 362,
+  "nome": "comida (maca e frango)",
+  "pedido_por": [
+   "procura objeto no chao"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x04AF6",
+   "0x04B0A"
+  ]
+ },
+ {
+  "id": "428",
+  "sound_test": "SE 08",
+  "ms": 1660,
+  "nome": "vida extra",
+  "pedido_por": [
+   "procura objeto no chao"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x01BF6",
+   "0x04AD4"
+  ]
+ },
+ {
+  "id": "429",
+  "sound_test": "SE 09",
+  "ms": 1128,
+  "nome": "dinheiro e ouro",
+  "pedido_por": [
+   "procura objeto no chao"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x04AA8",
+   "0x04ABE"
+  ]
+ },
+ {
+  "id": "42A",
+  "sound_test": "SE 0A",
+  "ms": 332,
+  "nome": "arma batendo em algo ou golpe defendido",
+  "pedido_por": [
+   "armas e itens: estado 02; Granada: estado 0B; armas e itens: estado 0A; armas e itens: estado 23; Projetil/efeito do chefe Barbon (codigo em 0x1550A): estado 03; Cano: estado 13; armas e itens: estado 12; armas e itens: estado 1B"
+  ],
+  "golpes": [
+   "Skate 4A"
+  ],
+  "codigo": [
+   "0x10F04"
+  ]
+ },
+ {
+  "id": "42B",
+  "sound_test": "SE 0B",
+  "ms": 424,
+  "nome": "chicote da Electra estala no ar",
+  "pedido_por": [
+   "Electra (chicote): decide_e_anda"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x15C4A"
+  ]
+ },
+ {
+  "id": "42C",
+  "sound_test": "SE 0C",
+  "ms": 1633,
+  "nome": "choque eletrico",
+  "pedido_por": [],
+  "golpes": [
+   "Electra (chicote) 38",
+   "Particle / Molecule (robo) 38"
+  ],
+  "codigo": []
+ },
+ {
+  "id": "42D",
+  "sound_test": "SE 0D",
+  "ms": 326,
+  "nome": "chicote acerta",
+  "pedido_por": [],
+  "golpes": [
+   "Electra (chicote) 36"
+  ],
+  "codigo": []
+ },
+ {
+  "id": "42E",
+  "sound_test": "SE 0E",
+  "ms": 1363,
+  "nome": "arma caindo no chao",
+  "pedido_por": [
+   "arma caindo no chao ou sumindo"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x10CAA"
+  ]
+ },
+ {
+  "id": "42F",
+  "sound_test": "SE 0F",
+  "ms": 220,
+  "nome": "corte de lamina",
+  "pedido_por": [
+   "golpe de projetil"
+  ],
+  "golpes": [
+   "Axel 54/58/5A/5C/5E/60",
+   "Blaze 54/5A/5C/60",
+   "Donovan 38",
+   "Galsia 38",
+   "Jack 3E",
+   "Max 54/58/5A/5C/5E/60",
+   "Ninja (Izayoi, Unsai, Kanzou) 32/34/3C/42/44/46",
+   "Ninja (variante 34) 32/34/3C/42/44/46",
+   "Ninja (variante 36) 32/34/3C/42/44/46",
+   "Shiva 3A",
+   "Skate 54/58/5A/5C/5E/60",
+   "Zamza / Souther 32/36"
+  ],
+  "codigo": [
+   "0x04CAE"
+  ]
+ },
+ {
+  "id": "430",
+  "sound_test": "SE 10",
+  "ms": 1598,
+  "nome": "especial de avanco do Axel",
+  "pedido_por": [
+   "Axel: especial de avanco (botao A)"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0AE04"
+  ]
+ },
+ {
+  "id": "431",
+  "sound_test": "SE 11",
+  "ms": 1008,
+  "nome": "especial de avanco do Max",
+  "pedido_por": [
+   "Max: especial de avanco (botao A)"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0AE04"
+  ]
+ },
+ {
+  "id": "432",
+  "sound_test": "SE 12",
+  "ms": 744,
+  "nome": "especial de avanco da Blaze",
+  "pedido_por": [
+   "Blaze: especial de avanco (botao A)"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0AE04"
+  ]
+ },
+ {
+  "id": "433",
+  "sound_test": "SE 13",
+  "ms": 960,
+  "nome": "especial de avanco do Skate",
+  "pedido_por": [
+   "Skate: especial de avanco (botao A)"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0AE04"
+  ]
+ },
+ {
+  "id": "434",
+  "sound_test": "SE 14",
+  "ms": 1161,
+  "nome": "arrancada (golpe de avanco do Max e de chefes)",
+  "pedido_por": [
+   "jogadores: livre",
+   "Signal: decide_e_anda",
+   "Zamza / Souther: decide_e_corre",
+   "Shiva: toma_impulso"
+  ],
+  "golpes": [
+   "Granada 32"
+  ],
+  "codigo": [
+   "0x0BE64",
+   "0x1683E",
+   "0x17A58",
+   "0x2043A"
+  ]
+ },
+ {
+  "id": "435",
+  "sound_test": "SE 15",
+  "ms": 960,
+  "nome": "passo da corrida do Skate",
+  "pedido_por": [
+   "jogadores: livre"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0BEC6",
+   "0x0BF0A"
+  ]
+ },
+ {
+  "id": "436",
+  "sound_test": "SE 16",
+  "ms": 644,
+  "nome": "Jack arremessa a faca",
+  "pedido_por": [
+   "Jack: arremessa_faca"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x14BEA"
+  ]
+ },
+ {
+  "id": "437",
+  "sound_test": "SE 17",
+  "ms": 132,
+  "nome": "cursor dos menus",
+  "pedido_por": [
+   "menu",
+   "selecao de personagem",
+   "jogadores: escolhe_personagem",
+   "jogadores (rotina 0B776)",
+   "jogadores: digita_iniciais"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0679E",
+   "0x067C4",
+   "0x067F4",
+   "0x06822",
+   "0x06A8E",
+   "0x06AD6",
+   "0x06B78",
+   "0x06B98",
+   "0x06BEA",
+   "0x0B620",
+   "0x0B65A",
+   "0x0B7E6",
+   "0x0B86A",
+   "0x0B88E",
+   "0x0F926"
+  ]
+ },
+ {
+  "id": "438",
+  "sound_test": "SE 18",
+  "ms": 1192,
+  "nome": "confirma",
+  "pedido_por": [
+   "menu",
+   "selecao de personagem",
+   "jogadores: digita_iniciais"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x06880",
+   "0x06B1E",
+   "0x06BB0",
+   "0x06C02",
+   "0x0B8BC"
+  ]
+ },
+ {
+  "id": "439",
+  "sound_test": "SE 19",
+  "ms": 511,
+  "nome": "seta GO",
+  "pedido_por": [
+   "seta GO"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x081AC"
+  ]
+ },
+ {
+  "id": "43A",
+  "sound_test": "SE 1A",
+  "ms": 1103,
+  "nome": "palma de energia do Hakuyo",
+  "pedido_por": [
+   "Hakuyo (lutador de artes marciais): palma_de_energia"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x18BB2"
+  ]
+ },
+ {
+  "id": "43B",
+  "sound_test": "SE 1B",
+  "ms": 1399,
+  "nome": "mochila a jato",
+  "pedido_por": [
+   "Jet (mochila a jato): entrada",
+   "Jet (mochila a jato): acerta_altura",
+   "Jet (mochila a jato): impulso",
+   "Particle / Molecule (robo) (rotina 1DC8C)"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x19CB2",
+   "0x1A36E",
+   "0x1A4A0",
+   "0x1DD76"
+  ]
+ },
+ {
+  "id": "43C",
+  "sound_test": "SE 1C",
+  "ms": 1027,
+  "nome": "explosao",
+  "pedido_por": [
+   "Big Ben (gordo que cospe fogo) (rotina 17190)"
+  ],
+  "golpes": [
+   "Granada 32"
+  ],
+  "codigo": [
+   "0x17222"
+  ]
+ },
+ {
+  "id": "43D",
+  "sound_test": "SE 1D",
+  "ms": 569,
+  "nome": "barrigada do Big Ben; moto com granada",
+  "pedido_por": [
+   "Big Ben (gordo que cospe fogo): comeca_a_barrigada",
+   "Fog (motoqueiro): moto_com_granada",
+   "Fog (motoqueiro) (rotina 1D34E)"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x174B2",
+   "0x1CDE4",
+   "0x1D42E"
+  ]
+ },
+ {
+  "id": "43E",
+  "sound_test": "SE 1E",
+  "ms": 866,
+  "nome": "robo atira",
+  "pedido_por": [
+   "Particle / Molecule (robo): atira"
+  ],
+  "golpes": [
+   "Granada 32"
+  ],
+  "codigo": [
+   "0x1E02A"
+  ]
+ },
+ {
+  "id": "43F",
+  "sound_test": "SE 1F",
+  "ms": 473,
+  "nome": "golpe pesado de chefe",
+  "pedido_por": [],
+  "golpes": [
+   "Abadede 40",
+   "R. Bear 30",
+   "Shiva 3C"
+  ],
+  "codigo": []
+ },
+ {
+  "id": "440",
+  "sound_test": "SE 20",
+  "ms": 371,
+  "nome": "robo (articulacao)",
+  "pedido_por": [
+   "Particle / Molecule (robo) (rotina 1D9F0)"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x1DA4E",
+   "0x1DAB6"
+  ]
+ },
+ {
+  "id": "441",
+  "sound_test": "SE 21",
+  "ms": 1111,
+  "nome": "robo explode em partes",
+  "pedido_por": [
+   "Particle / Molecule (robo) (rotina 1E33E)"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x1E3E2"
+  ]
+ },
+ {
+  "id": "442",
+  "sound_test": "SE 22",
+  "ms": 1093,
+  "nome": "sem uso encontrado",
+  "pedido_por": [],
+  "golpes": [],
+  "codigo": []
+ },
+ {
+  "id": "443",
+  "sound_test": "SE 23",
+  "ms": 1013,
+  "nome": "sem uso encontrado",
+  "pedido_por": [],
+  "golpes": [],
+  "codigo": []
+ },
+ {
+  "id": "444",
+  "sound_test": "SE 24",
+  "ms": 571,
+  "nome": "metralhadora do Mr. X",
+  "pedido_por": [
+   "Mr. X (rotina 1F0FE)"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x1F158"
+  ]
+ },
+ {
+  "id": "445",
+  "sound_test": "SE 25",
+  "ms": 162,
+  "nome": "contagem dos bonus",
+  "pedido_por": [
+   "STAGE CLEAR"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x08F20"
+  ]
+ },
+ {
+  "id": "446",
+  "sound_test": "SE 26",
+  "ms": 953,
+  "nome": "TIME OVER",
+  "pedido_por": [
+   "TIME OVER",
+   "duelo"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0798E",
+   "0x1055E"
+  ]
+ },
+ {
+  "id": "447",
+  "sound_test": "SE 27",
+  "ms": 858,
+  "nome": "golpe final do Shiva",
+  "pedido_por": [],
+  "golpes": [
+   "Shiva 3C"
+  ],
+  "codigo": []
+ },
+ {
+  "id": "448",
+  "sound_test": "SE 28",
+  "ms": 4071,
+  "nome": "elevador em movimento (carga da cena)",
+  "pedido_por": [
+   "carga de cena"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0A22A",
+   "0x0A25C"
+  ]
+ },
+ {
+  "id": "449",
+  "sound_test": "SE 29",
+  "ms": 934,
+  "nome": "elevador para",
+  "pedido_por": [],
+  "golpes": [],
+  "codigo": [
+   "0x037E8"
+  ]
+ },
+ {
+  "id": "44A",
+  "sound_test": "SE 2A",
+  "ms": 2561,
+  "nome": "elevador ou plataforma liga",
+  "pedido_por": [
+   "carga de cena"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x09B80"
+  ]
+ },
+ {
+  "id": "44B",
+  "sound_test": "SE 2B",
+  "ms": 789,
+  "nome": "plataforma chega",
+  "pedido_por": [],
+  "golpes": [],
+  "codigo": [
+   "0x037AC"
+  ]
+ },
+ {
+  "id": "74C",
+  "sound_test": "-",
+  "ms": 208,
+  "nome": "golpe no vazio (leve)",
+  "pedido_por": [
+   "R. Bear: decide_e_anda",
+   "R. Bear: jabs",
+   "Donovan, Galsia: decide_e_anda",
+   "Jack: decide_e_anda",
+   "Eagle (kickboxer): decide_e_anda",
+   "Fog (motoqueiro): decide_e_anda",
+   "Shiva: decide_e_anda"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x12194",
+   "0x12504",
+   "0x13F40",
+   "0x13F78",
+   "0x14814",
+   "0x19498",
+   "0x194E6",
+   "0x1C75E",
+   "0x1C7AC",
+   "0x1C7EC",
+   "0x1F98E"
+  ]
+ },
+ {
+  "id": "74D",
+  "sound_test": "-",
+  "ms": 204,
+  "nome": "golpe no vazio (forte)",
+  "pedido_por": [
+   "R. Bear: decide_e_anda",
+   "R. Bear: jabs",
+   "Donovan, Galsia: decide_e_anda",
+   "Jack: decide_e_anda",
+   "Barbon: decide_e_anda",
+   "Eagle (kickboxer): decide_e_anda",
+   "Ninja (Izayoi, Unsai, Kanzou), Ninja (variante 34), Ninja (variante 36): decide_e_anda",
+   "Shiva: decide_e_anda"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x121DC",
+   "0x12536",
+   "0x13FDA",
+   "0x14846",
+   "0x151C4",
+   "0x15204",
+   "0x19526",
+   "0x19630",
+   "0x1AEF2",
+   "0x1AF32",
+   "0x1F9CC",
+   "0x1FA0C"
+  ]
+ },
+ {
+  "id": "74E",
+  "sound_test": "-",
+  "ms": 297,
+  "nome": "golpe no vazio (grave)",
+  "pedido_por": [
+   "Particle / Molecule (robo): decide_e_anda",
+   "Shiva: decide_e_anda"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x1D968",
+   "0x1D9AC",
+   "0x1FA3C"
+  ]
+ },
+ {
+  "id": "74F",
+  "sound_test": "-",
+  "ms": 4657,
+  "nome": "jaula: ruido de fundo na entrada do Abadede",
+  "pedido_por": [
+   "Abadede (rotina 13A34)"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x13A52"
+  ]
+ },
+ {
+  "id": "450",
+  "sound_test": "SE 2C",
+  "ms": 2653,
+  "nome": "jaula: trava (entrada do Abadede)",
+  "pedido_por": [
+   "Abadede (rotina 13A34)"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x13A44"
+  ]
+ },
+ {
+  "id": "451",
+  "sound_test": "SE 2D",
+  "ms": 2281,
+  "nome": "voo do Vehelits",
+  "pedido_por": [
+   "Vehelits (alienigena mecanico): fora_da_tela",
+   "Vehelits (alienigena mecanico): voa_d; Vehelits (alienigena mecanico): voa_e_ataca; Vehelits (alienigena mecanico): voa_c; Vehelits (alienigena mecanico): voa_b; Vehelits (alienigena mecanico): voa_e"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x20954",
+   "0x209C8"
+  ]
+ },
+ {
+  "id": "452",
+  "sound_test": "SE 2E",
+  "ms": 943,
+  "nome": "Vehelits atingido e explodindo",
+  "pedido_por": [
+   "Vehelits (alienigena mecanico): atingido; Vehelits (alienigena mecanico): atingido_b",
+   "Vehelits (alienigena mecanico) (rotina 20B4C)",
+   "Vehelits (alienigena mecanico): morrendo; Vehelits (alienigena mecanico): morrendo_b"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x20AD8",
+   "0x20B84",
+   "0x20BD4"
+  ]
+ },
+ {
+  "id": "453",
+  "sound_test": "SE 2F",
+  "ms": 1010,
+  "nome": "sem uso encontrado",
+  "pedido_por": [],
+  "golpes": [],
+  "codigo": []
+ },
+ {
+  "id": "454",
+  "sound_test": "SE 30",
+  "ms": 664,
+  "nome": "sem uso encontrado",
+  "pedido_por": [],
+  "golpes": [],
+  "codigo": []
+ },
+ {
+  "id": "455",
+  "sound_test": "-",
+  "ms": 35990,
+  "nome": "sem uso encontrado",
+  "pedido_por": [],
+  "golpes": [],
+  "codigo": []
+ },
+ {
+  "id": "456",
+  "sound_test": "SE 31",
+  "ms": 461,
+  "nome": "golpe de avanco acertando (Axel e Blaze)",
+  "pedido_por": [],
+  "golpes": [
+   "Axel 48",
+   "Blaze 48"
+  ],
+  "codigo": []
+ },
+ {
+  "id": "200",
+  "sound_test": "VOICE 00",
+  "ms": 393,
+  "nome": "golpe muito leve",
+  "pedido_por": [],
+  "golpes": [
+   "Abadede 32",
+   "Axel 3A/42/46",
+   "Blaze 3A/42",
+   "Donovan 40",
+   "Eagle (kickboxer) 34/36",
+   "Galsia 40",
+   "Max 3A/42/4A"
+  ],
+  "codigo": [
+   "0x0FB80"
+  ]
+ },
+ {
+  "id": "201",
+  "sound_test": "VOICE 01",
+  "ms": 430,
+  "nome": "golpe leve",
+  "pedido_por": [],
+  "golpes": [
+   "Abadede 34/38/3A/3C",
+   "Axel 34/3C/44/4A/4C",
+   "Blaze 3C/3E/40/4A/62",
+   "Hakuyo (lutador de artes marciais) 34",
+   "Jet (mochila a jato) 34",
+   "Max 3C/44/4A/4C/4E",
+   "Ninja (Izayoi, Unsai, Kanzou) 3C",
+   "Ninja (variante 34) 3C",
+   "Ninja (variante 36) 3C",
+   "Skate 32/3C/3E/40/42/48/4C/62",
+   "Zamza / Souther 3C"
+  ],
+  "codigo": []
+ },
+ {
+  "id": "202",
+  "sound_test": "VOICE 02",
+  "ms": 466,
+  "nome": "golpe medio",
+  "pedido_por": [],
+  "golpes": [
+   "Abadede 3A/3E/42",
+   "Axel 34/38/3E/40/44/4A/4C/62",
+   "Blaze 34/38/3C/3E/40/44/4A/4C/62",
+   "Max 38/3C/3E/40/44/48/4A/62",
+   "Ninja (Izayoi, Unsai, Kanzou) 36/48",
+   "Ninja (variante 34) 36/48",
+   "Ninja (variante 36) 36/48",
+   "Skate 30/36/3E/40/48/4C/4E/62",
+   "Zamza / Souther 38"
+  ],
+  "codigo": []
+ },
+ {
+  "id": "203",
+  "sound_test": "VOICE 03",
+  "ms": 503,
+  "nome": "golpe forte e queda por arremesso",
+  "pedido_por": [
+   "golpe do corpo arremessado"
+  ],
+  "golpes": [
+   "Abadede 34/3A",
+   "Axel 40/4A/4E/62",
+   "Blaze 3E/40/46/4A/62",
+   "Donovan 40",
+   "Explosao e fumaca 30",
+   "Galsia 40",
+   "Max 34/3E/40/46/4A/62",
+   "Mr. X 30",
+   "R. Bear 3A",
+   "Signal 36",
+   "Skate 30/3E/40/44/46/48/4E/62",
+   "Zamza / Souther 34"
+  ],
+  "codigo": [
+   "0x04F62",
+   "0x052A4"
+  ]
+ },
+ {
+  "id": "204",
+  "sound_test": "VOICE 04",
+  "ms": 686,
+  "nome": "golpe que derruba",
+  "pedido_por": [],
+  "golpes": [
+   "Axel 56",
+   "Blaze 56/58/5E",
+   "Donovan 3E",
+   "Eagle (kickboxer) 36",
+   "Electra (chicote) 34",
+   "Fog (motoqueiro) 30/32/34/36/3C/3E/40/44",
+   "Galsia 3E",
+   "Hakuyo (lutador de artes marciais) 36",
+   "Jet (mochila a jato) 34",
+   "Max 52/56",
+   "Mr. X 30",
+   "R. Bear 3A",
+   "Skate 38/56",
+   "Zamza / Souther 3A"
+  ],
+  "codigo": []
+ },
+ {
+  "id": "205",
+  "sound_test": "VOICE 05",
+  "ms": 832,
+  "nome": "golpe mais forte",
+  "pedido_por": [],
+  "golpes": [
+   "Abadede 3E",
+   "Big Ben (gordo que cospe fogo) 38",
+   "Jet (mochila a jato) 32/36",
+   "Shiva 34/38",
+   "Vehelits (alienigena mecanico) 30"
+  ],
+  "codigo": []
+ },
+ {
+  "id": "206",
+  "sound_test": "VOICE 06",
+  "ms": 666,
+  "nome": "Axel: grito do pulo e do arremesso",
+  "pedido_por": [
+   "Axel: pulo (golpe no ar)",
+   "Axel: arremesso"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0C18A",
+   "0x0CA8C"
+  ]
+ },
+ {
+  "id": "207",
+  "sound_test": "VOICE 07",
+  "ms": 562,
+  "nome": "Skate: grito do pulo e do arremesso; explosao da granada",
+  "pedido_por": [
+   "Skate: pulo (golpe no ar)",
+   "Skate: arremesso"
+  ],
+  "golpes": [
+   "Granada 30"
+  ],
+  "codigo": [
+   "0x0C18A",
+   "0x0CA8C"
+  ]
+ },
+ {
+  "id": "208",
+  "sound_test": "VOICE 08",
+  "ms": 326,
+  "nome": "Electra: risada",
+  "pedido_por": [
+   "Electra (chicote): decide_e_anda",
+   "Electra (chicote): entra_com_salto"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x15D44",
+   "0x16348"
+  ]
+ },
+ {
+  "id": "209",
+  "sound_test": "VOICE 09",
+  "ms": 337,
+  "nome": "sem uso encontrado",
+  "pedido_por": [],
+  "golpes": [],
+  "codigo": []
+ },
+ {
+  "id": "20A",
+  "sound_test": "VOICE 0A",
+  "ms": 746,
+  "nome": "morte de inimigo comum (A)",
+  "pedido_por": [
+   "inimigos comuns: morto_piscando"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0E6E2"
+  ]
+ },
+ {
+  "id": "20B",
+  "sound_test": "VOICE 0B",
+  "ms": 942,
+  "nome": "morte de inimigo comum (B)",
+  "pedido_por": [
+   "inimigos comuns: morto_voando",
+   "Mr. X: morto_voando"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0E808",
+   "0x1F39A"
+  ]
+ },
+ {
+  "id": "20C",
+  "sound_test": "VOICE 0C",
+  "ms": 427,
+  "nome": "Signal agarra",
+  "pedido_por": [
+   "Signal: agarra_de_frente; Signal: agarra_por_tras"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x16A44"
+  ]
+ },
+ {
+  "id": "20D",
+  "sound_test": "VOICE 0D",
+  "ms": 253,
+  "nome": "Jet agarra",
+  "pedido_por": [
+   "Jet (mochila a jato): agarrou_por_tras; Jet (mochila a jato): agarrou_e_segura"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x1A61C"
+  ]
+ },
+ {
+  "id": "20E",
+  "sound_test": "VOICE 0E",
+  "ms": 408,
+  "nome": "sem uso encontrado",
+  "pedido_por": [],
+  "golpes": [],
+  "codigo": []
+ },
+ {
+  "id": "20F",
+  "sound_test": "VOICE 0F",
+  "ms": 583,
+  "nome": "Zamza agarra ou corre",
+  "pedido_por": [
+   "Zamza / Souther: decide_e_corre",
+   "Zamza / Souther: agarra_de_frente; Zamza / Souther: agarra_por_tras"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x17A00",
+   "0x17C42"
+  ]
+ },
+ {
+  "id": "210",
+  "sound_test": "VOICE 10",
+  "ms": 242,
+  "nome": "ninja agarra",
+  "pedido_por": [
+   "Ninja (Izayoi, Unsai, Kanzou), Ninja (variante 34), Ninja (variante 36): agarra_de_frente; Ninja (Izayoi, Unsai, Kanzou), Ninja (variante 34), Ninja (variante 36): agarra_por_tras"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x1BA7A"
+  ]
+ },
+ {
+  "id": "211",
+  "sound_test": "VOICE 11",
+  "ms": 596,
+  "nome": "Barbon desafia",
+  "pedido_por": [
+   "Barbon: desafia"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x154A0"
+  ]
+ },
+ {
+  "id": "212",
+  "sound_test": "VOICE 12",
+  "ms": 928,
+  "nome": "fogo do Big Ben",
+  "pedido_por": [],
+  "golpes": [
+   "Big Ben (gordo que cospe fogo) 36"
+  ],
+  "codigo": []
+ },
+ {
+  "id": "213",
+  "sound_test": "VOICE 13",
+  "ms": 1007,
+  "nome": "Jack ri ou provoca",
+  "pedido_por": [
+   "Jack: decide_e_anda"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x1471E"
+  ]
+ },
+ {
+  "id": "214",
+  "sound_test": "VOICE 14",
+  "ms": 1186,
+  "nome": "moto: motor acelerando",
+  "pedido_por": [
+   "Fog (motoqueiro): monta_na_moto",
+   "Fog (motoqueiro): moto_sai_da_tela",
+   "Fog (motoqueiro): moto_freia",
+   "Fog (motoqueiro): moto_passa_e_salta"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x1CB3A",
+   "0x1CBD2",
+   "0x1CC24",
+   "0x1CD42"
+  ]
+ },
+ {
+  "id": "215",
+  "sound_test": "VOICE 15",
+  "ms": 500,
+  "nome": "Max: arremesso",
+  "pedido_por": [
+   "Max: arremesso"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0CA8C"
+  ]
+ },
+ {
+  "id": "216",
+  "sound_test": "VOICE 16",
+  "ms": 1117,
+  "nome": "Axel: golpe de avanco (Grand Upper)",
+  "pedido_por": [
+   "jogadores: livre"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0BE82"
+  ]
+ },
+ {
+  "id": "217",
+  "sound_test": "VOICE 17",
+  "ms": 1046,
+  "nome": "Blaze: morte",
+  "pedido_por": [
+   "Blaze: morto_caindo"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0BC70"
+  ]
+ },
+ {
+  "id": "218",
+  "sound_test": "VOICE 18",
+  "ms": 534,
+  "nome": "Skate: morte",
+  "pedido_por": [
+   "Skate: morto_caindo"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0BC70"
+  ]
+ },
+ {
+  "id": "219",
+  "sound_test": "VOICE 19",
+  "ms": 697,
+  "nome": "explosao ou batida de moto",
+  "pedido_por": [
+   "Explosao e fumaca (rotina 18EDE)",
+   "Fog (motoqueiro): moto_batendo"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x18F14",
+   "0x1D13E"
+  ]
+ },
+ {
+  "id": "21A",
+  "sound_test": "VOICE 1A",
+  "ms": 433,
+  "nome": "soco (B)",
+  "pedido_por": [],
+  "golpes": [
+   "Barbon 3A/3E",
+   "Big Ben (gordo que cospe fogo) 30",
+   "Donovan 3C",
+   "Eagle (kickboxer) 30/34/38",
+   "Galsia 3C",
+   "Hakuyo (lutador de artes marciais) 32",
+   "R. Bear 34/36/38/3C/3E",
+   "Shiva 34/3E",
+   "Skate 32"
+  ],
+  "codigo": []
+ },
+ {
+  "id": "21B",
+  "sound_test": "VOICE 1B",
+  "ms": 368,
+  "nome": "soco (A)",
+  "pedido_por": [],
+  "golpes": [
+   "Big Ben (gordo que cospe fogo) 32/3A",
+   "Donovan 3A",
+   "Eagle (kickboxer) 32",
+   "Fog (motoqueiro) 38",
+   "Galsia 3A",
+   "Hakuyo (lutador de artes marciais) 30",
+   "Jack 3A",
+   "Ninja (Izayoi, Unsai, Kanzou) 3A",
+   "Ninja (variante 34) 3A",
+   "Ninja (variante 36) 3A",
+   "R. Bear 32",
+   "Shiva 30",
+   "Signal 34",
+   "Skate 32/3A"
+  ],
+  "codigo": []
+ },
+ {
+  "id": "21C",
+  "sound_test": "VOICE 1C",
+  "ms": 512,
+  "nome": "katana no ar",
+  "pedido_por": [
+   "jogadores: livre",
+   "Ninja (Izayoi, Unsai, Kanzou), Ninja (variante 34), Ninja (variante 36) (rotina 1B648)"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0BFEC",
+   "0x1B812"
+  ]
+ },
+ {
+  "id": "21D",
+  "sound_test": "VOICE 1D",
+  "ms": 800,
+  "nome": "Shiva: salto e agarrao",
+  "pedido_por": [
+   "Shiva: agarra_por_tras",
+   "Shiva: salto"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x1FD54",
+   "0x20632"
+  ]
+ },
+ {
+  "id": "21E",
+  "sound_test": "VOICE 1E",
+  "ms": 413,
+  "nome": "soco (C)",
+  "pedido_por": [],
+  "golpes": [
+   "Barbon 3C",
+   "Fog (motoqueiro) 3A",
+   "Hakuyo (lutador de artes marciais) 34",
+   "Jack 3C",
+   "Ninja (Izayoi, Unsai, Kanzou) 3E",
+   "Ninja (variante 34) 3E",
+   "Ninja (variante 36) 3E",
+   "R. Bear 36",
+   "Shiva 32/36",
+   "Signal 34"
+  ],
+  "codigo": []
+ },
+ {
+  "id": "21F",
+  "sound_test": "VOICE 1F",
+  "ms": 859,
+  "nome": "Hakuyo: salto",
+  "pedido_por": [
+   "Hakuyo (lutador de artes marciais): salto"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x18B1C"
+  ]
+ },
+ {
+  "id": "220",
+  "sound_test": "VOICE 20",
+  "ms": 412,
+  "nome": "motoqueiro com granada",
+  "pedido_por": [
+   "Fog (motoqueiro): moto_com_granada",
+   "Fog (motoqueiro) (rotina 1D34E)"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x1CDD6",
+   "0x1D420"
+  ]
+ },
+ {
+  "id": "221",
+  "sound_test": "VOICE 21",
+  "ms": 1071,
+  "nome": "Big Ben: risada",
+  "pedido_por": [
+   "Big Ben (gordo que cospe fogo): decide_e_anda"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x16EA0"
+  ]
+ },
+ {
+  "id": "222",
+  "sound_test": "VOICE 22",
+  "ms": 436,
+  "nome": "sem uso encontrado",
+  "pedido_por": [],
+  "golpes": [],
+  "codigo": []
+ },
+ {
+  "id": "223",
+  "sound_test": "VOICE 23",
+  "ms": 687,
+  "nome": "Max: morte",
+  "pedido_por": [
+   "Max: morto_caindo"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0BC70"
+  ]
+ },
+ {
+  "id": "224",
+  "sound_test": "VOICE 24",
+  "ms": 397,
+  "nome": "Blaze: pulo",
+  "pedido_por": [
+   "Blaze: pulo (golpe no ar)"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0C18A"
+  ]
+ },
+ {
+  "id": "225",
+  "sound_test": "VOICE 25",
+  "ms": 1005,
+  "nome": "Blaze: golpe de avanco",
+  "pedido_por": [
+   "jogadores: livre"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0BEA0"
+  ]
+ },
+ {
+  "id": "226",
+  "sound_test": "VOICE 26",
+  "ms": 806,
+  "nome": "Blaze: especial defensivo",
+  "pedido_por": [],
+  "golpes": [],
+  "codigo": [
+   "0x0AE5E"
+  ]
+ },
+ {
+  "id": "227",
+  "sound_test": "VOICE 27",
+  "ms": 389,
+  "nome": "Blaze: arremesso",
+  "pedido_por": [
+   "Blaze: arremesso"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0CA8C"
+  ]
+ },
+ {
+  "id": "228",
+  "sound_test": "VOICE 28",
+  "ms": 1031,
+  "nome": "Max: pulo",
+  "pedido_por": [
+   "Max: pulo (golpe no ar)"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0C18A"
+  ]
+ },
+ {
+  "id": "229",
+  "sound_test": "VOICE 29",
+  "ms": 1048,
+  "nome": "Max: especial defensivo",
+  "pedido_por": [],
+  "golpes": [],
+  "codigo": [
+   "0x0AE46"
+  ]
+ },
+ {
+  "id": "22A",
+  "sound_test": "VOICE 2A",
+  "ms": 1194,
+  "nome": "Skate: especial defensivo",
+  "pedido_por": [],
+  "golpes": [],
+  "codigo": [
+   "0x0AE7C"
+  ]
+ },
+ {
+  "id": "22B",
+  "sound_test": "VOICE 2B",
+  "ms": 410,
+  "nome": "Skate sobe nas costas do inimigo",
+  "pedido_por": [
+   "jogadores: segurando_de_frente"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0CB0E"
+  ]
+ },
+ {
+  "id": "22C",
+  "sound_test": "VOICE 2C",
+  "ms": 437,
+  "nome": "passa por cima do inimigo agarrado",
+  "pedido_por": [
+   "Axel, Blaze, Skate: passa_por_cima"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0D048"
+  ]
+ },
+ {
+  "id": "22D",
+  "sound_test": "VOICE 2D",
+  "ms": 1368,
+  "nome": "Shiva: deslizada",
+  "pedido_por": [
+   "Shiva: deslizada"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x204AC"
+  ]
+ },
+ {
+  "id": "22E",
+  "sound_test": "VOICE 2E",
+  "ms": 1274,
+  "nome": "Abadede: grito",
+  "pedido_por": [
+   "Abadede: atingido",
+   "Abadede: agarrado_por_tras",
+   "Abadede: agarra_de_frente; Abadede: agarra_por_tras"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x1321E",
+   "0x138B8",
+   "0x1394C"
+  ]
+ },
+ {
+  "id": "22F",
+  "sound_test": "VOICE 2F",
+  "ms": 630,
+  "nome": "R. Bear: risada ou esforco",
+  "pedido_por": [
+   "R. Bear: agarra_de_frente; R. Bear: agarra_por_tras",
+   "R. Bear: aperta"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x123B6",
+   "0x12434"
+  ]
+ },
+ {
+  "id": "230",
+  "sound_test": "VOICE 30",
+  "ms": 1910,
+  "nome": "Mr. X: risada",
+  "pedido_por": [
+   "Mr. X: decide_e_anda",
+   "Mr. X (rotina 1ECF8)"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x1E98E",
+   "0x1ED56"
+  ]
+ },
+ {
+  "id": "231",
+  "sound_test": "VOICE 31",
+  "ms": 1131,
+  "nome": "ninja: grito de ataque",
+  "pedido_por": [
+   "Ninja (Izayoi, Unsai, Kanzou), Ninja (variante 34), Ninja (variante 36): decide_e_anda"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x1B272"
+  ]
+ },
+ {
+  "id": "232",
+  "sound_test": "VOICE 32",
+  "ms": 392,
+  "nome": "Mr. X: ordem",
+  "pedido_por": [
+   "Mr. X: decide_e_anda",
+   "Mr. X: no_trono"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x1EB16",
+   "0x1EC3C"
+  ]
+ },
+ {
+  "id": "233",
+  "sound_test": "VOICE 33",
+  "ms": 385,
+  "nome": "Barbon agarra",
+  "pedido_por": [
+   "Barbon: agarra_de_frente; Barbon: agarra_por_tras"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x156D4"
+  ]
+ },
+ {
+  "id": "234",
+  "sound_test": "VOICE 34",
+  "ms": 673,
+  "nome": "Axel: morte",
+  "pedido_por": [
+   "Axel: morto_caindo"
+  ],
+  "golpes": [],
+  "codigo": [
+   "0x0BC70"
+  ]
+ }
+]

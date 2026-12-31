@@ -1,0 +1,138 @@
+Eagle (kickboxer) (tipo 1E) - maquina de estados
+Tabela de estados: 0x1907E (ponteiro em 0x0DE2C); laco dos inimigos: 0xDD9E
+O word $0 do objeto e (estado+1)*2; zero = lugar livre. $E e a animacao (bit 0 = espelhado).
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico em todas as fases; "codigo" sao as trocas escritas na rotina.
+Estado sem linha "quadros vistos" existe no codigo mas nao apareceu na medicao.
+
+00  DECIDE E ANDA  (0x1930A)
+    Eagle, kickboxer. Joelhada voadora (10), chute baixo, medio e alto (0B, 0E, 0F), defesa com recuo (11).
+    quadros vistos: 7834; duracao mediana 59 quadros; animacoes: 02 00 04
+    vai para: 10 (42x), 01 (41x), 0B (32x), 04 (25x), 11 (24x), 0E (20x), 0F (15x), 05 (5x)
+    codigo: 0F 10 11
+    sons: 74D
+
+01  ATINGIDO  (0x0E908)
+    Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Rotina comum.
+    quadros vistos: 906; duracao mediana 31 quadros; animacoes: 12 10
+    vai para: 04 (23x), 00 (23x), 02 (7x), 11 (3x), 10 (2x)
+    codigo: 00
+
+02  MORTO VOANDO  (0x0E7E0)
+    Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.
+    quadros vistos: 418; duracao mediana 67 quadros; animacoes: 14 16
+    vai para: 03 (19x)
+    sons: 20B
+
+03  MORTO PISCANDO  (0x0E692)
+    Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 385; animacoes: 16
+    sons: 217
+
+04  DERRUBADO  (0x0E964)
+    Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Rotina comum.
+    quadros vistos: 3294; duracao mediana 115 quadros; animacoes: 14 18 16 2A
+    vai para: 00 (76x), 11 (4x), 10 (1x), 02 (1x), 01 (1x)
+
+05  AGARRADO DE FRENTE  (0x0EBB0)
+    Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.
+    quadros vistos: 22; duracao mediana 12 quadros; animacoes: 0C
+    vai para: 07 (2x), 04 (2x), 01 (1x)
+    codigo: 07
+
+06  AGARRADO POR TRAS  (0x0EC54)
+    Igual a 05, com o jogador as costas (0E). Rotina comum.
+    quadros vistos: 6; duracao mediana 16 quadros; animacoes: 0E
+    vai para: 01 (1x)
+    codigo: 08
+
+07  ARREMESSADO A  (0x0EC9E)
+    Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.
+    quadros vistos: 17; duracao mediana 26 quadros; animacoes: 2A
+    vai para: 04 (2x)
+
+08  ARREMESSADO B  (0x0ED46)
+    Segunda forma do arremesso (por cima ou para tras). Rotina comum.
+
+09  ENTRADA  (0x190D6)
+    Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.
+    codigo: 00 12 13 14
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -256.00
+
+0A  SEGURA E DA JOELHADAS  (0x19866)
+    Agarrou: da $D0 joelhadas (30) e termina com o chute medio (0E). Solta se o jogador escapa.
+    quadros vistos: 145; duracao mediana 46 quadros; animacoes: 30
+    vai para: 0E (7x), 04 (1x), 02 (1x), 00 (1x)
+    codigo: 00 0E
+
+0B  CHUTE BAIXO  (0x0F03A)
+    Chute (32). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 117; duracao mediana 12 quadros; animacoes: 32
+    vai para: 00 (25x), 04 (3x), 01 (3x), 02 (1x)
+
+0C  AGARRA DE FRENTE  (0x197F6)
+    Encaixa as maos na nuca (08) e passa as joelhadas (0A).
+    quadros vistos: 49; duracao mediana 16 quadros; animacoes: 08
+    vai para: 0A (10x)
+    codigo: 0A 00
+
+0D  AGARRA POR TRAS  (0x197F6)
+    Mesma rotina de 0C.
+    codigo: 0A 00
+
+0E  CHUTE MEDIO  (0x0F03A)
+    Chute (34). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 171; duracao mediana 22 quadros; animacoes: 34
+    vai para: 00 (17x), 04 (5x), 0F (2x), 11 (1x), 02 (1x), 01 (1x)
+
+0F  CHUTE ALTO  (0x0F03A)
+    Chute (36). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 235; duracao mediana 43 quadros; animacoes: 36
+    vai para: 00 (13x), 11 (2x), 02 (1x), 01 (1x)
+
+10  JOELHADA VOADORA  (0x1968E)
+    Salta X 4, Z -6 (38). Se cair em cima do alvo, tenta agarrar.
+    quadros vistos: 667; duracao mediana 48 quadros; animacoes: 38
+    vai para: 04 (16x), 0C (10x), 01 (10x), 00 (5x), 02 (4x)
+    codigo: 05 00
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +4.00, Z -6.00
+
+11  DEFESA  (0x198BE)
+    Perna levantada (06): desliza para tras freando; golpe recebido so empurra (3 px) e soma 10 quadros.
+    quadros vistos: 458; duracao mediana 27 quadros; animacoes: 06
+    vai para: 00 (33x)
+    codigo: 00
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +3.00
+
+12  ESPERA PARADO  (0x0E63E)
+    Espera parado fora da acao (invisivel para a mira) ate o jogador chegar perto ou a camera alcancar; ai fica ativo.
+    codigo: 00
+
+13  ESPERA DEITADO  (0x19924)
+    Deitado (1A) ate o jogador chegar.
+    quadros vistos: 53; duracao mediana 45 quadros; animacoes: 1A
+    vai para: 15 (4x)
+
+14  LEVANTA NUM SALTO  (0x1994A)
+    Levanta de um pulo (1E).
+    codigo: 15
+
+15  TERMINA O SALTO  (0x19972)
+    Cai em pe e vai para 00.
+    quadros vistos: 266; duracao mediana 51 quadros; animacoes: 1E
+    vai para: 00 (8x), 04 (7x), 10 (1x)
+    codigo: 00
+
+Taticas do estado 00 ($CE) vistas, em % do tempo: 0: 33%, 2: 4%, 3: 20%, 4: 16%, 5: 4%, 6: 3%, 8: 15%, 9: 1%, A: 1%, B: 3%
+
+Parametros por nivel de IA: 0x19134, 32 bytes por nivel, niveis 0 a 10 (ver ../../parametros.txt).
+
+Golpes (tabela 0x4940): animacao.quadro, deslocamento X, altura, dano
+    30.0: x   28  y   51  dano 4
+    32.1: x   56  y   20  dano 4
+    34.0: x   30  y   43  dano 4
+    34.1: x   72  y   47  dano 8 derruba
+    34.2: x   36  y   43  dano 4
+    36.0: x   30  y   43  dano 4
+    36.1: x   66  y   80  dano 12 derruba
+    36.2: x   30  y   43  dano 4
+    38.1: x   40  y   47  dano 8

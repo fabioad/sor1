@@ -1,0 +1,93 @@
+FASE 1: posicao dos inimigos, na ordem do script
+
+Listas em 0x1F0DB4 (A) e 0x1F106E (B), 24 bytes por inimigo; leitor em 0xDF6E. As duas listas andam ao mesmo tempo.
+X: na condicao "ao entrar" e posicao no mapa; nas outras e relativo a borda esquerda da tela (acima de 320 = entra pela direita, negativo = pela esquerda).
+Y = "jog" usa a profundidade do jogador. Dif = dificuldade minima (cai um nivel com dois jogadores).
+Vida: pontos somados das barras em EASY / NORMAL / HARDEST. IA = indice de decisao ($CE); pressa = $DF.
+
+end    L cena tipo nome          X    Y     vida E/N/H pontos  IA pressa pal  Dif / condicao
+1F0DB4 A    0 08   GALSIA      400  jog       24/24/32    100   0      0   0  todas; jogador passa de X=160
+1F0DCC A    0 12   Y.SIGNAL    400  168      56/72/104    200   0      0   0  todas; jogador passa de X=320
+1F0DE4 A    0 12   R.SIGNAL   -120  176      56/72/104    200   0      1   1  >=NORMAL; jogador passa de X=391
+1F0DFC A    0 08   GALSIA      400  jog       24/24/32    100   0      0   0  todas; jogador passa de X=512
+1F0E14 A    0 0A   DONOVAN     400  jog       40/48/64    150   0      0   0  >=HARDEST; jogador passa de X=520
+1F0E2C A    0 12   Y.SIGNAL   -120  208      56/72/104    200   0      0   0  >=HARD; jogador passa de X=623
+1F0E44 A    1 0A   DONOVAN     852  194       40/48/64    150   1      0   0  todas; ao entrar na cena
+1F0E5C A    1 12   Y.SIGNAL   1061  299      56/72/104    200   1      1   0  todas; ao entrar na cena
+1F0E74 A    1 0A   DONOVAN    1456  464       40/48/64    150   1      1   0  >=HARD; ao entrar na cena
+1F0E8C A    1 08   JOSEPH     1472  432       24/24/32    100   1      2   1  >=HARDEST; ao entrar na cena
+1F0EA4 A    1 12   R.SIGNAL   1504  448      56/72/104    200   1      2   1  todas; ao entrar na cena
+1F0EBC A    2 0A   MC.K       1655  504       40/48/64  10000   2      1   0  todas; ao entrar na cena
+1F0ED4 A    2 0A   ALTET      1911  504       40/48/64  10000   2      2   1  todas; ao entrar na cena
+1F0EEC A    2 12   Y.SIGNAL   2238  423       56/64/88    200   1      2   0  todas; ao entrar na cena
+1F0F04 A    2 08   GALSIA      360  jog       24/24/32    100   3      2   0  todas; jogador passa de X=1920
+1F0F1C A    3 0A   DONOVAN    2936  437       48/56/80    150   1      4   0  todas; ao entrar na cena
+1F0F34 A    3 0C   JACK          0  jog    160/208/312    500   1      0   0  todas; jogador passa de X=2800
+1F0F4C A    3 08   GALSIA      -40  jog       24/24/32    100   0      0   0  todas; jogador passa de X=2824
+1F0F64 A    4 12   Y.SIGNAL    299  182       56/64/88    200   1      2   0  todas; ao entrar na cena
+1F0F7C A    4 12   R.SIGNAL    398  216      56/72/104    200   1      3   1  todas; ao entrar na cena
+1F0F94 A    4 12   Y.SIGNAL    580  168       56/64/88    200   2      2   0  todas; ao entrar na cena
+1F0FAC A    4 12   R.SIGNAL    652  216      56/72/104    200   1      3   1  todas; ao entrar na cena
+1F0FC4 A    5 0E   BARBON     1360  113    160/208/312   2000   0      0   0  todas; ao entrar na cena
+1F0FDC A    5 10   ELECTRA    1487  176    160/208/312    500   1      0   0  todas; ao entrar na cena
+1F0FF4 A    6 0E   BARBON      357  184    160/208/312   2000   1      0   0  todas; ao entrar na cena
+1F100C A    6 0A   DONOVAN     305  172       48/56/80    150   1      4   0  todas; ao entrar na cena
+1F1024 A    6 08   GALSIA      331  208       32/32/40    100   1      4   0  >=EASY; ao entrar na cena
+1F103C A    6 12   Y.SIGNAL    403  172       56/64/88    200   1      0   0  >=NORMAL; ao entrar na cena
+1F1054 A    6 12   Y.SIGNAL    418  209       56/64/88    200   1      1   0  >=HARD; ao entrar na cena
+1F106E B    0 08   GALSIA      360  jog       24/24/32    100   0      0   0  todas; tempo restante ate 99 ou no maximo 4 inimigos
+1F1086 B    0 08   GALSIA      360  jog       24/24/32    100   0      0   0  >=EASY; tempo restante ate 95 ou no maximo 3 inimigos
+1F109E B    0 08   GALSIA     -120  jog       24/24/32    100   0      0   0  >=NORMAL; tempo restante ate 90 ou no maximo 3 inimigos
+1F10B6 B    0 08   GALSIA      360  jog       24/24/32    100   0      0   0  >=HARD; tempo restante ate 85 ou no maximo 3 inimigos
+1F10CE B    0 08   GALSIA     -120  jog       24/24/32    100   0      0   0  >=HARDEST; tempo restante ate 80 ou no maximo 3 inimigos
+1F10E6 B    1 0A   DONOVAN     -40  jog       40/48/64    150   0      0   0  todas; tempo restante ate 92 ou no maximo 5 inimigos
+1F10FE B    1 08   GALSIA      -40  jog       24/24/32    100   0      1   0  todas; tempo restante ate 90 ou no maximo 4 inimigos
+1F1116 B    1 08   GALSIA      -40  jog       24/24/32    100   0      1   0  >=EASY; tempo restante ate 85 ou no maximo 4 inimigos
+1F112E B    1 08   JOSEPH      -40  jog       24/24/32    100   0      2   1  >=NORMAL; tempo restante ate 80 ou no maximo 4 inimigos
+1F1146 B    1 0A   DONOVAN     -40  jog       40/48/64    150   0      1   0  >=HARD; tempo restante ate 75 ou no maximo 4 inimigos
+1F115E B    1 08   JOSEPH      -40  jog       24/24/32    100   0      2   1  >=HARD; tempo restante ate 73 ou no maximo 3 inimigos
+1F1176 B    1 0A   GONZALEZ    -40  jog       40/48/64    150   0      2   1  >=HARDEST; tempo restante ate 71 ou no maximo 3 inimigos
+1F118E B    1 08   JOSEPH      -40  jog       24/24/32    100   0      3   1  >=HARDEST; tempo restante ate 69 ou no maximo 3 inimigos
+1F11A6 B    2 08   GALSIA      360  jog       24/24/32    100   0      1   0  todas; tempo restante ate 95 ou no maximo 5 inimigos
+1F11BE B    2 08   GALSIA      360  jog       24/24/32    100   0      1   0  >=NORMAL; tempo restante ate 90 ou no maximo 4 inimigos
+1F11D6 B    2 08   GALSIA      360  jog       24/24/32    100   0      2   0  todas; tempo restante ate 85 ou no maximo 3 inimigos
+1F11EE B    2 08   GALSIA      360  jog       24/24/32    100   0      2   0  >=HARD; tempo restante ate 80 ou no maximo 2 inimigos
+1F1206 B    2 08   JOSEPH      360  jog       24/24/32    100   0      3   1  >=EASY; tempo restante ate 75 ou no maximo 2 inimigos
+1F121E B    2 08   JOSEPH      360  jog       24/24/32    100   0      3   1  >=HARDEST; tempo restante ate 70 ou no maximo 2 inimigos
+1F1236 B    3 0A   DONOVAN     360  jog       40/48/64    150   0      0   0  todas; tempo restante ate 98 ou no maximo 6 inimigos
+1F124E B    3 08   GALSIA      360  jog       24/24/32    100   0      1   0  todas; tempo restante ate 99 ou no maximo 5 inimigos
+1F1266 B    3 12   Y.SIGNAL    360  jog       56/64/88    200   0      0   0  todas; tempo restante ate 97 ou no maximo 5 inimigos
+1F127E B    3 12   Y.SIGNAL    -40  jog       56/64/88    200   0      1   0  >=NORMAL; tempo restante ate 96 ou no maximo 4 inimigos
+1F1296 B    3 08   GALSIA      -40  jog       32/32/40    100   3      4   0  >=HARDEST; tempo restante ate 95 ou no maximo 4 inimigos
+1F12AE B    3 08   GALSIA      -40  jog       24/24/32    100   0      3   0  >=HARD; tempo restante ate 90 ou no maximo 3 inimigos
+1F12C6 B    3 0A   DONOVAN     -40  jog       40/48/64    150   0      3   0  >=HARDEST; tempo restante ate 85 ou no maximo 3 inimigos
+1F12DE B    3 08   GALSIA      -40  jog       24/24/32    100   0      1   0  >=EASY; tempo restante ate 80 ou no maximo 2 inimigos
+1F12F6 B    3 0A   DONOVAN     -40  jog       40/48/64    150   0      2   0  >=HARD; tempo restante ate 70 ou no maximo 2 inimigos
+1F130E B    3 0A   DONOVAN     -40  jog       40/48/64    150   0      1   0  >=NORMAL; tempo restante ate 65 ou no maximo 2 inimigos
+1F1326 B    4 0A   DONOVAN     360  jog       40/48/64    150   0      0   0  todas; tempo restante ate 98 ou no maximo 5 inimigos
+1F133E B    4 08   GALSIA     -120  jog       24/24/32    100   0      1   0  todas; tempo restante ate 99 ou no maximo 5 inimigos
+1F1356 B    4 08   JOSEPH      360  jog       32/32/40    100   0      4   1  >=HARDEST; tempo restante ate 95 ou no maximo 5 inimigos
+1F136E B    4 08   JOSEPH     -120  jog       24/24/32    100   0      3   1  >=HARD; tempo restante ate 90 ou no maximo 5 inimigos
+1F1386 B    4 0A   GONZALEZ    360  jog       40/48/64    150   0      3   1  >=HARDEST; tempo restante ate 85 ou no maximo 4 inimigos
+1F139E B    4 08   GALSIA     -120  jog       24/24/32    100   0      2   0  >=NORMAL; tempo restante ate 82 ou no maximo 4 inimigos
+1F13B6 B    4 08   GALSIA      360  jog       24/24/32    100   0      1   0  >=EASY; tempo restante ate 80 ou no maximo 4 inimigos
+1F13CE B    4 0A   GONZALEZ   -120  jog       40/48/64    150   0      2   1  >=HARD; tempo restante ate 70 ou no maximo 3 inimigos
+1F13E6 B    4 0A   DONOVAN     360  jog       40/48/64    150   0      1   0  >=NORMAL; tempo restante ate 65 ou no maximo 3 inimigos
+1F13FE B    4 0A   DONOVAN    -120  jog       40/48/64    150   0      0   0  >=EASY; tempo restante ate 60 ou no maximo 3 inimigos
+1F1416 B    5 0A   DONOVAN     360  jog       40/48/64    150   0      0   0  todas; tempo restante ate 98 ou no maximo 6 inimigos
+1F142E B    5 08   GALSIA      -40  jog       24/24/32    100   0      1   0  todas; tempo restante ate 99 ou no maximo 6 inimigos
+1F1446 B    5 08   GALSIA      360  jog       32/32/40    100   0      4   0  >=HARDEST; tempo restante ate 95 ou no maximo 5 inimigos
+1F145E B    5 08   GALSIA      -40  jog       24/24/32    100   0      3   0  >=HARD; tempo restante ate 90 ou no maximo 5 inimigos
+1F1476 B    5 0A   DONOVAN     360  jog       40/48/64    150   0      3   0  >=HARDEST; tempo restante ate 85 ou no maximo 5 inimigos
+1F148E B    5 08   GALSIA      -40  jog       24/24/32    100   0      2   0  >=NORMAL; tempo restante ate 80 ou no maximo 5 inimigos
+1F14A6 B    5 08   GALSIA      360  jog       24/24/32    100   0      1   0  >=EASY; tempo restante ate 79 ou no maximo 4 inimigos
+1F14BE B    5 0A   DONOVAN     -40  jog       40/48/64    150   0      2   0  >=HARD; tempo restante ate 78 ou no maximo 4 inimigos
+1F14D6 B    5 0A   DONOVAN     360  jog       40/48/64    150   0      1   0  >=NORMAL; tempo restante ate 77 ou no maximo 4 inimigos
+1F14EE B    5 0A   DONOVAN     -40  jog       40/48/64    150   0      0   0  >=EASY; tempo restante ate 76 ou no maximo 4 inimigos
+1F1506 B    6 0A   DONOVAN     -40  178       40/48/64    150   0      0   0  >=EASY; restam no maximo 3 inimigos
+1F151E B    6 08   GALSIA      -40  178       32/32/40    100   0      4   0  >=HARDEST; restam no maximo 3 inimigos
+1F1536 B    6 08   GALSIA      360  208       24/24/32    100   0      3   0  >=HARD; restam no maximo 3 inimigos
+1F154E B    6 08   GALSIA      -40  178       24/24/32    100   0      2   0  >=NORMAL; restam no maximo 3 inimigos
+1F1566 B    6 0A   DONOVAN     360  208       40/48/64    150   0      3   0  >=HARDEST; restam no maximo 3 inimigos
+1F157E B    6 0A   DONOVAN     -40  178       40/48/64    150   0      2   0  >=HARD; restam no maximo 3 inimigos
+1F1596 B    6 08   GALSIA      360  208       24/24/32    100   0      1   0  >=EASY; restam no maximo 3 inimigos

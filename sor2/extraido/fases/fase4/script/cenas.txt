@@ -1,0 +1,136 @@
+FASE 4: scripts das cenas
+
+Cada cena e uma linha da tabela de dois niveis (fase -> cena). $FC42 = fase*2, $FC44 = cena*2.
+A cena termina quando $FC4A fica ligado: a camera chegou ao limite e nao ha mais inimigos (0xDE6A).
+
+== cena 0 ==
+  tiles do cenario: 0x11C368 -> VRAM 0000
+  blocos 256x256: 0x1202F8 -> RAM FF0000
+  mapa do cenario 0x3FD2, segundo plano 0x3FE6, largura 1 linha blocos; cenario no plano B
+  paleta das linhas 2 e 3: 0xA900; limite da camera: X=448
+  rolagem do segundo plano: rotina 0x34A4; troca de cena: rotina 0x9FC6; fim da cena: rotina 0x839C
+  arte de objetos do cenario: 0x106AE0 -> VRAM B7E0
+  comando de som 111 (musica)
+  script da cena em 0x1EF786:
+    1EF786: 04 listas: inimigos A=0x1F24E8, inimigos B=0x1F2C9A, objetos=0x1F0608
+    1EF794: 01 limpa objetos e itens (0x10A4E)
+    1EF796: 02 tiles 0x14040E -> VRAM 4400
+    1EF7A0: 02 tiles 0x1402B8 -> VRAM 45C0
+    1EF7AA: 02 tiles 0x161B90 -> VRAM 4A40
+    1EF7B4: 02 tiles 0x166E3E -> VRAM 78C0
+    1EF7BE: 03 paleta da linha 1 = 0x1EFB8A
+    1EF7C4: 00 fim
+
+== cena 1 ==
+  tiles do cenario: 0x11C368 -> VRAM 0000 (mantidos da cena anterior)
+  blocos 256x256: 0x1202F8 -> RAM FF0000 (mantidos)
+  mapa do cenario 0x3FD2, segundo plano 0x3FE6, largura 1 linha blocos; cenario no plano B
+  paleta das linhas 2 e 3: 0xA900; limite da camera: X=1216
+  rolagem do segundo plano: rotina 0x34A4; troca de cena: rotina 0x9FBE; fim da cena: rotina 0x845C
+  script da cena em 0x1EF7C6:
+    1EF7C6: 02 tiles 0x1825CC -> VRAM 78C0
+    1EF7D0: 03 paleta da linha 1 = 0x1EFC34
+    1EF7D6: 00 fim
+
+== cena 2 ==
+  tiles do cenario: 0x11D488 -> VRAM 0000
+  blocos 256x256: 0x120A28 -> RAM FF0000
+  mapa do cenario 0x3FD8, segundo plano 0x3FE8, largura 1 linha blocos; cenario no plano B
+  paleta das linhas 2 e 3: 0xA940; limite da camera: X=448
+  rolagem do segundo plano: rotina 0x34B6; troca de cena: rotina 0xA03A; fim da cena: rotina 0x839C
+  arte de objetos do cenario: 0x100000 -> VRAM B7E0
+  script da cena em 0x1EF7D8:
+    1EF7D8: 01 limpa objetos e itens (0x10A4E)
+    1EF7DA: 03 paleta da linha 1 = 0x1EFB8A
+    1EF7E0: 02 tiles 0x166E3E -> VRAM 78C0
+    1EF7EA: 00 fim
+
+== cena 3 ==
+  tiles do cenario: 0x11D488 -> VRAM 0000 (mantidos da cena anterior)
+  blocos 256x256: 0x120A28 -> RAM FF0000 (mantidos)
+  mapa do cenario 0x3FD8, segundo plano 0x3FE8, largura 1 linha blocos; cenario no plano B
+  paleta das linhas 2 e 3: 0xA940; limite da camera: X=1216
+  rolagem do segundo plano: rotina 0x34B6; troca de cena: rotina 0xA0AE; fim da cena: rotina 0x839C
+  script da cena em 0x1EF7EC:
+    1EF7EC: 02 tiles 0x1647CA -> VRAM 78C0
+    1EF7F6: 00 fim
+
+== cena 4 ==
+  tiles do cenario: 0x11D488 -> VRAM 0000 (mantidos da cena anterior)
+  blocos 256x256: 0x120A28 -> RAM FF0000 (mantidos)
+  mapa do cenario 0x3FD8, segundo plano 0x3FE8, largura 1 linha blocos; cenario no plano B
+  paleta das linhas 2 e 3: 0xA940; limite da camera: X=1792
+  rolagem do segundo plano: rotina 0x34B6; troca de cena: rotina 0xA0AE; fim da cena: rotina 0x8550
+  script da cena em 0x1EF7F8:
+    1EF7F8: 02 tiles 0x168FB8 -> VRAM 78C0
+    1EF802: 00 fim
+
+== cena 5 ==
+  tiles do cenario: 0x11E368 -> VRAM 0000
+  blocos 256x256: 0x1212B0 -> RAM FF0000
+  mapa do cenario 0x3FE2, segundo plano 0x3FF2, largura 1 linha blocos; cenario no plano A
+  paleta das linhas 2 e 3: 0xA980; limite da camera: X=0
+  rolagem do segundo plano: rotina 0x3510; troca de cena: rotina 0xA0B8; fim da cena: rotina 0x839C
+  comando de som 108 (musica)
+  script da cena em 0x1EF804:
+    1EF804: 01 limpa objetos e itens (0x10A4E)
+    1EF806: 02 tiles 0x1825CC -> VRAM 78C0
+    1EF810: 03 paleta da linha 1 = 0x1EFC12
+    1EF816: 00 fim
+
+== cena 6 ==
+  tiles do cenario: 0x11E368 -> VRAM 0000 (mantidos da cena anterior)
+  blocos 256x256: 0x1212B0 -> RAM FF0000 (mantidos)
+  mapa do cenario 0x3FE2, segundo plano 0x3FF2, largura 1 linha blocos; cenario no plano A
+  paleta das linhas 2 e 3: 0xA980; limite da camera: X=0
+  rolagem do segundo plano: rotina 0x3510; troca de cena: rotina 0xA0B6; fim da cena: rotina 0x839C
+  script da cena em 0x1EF57A:
+    1EF57A: 00 fim
+
+== cena 7 ==
+  tiles do cenario: 0x11E368 -> VRAM 0000 (mantidos da cena anterior)
+  blocos 256x256: 0x1212B0 -> RAM FF0000 (mantidos)
+  mapa do cenario 0x3FE2, segundo plano 0x3FF2, largura 1 linha blocos; cenario no plano A
+  paleta das linhas 2 e 3: 0xA980; limite da camera: X=0
+  rolagem do segundo plano: rotina 0x3510; troca de cena: rotina 0xA0B6; fim da cena: rotina 0x839C
+  script da cena em 0x1EF57A:
+    1EF57A: 00 fim
+
+== cena 8 ==
+  tiles do cenario: 0x11E368 -> VRAM 0000 (mantidos da cena anterior)
+  blocos 256x256: 0x1212B0 -> RAM FF0000 (mantidos)
+  mapa do cenario 0x3FE2, segundo plano 0x3FF2, largura 1 linha blocos; cenario no plano A
+  paleta das linhas 2 e 3: 0xA980; limite da camera: X=0
+  rolagem do segundo plano: rotina 0x3510; troca de cena: rotina 0xA0B6; fim da cena: rotina 0x839C
+  script da cena em 0x1EF818:
+    1EF818: 03 paleta da linha 1 = 0x1EFBCE
+    1EF81E: 00 fim
+
+== cena 9 ==
+  tiles do cenario: 0x11E368 -> VRAM 0000 (mantidos da cena anterior)
+  blocos 256x256: 0x1212B0 -> RAM FF0000 (mantidos)
+  mapa do cenario 0x3FE2, segundo plano 0x3FF2, largura 1 linha blocos; cenario no plano A
+  paleta das linhas 2 e 3: 0xA980; limite da camera: X=0
+  rolagem do segundo plano: rotina 0x3510; troca de cena: rotina 0xA0B6; fim da cena: rotina 0x839C
+  script da cena em 0x1EF57A:
+    1EF57A: 00 fim
+
+== cena 10 ==
+  tiles do cenario: 0x11E368 -> VRAM 0000 (mantidos da cena anterior)
+  blocos 256x256: 0x1212B0 -> RAM FF0000 (mantidos)
+  mapa do cenario 0x3FE2, segundo plano 0x3FF2, largura 1 linha blocos; cenario no plano A
+  paleta das linhas 2 e 3: 0xA980; limite da camera: X=0
+  rolagem do segundo plano: rotina 0x3510; troca de cena: rotina 0xA0B6; fim da cena: rotina 0x841A
+  script da cena em 0x1EF57A:
+    1EF57A: 00 fim
+
+== cena 11 ==
+  tiles do cenario: 0x11EED8 -> VRAM 0000
+  blocos 256x256: 0x1218A0 -> RAM FF0000
+  mapa do cenario 0x3FE4, segundo plano 0x3FF4, largura 1 linha blocos; cenario no plano A
+  paleta das linhas 2 e 3: 0xA9C0; limite da camera: X=192
+  rolagem do segundo plano: rotina 0x352C; troca de cena: rotina 0xA0DA; fim da cena: rotina 0x897E
+  comando de som 102 (musica de chefe)
+  script da cena em 0x1EF820:
+    1EF820: 01 limpa objetos e itens (0x10A4E)
+    1EF822: 00 fim

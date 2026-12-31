@@ -1,0 +1,14 @@
+efeito 74E  golpe no vazio (grave)
+cabecalho 0x554AA  prioridade 0  canal PSG4 (ruido)  duracao da sequencia 15 quadros (1/60 s)
+
+sequencia (endereco, bytes, comando)
+  554E5  F0 00                  envelope 0
+  554E7  F7 08                  modo_ruido 8
+  554E9  F7 01                  modo_ruido 1
+  554EB  F8 1E                  frequencia_ruido 30
+  554ED  F1 0F                  volume 15
+  554EF  F5 08 00               repete_inicio
+  554F2  01 50                  nota C5 por 1 quadros
+  554F4  FB FF                  volume_relativo -1
+  554F6  F6 0F 0F 07 00         repete_fim 15 vezes
+  554FB  00                     fim

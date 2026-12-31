@@ -1,0 +1,135 @@
+Big Ben (gordo que cospe fogo) (tipo 18) - maquina de estados
+Tabela de estados: 0x16B6A (ponteiro em 0x0DE20); laco dos inimigos: 0xDD9E
+O word $0 do objeto e (estado+1)*2; zero = lugar livre. $E e a animacao (bit 0 = espelhado).
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico em todas as fases; "codigo" sao as trocas escritas na rotina.
+Estado sem linha "quadros vistos" existe no codigo mas nao apareceu na medicao.
+
+00  DECIDE E ANDA  (0x16DD6)
+    Big Ben. Tapa (0A), pulo de barriga (0B) e fogo (0E), com aviso sonoro 0x221.
+    quadros vistos: 1032; duracao mediana 9 quadros; animacoes: 02 00
+    vai para: 0B (57x), 01 (13x), 04 (12x), 0A (4x), 05 (2x), 02 (2x), 0E (1x)
+    codigo: 0B 0E
+    sons: 221
+
+01  ATINGIDO  (0x0E908)
+    Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Rotina comum.
+    quadros vistos: 881; duracao mediana 35 quadros; animacoes: 12 10
+    vai para: 04 (35x), 00 (13x), 0B (9x), 02 (4x), 0E (1x)
+    codigo: 00
+
+02  MORTO VOANDO  (0x0E7E0)
+    Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Rotina comum.
+    quadros vistos: 220; duracao mediana 66 quadros; animacoes: 14 16
+    vai para: 03 (10x)
+    sons: 20B
+
+03  MORTO PISCANDO  (0x0E692)
+    Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Rotina comum.
+    quadros vistos: 198; animacoes: 16
+    sons: 217
+
+04  DERRUBADO  (0x0E964)
+    Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Rotina comum.
+    quadros vistos: 3844; duracao mediana 145 quadros; animacoes: 18 14 16 2A
+    vai para: 00 (41x), 0B (26x), 01 (6x), 0E (1x)
+
+05  AGARRADO DE FRENTE  (0x0EBB0)
+    Preso pelo jogador. A posicao e as animacoes vem do estado do jogador; joelhadas usam 0C. Solta-se se o jogador larga ou apanha. Rotina comum.
+    quadros vistos: 8; duracao mediana 18 quadros; animacoes: 0C
+    vai para: 07 (1x), 01 (1x)
+    codigo: 07
+
+06  AGARRADO POR TRAS  (0x0EC54)
+    Igual a 05, com o jogador as costas (0E). Rotina comum.
+    codigo: 08
+
+07  ARREMESSADO A  (0x0EC9E)
+    Sendo arremessado: a tabela do golpe do jogador da a posicao quadro a quadro (24-2E); ao soltar vira 04 ou 02. Rotina comum.
+    quadros vistos: 7; duracao mediana 22 quadros; animacoes: 2A
+    vai para: 04 (1x)
+
+08  ARREMESSADO B  (0x0ED46)
+    Segunda forma do arremesso (por cima ou para tras). Rotina comum.
+
+09  ENTRADA  (0x16BBE)
+    Primeiro quadro do inimigo. Copia 32 bytes da tabela de parametros (linha = nivel de IA $DF, limitado) para $E0-$FF e usa $CE do registro da fase para escolher como ele entra. Dura um so quadro.
+    codigo: 00 11 12 13
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -256.00
+
+0A  TAPA  (0x0F03A)
+    Tapa (32). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 22; duracao mediana 10 quadros; animacoes: 32
+    vai para: 01 (2x), 04 (1x), 00 (1x)
+
+0B  CORRE E MERGULHA  (0x172EA)
+    Corre (38) e pula (X 2, Z -5). Se o alvo esta a menos de 110 px e na mesma linha (7), mergulha de barriga (0C).
+    quadros vistos: 639; duracao mediana 11 quadros; animacoes: 38
+    vai para: 0C (83x), 01 (14x), 00 (6x), 04 (5x), 02 (2x)
+    codigo: 0C 00
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +2.00, Z -5.00
+
+0C  BARRIGADA  (0x173DC)
+    Voa de barriga (30) e derruba. Ao levantar, se o alvo esta entre 16 e 70 px, emenda o tapa (0D).
+    quadros vistos: 1281; duracao mediana 51 quadros; animacoes: 30
+    vai para: 04 (19x), 01 (17x), 00 (16x), 0D (15x), 0B (14x), 02 (1x)
+    codigo: 0C 00 0D
+
+0D  TAPA DEPOIS DA QUEDA  (0x0F03A)
+    Tapa (3A). Golpe simples: fica na animacao de ataque ate o fim, aplicando o dano nos quadros que tem caixa (0x4FB2), e volta para 00. Rotina comum 0xF03A.
+    quadros vistos: 144; duracao mediana 19 quadros; animacoes: 3A
+    vai para: 01 (6x), 0B (3x), 04 (3x), 00 (3x)
+
+0E  ENCHE O PEITO  (0x170F4)
+    Prepara o fogo (34). No fim marca 120 quadros de fogo.
+    quadros vistos: 29; duracao mediana 28 quadros; animacoes: 34
+    vai para: 0F (2x), 02 (1x), 01 (1x)
+    codigo: 0F
+
+0F  COSPE FOGO  (0x17132)
+    Corre cuspindo fogo (36) por 120 quadros. A cada 6 cria uma labareda (efeito 1A, som 0x43C) com a velocidade dele mais 2.
+    quadros vistos: 49; duracao mediana 147 quadros; animacoes: 36
+    vai para: 04 (1x), 00 (1x)
+    codigo: 00
+
+10  CONTROLA LABAREDAS  (0x1722A)
+    Objeto invisivel que move ate 6 labaredas e testa o cenario; some depois de 150 quadros.
+
+11  ESPERA PARADO  (0x0E63E)
+    Espera parado fora da acao (invisivel para a mira) ate o jogador chegar perto ou a camera alcancar; ai fica ativo.
+    quadros vistos: 17981; duracao mediana 2587 quadros; animacoes: 04
+    vai para: 00 (4x)
+    codigo: 00
+
+12  ESPERA E PULA  (0x1744A)
+    Espera o jogador a 64 px ou a borda da tela.
+    quadros vistos: 1560; duracao mediana 1072 quadros; animacoes: 04
+    vai para: 14 (5x)
+
+13  COMECA A BARRIGADA  (0x17470)
+    Vira para o alvo e se joga (som 0x43D).
+    codigo: 14
+    sons: 43D
+
+14  BARRIGADA DE ENTRADA  (0x174BA)
+    Cai de barriga com gravidade (som 0x426), depois 00 ou 0D.
+    quadros vistos: 205; duracao mediana 57 quadros; animacoes: 30
+    vai para: 00 (6x), 01 (2x), 0E (1x), 0D (1x), 0B (1x)
+    codigo: 00 0D
+    sons: 426
+
+Taticas do estado 00 ($CE) vistas, em % do tempo: 0: 70%, 1: 2%, 2: 1%, 3: 6%, 4: 8%, 6: 12%, 8: 1%
+
+Parametros por nivel de IA: 0x16C20, 32 bytes por nivel, niveis 0 a 9 (ver ../../parametros.txt).
+
+Golpes (tabela 0x4940): animacao.quadro, deslocamento X, altura, dano
+    30.0: x   40  y   32  dano 16
+    32.1: x   50  y   59  dano 12 derruba
+    32.2: x  -32  y   48  dano 8 derruba
+    36.0: x   42  y   72  dano 20 derruba
+    36.1: x   62  y   64  dano 24 derruba
+    36.2: x   84  y   56  dano 20 derruba
+    36.3: x   62  y   64  dano 24 derruba
+    38.1: x   40  y   16  dano 8 derruba
+    3A.1: x   50  y   59  dano 8
+    3A.3: x   50  y   59  dano 12
+    3A.5: x   50  y   59  dano 16 derruba

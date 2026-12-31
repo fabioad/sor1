@@ -1,0 +1,25 @@
+Explosao e fumaca (tipo 38) - maquina de estados
+Tabela de estados: 0x18C30 (ponteiro em 0x0DE60); laco dos inimigos: 0xDD9E
+O word $0 do objeto e (estado+1)*2; zero = lugar livre. $E e a animacao (bit 0 = espelhado).
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico em todas as fases; "codigo" sao as trocas escritas na rotina.
+Estado sem linha "quadros vistos" existe no codigo mas nao apareceu na medicao.
+
+00  EXPLOSAO OU FUMACA  (0x18E96)
+    Efeito criado por codigo (0x18C44/0x18C54): grupo de 4 pedacos que sobem, som 0x219, e apaga.
+    sons: 219
+
+01  ATINGIDO  (0x18E90)
+    Levou golpe: anda para tras com o recuo $92, toca a animacao de dano 10 ou 12 e desconta a energia. Sem energia vai para 02; golpe que derruba (bit 6 de $49) vai para 04; se foi agarrado, 05; senao volta para 00. Este inimigo usa versao propria da rotina.
+    sons: 219
+
+02  MORTO VOANDO  (0x18DF8)
+    Ultimo golpe: grita (0x20A ou 0x20B; 0x217 em alguns), voa para tras e quica no chao. No fim vai para 03. Este inimigo usa versao propria da rotina.
+
+03  MORTO PISCANDO  (0x18E74)
+    Deitado, pisca $3A quadros, soma os pontos e apaga o objeto. Este inimigo usa versao propria da rotina.
+    quadros vistos: 115; animacoes: 30
+    sons: 219
+
+04  DERRUBADO  (0x18DC2)
+    Voa para tras com gravidade, quica, fica deitado (16), levanta (18) e volta para 00 invencivel por alguns quadros ($50). Se perdeu toda a energia vai para 02. Este inimigo usa versao propria da rotina.
+    quadros vistos: 2362; animacoes: 30

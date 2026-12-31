@@ -1,0 +1,148 @@
+ARENAS DO MODO DUEL: scripts das cenas
+
+Cada cena e uma linha da tabela de dois niveis (fase -> cena). $FC42 = fase*2, $FC44 = cena*2.
+A cena termina quando $FC4A fica ligado: a camera chegou ao limite e nao ha mais inimigos (0xDE6A).
+
+== cena 0 ==
+  tiles do cenario: 0x105318 -> VRAM 0000
+  blocos 256x256: 0x10A100 -> RAM FF0000
+  mapa do cenario 0x3F20, segundo plano 0x3F22, largura 1 linha blocos; cenario no plano B
+  paleta das linhas 2 e 3: 0xA700; limite da camera: X=96
+  rolagem: rotina 0x3252; montagem: rotina 0xA278
+  comando de som 112 (musica)
+  script da cena em 0x1EFB3C:
+    1EFB3C: 04 listas: inimigos A=0x1F0B6C, inimigos B=0x1F0CEC, objetos=0x1F09A8
+    1EFB4A: 01 limpa objetos e itens (0x10A4E)
+    1EFB4C: 02 tiles 0x14040E -> VRAM 4400
+    1EFB56: 02 tiles 0x1402B8 -> VRAM 45C0
+    1EFB60: 02 tiles 0x1BBD68 -> VRAM 4940
+    1EFB6A: 02 tiles 0x1BB8E4 -> VRAM 4A40
+    1EFB74: 02 tiles 0x1BBB52 -> VRAM 4B40
+    1EFB7E: 02 tiles 0x1BCA08 -> VRAM 4EA0
+    1EFB88: 00 fim
+
+== cena 1 ==
+  tiles do cenario: 0x10BC90 -> VRAM 0000
+  blocos 256x256: 0x10FC10 -> RAM FF0000
+  mapa do cenario 0x3F24, segundo plano 0x3F26, largura 1 linha blocos; cenario no plano B
+  paleta das linhas 2 e 3: 0xA780; limite da camera: X=96
+  rolagem: rotina 0x3288; montagem: rotina 0xA2A0
+  comando de som 117 (musica)
+  script da cena em 0x1EFB3C:
+    1EFB3C: 04 listas: inimigos A=0x1F0B6C, inimigos B=0x1F0CEC, objetos=0x1F09A8
+    1EFB4A: 01 limpa objetos e itens (0x10A4E)
+    1EFB4C: 02 tiles 0x14040E -> VRAM 4400
+    1EFB56: 02 tiles 0x1402B8 -> VRAM 45C0
+    1EFB60: 02 tiles 0x1BBD68 -> VRAM 4940
+    1EFB6A: 02 tiles 0x1BB8E4 -> VRAM 4A40
+    1EFB74: 02 tiles 0x1BBB52 -> VRAM 4B40
+    1EFB7E: 02 tiles 0x1BCA08 -> VRAM 4EA0
+    1EFB88: 00 fim
+
+== cena 2 ==
+  tiles do cenario: 0x114778 -> VRAM 0000
+  blocos 256x256: 0x11AD68 -> RAM FF0000
+  mapa do cenario 0x3F28, segundo plano 0x3F2A, largura 1 linha blocos; cenario no plano B
+  paleta das linhas 2 e 3: 0xA880; limite da camera: X=96
+  rolagem: rotina 0x3354; montagem: rotina 0xA2CC
+  comando de som 116 (musica)
+  script da cena em 0x1EFB3C:
+    1EFB3C: 04 listas: inimigos A=0x1F0B6C, inimigos B=0x1F0CEC, objetos=0x1F09A8
+    1EFB4A: 01 limpa objetos e itens (0x10A4E)
+    1EFB4C: 02 tiles 0x14040E -> VRAM 4400
+    1EFB56: 02 tiles 0x1402B8 -> VRAM 45C0
+    1EFB60: 02 tiles 0x1BBD68 -> VRAM 4940
+    1EFB6A: 02 tiles 0x1BB8E4 -> VRAM 4A40
+    1EFB74: 02 tiles 0x1BBB52 -> VRAM 4B40
+    1EFB7E: 02 tiles 0x1BCA08 -> VRAM 4EA0
+    1EFB88: 00 fim
+
+== cena 3 ==
+  tiles do cenario: 0x11EED8 -> VRAM 0000
+  blocos 256x256: 0x1218A0 -> RAM FF0000
+  mapa do cenario 0x3F2C, segundo plano 0x3F2E, largura 1 linha blocos; cenario no plano A
+  paleta das linhas 2 e 3: 0xA9C0; limite da camera: X=96
+  rolagem: rotina 0x352C; montagem: rotina 0xA322
+  comando de som 102 (musica de chefe)
+  script da cena em 0x1EFB3C:
+    1EFB3C: 04 listas: inimigos A=0x1F0B6C, inimigos B=0x1F0CEC, objetos=0x1F09A8
+    1EFB4A: 01 limpa objetos e itens (0x10A4E)
+    1EFB4C: 02 tiles 0x14040E -> VRAM 4400
+    1EFB56: 02 tiles 0x1402B8 -> VRAM 45C0
+    1EFB60: 02 tiles 0x1BBD68 -> VRAM 4940
+    1EFB6A: 02 tiles 0x1BB8E4 -> VRAM 4A40
+    1EFB74: 02 tiles 0x1BBB52 -> VRAM 4B40
+    1EFB7E: 02 tiles 0x1BCA08 -> VRAM 4EA0
+    1EFB88: 00 fim
+
+== cena 4 ==
+  tiles do cenario: 0x122C88 -> VRAM 0000
+  blocos 256x256: 0x125630 -> RAM FF0000
+  mapa do cenario 0x3F30, segundo plano 0x3F32, largura 1 linha blocos; cenario no plano B
+  paleta das linhas 2 e 3: 0xAA40; limite da camera: X=96
+  rolagem: rotina 0x3596; montagem: rotina 0xA34C
+  comando de som 106 (musica)
+  script da cena em 0x1EFB3C:
+    1EFB3C: 04 listas: inimigos A=0x1F0B6C, inimigos B=0x1F0CEC, objetos=0x1F09A8
+    1EFB4A: 01 limpa objetos e itens (0x10A4E)
+    1EFB4C: 02 tiles 0x14040E -> VRAM 4400
+    1EFB56: 02 tiles 0x1402B8 -> VRAM 45C0
+    1EFB60: 02 tiles 0x1BBD68 -> VRAM 4940
+    1EFB6A: 02 tiles 0x1BB8E4 -> VRAM 4A40
+    1EFB74: 02 tiles 0x1BBB52 -> VRAM 4B40
+    1EFB7E: 02 tiles 0x1BCA08 -> VRAM 4EA0
+    1EFB88: 00 fim
+
+== cena 5 ==
+  tiles do cenario: 0x1260F8 -> VRAM 0000
+  blocos 256x256: 0x128F78 -> RAM FF0000
+  mapa do cenario 0x3F34, segundo plano 0x3F36, largura 1 linha blocos; cenario no plano B
+  paleta das linhas 2 e 3: 0xAA80; limite da camera: X=96
+  rolagem: rotina 0x3616; montagem: rotina 0xA3A6
+  comando de som 10D (musica)
+  script da cena em 0x1EFB3C:
+    1EFB3C: 04 listas: inimigos A=0x1F0B6C, inimigos B=0x1F0CEC, objetos=0x1F09A8
+    1EFB4A: 01 limpa objetos e itens (0x10A4E)
+    1EFB4C: 02 tiles 0x14040E -> VRAM 4400
+    1EFB56: 02 tiles 0x1402B8 -> VRAM 45C0
+    1EFB60: 02 tiles 0x1BBD68 -> VRAM 4940
+    1EFB6A: 02 tiles 0x1BB8E4 -> VRAM 4A40
+    1EFB74: 02 tiles 0x1BBB52 -> VRAM 4B40
+    1EFB7E: 02 tiles 0x1BCA08 -> VRAM 4EA0
+    1EFB88: 00 fim
+
+== cena 6 ==
+  tiles do cenario: 0x12A988 -> VRAM 0000
+  blocos 256x256: 0x12FB78 -> RAM FF0000
+  mapa do cenario 0x3F38, segundo plano 0x3F3A, largura 1 linha blocos; cenario no plano B
+  paleta das linhas 2 e 3: 0xAB00; limite da camera: X=96
+  rolagem: rotina 0x36E2; montagem: rotina 0xA3FA
+  comando de som 11A (musica)
+  script da cena em 0x1EFB3C:
+    1EFB3C: 04 listas: inimigos A=0x1F0B6C, inimigos B=0x1F0CEC, objetos=0x1F09A8
+    1EFB4A: 01 limpa objetos e itens (0x10A4E)
+    1EFB4C: 02 tiles 0x14040E -> VRAM 4400
+    1EFB56: 02 tiles 0x1402B8 -> VRAM 45C0
+    1EFB60: 02 tiles 0x1BBD68 -> VRAM 4940
+    1EFB6A: 02 tiles 0x1BB8E4 -> VRAM 4A40
+    1EFB74: 02 tiles 0x1BBB52 -> VRAM 4B40
+    1EFB7E: 02 tiles 0x1BCA08 -> VRAM 4EA0
+    1EFB88: 00 fim
+
+== cena 7 ==
+  tiles do cenario: 0x12E1B0 -> VRAM 0000
+  blocos 256x256: 0x131E68 -> RAM FF0000
+  mapa do cenario 0x3F3C, segundo plano 0x3F3E, largura 2 blocos; cenario no plano A
+  paleta das linhas 2 e 3: 0xAC80; limite da camera: X=96
+  rolagem: rotina 0x37F2; montagem: rotina 0xA43A
+  comando de som 10A (musica)
+  script da cena em 0x1EFB3C:
+    1EFB3C: 04 listas: inimigos A=0x1F0B6C, inimigos B=0x1F0CEC, objetos=0x1F09A8
+    1EFB4A: 01 limpa objetos e itens (0x10A4E)
+    1EFB4C: 02 tiles 0x14040E -> VRAM 4400
+    1EFB56: 02 tiles 0x1402B8 -> VRAM 45C0
+    1EFB60: 02 tiles 0x1BBD68 -> VRAM 4940
+    1EFB6A: 02 tiles 0x1BB8E4 -> VRAM 4A40
+    1EFB74: 02 tiles 0x1BBB52 -> VRAM 4B40
+    1EFB7E: 02 tiles 0x1BCA08 -> VRAM 4EA0
+    1EFB88: 00 fim

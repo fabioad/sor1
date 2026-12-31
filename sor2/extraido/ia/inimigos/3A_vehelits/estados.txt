@@ -1,0 +1,60 @@
+Vehelits (alienigena mecanico) (tipo 3A) - maquina de estados
+Tabela de estados: 0x207F2 (ponteiro em 0x0DE64); laco dos inimigos: 0xDD9E
+O word $0 do objeto e (estado+1)*2; zero = lugar livre. $E e a animacao (bit 0 = espelhado).
+"Quadros vistos" e "vai para" foram medidos no emulador com um jogador automatico em todas as fases; "codigo" sao as trocas escritas na rotina.
+Estado sem linha "quadros vistos" existe no codigo mas nao apareceu na medicao.
+
+00  VOA E ATACA  (0x2099C)
+    Vehelits. Voa por pontos sorteados: a cada 80 quadros sorteia X, Y e altura e vai em linha reta. O corpo machuca. Grita (0x451) a cada 160 a 360 quadros. Fica preso ao cenario por um pescoco de 7 bolas (0x208C4).
+    sons: 451
+
+01  ATINGIDO  (0x20A7A)
+    Perde energia (som 0x452); recua 20 quadros piscando (0A). Sem energia e sem barras extras vai para 02.
+    codigo: 02 0A
+    sons: 452
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +6.00, Z -2.00, X +5.00
+
+02  MORRENDO  (0x20B94)
+    Afasta-se 60 quadros, faz a explosao (objetos 38) e apaga.
+    sons: 452
+
+03  MORRENDO B  (0x20B94)
+    Mesma rotina de 02.
+    sons: 452
+
+04  ATINGIDO B  (0x20A7A)
+    Mesma rotina de 01.
+    codigo: 02 0A
+    sons: 452
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): X +6.00, Z -2.00, X +5.00
+
+05  VOA B  (0x2099C)
+    Mesma rotina de 00.
+    sons: 451
+
+06  VOA C  (0x2099C)
+    Mesma rotina de 00.
+    sons: 451
+
+07  VOA D  (0x2099C)
+    Mesma rotina de 00.
+    sons: 451
+
+08  VOA E  (0x2099C)
+    Mesma rotina de 00.
+    sons: 451
+
+09  MONTA O CORPO  (0x20822)
+    Espera 7 efeitos livres, cria as bolas do pescoco e passa a 0B.
+    codigo: 0B
+    velocidades (px/quadro; deslocamento em X fora do salto e de um quadro so): altura -64.00
+
+0A  RECUPERA  (0x20B16)
+    Pisca por 20 quadros sem poder ser atingido.
+    codigo: 00
+
+0B  FORA DA TELA  (0x20934)
+    Espera a camera chegar a X 0x4C0, gritando.
+    quadros vistos: 2808; animacoes: 30
+    codigo: 00
+    sons: 451
