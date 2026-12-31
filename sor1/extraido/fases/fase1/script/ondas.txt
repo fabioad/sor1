@@ -1,0 +1,89 @@
+FASE 1 - ondas de inimigos e objetos
+ROM 0x1B046 (Nemesis) -> $FF6800, 448 bytes. Interpretador: 0x436 (tabela de estados 0x44C).
+Chefe: Antonio
+X e a posicao absoluta no plano A; Y e a profundidade no chao (na tela y = Y/2 + altura do chao).
+dif = dificuldade minima para aparecer (0..3); 2J = so aparece com 2 jogadores.
+
+== Cena 1
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 1016  21 Galsia (21)            Y= 41 cor=0 $40=80 $41=4A dif=1 2J
+   lista 2  X= 1104  22 Galsia (22)            Y= 64 cor=0 $40=20 $41=38 dif=0
+   lista 2  X= 1256  22 Galsia (22)            Y= 33 cor=0 $40=20 $41=4A dif=1
+   lista 2  X= 1136  22 Galsia (22)            Y= 41 cor=0 $40=20 $41=4A dif=1 2J
+   lista 3  X= 1344  24 Signal                 Y= 80 cor=0 $40=00 $41=4C dif=0
+   lista 3  X= 1384  24 Signal                 Y= 42 cor=0 $40=00 $41=4A dif=2 2J
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   16 pela esquerda 21 Galsia (21)            Y= 32 cor=0 $40=00 $41=38 dif=0
+   espera   48 pela direita  22 Galsia (22)            Y= 88 cor=0 $40=03 $41=3E dif=0
+  Reserva (entram um a um conforme abre vaga):
+   pela esquerda 22 Galsia (22)            Y= 72 cor=0 $40=03 $41=3E dif=0
+   pela esquerda 21 Galsia (21)            Y= 66 cor=0 $40=00 $41=4A dif=2 2J
+
+== Cena 2
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 1656  22 Galsia (22)            Y= 81 cor=0 $40=05 $41=2E dif=1
+   lista 1  X= 1680  22 Galsia (22)            Y=  0 cor=0 $40=04 $41=F5 dif=0
+   lista 1  X= 1680  21 Galsia (21)            Y= 81 cor=0 $40=80 $41=4A dif=1 2J
+   lista 2  X= 1864  24 Signal                 Y= 64 cor=0 $40=01 $41=5B dif=0
+   lista 2  X= 2016  11 Cabine telefonica      Y= 32 cor=0 $40=00 $41=02 dif=0
+   lista 2  X= 2032  22 Galsia (22)            Y= 72 cor=0 $40=20 $41=4A dif=0 2J
+   lista 3  X= 2160  22 Galsia (22)            Y= 56 cor=0 $40=05 $41=3E dif=0
+   lista 3  X= 2192  11 Cabine telefonica      Y= 32 cor=0 $40=00 $41=06 dif=0
+   lista 3  X= 2248  24 Signal                 Y= 74 cor=0 $40=00 $41=4A dif=2 2J
+   lista 3  X= 2072  11 Cabine telefonica      Y=  0 cor=0 $40=00 $41=02 dif=0 2J
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   32 pela esquerda 22 Galsia (22)            Y= 80 cor=0 $40=20 $41=58 dif=0
+   espera   80 pela direita  22 Galsia (22)            Y= 53 cor=0 $40=03 $41=4E dif=1
+   espera  112 pela esquerda 21 Galsia (21)            Y= 32 cor=0 $40=00 $41=4A dif=0 2J
+  Reserva (entram um a um conforme abre vaga):
+   pela direita  24 Signal                 Y= 80 cor=0 $40=00 $41=FB dif=0
+   pela direita  22 Galsia (22)            Y=104 cor=0 $40=03 $41=FB dif=0 2J
+   pela esquerda 21 Galsia (21)            Y=106 cor=0 $40=00 $41=FB dif=2 2J
+
+== Cena 3
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 2320  21 Galsia (21)            Y= 73 cor=0 $40=80 $41=4B dif=1
+   lista 1  X= 2496  21 Galsia (21)            Y= 80 cor=0 $40=80 $41=7C dif=0
+   lista 1  X= 2472  11 Cabine telefonica      Y= 32 cor=0 $40=00 $41=08 dif=0
+   lista 2  X= 2640  20 Galsia (20)            Y= 34 cor=0 $40=00 $41=4B dif=2
+   lista 2  X= 2656  22 Galsia (22)            Y=  0 cor=0 $40=04 $41=3E dif=0
+   lista 2  X= 2808  25 Haku-Oh                Y=104 cor=0 $40=00 $41=38 dif=0
+   lista 2  X= 2760  22 Galsia (22)            Y= 32 cor=0 $40=20 $41=FB dif=0 2J
+   lista 2  X= 2800  20 Galsia (20)            Y= 42 cor=0 $40=00 $41=FB dif=2 2J
+   lista 3  X= 2888  23 Galsia (23)            Y= 32 cor=0 $40=00 $41=5E dif=0
+   lista 3  X= 2920  11 Cabine telefonica      Y= 32 cor=0 $40=00 $41=00 dif=0
+   lista 3  X= 2960  11 Cabine telefonica      Y= 32 cor=0 $40=00 $41=02 dif=0
+   lista 3  X= 3000  11 Cabine telefonica      Y= 32 cor=0 $40=00 $41=00 dif=0
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   48 pela esquerda 21 Galsia (21)            Y= 64 cor=0 $40=00 $41=58 dif=0
+   espera   16 pela direita  22 Galsia (22)            Y= 32 cor=0 $40=03 $41=5A dif=0
+   espera   80 pela direita  22 Galsia (22)            Y=105 cor=0 $40=03 $41=5A dif=1
+  Reserva (entram um a um conforme abre vaga):
+   pela esquerda 21 Galsia (21)            Y= 80 cor=0 $40=00 $41=5D dif=0
+   pela direita  25 Haku-Oh                Y= 64 cor=0 $40=00 $41=5E dif=0
+   pela direita  22 Galsia (22)            Y= 66 cor=0 $40=00 $41=FB dif=2 2J
+
+== Cena 4
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 3120  21 Galsia (21)            Y= 72 cor=0 $40=80 $41=1A dif=0
+   lista 1  X= 3240  22 Galsia (22)            Y= 80 cor=0 $40=05 $41=2B dif=0
+   lista 1  X= 3288  22 Galsia (22)            Y= 33 cor=0 $40=03 $41=1B dif=1
+   lista 2  X= 3440  26 Nora                   Y=  0 cor=0 $40=01 $41=3B dif=0
+   lista 2  X= 3576  20 Galsia (20)            Y= 80 cor=0 $40=00 $41=4A dif=0
+   lista 2  X= 3544  22 Galsia (22)            Y=104 cor=0 $40=03 $41=FB dif=0 2J
+   lista 3  X= 3696  26 Nora                   Y= 40 cor=0 $40=00 $41=1B dif=0
+   lista 3  X= 3656  22 Galsia (22)            Y= 58 cor=0 $40=05 $41=3B dif=2
+   lista 3  X= 3672  11 Cabine telefonica      Y= 32 cor=0 $40=00 $41=01 dif=0
+   lista 3  X= 3624  11 Cabine telefonica      Y= 32 cor=0 $40=00 $41=01 dif=0 2J
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   64 pela direita  22 Galsia (22)            Y=104 cor=0 $40=03 $41=4C dif=0
+   espera   16 pela esquerda 26 Nora                   Y= 64 cor=0 $40=00 $41=39 dif=0
+   espera   48 pela direita  26 Nora                   Y= 33 cor=0 $40=00 $41=4C dif=1 2J
+  Reserva (entram um a um conforme abre vaga):
+   pela direita  22 Galsia (22)            Y=106 cor=0 $40=00 $41=4C dif=2
+   pela direita  26 Nora                   Y= 72 cor=0 $40=00 $41=5B dif=0
+
+== Cena 5 (cena do chefe)
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   16 pela direita  56 Antonio                Y= 16 cor=0 $40=00 $41=04 dif=0
+   espera   16 pela esquerda 56 Antonio                Y= 16 cor=0 $40=01 $41=05 dif=0 2J

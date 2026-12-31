@@ -1,0 +1,128 @@
+{
+ "id": "C2",
+ "rom": "744CC",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "744D2",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "73CCE",
+   "DT_MUL_30": [
+    108,
+    96,
+    105,
+    97
+   ],
+   "TL_40": [
+    33,
+    7,
+    34,
+    0
+   ],
+   "RS_AR_50": [
+    223,
+    31,
+    31,
+    223
+   ],
+   "AM_DR_60": [
+    132,
+    132,
+    133,
+    129
+   ],
+   "SR_70": [
+    4,
+    4,
+    4,
+    2
+   ],
+   "SL_RR_80": [
+    247,
+    23,
+    7,
+    172
+   ],
+   "FB_ALG_B0": 59
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "744D2",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "744D4",
+   "bytes": "f7 00 64 c8 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [0, 100, 200, 0]"
+  },
+  {
+   "rom": "744D9",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "744DB",
+   "bytes": "f4 00 01 01 6a ff fa",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-150 profundidade=250"
+  },
+  {
+   "rom": "744E2",
+   "bytes": "fa 4a 2d",
+   "cmd": "FA",
+   "texto": "YM2612 reg $4A = $2D"
+  },
+  {
+   "rom": "744E5",
+   "bytes": "f5 08 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 4x"
+  },
+  {
+   "rom": "744E8",
+   "bytes": "06 30",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "DO",
+   "oitava": 3,
+   "texto": "nota DO oitava 3 por 6 quadros"
+  },
+  {
+   "rom": "744EA",
+   "bytes": "fb fc",
+   "cmd": "FB",
+   "texto": "volume -4"
+  },
+  {
+   "rom": "744EC",
+   "bytes": "f6 04 04 07 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 744E8"
+  },
+  {
+   "rom": "744F1",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "0767A",
+  "077F8",
+  "07980",
+  "073EE"
+ ],
+ "medido": {
+  "ms": 483,
+  "pico": 5347,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "madeira quebra (mesa, caixote) e alcapao"
+}

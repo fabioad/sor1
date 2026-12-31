@@ -1,0 +1,382 @@
+{
+ "id": "30",
+ "nome": "Abadede",
+ "rotina": "0x143D0",
+ "tabela": "0x14466",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x144E0",
+   "nome": "inicio",
+   "descricao": "Cria a segunda metade do corpo (objeto 31), le vida e dano (0x145BC; as copias, com $40 <> 0, tem +2 de dano) e corre em diagonal.",
+   "subestados": [],
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 4.0
+    },
+    {
+     "eixo": "Y",
+     "px_por_quadro": 3.0
+    },
+    {
+     "eixo": "Y",
+     "px_por_quadro": 6.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 6.0
+    }
+   ]
+  },
+  {
+   "estado": "01",
+   "rom": "0x145EC",
+   "nome": "corre em diagonal",
+   "descricao": "6 px/quadro batendo nas bordas ate alinhar com o alvo; vai para 02.",
+   "subestados": [
+    "0x145F8",
+    "0x14616"
+   ],
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x14656",
+   "nome": "decide",
+   "descricao": "Espera 4 quadros. Se o alvo esta entre 0x50 e 0x70 pixels vai para 03; senao parte para a investida (07).",
+   "subestados": [],
+   "transicoes_no_codigo": [
+    "01",
+    "07",
+    "03"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x146F0",
+   "nome": "recua",
+   "descricao": "Anda para tras por 20 quadros ou ate a borda da tela.",
+   "subestados": [
+    "0x146FC",
+    "0x1472E"
+   ],
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": 0.0
+    }
+   ]
+  },
+  {
+   "estado": "04",
+   "rom": "0x1477A",
+   "nome": "atingido",
+   "descricao": "Mostra o golpe e vai para 05.",
+   "subestados": [],
+   "transicoes_no_codigo": [
+    "05"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x147A6",
+   "nome": "treme com o golpe",
+   "descricao": "10 quadros e vai para 03.",
+   "subestados": [],
+   "transicoes_no_codigo": [
+    "03"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x14B0E",
+   "nome": "derrubado",
+   "descricao": "Voa (X 3,5, Z -8), quica. Sem vida grita (DA) e vai para 0C; senao levanta (0A).",
+   "subestados": [
+    "0x14B1E",
+    "0x14B70",
+    "0x14B74",
+    "0x14B98"
+   ],
+   "transicoes_no_codigo": [
+    "0C"
+   ],
+   "sons": [
+    "DA"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": 0.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": 0.0
+    }
+   ]
+  },
+  {
+   "estado": "07",
+   "rom": "0x14BDC",
+   "nome": "investida (lariat)",
+   "descricao": "Corre a 12 px/quadro ate o alvo e golpeia.",
+   "subestados": [
+    "0x14BEC",
+    "0x14C38",
+    "0x14CB4",
+    "0x14CDC"
+   ],
+   "transicoes_no_codigo": [
+    "02",
+    "03"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": 0.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": -12.0
+    },
+    {
+     "eixo": "Y",
+     "px_por_quadro": 6.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 6.0
+    }
+   ]
+  },
+  {
+   "estado": "08",
+   "rom": "0x14D04",
+   "nome": "agarra e joga",
+   "descricao": "Segura o jogador ($7C=1, $7D=2), ergue e derruba em 4 quadros de animacao.",
+   "subestados": [],
+   "transicoes_no_codigo": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "09",
+   "rom": "0x1512E",
+   "nome": "arremessado",
+   "descricao": "Segue os quadros do arremesso do jogador; perde 5 de vida.",
+   "subestados": [
+    "0x1513C",
+    "0x15168",
+    "0x151C4"
+   ],
+   "transicoes_no_codigo": [
+    "06"
+   ],
+   "sons": [
+    "A3"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": -4.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 6.0
+    }
+   ]
+  },
+  {
+   "estado": "0A",
+   "rom": "0x14A8A",
+   "nome": "levanta",
+   "descricao": "8 quadros e volta a correr (01).",
+   "subestados": [
+    "0x14A96",
+    "0x14AFA"
+   ],
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x1485C",
+   "nome": "nas maos do jogador",
+   "descricao": "Segue $7D por ate 40 quadros; se for agarrado sem golpe em seguida, reverte e joga o jogador (08).",
+   "subestados": [
+    "0x1486E",
+    "0x148C8",
+    "0x14A10",
+    "0x14A42",
+    "0x14A56"
+   ],
+   "transicoes_no_codigo": [
+    "03",
+    "08",
+    "06"
+   ],
+   "sons": [
+    "B2"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": 6.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 6.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -8.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 3.5
+    }
+   ]
+  },
+  {
+   "estado": "0C",
+   "rom": "0x15266",
+   "nome": "morte",
+   "descricao": "Cai com tremor, pisca, soma os pontos; se e o ultimo chefe encerra a fase.",
+   "subestados": [
+    "0x1527A",
+    "0x1533A",
+    "0x15362",
+    "0x153C8",
+    "0x153F4",
+    "0x15444"
+   ],
+   "transicoes_no_codigo": [],
+   "sons": [
+    "A3"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": 0.0
+    }
+   ]
+  },
+  {
+   "estado": "0D",
+   "rom": "0x14EA2",
+   "nome": "segurado pelas costas",
+   "descricao": "Ate 30 quadros.",
+   "subestados": [
+    "0x14EAE",
+    "0x14F06"
+   ],
+   "transicoes_no_codigo": [
+    "03",
+    "09"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": 0.0
+    }
+   ]
+  },
+  {
+   "estado": "0E",
+   "rom": "0x14F46",
+   "nome": "levado no suplex",
+   "descricao": "Cai com tremor e perde 4 de vida.",
+   "subestados": [
+    "0x14F58",
+    "0x14FF4",
+    "0x15048",
+    "0x15094",
+    "0x1510E"
+   ],
+   "transicoes_no_codigo": [
+    "0C",
+    "0A"
+   ],
+   "sons": [
+    "A3",
+    "DA"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": 0.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -10.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 4.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": 2.5
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -3.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": 0.0
+    }
+   ]
+  },
+  {
+   "estado": "0F",
+   "rom": "0x147C0",
+   "nome": "atordoado pelo pimenteiro",
+   "descricao": "3 ciclos de 10 quadros esfregando os olhos.",
+   "subestados": [
+    "0x147D0",
+    "0x147D6",
+    "0x147FC",
+    "0x14826"
+   ],
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": 6.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 6.0
+    }
+   ]
+  }
+ ]
+}

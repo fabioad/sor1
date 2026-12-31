@@ -1,0 +1,26 @@
+SFX B3  ROM 74154  canal FM3  instrumentos em 73E56
+  7415A  f0 00                    instrumento 0
+  7415C  fa 6e 00                 YM2612 reg $6E = $00
+  7415F  fa 7e 00                 YM2612 reg $7E = $00
+  74162  fa 8e 0f                 YM2612 reg $8E = $0F
+  74165  f1 0f                    volume 15
+  74167  03 10                    nota DO oitava 1 por 3 quadros
+  74169  83                       pausa por 3 quadros
+  7416A  f5 09 00                 inicio de repeticao, 4x
+  7416D  03 10                    nota DO oitava 1 por 3 quadros
+  7416F  fd                       liga com a proxima nota
+  74170  fb 01                    volume +1
+  74172  f6 04 04 08 00           repete a partir de 7416D
+  74177  f5 09 00                 inicio de repeticao, 4x
+  7417A  01 10                    nota DO oitava 1 por 1 quadros
+  7417C  fd                       liga com a proxima nota
+  7417D  fb ff                    volume -1
+  7417F  f6 04 04 08 00           repete a partir de 7417A
+  74184  06 10                    nota DO oitava 1 por 6 quadros
+  74186  fd                       liga com a proxima nota
+  74187  f5 09 00                 inicio de repeticao, 10x
+  7418A  02 10                    nota DO oitava 1 por 2 quadros
+  7418C  82                       pausa por 2 quadros
+  7418D  fb ff                    volume -1
+  7418F  f6 0a 0a 08 00           repete a partir de 7418A
+  74194  00                       fim do som

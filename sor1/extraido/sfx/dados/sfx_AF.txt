@@ -1,0 +1,18 @@
+SFX AF  ROM 74074  canal FM3  instrumentos em 73CCE
+  7407A  f0 00                    instrumento 0
+  7407C  fa 4a 2d                 YM2612 reg $4A = $2D
+  7407F  f7 00 64 c8 00           FM3 modo especial, desafinacao por operador [0, 100, 200, 0]
+  74084  f1 13                    volume 19
+  74086  f4 00 01 01 f8 fd fa     vibrato espera=1 periodo=1 passo=-520 profundidade=250
+  7408D  02 15                    nota FA oitava 1 por 2 quadros
+  7408F  82                       pausa por 2 quadros
+  74090  f5 0f 00                 inicio de repeticao, 4x
+  74093  01 15                    nota FA oitava 1 por 1 quadros
+  74095  fd                       liga com a proxima nota
+  74096  01 10                    nota DO oitava 1 por 1 quadros
+  74098  fd                       liga com a proxima nota
+  74099  fb ff                    volume -1
+  7409B  01 29                    nota LA oitava 2 por 1 quadros
+  7409D  fd                       liga com a proxima nota
+  7409E  f6 04 04 0e 00           repete a partir de 74093
+  740A3  00                       fim do som

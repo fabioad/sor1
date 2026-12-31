@@ -1,0 +1,142 @@
+FASE 5 - ondas de inimigos e objetos
+ROM 0x1B7DE (Nemesis) -> $FF6800, 800 bytes. Interpretador: 0x436 (tabela de estados 0x44C).
+Chefe: Onihime e Yasha
+X e a posicao absoluta no plano A; Y e a profundidade no chao (na tela y = Y/2 + altura do chao).
+dif = dificuldade minima para aparecer (0..3); 2J = so aparece com 2 jogadores.
+
+== Cena 1
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X=  832  22 Galsia (22)            Y= 80 cor=0 $40=80 $41=1B dif=0 2J
+   lista 1  X=  864  22 Galsia (22)            Y= 80 cor=0 $40=80 $41=2B dif=0 2J
+   lista 1  X=  896  22 Galsia (22)            Y= 80 cor=0 $40=80 $41=3B dif=0 2J
+   lista 1  X=  960  22 Galsia (22)            Y= 81 cor=0 $40=80 $41=FB dif=1 2J
+   lista 1  X=  896  22 Galsia (22)            Y= 82 cor=0 $40=80 $41=3B dif=2
+   lista 1  X=  928  22 Galsia (22)            Y= 82 cor=0 $40=80 $41=4B dif=2
+   lista 2  X= 1152  22 Galsia (22)            Y= 64 cor=0 $40=00 $41=4B dif=0
+   lista 2  X= 1168  22 Galsia (22)            Y= 65 cor=0 $40=00 $41=4B dif=1
+   lista 2  X= 1184  22 Galsia (22)            Y= 64 cor=0 $40=00 $41=FB dif=0
+   lista 2  X= 1216  22 Galsia (22)            Y= 66 cor=0 $40=00 $41=5B dif=2
+   lista 2  X= 1248  22 Galsia (22)            Y= 66 cor=1 $40=00 $41=6B dif=2
+   lista 3  X= 1280  22 Galsia (22)            Y= 17 cor=1 $40=00 $41=3B dif=1
+   lista 3  X= 1312  22 Galsia (22)            Y= 56 cor=1 $40=00 $41=4C dif=0
+   lista 3  X= 1280  22 Galsia (22)            Y= 97 cor=1 $40=00 $41=3B dif=1
+   lista 3  X= 1280  22 Galsia (22)            Y= 58 cor=1 $40=00 $41=4B dif=2
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera    1 pela direita  20 Galsia (20)            Y= 32 cor=1 $40=01 $41=28 dif=0
+   espera   96 pela esquerda 20 Galsia (20)            Y= 80 cor=1 $40=01 $41=28 dif=0
+   espera   96 pela esquerda 20 Galsia (20)            Y= 80 cor=1 $40=01 $41=28 dif=0 2J
+   espera   96 pela direita  20 Galsia (20)            Y= 81 cor=1 $40=01 $41=28 dif=1
+   espera   96 pela direita  20 Galsia (20)            Y= 82 cor=1 $40=01 $41=28 dif=2
+   espera   96 pela esquerda 20 Galsia (20)            Y= 34 cor=1 $40=01 $41=28 dif=2 2J
+
+== Cena 2
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 1696  25 Haku-Oh                Y= 16 cor=1 $40=92 $41=4C dif=0 2J
+   lista 1  X= 1696  25 Haku-Oh                Y= 80 cor=1 $40=92 $41=4C dif=0
+   lista 1  X= 1568  1F Duto de ventilacao     Y= 24 cor=0 $40=00 $41=0A dif=0 2J
+   lista 1  X= 1600  1F Duto de ventilacao     Y= 24 cor=0 $40=00 $41=0B dif=0 2J
+   lista 1  X= 1632  1F Duto de ventilacao     Y= 24 cor=0 $40=00 $41=02 dif=0 2J
+   lista 1  X= 1584  1F Duto de ventilacao     Y= 56 cor=0 $40=00 $41=0A dif=0
+   lista 1  X= 1648  1F Duto de ventilacao     Y= 56 cor=0 $40=00 $41=09 dif=0
+   lista 1  X= 1584  1F Duto de ventilacao     Y= 96 cor=0 $40=00 $41=0A dif=0
+   lista 1  X= 1648  1F Duto de ventilacao     Y= 96 cor=0 $40=00 $41=02 dif=0
+   lista 2  X= 1824  22 Galsia (22)            Y= 48 cor=1 $40=00 $41=49 dif=0
+   lista 2  X= 1856  22 Galsia (22)            Y= 96 cor=1 $40=00 $41=FD dif=0
+   lista 3  X= 2080  23 Galsia (23)            Y= 96 cor=1 $40=00 $41=48 dif=0
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera    1 pela direita  22 Galsia (22)            Y= 16 cor=1 $40=03 $41=49 dif=0
+   espera    1 pela direita  22 Galsia (22)            Y= 58 cor=1 $40=03 $41=5A dif=2
+   espera    1 pela direita  22 Galsia (22)            Y= 57 cor=1 $40=03 $41=6B dif=1
+   espera    1 pela direita  22 Galsia (22)            Y= 96 cor=1 $40=03 $41=4D dif=0
+   espera    1 pela esquerda 22 Galsia (22)            Y= 17 cor=1 $40=03 $41=59 dif=1
+   espera    1 pela esquerda 22 Galsia (22)            Y= 56 cor=1 $40=03 $41=7B dif=0
+   espera    1 pela esquerda 22 Galsia (22)            Y= 82 cor=1 $40=03 $41=6C dif=2
+   espera    1 pela esquerda 22 Galsia (22)            Y= 97 cor=1 $40=03 $41=5D dif=1
+  Reserva (entram um a um conforme abre vaga):
+   pela direita  22 Galsia (22)            Y= 56 cor=0 $40=03 $41=5B dif=0
+   pela esquerda 22 Galsia (22)            Y= 56 cor=0 $40=03 $41=6B dif=0 2J
+   pela direita  22 Galsia (22)            Y= 57 cor=0 $40=03 $41=5C dif=1 2J
+   pela esquerda 22 Galsia (22)            Y= 57 cor=0 $40=03 $41=6C dif=1 2J
+   pela direita  22 Galsia (22)            Y= 58 cor=0 $40=03 $41=5A dif=2 2J
+   pela esquerda 22 Galsia (22)            Y= 58 cor=0 $40=03 $41=6A dif=2 2J
+
+== Cena 3
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 2544  26 Nora                   Y= 17 cor=1 $40=90 $41=2B dif=1
+   lista 1  X= 2368  26 Nora                   Y= 97 cor=1 $40=90 $41=2A dif=1
+   lista 1  X= 2432  26 Nora                   Y= 80 cor=1 $40=00 $41=3B dif=0
+   lista 1  X= 2432  26 Nora                   Y= 32 cor=1 $40=10 $41=4C dif=0
+   lista 2  X= 2688  24 Signal                 Y= 65 cor=0 $40=81 $41=49 dif=1
+   lista 2  X= 2560  26 Nora                   Y= 80 cor=1 $40=00 $41=3D dif=0
+   lista 2  X= 2560  26 Nora                   Y= 32 cor=1 $40=00 $41=4D dif=0
+   lista 3  X= 2944  24 Signal                 Y= 96 cor=0 $40=00 $41=28 dif=0
+   lista 3  X= 3008  24 Signal                 Y= 48 cor=0 $40=01 $41=2C dif=0
+   lista 3  X= 2880  1F Duto de ventilacao     Y= 48 cor=0 $40=00 $41=01 dif=0
+   lista 3  X= 2880  1F Duto de ventilacao     Y= 80 cor=0 $40=00 $41=01 dif=0 2J
+  Reserva (entram um a um conforme abre vaga):
+   pela direita  26 Nora                   Y= 80 cor=0 $40=00 $41=38 dif=0
+   pela esquerda 22 Galsia (22)            Y= 96 cor=1 $40=00 $41=2E dif=0
+
+== Cena 4
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 3136  25 Haku-Oh                Y= 64 cor=0 $40=80 $41=49 dif=0
+   lista 1  X= 3200  22 Galsia (22)            Y= 65 cor=1 $40=80 $41=C9 dif=1
+   lista 2  X= 3328  25 Haku-Oh                Y= 66 cor=0 $40=23 $41=49 dif=2
+   lista 2  X= 3456  25 Haku-Oh                Y= 65 cor=0 $40=23 $41=4B dif=1
+   lista 2  X= 3456  25 Haku-Oh                Y= 64 cor=0 $40=03 $41=59 dif=0
+   lista 2  X= 3520  25 Haku-Oh                Y= 64 cor=0 $40=03 $41=5A dif=0
+   lista 3  X= 3584  25 Haku-Oh                Y= 65 cor=0 $40=03 $41=5A dif=1
+   lista 3  X= 3584  20 Galsia (20)            Y= 16 cor=1 $40=00 $41=6C dif=0
+   lista 3  X= 3776  23 Galsia (23)            Y= 96 cor=1 $40=01 $41=3B dif=0
+   lista 3  X= 3720  1F Duto de ventilacao     Y= 32 cor=0 $40=00 $41=01 dif=0
+   lista 3  X= 3784  1F Duto de ventilacao     Y= 32 cor=0 $40=00 $41=01 dif=0 2J
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   16 pela direita  25 Haku-Oh                Y= 48 cor=0 $40=00 $41=49 dif=0
+  Reserva (entram um a um conforme abre vaga):
+   pela direita  30 Abadede                Y= 16 cor=20 $40=01 $41=00 dif=0
+
+== Cena 5
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 4032  2A Haku-Oh (2A)           Y= 56 cor=0 $40=00 $41=58 dif=0
+   lista 1  X= 4032  2A Haku-Oh (2A)           Y= 58 cor=0 $40=80 $41=58 dif=2
+   lista 2  X= 4096  25 Haku-Oh                Y= 48 cor=0 $40=00 $41=FB dif=0
+   lista 2  X= 4160  25 Haku-Oh                Y= 49 cor=0 $40=03 $41=6B dif=1
+   lista 2  X= 4224  25 Haku-Oh                Y= 48 cor=0 $40=03 $41=6B dif=0
+   lista 2  X= 4316  25 Haku-Oh                Y= 49 cor=0 $40=03 $41=6B dif=1
+   lista 3  X= 4512  1F Duto de ventilacao     Y= 72 cor=0 $40=00 $41=04 dif=0
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera    1 pela direita  27 Jack                   Y= 32 cor=1 $40=02 $41=4A dif=0
+   espera    1 pela esquerda 27 Jack                   Y= 96 cor=1 $40=12 $41=4C dif=0
+   espera    1 pela direita  27 Jack                   Y= 56 cor=1 $40=02 $41=4A dif=0 2J
+   espera    1 pela direita  27 Jack                   Y= 97 cor=1 $40=02 $41=3C dif=1
+   espera    1 pela esquerda 27 Jack                   Y= 33 cor=1 $40=12 $41=3A dif=1
+   espera    1 pela esquerda 27 Jack                   Y= 57 cor=1 $40=12 $41=3A dif=1 2J
+   espera    1 pela direita  27 Jack                   Y= 82 cor=1 $40=12 $41=3A dif=2
+   espera    1 pela esquerda 27 Jack                   Y= 82 cor=1 $40=12 $41=3A dif=2 2J
+
+== Cena 6
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 4608  21 Galsia (21)            Y= 57 cor=1 $40=81 $41=3B dif=1
+   lista 1  X= 4608  21 Galsia (21)            Y= 97 cor=1 $40=81 $41=3B dif=1 2J
+   lista 1  X= 4784  22 Galsia (22)            Y= 96 cor=1 $40=80 $41=3B dif=0
+   lista 1  X= 4752  21 Galsia (21)            Y= 58 cor=1 $40=81 $41=3B dif=2
+   lista 1  X= 4752  21 Galsia (21)            Y= 98 cor=1 $40=81 $41=3B dif=2 2J
+   lista 2  X= 4944  21 Galsia (21)            Y= 57 cor=1 $40=01 $41=3B dif=1
+   lista 2  X= 4944  21 Galsia (21)            Y= 97 cor=1 $40=01 $41=3B dif=1 2J
+   lista 2  X= 4864  23 Galsia (23)            Y= 80 cor=1 $40=00 $41=48 dif=0
+   lista 2  X= 5040  24 Signal                 Y= 16 cor=1 $40=00 $41=3D dif=0
+   lista 2  X= 5056  24 Signal                 Y= 96 cor=1 $40=00 $41=5A dif=0
+   lista 2  X= 4864  20 Galsia (20)            Y= 16 cor=1 $40=80 $41=5C dif=0
+   lista 3  X= 5152  1F Duto de ventilacao     Y= 80 cor=0 $40=00 $41=01 dif=0
+   lista 3  X= 5152  1F Duto de ventilacao     Y= 48 cor=0 $40=00 $41=01 dif=0 2J
+  Reserva (entram um a um conforme abre vaga):
+   pela esquerda 30 Abadede                Y= 16 cor=20 $40=01 $41=00 dif=0 2J
+   pela direita  22 Galsia (22)            Y= 32 cor=0 $40=00 $41=4C dif=0
+   pela direita  24 Signal                 Y= 96 cor=0 $40=00 $41=4D dif=0
+   pela esquerda 27 Jack                   Y= 64 cor=0 $40=03 $41=4B dif=0
+   pela direita  27 Jack                   Y= 64 cor=0 $40=03 $41=4C dif=0 2J
+
+== Cena 7 (cena do chefe)
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   16 pela direita  58 Onihime ou Yasha       Y= 16 cor=3 $40=00 $41=0A dif=0
+   espera   16 pela esquerda 58 Onihime ou Yasha       Y= 16 cor=3 $40=01 $41=0B dif=0

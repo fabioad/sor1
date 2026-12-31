@@ -1,0 +1,168 @@
+{
+ "id": "A6",
+ "rom": "73DC2",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "73DC8",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "73C51",
+   "DT_MUL_30": [
+    99,
+    49,
+    49,
+    49
+   ],
+   "TL_40": [
+    26,
+    26,
+    25,
+    0
+   ],
+   "RS_AR_50": [
+    16,
+    26,
+    19,
+    27
+   ],
+   "AM_DR_60": [
+    142,
+    128,
+    128,
+    128
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "SL_RR_80": [
+    51,
+    3,
+    5,
+    11
+   ],
+   "FB_ALG_B0": 56
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "73DC8",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "73DCA",
+   "bytes": "f1 08",
+   "cmd": "F1",
+   "texto": "volume 8"
+  },
+  {
+   "rom": "73DCC",
+   "bytes": "f7 64 32 c8 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [100, 50, 200, 0]"
+  },
+  {
+   "rom": "73DD1",
+   "bytes": "fa 46 14",
+   "cmd": "FA",
+   "texto": "YM2612 reg $46 = $14"
+  },
+  {
+   "rom": "73DD4",
+   "bytes": "f4 00 01 01 c4 ff 32",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-60 profundidade=50"
+  },
+  {
+   "rom": "73DDB",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 2x"
+  },
+  {
+   "rom": "73DDE",
+   "bytes": "01 4b",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "SI",
+   "oitava": 4,
+   "texto": "nota SI oitava 4 por 1 quadros"
+  },
+  {
+   "rom": "73DE0",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73DE1",
+   "bytes": "fb 04",
+   "cmd": "FB",
+   "texto": "volume +4"
+  },
+  {
+   "rom": "73DE3",
+   "bytes": "f6 02 02 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 73DDE"
+  },
+  {
+   "rom": "73DE8",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 3x"
+  },
+  {
+   "rom": "73DEB",
+   "bytes": "03 4b",
+   "cmd": "nota",
+   "quadros": 3,
+   "nota": "SI",
+   "oitava": 4,
+   "texto": "nota SI oitava 4 por 3 quadros"
+  },
+  {
+   "rom": "73DED",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73DEE",
+   "bytes": "fb fb",
+   "cmd": "FB",
+   "texto": "volume -5"
+  },
+  {
+   "rom": "73DF0",
+   "bytes": "f6 03 03 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 73DEB"
+  },
+  {
+   "rom": "73DF5",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "01B16",
+  "01C02",
+  "02244",
+  "04472",
+  "16F1C"
+ ],
+ "medido": {
+  "ms": 272,
+  "pico": 2526,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "golpe no vazio dos jogadores; chute do Antonio; pose na selecao"
+}

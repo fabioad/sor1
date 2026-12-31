@@ -1,0 +1,17 @@
+SFX CE  ROM 747EC  canal FM3  instrumentos em 74820
+  747F2  f0 00                    instrumento 0
+  747F4  fa 72 00                 YM2612 reg $72 = $00
+  747F7  fa 7a 00                 YM2612 reg $7A = $00
+  747FA  f7 00 fa 00 00           FM3 modo especial, desafinacao por operador [0, 250, 0, 0]
+  747FF  f1 13                    volume 19
+  74801  f4 00 00 01 3b 00 93     vibrato espera=0 periodo=1 passo=59 profundidade=147
+  74808  15 15                    nota FA oitava 1 por 21 quadros
+  7480A  fd                       liga com a proxima nota
+  7480B  f4 05 f4 ff              vibrato passo [244, 255]
+  7480F  f4 03 01                 vibrato espera [1]
+  74812  f5 09 00                 inicio de repeticao, 6x
+  74815  06 15                    nota FA oitava 1 por 6 quadros
+  74817  fd                       liga com a proxima nota
+  74818  fb ff                    volume -1
+  7481A  f6 06 06 08 00           repete a partir de 74815
+  7481F  00                       fim do som

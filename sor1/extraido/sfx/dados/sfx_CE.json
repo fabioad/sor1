@@ -1,0 +1,164 @@
+{
+ "id": "CE",
+ "rom": "747EC",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "747F2",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "74820",
+   "DT_MUL_30": [
+    50,
+    102,
+    4,
+    4
+   ],
+   "TL_40": [
+    30,
+    40,
+    30,
+    9
+   ],
+   "RS_AR_50": [
+    93,
+    93,
+    93,
+    74
+   ],
+   "AM_DR_60": [
+    128,
+    128,
+    128,
+    128
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "SL_RR_80": [
+    5,
+    4,
+    5,
+    6
+   ],
+   "FB_ALG_B0": 59
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "747F2",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "747F4",
+   "bytes": "fa 72 00",
+   "cmd": "FA",
+   "texto": "YM2612 reg $72 = $00"
+  },
+  {
+   "rom": "747F7",
+   "bytes": "fa 7a 00",
+   "cmd": "FA",
+   "texto": "YM2612 reg $7A = $00"
+  },
+  {
+   "rom": "747FA",
+   "bytes": "f7 00 fa 00 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [0, 250, 0, 0]"
+  },
+  {
+   "rom": "747FF",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "74801",
+   "bytes": "f4 00 00 01 3b 00 93",
+   "cmd": "F4",
+   "texto": "vibrato espera=0 periodo=1 passo=59 profundidade=147"
+  },
+  {
+   "rom": "74808",
+   "bytes": "15 15",
+   "cmd": "nota",
+   "quadros": 21,
+   "nota": "FA",
+   "oitava": 1,
+   "texto": "nota FA oitava 1 por 21 quadros"
+  },
+  {
+   "rom": "7480A",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "7480B",
+   "bytes": "f4 05 f4 ff",
+   "cmd": "F4",
+   "texto": "vibrato passo [244, 255]"
+  },
+  {
+   "rom": "7480F",
+   "bytes": "f4 03 01",
+   "cmd": "F4",
+   "texto": "vibrato espera [1]"
+  },
+  {
+   "rom": "74812",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 6x"
+  },
+  {
+   "rom": "74815",
+   "bytes": "06 15",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "FA",
+   "oitava": 1,
+   "texto": "nota FA oitava 1 por 6 quadros"
+  },
+  {
+   "rom": "74817",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74818",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "7481A",
+   "bytes": "f6 06 06 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 74815"
+  },
+  {
+   "rom": "7481F",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "05A1A"
+ ],
+ "medido": {
+  "ms": 1025,
+  "pico": 5393,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "viatura do especial chega"
+}

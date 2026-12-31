@@ -1,0 +1,9 @@
+SFX B4  ROM 74196  canal FM3  instrumentos em 741BD
+  7419C  f0 00                    instrumento 0
+  7419E  f1 11                    volume 17
+  741A0  f7 96 c8 5a 00           FM3 modo especial, desafinacao por operador [150, 200, 90, 0]
+  741A5  f3 00                    corta nota faltando 0 quadros
+  741A7  fa 66 00                 YM2612 reg $66 = $00
+  741AA  f4 00 01 01 b0 ff fa     vibrato espera=1 periodo=1 passo=-80 profundidade=250
+  741B1  09 31                    nota DO# oitava 3 por 9 quadros
+  741B3  00                       fim do som

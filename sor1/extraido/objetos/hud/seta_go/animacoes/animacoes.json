@@ -1,0 +1,87 @@
+{
+ "nome": "Seta GO",
+ "mapping_rom": "0x6f06e",
+ "nota": "IDs de objeto 48; visto em ['fase 5']; tile word 06E0",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x0",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x6e0",
+   "quadros": [
+    {
+     "quadro": "6f07a",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": 24,
+       "y": 3,
+       "larg": 1,
+       "alt": 3,
+       "tile": "0x10"
+      },
+      {
+       "x": 32,
+       "y": 11,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x13"
+      },
+      {
+       "x": 0,
+       "y": 7,
+       "larg": 3,
+       "alt": 2,
+       "tile": "0x14"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "indice": 1,
+   "d0": "0x2",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x6e0",
+   "quadros": [
+    {
+     "quadro": "6f08e",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": 8,
+       "y": 3,
+       "larg": 1,
+       "alt": 3,
+       "tile": "0x810"
+      },
+      {
+       "x": 0,
+       "y": 11,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x813"
+      },
+      {
+       "x": 16,
+       "y": 7,
+       "larg": 3,
+       "alt": 2,
+       "tile": "0x14"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x6f0a2"
+}

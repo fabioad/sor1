@@ -1,0 +1,128 @@
+{
+ "id": "BD",
+ "rom": "7438A",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "74390",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "743A4",
+   "DT_MUL_30": [
+    119,
+    55,
+    114,
+    50
+   ],
+   "TL_40": [
+    24,
+    28,
+    16,
+    16
+   ],
+   "RS_AR_50": [
+    31,
+    31,
+    31,
+    31
+   ],
+   "AM_DR_60": [
+    140,
+    142,
+    140,
+    140
+   ],
+   "SR_70": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "SL_RR_80": [
+    64,
+    64,
+    71,
+    71
+   ],
+   "FB_ALG_B0": 4
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "74390",
+   "bytes": "f9",
+   "cmd": "F9",
+   "texto": "alterna pausa do driver"
+  },
+  {
+   "rom": "74391",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "74393",
+   "bytes": "f1 11",
+   "cmd": "F1",
+   "texto": "volume 17"
+  },
+  {
+   "rom": "74395",
+   "bytes": "f7 08 04 08 04",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [8, 4, 8, 4]"
+  },
+  {
+   "rom": "7439A",
+   "bytes": "04 59",
+   "cmd": "nota",
+   "quadros": 4,
+   "nota": "LA",
+   "oitava": 5,
+   "texto": "nota LA oitava 5 por 4 quadros"
+  },
+  {
+   "rom": "7439C",
+   "bytes": "04 55",
+   "cmd": "nota",
+   "quadros": 4,
+   "nota": "FA",
+   "oitava": 5,
+   "texto": "nota FA oitava 5 por 4 quadros"
+  },
+  {
+   "rom": "7439E",
+   "bytes": "04 59",
+   "cmd": "nota",
+   "quadros": 4,
+   "nota": "LA",
+   "oitava": 5,
+   "texto": "nota LA oitava 5 por 4 quadros"
+  },
+  {
+   "rom": "743A0",
+   "bytes": "12 55",
+   "cmd": "nota",
+   "quadros": 18,
+   "nota": "FA",
+   "oitava": 5,
+   "texto": "nota FA oitava 5 por 18 quadros"
+  },
+  {
+   "rom": "743A2",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "10D92"
+ ],
+ "medido": {
+  "ms": 584,
+  "pico": 4877,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "pausa"
+}

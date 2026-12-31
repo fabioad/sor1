@@ -1,0 +1,87 @@
+{
+ "nome": "Legendas 1 PLAYER / 2 PLAYER",
+ "mapping_rom": "0x71efc",
+ "nota": "IDs de objeto 06; visto em ['05_selecao']; tile word 0000",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x0",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "71f08",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": 0,
+       "y": 0,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0xc7"
+      },
+      {
+       "x": 16,
+       "y": 0,
+       "larg": 4,
+       "alt": 1,
+       "tile": "0xc9"
+      },
+      {
+       "x": 48,
+       "y": 0,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0xcd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "indice": 1,
+   "d0": "0x2",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "71f1c",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": 0,
+       "y": 0,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0xcf"
+      },
+      {
+       "x": 16,
+       "y": 0,
+       "larg": 4,
+       "alt": 1,
+       "tile": "0xc9"
+      },
+      {
+       "x": 48,
+       "y": 0,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0xcd"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x71f30"
+}

@@ -1,0 +1,23 @@
+FINAL BOM / STAFF (modos $24 e $26, musica 91)
+Tabela em 0x3F740, 18 entradas de 8 bytes: [slot, objeto, espera, parametro]. Interpretador: 0xB6DE (script_cena_interpreta).
+A espera e contada em quadros (60 por segundo) antes da proxima entrada; o parametro vai para $66 do objeto (normalmente a duracao).
+
+  n  quadro  tempo   objeto  espera  param  acao
+  0       0    0.0s     84       0   1000  escreve os creditos do STAFF
+  1       0    0.0s     85     480    300  dissolve: imagem aparece
+  2     480    8.0s     86     192    300  dissolve: imagem some
+  3     672   11.2s     83     408   4000  troca as imagens de fundo
+  4    1080   18.0s     85     552    300  dissolve: imagem aparece
+  5    1632   27.2s     86     600    300  dissolve: imagem some
+  6    2232   37.2s     85     688    300  dissolve: imagem aparece
+  7    2920   48.7s     86     600    300  dissolve: imagem some
+  8    3520   58.7s     85     480    300  dissolve: imagem aparece
+  9    4000   66.8s     86     300    300  dissolve: imagem some
+ 10    4300   71.8s     87       0   4000  sprite movel 1
+ 11    4300   71.8s     89       0   4000  sprite movel 2
+ 12    4300   71.8s     8D       0   1000  rolagem do cenario final
+ 13    4300   71.8s     8A     100   4000  sprite movel 3
+ 14    4400   73.4s     85     300    300  dissolve: imagem aparece
+ 15    4700   78.4s     8B     860   4000  paletas do entardecer (0x3F4FE)
+ 16    5560   92.8s     86     600    300  dissolve: imagem some
+ 17    6160  102.8s     8C    1500   1500  THE END

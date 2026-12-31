@@ -1,0 +1,12 @@
+SFX AA  ROM 73EAE  canal FM3  instrumentos em 73ED4
+  73EB4  f0 00                    instrumento 0
+  73EB6  f1 0c                    volume 12
+  73EB8  f7 00 00 28 00           FM3 modo especial, desafinacao por operador [0, 0, 40, 0]
+  73EBD  f4 00 0a 01 fb ff fa     vibrato espera=10 periodo=1 passo=-5 profundidade=250
+  73EC4  f5 09 00                 inicio de repeticao, 5x
+  73EC7  18 6b                    nota SI oitava 6 por 24 quadros
+  73EC9  fd                       liga com a proxima nota
+  73ECA  fb 01                    volume +1
+  73ECC  f6 05 05 08 00           repete a partir de 73EC7
+  73ED1  30 60                    nota DO oitava 6 por 48 quadros
+  73ED3  00                       fim do som

@@ -1,0 +1,132 @@
+{
+ "nome": "Pilha de pneus",
+ "mapping_rom": "0x6d628",
+ "nota": "IDs de objeto 18; visto em ['fase 3']; tile word 0000",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x0",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6d636",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 236,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -20,
+       "y": -60,
+       "larg": 3,
+       "alt": 3,
+       "tile": "0x113"
+      },
+      {
+       "x": 4,
+       "y": -60,
+       "larg": 2,
+       "alt": 3,
+       "tile": "0x11c"
+      },
+      {
+       "x": -20,
+       "y": -48,
+       "larg": 3,
+       "alt": 3,
+       "tile": "0x113"
+      },
+      {
+       "x": 4,
+       "y": -48,
+       "larg": 2,
+       "alt": 3,
+       "tile": "0x11c"
+      },
+      {
+       "x": -20,
+       "y": -36,
+       "larg": 3,
+       "alt": 3,
+       "tile": "0x113"
+      },
+      {
+       "x": 4,
+       "y": -36,
+       "larg": 2,
+       "alt": 3,
+       "tile": "0x11c"
+      },
+      {
+       "x": -20,
+       "y": -24,
+       "larg": 3,
+       "alt": 3,
+       "tile": "0x113"
+      },
+      {
+       "x": 4,
+       "y": -24,
+       "larg": 2,
+       "alt": 3,
+       "tile": "0x11c"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "indice": 1,
+   "d0": "0x2",
+   "codigo_duracao": 1,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6d663",
+     "espelhado": false,
+     "duracao": 1,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -20,
+       "y": -24,
+       "larg": 3,
+       "alt": 3,
+       "tile": "0x113"
+      },
+      {
+       "x": 4,
+       "y": -24,
+       "larg": 2,
+       "alt": 3,
+       "tile": "0x11c"
+      }
+     ]
+    },
+    {
+     "quadro": "6eddd",
+     "espelhado": false,
+     "duracao": 1,
+     "caixa_ataque": 0,
+     "caixa_corpo": 242,
+     "dma": null,
+     "sprites": [
+      {
+       "x": 0,
+       "y": 0,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x0"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x6ede7"
+}

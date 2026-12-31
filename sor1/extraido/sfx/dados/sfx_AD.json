@@ -1,0 +1,323 @@
+{
+ "id": "AD",
+ "rom": "73FD6",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "73FDC",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "73C51",
+   "DT_MUL_30": [
+    99,
+    49,
+    49,
+    49
+   ],
+   "TL_40": [
+    26,
+    26,
+    25,
+    0
+   ],
+   "RS_AR_50": [
+    16,
+    26,
+    19,
+    27
+   ],
+   "AM_DR_60": [
+    142,
+    128,
+    128,
+    128
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "SL_RR_80": [
+    51,
+    3,
+    5,
+    11
+   ],
+   "FB_ALG_B0": 56
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "73FDC",
+   "bytes": "fa 26 c6",
+   "cmd": "FA",
+   "texto": "YM2612 reg $26 = $C6"
+  },
+  {
+   "rom": "73FDF",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "73FE1",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "73FE3",
+   "bytes": "f7 32 fa 64 c8",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [50, 250, 100, 200]"
+  },
+  {
+   "rom": "73FE8",
+   "bytes": "f4 00 01 01 b0 ff 02",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-80 profundidade=2"
+  },
+  {
+   "rom": "73FEF",
+   "bytes": "fa 4e 00",
+   "cmd": "FA",
+   "texto": "YM2612 reg $4E = $00"
+  },
+  {
+   "rom": "73FF2",
+   "bytes": "fa 42 1b",
+   "cmd": "FA",
+   "texto": "YM2612 reg $42 = $1B"
+  },
+  {
+   "rom": "73FF5",
+   "bytes": "fa 52 1f",
+   "cmd": "FA",
+   "texto": "YM2612 reg $52 = $1F"
+  },
+  {
+   "rom": "73FF8",
+   "bytes": "fa 62 1f",
+   "cmd": "FA",
+   "texto": "YM2612 reg $62 = $1F"
+  },
+  {
+   "rom": "73FFB",
+   "bytes": "02 10",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "DO",
+   "oitava": 1,
+   "texto": "nota DO oitava 1 por 2 quadros"
+  },
+  {
+   "rom": "73FFD",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73FFE",
+   "bytes": "02 14",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "MI",
+   "oitava": 1,
+   "texto": "nota MI oitava 1 por 2 quadros"
+  },
+  {
+   "rom": "74000",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74001",
+   "bytes": "02 17",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "SOL",
+   "oitava": 1,
+   "texto": "nota SOL oitava 1 por 2 quadros"
+  },
+  {
+   "rom": "74003",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74004",
+   "bytes": "f5 10 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 10x"
+  },
+  {
+   "rom": "74007",
+   "bytes": "02 20",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "DO",
+   "oitava": 2,
+   "texto": "nota DO oitava 2 por 2 quadros"
+  },
+  {
+   "rom": "74009",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "7400A",
+   "bytes": "02 21",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "DO#",
+   "oitava": 2,
+   "texto": "nota DO# oitava 2 por 2 quadros"
+  },
+  {
+   "rom": "7400C",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "7400D",
+   "bytes": "02 22",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "RE",
+   "oitava": 2,
+   "texto": "nota RE oitava 2 por 2 quadros"
+  },
+  {
+   "rom": "7400F",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74010",
+   "bytes": "02 21",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "DO#",
+   "oitava": 2,
+   "texto": "nota DO# oitava 2 por 2 quadros"
+  },
+  {
+   "rom": "74012",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74013",
+   "bytes": "f6 0a 0a 0f 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 74007"
+  },
+  {
+   "rom": "74018",
+   "bytes": "f5 14 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 8x"
+  },
+  {
+   "rom": "7401B",
+   "bytes": "02 20",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "DO",
+   "oitava": 2,
+   "texto": "nota DO oitava 2 por 2 quadros"
+  },
+  {
+   "rom": "7401D",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "7401E",
+   "bytes": "02 21",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "DO#",
+   "oitava": 2,
+   "texto": "nota DO# oitava 2 por 2 quadros"
+  },
+  {
+   "rom": "74020",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74021",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "74023",
+   "bytes": "02 22",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "RE",
+   "oitava": 2,
+   "texto": "nota RE oitava 2 por 2 quadros"
+  },
+  {
+   "rom": "74025",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74026",
+   "bytes": "02 21",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "DO#",
+   "oitava": 2,
+   "texto": "nota DO# oitava 2 por 2 quadros"
+  },
+  {
+   "rom": "74028",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74029",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "7402B",
+   "bytes": "f6 08 08 13 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 7401B"
+  },
+  {
+   "rom": "74030",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "06628"
+ ],
+ "medido": {
+  "ms": 2575,
+  "pico": 7610,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "ataque especial: segunda fase do objeto 0E"
+}

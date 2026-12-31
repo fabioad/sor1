@@ -1,0 +1,177 @@
+{
+ "id": "AF",
+ "rom": "74074",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "7407A",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "73CCE",
+   "DT_MUL_30": [
+    108,
+    96,
+    105,
+    97
+   ],
+   "TL_40": [
+    33,
+    7,
+    34,
+    0
+   ],
+   "RS_AR_50": [
+    223,
+    31,
+    31,
+    223
+   ],
+   "AM_DR_60": [
+    132,
+    132,
+    133,
+    129
+   ],
+   "SR_70": [
+    4,
+    4,
+    4,
+    2
+   ],
+   "SL_RR_80": [
+    247,
+    23,
+    7,
+    172
+   ],
+   "FB_ALG_B0": 59
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "7407A",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "7407C",
+   "bytes": "fa 4a 2d",
+   "cmd": "FA",
+   "texto": "YM2612 reg $4A = $2D"
+  },
+  {
+   "rom": "7407F",
+   "bytes": "f7 00 64 c8 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [0, 100, 200, 0]"
+  },
+  {
+   "rom": "74084",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "74086",
+   "bytes": "f4 00 01 01 f8 fd fa",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-520 profundidade=250"
+  },
+  {
+   "rom": "7408D",
+   "bytes": "02 15",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "FA",
+   "oitava": 1,
+   "texto": "nota FA oitava 1 por 2 quadros"
+  },
+  {
+   "rom": "7408F",
+   "bytes": "82",
+   "cmd": "pausa",
+   "quadros": 2,
+   "texto": "pausa por 2 quadros"
+  },
+  {
+   "rom": "74090",
+   "bytes": "f5 0f 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 4x"
+  },
+  {
+   "rom": "74093",
+   "bytes": "01 15",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "FA",
+   "oitava": 1,
+   "texto": "nota FA oitava 1 por 1 quadros"
+  },
+  {
+   "rom": "74095",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74096",
+   "bytes": "01 10",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "DO",
+   "oitava": 1,
+   "texto": "nota DO oitava 1 por 1 quadros"
+  },
+  {
+   "rom": "74098",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74099",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "7409B",
+   "bytes": "01 29",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "LA",
+   "oitava": 2,
+   "texto": "nota LA oitava 2 por 1 quadros"
+  },
+  {
+   "rom": "7409D",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "7409E",
+   "bytes": "f6 04 04 0e 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 74093"
+  },
+  {
+   "rom": "740A3",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "03608"
+ ],
+ "medido": {
+  "ms": 357,
+  "pico": 4927,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "passo do Axel"
+}

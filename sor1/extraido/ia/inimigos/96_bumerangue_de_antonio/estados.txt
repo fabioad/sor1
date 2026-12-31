@@ -1,0 +1,29 @@
+Bumerangue de Antonio (objeto $96) - maquina de estados
+Rotina do objeto: 0x17262   Tabela de estados: 0x17272
+O byte $30 do objeto e o estado; $31 guarda as marcas do estado (bit 0 = ja inicializado).
+"Quadros vistos" e "vai para" foram medidos no emulador; "codigo" sao as trocas escritas na rotina.
+
+00  BUMERANGUE NA MAO  (0x173D8)
+    Preso ao quadro de animacao de Antonio (tabela 0x17494); solto com X 14 e Y 4,5.
+    quadros vistos: 1412; animacoes: 3A 38 3E
+    vai para: 01 (6x)
+    sons: B5
+    velocidades: X 14, Y 4.5, X -14
+
+01  BUMERANGUE INDO  (0x172B2)
+    Desacelera 0x7000 por quadro durante 32 quadros.
+    quadros vistos: 384; animacoes: 42
+    vai para: 02 (6x)
+    codigo: 03 e +1
+    sons: B5 B7
+    velocidades: Z -11, Y 4
+
+02  BUMERANGUE VOLTANDO  (0x17320)
+    Volta acelerando e corrigindo a profundidade ate a mao de Antonio.
+    quadros vistos: 650; animacoes: 42
+    codigo: 03
+    sons: B7
+    velocidades: Z -11, Y 4
+
+03  BUMERANGUE REBATIDO  (0x1727A)
+    Cai por 11 quadros e some.

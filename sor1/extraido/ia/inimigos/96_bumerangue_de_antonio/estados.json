@@ -1,0 +1,110 @@
+{
+ "id": "96",
+ "nome": "Bumerangue de Antonio",
+ "rotina": "0x17262",
+ "tabela": "0x17272",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x173D8",
+   "nome": "bumerangue na mao",
+   "descricao": "Preso ao quadro de animacao de Antonio (tabela 0x17494); solto com X 14 e Y 4,5.",
+   "quadros_vistos": 1412,
+   "transicoes_vistas": {
+    "01": 6
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "3A",
+    "38",
+    "3E"
+   ],
+   "sons": [
+    "B5"
+   ],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 14.0
+    },
+    {
+     "eixo": "Y",
+     "px_por_quadro": 4.5
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": -14.0
+    }
+   ]
+  },
+  {
+   "estado": "01",
+   "rom": "0x172B2",
+   "nome": "bumerangue indo",
+   "descricao": "Desacelera 0x7000 por quadro durante 32 quadros.",
+   "quadros_vistos": 384,
+   "transicoes_vistas": {
+    "02": 6
+   },
+   "transicoes_no_codigo": [
+    "03"
+   ],
+   "animacoes_vistas": [
+    "42"
+   ],
+   "sons": [
+    "B5",
+    "B7"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": -11.0
+    },
+    {
+     "eixo": "Y",
+     "px_por_quadro": 4.0
+    }
+   ]
+  },
+  {
+   "estado": "02",
+   "rom": "0x17320",
+   "nome": "bumerangue voltando",
+   "descricao": "Volta acelerando e corrigindo a profundidade ate a mao de Antonio.",
+   "quadros_vistos": 650,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "03"
+   ],
+   "animacoes_vistas": [
+    "42"
+   ],
+   "sons": [
+    "B7"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": -11.0
+    },
+    {
+     "eixo": "Y",
+     "px_por_quadro": 4.0
+    }
+   ]
+  },
+  {
+   "estado": "03",
+   "rom": "0x1727A",
+   "nome": "bumerangue rebatido",
+   "descricao": "Cai por 11 quadros e some.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  }
+ ]
+}

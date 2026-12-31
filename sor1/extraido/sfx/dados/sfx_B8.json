@@ -1,0 +1,153 @@
+{
+ "id": "B8",
+ "rom": "7427E",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "74284",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "747D2",
+   "DT_MUL_30": [
+    104,
+    96,
+    100,
+    96
+   ],
+   "TL_40": [
+    28,
+    15,
+    41,
+    0
+   ],
+   "RS_AR_50": [
+    223,
+    159,
+    223,
+    159
+   ],
+   "AM_DR_60": [
+    143,
+    136,
+    138,
+    130
+   ],
+   "SR_70": [
+    28,
+    3,
+    15,
+    2
+   ],
+   "SL_RR_80": [
+    40,
+    24,
+    24,
+    248
+   ],
+   "FB_ALG_B0": 32
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "74284",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "74286",
+   "bytes": "f2 c8 00 00",
+   "cmd": "F2",
+   "texto": "desafinacao 200"
+  },
+  {
+   "rom": "7428A",
+   "bytes": "f7 96 00 64 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [150, 0, 100, 0]"
+  },
+  {
+   "rom": "7428F",
+   "bytes": "f4 00 01 01 b0 ff fa",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-80 profundidade=250"
+  },
+  {
+   "rom": "74296",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "74298",
+   "bytes": "f5 06 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 3x"
+  },
+  {
+   "rom": "7429B",
+   "bytes": "04 10",
+   "cmd": "nota",
+   "quadros": 4,
+   "nota": "DO",
+   "oitava": 1,
+   "texto": "nota DO oitava 1 por 4 quadros"
+  },
+  {
+   "rom": "7429D",
+   "bytes": "f6 03 03 05 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 7429B"
+  },
+  {
+   "rom": "742A2",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 3x"
+  },
+  {
+   "rom": "742A5",
+   "bytes": "03 10",
+   "cmd": "nota",
+   "quadros": 3,
+   "nota": "DO",
+   "oitava": 1,
+   "texto": "nota DO oitava 1 por 3 quadros"
+  },
+  {
+   "rom": "742A7",
+   "bytes": "83",
+   "cmd": "pausa",
+   "quadros": 3,
+   "texto": "pausa por 3 quadros"
+  },
+  {
+   "rom": "742A8",
+   "bytes": "fb fc",
+   "cmd": "FB",
+   "texto": "volume -4"
+  },
+  {
+   "rom": "742AA",
+   "bytes": "f6 03 03 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 742A5"
+  },
+  {
+   "rom": "742AF",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "140EE"
+ ],
+ "medido": {
+  "ms": 581,
+  "pico": 6346,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "metralhadora do Mr. X"
+}

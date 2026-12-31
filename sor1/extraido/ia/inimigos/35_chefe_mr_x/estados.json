@@ -1,0 +1,424 @@
+{
+ "id": "35",
+ "nome": "Mr. X",
+ "rotina": "0x1306A",
+ "tabela": "0x130B8",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x13E3E",
+   "nome": "inicio",
+   "descricao": "Le vida e dano (0x13ED0), define o mapping 0x3468A e liga a barra de vida ($F502/$F50E). Espera 5 quadros e vai para 03.",
+   "subestados": [
+    "0x13E4C",
+    "0x13E6C",
+    "0x13E9E"
+   ],
+   "transicoes_no_codigo": [
+    "03"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 8.0
+    },
+    {
+     "eixo": "Y",
+     "px_por_quadro": 8.0
+    }
+   ]
+  },
+  {
+   "estado": "01",
+   "rom": "0x130D6",
+   "nome": "ajeita-se",
+   "descricao": "Espera 10 quadros e vai para 03.",
+   "subestados": [],
+   "transicoes_no_codigo": [
+    "03"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 8.0
+    },
+    {
+     "eixo": "Y",
+     "px_por_quadro": 8.0
+    }
+   ]
+  },
+  {
+   "estado": "02",
+   "rom": "0x13D86",
+   "nome": "desliza para o alvo",
+   "descricao": "X -18 com freio de 2 por quadro, por 5 quadros; vai para 05 ou, 1 vez em 4, para 07.",
+   "subestados": [
+    "0x13D94",
+    "0x13DE6",
+    "0x13E0C"
+   ],
+   "transicoes_no_codigo": [
+    "05",
+    "07"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": 0.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": -18.0
+    }
+   ]
+  },
+  {
+   "estado": "03",
+   "rom": "0x130EE",
+   "nome": "mira e decide",
+   "descricao": "Encara o alvo. Alvo a menos de 0x80 pixels: 06. Tempo (10) acabou: 07. Fora da tela sorteia 06 ou 04.",
+   "subestados": [],
+   "transicoes_no_codigo": [
+    "04",
+    "06",
+    "07"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x1314C",
+   "nome": "corre em diagonal",
+   "descricao": "8 px/quadro em X e Y, batendo nas bordas da faixa de chao; quando sai do meio da tela volta a 03.",
+   "subestados": [
+    "0x1315A",
+    "0x13188",
+    "0x13204"
+   ],
+   "transicoes_no_codigo": [
+    "02",
+    "03"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": 8.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 8.0
+    },
+    {
+     "eixo": "Y",
+     "px_por_quadro": 0.0
+    }
+   ]
+  },
+  {
+   "estado": "05",
+   "rom": "0x13AFA",
+   "nome": "recua",
+   "descricao": "Inverte X e anda 40 quadros ou ate a borda.",
+   "subestados": [
+    "0x13B06",
+    "0x13B22"
+   ],
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": 0.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 8.0
+    },
+    {
+     "eixo": "Y",
+     "px_por_quadro": 8.0
+    }
+   ]
+  },
+  {
+   "estado": "06",
+   "rom": "0x13B54",
+   "nome": "encosta no alvo",
+   "descricao": "Corre a 8 px/quadro ate alinhar com o alvo (0x40 x 0x10) e vai para 02.",
+   "subestados": [
+    "0x13B60",
+    "0x13B6C"
+   ],
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 8.0
+    },
+    {
+     "eixo": "Y",
+     "px_por_quadro": 8.0
+    }
+   ]
+  },
+  {
+   "estado": "07",
+   "rom": "0x13BD0",
+   "nome": "rajada de metralhadora",
+   "descricao": "Sobe ate a linha do fundo (Y 2,5), vira para o alvo e varre a tela: cria tiros (objeto 36, som B8) e capsulas (37) a cada dois quadros da animacao. Depois vai para 04.",
+   "subestados": [
+    "0x13BE0",
+    "0x13BFC",
+    "0x13C4E",
+    "0x13CAE"
+   ],
+   "transicoes_no_codigo": [
+    "04"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": -8.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 0.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 8.0
+    },
+    {
+     "eixo": "Y",
+     "px_por_quadro": 8.0
+    }
+   ]
+  },
+  {
+   "estado": "08",
+   "rom": "0x1371C",
+   "nome": "atingido",
+   "descricao": "Recua 10 quadros e vai para 05.",
+   "subestados": [
+    "0x13728",
+    "0x1375E"
+   ],
+   "transicoes_no_codigo": [
+    "05"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "09",
+   "rom": "0x13778",
+   "nome": "derrubado",
+   "descricao": "Voa (X 4, Z -8), quica e volta a 00.",
+   "subestados": [
+    "0x13788",
+    "0x137C6",
+    "0x137CA",
+    "0x137EE"
+   ],
+   "transicoes_no_codigo": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": 0.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": 0.0
+    }
+   ]
+  },
+  {
+   "estado": "0A",
+   "rom": "0x1353A",
+   "nome": "nas maos do jogador",
+   "descricao": "Segue os comandos de $7D; escapa em 40 quadros.",
+   "subestados": [
+    "0x1354C",
+    "0x13598",
+    "0x136A8",
+    "0x136E2",
+    "0x136F6"
+   ],
+   "transicoes_no_codigo": [
+    "05",
+    "09",
+    "0E"
+   ],
+   "sons": [
+    "B2"
+   ],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 8.0
+    },
+    {
+     "eixo": "Y",
+     "px_por_quadro": 8.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -8.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 4.0
+    }
+   ]
+  },
+  {
+   "estado": "0B",
+   "rom": "0x13218",
+   "nome": "segurado pelas costas",
+   "descricao": "Segue os comandos do jogador por ate 30 quadros.",
+   "subestados": [
+    "0x13224",
+    "0x13272"
+   ],
+   "transicoes_no_codigo": [
+    "05",
+    "0D"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": 0.0
+    }
+   ]
+  },
+  {
+   "estado": "0C",
+   "rom": "0x132B2",
+   "nome": "levado no suplex",
+   "descricao": "Gira, cai com tremor de tela (0x4D40) e perde 4 de vida.",
+   "subestados": [
+    "0x132C4",
+    "0x13356",
+    "0x133AA",
+    "0x133EC",
+    "0x1342A"
+   ],
+   "transicoes_no_codigo": [
+    "0E",
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": 0.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -10.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 4.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": 2.5
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -3.0
+    }
+   ]
+  },
+  {
+   "estado": "0D",
+   "rom": "0x1344A",
+   "nome": "arremessado",
+   "descricao": "Segue os quadros do arremesso, som A3, perde 5 de vida.",
+   "subestados": [
+    "0x13458",
+    "0x13484",
+    "0x134DA"
+   ],
+   "transicoes_no_codigo": [
+    "09",
+    "0E"
+   ],
+   "sons": [
+    "A3"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": -6.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 6.0
+    }
+   ]
+  },
+  {
+   "estado": "0E",
+   "rom": "0x13808",
+   "nome": "morte",
+   "descricao": "Som B2, voa a 7 px/quadro soltando destrocos, quica, se levanta, toca o grito DA, cai, treme e soma os pontos; depois de 60 quadros encerra a fase ($FA71) e vai para o final.",
+   "subestados": [
+    "0x13822",
+    "0x13886",
+    "0x138E8",
+    "0x13942",
+    "0x13996",
+    "0x139B0",
+    "0x139E4",
+    "0x13A14",
+    "0x13A60"
+   ],
+   "transicoes_no_codigo": [],
+   "sons": [
+    "B2",
+    "A3",
+    "DA"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": 0.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 7.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -4.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 0.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": 4.0
+    }
+   ]
+  }
+ ]
+}

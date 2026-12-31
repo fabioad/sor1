@@ -1,0 +1,107 @@
+{
+ "nome": "Riscos de chuva (fase 3)",
+ "mapping_rom": "0x6d5ee",
+ "nota": "IDs de objeto 17; visto em ['fase3']; tile word 0000",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x0",
+   "codigo_duracao": 1,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6eddd",
+     "espelhado": false,
+     "duracao": 1,
+     "caixa_ataque": 0,
+     "caixa_corpo": 242,
+     "dma": null,
+     "sprites": [
+      {
+       "x": 0,
+       "y": 0,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x0"
+      }
+     ]
+    },
+    {
+     "quadro": "6d5f6",
+     "espelhado": false,
+     "duracao": 1,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": 0,
+       "y": -24,
+       "larg": 2,
+       "alt": 3,
+       "tile": "0x10d"
+      },
+      {
+       "x": 16,
+       "y": -48,
+       "larg": 2,
+       "alt": 3,
+       "tile": "0x10d"
+      },
+      {
+       "x": 32,
+       "y": -72,
+       "larg": 2,
+       "alt": 3,
+       "tile": "0x10d"
+      },
+      {
+       "x": -16,
+       "y": -48,
+       "larg": 2,
+       "alt": 3,
+       "tile": "0x10d"
+      },
+      {
+       "x": 0,
+       "y": -72,
+       "larg": 2,
+       "alt": 3,
+       "tile": "0x10d"
+      },
+      {
+       "x": 16,
+       "y": -96,
+       "larg": 2,
+       "alt": 3,
+       "tile": "0x10d"
+      },
+      {
+       "x": -32,
+       "y": -72,
+       "larg": 2,
+       "alt": 3,
+       "tile": "0x10d"
+      },
+      {
+       "x": -16,
+       "y": -96,
+       "larg": 2,
+       "alt": 3,
+       "tile": "0x10d"
+      },
+      {
+       "x": 0,
+       "y": -120,
+       "larg": 2,
+       "alt": 3,
+       "tile": "0x10d"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x6ede7"
+}

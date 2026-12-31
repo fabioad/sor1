@@ -1,0 +1,139 @@
+{
+ "nome": "Cone de transito",
+ "mapping_rom": "0x6db60",
+ "nota": "IDs de objeto 1B; visto em ['fase 4']; tile word 0000",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x0",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6db76",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 238,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -4,
+       "y": -40,
+       "larg": 1,
+       "alt": 2,
+       "tile": "0x60e7"
+      },
+      {
+       "x": -12,
+       "y": -24,
+       "larg": 3,
+       "alt": 3,
+       "tile": "0x60e9"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "indice": 1,
+   "d0": "0x2",
+   "codigo_duracao": 2,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6db85",
+     "espelhado": true,
+     "duracao": 2,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -20,
+       "y": -24,
+       "larg": 4,
+       "alt": 1,
+       "tile": "0x68dd"
+      },
+      {
+       "x": -12,
+       "y": -16,
+       "larg": 3,
+       "alt": 2,
+       "tile": "0x68e1"
+      }
+     ]
+    },
+    {
+     "quadro": "6eddd",
+     "espelhado": false,
+     "duracao": 2,
+     "caixa_ataque": 0,
+     "caixa_corpo": 242,
+     "dma": null,
+     "sprites": [
+      {
+       "x": 0,
+       "y": 0,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "indice": 2,
+   "d0": "0x4",
+   "codigo_duracao": 2,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6db85",
+     "espelhado": false,
+     "duracao": 2,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -12,
+       "y": -24,
+       "larg": 4,
+       "alt": 1,
+       "tile": "0x60dd"
+      },
+      {
+       "x": -12,
+       "y": -16,
+       "larg": 3,
+       "alt": 2,
+       "tile": "0x60e1"
+      }
+     ]
+    },
+    {
+     "quadro": "6eddd",
+     "espelhado": false,
+     "duracao": 2,
+     "caixa_ataque": 0,
+     "caixa_corpo": 242,
+     "dma": null,
+     "sprites": [
+      {
+       "x": 0,
+       "y": 0,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x0"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x6ede7"
+}

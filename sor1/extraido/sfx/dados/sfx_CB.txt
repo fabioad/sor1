@@ -1,0 +1,13 @@
+SFX CB  ROM 74708  canal FM3  instrumentos em 7473E
+  7470E  f0 00                    instrumento 0
+  74710  f1 13                    volume 19
+  74712  f7 64 fa 64 00           FM3 modo especial, desafinacao por operador [100, 250, 100, 0]
+  74717  f4 00 01 01 d8 ff fa     vibrato espera=1 periodo=1 passo=-40 profundidade=250
+  7471E  f5 06 00                 inicio de repeticao, 8x
+  74721  06 19                    nota LA oitava 1 por 6 quadros
+  74723  f6 08 08 05 00           repete a partir de 74721
+  74728  f5 08 00                 inicio de repeticao, 7x
+  7472B  06 19                    nota LA oitava 1 por 6 quadros
+  7472D  fb fe                    volume -2
+  7472F  f6 07 07 07 00           repete a partir de 7472B
+  74734  00                       fim do som

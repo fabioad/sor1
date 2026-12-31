@@ -1,0 +1,93 @@
+{
+ "cenas": [
+  {
+   "cena": "cena01",
+   "quadros": [
+    40,
+    520
+   ],
+   "quadro_exportado": 160,
+   "modo": "0x1e",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 87
+  },
+  {
+   "cena": "cena02",
+   "quadros": [
+    560,
+    3000
+   ],
+   "quadro_exportado": 1240,
+   "modo": "0x1e",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 87
+  }
+ ],
+ "blocos_rom": [
+  {
+   "rom": "1E81E",
+   "fim": "1EB01",
+   "compressao": "Nemesis",
+   "bytes": 1600,
+   "chamado_por": [
+    "ART 26"
+   ],
+   "tile_vram": [
+    "0x1"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "1EB02",
+   "fim": "1F595",
+   "compressao": "Nemesis",
+   "bytes": 4608,
+   "chamado_por": [
+    "ART 27",
+    "ART 28",
+    "ART 29"
+   ],
+   "tile_vram": [
+    "0x100"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "1F596",
+   "fim": "1F70C",
+   "compressao": "Kosinski",
+   "bytes": 2248,
+   "chamado_por": [
+    "0884E"
+   ],
+   "tile_vram": [],
+   "desenhado_na_captura": false
+  },
+  {
+   "rom": "389A0",
+   "fim": "38BA2",
+   "compressao": "Kosinski",
+   "bytes": 1568,
+   "chamado_por": [
+    "ART 1A",
+    "ART 2A",
+    "KOS tabela B768 [0]"
+   ],
+   "tile_vram": [
+    "0x0",
+    "0x7c0"
+   ],
+   "desenhado_na_captura": false
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+SFX A4  ROM 73D4E  canal FM3  instrumentos em 73D7F
+  73D54  f0 00                    instrumento 0
+  73D56  f1 13                    volume 19
+  73D58  f7 96 fa 64 c8           FM3 modo especial, desafinacao por operador [150, 250, 100, 200]
+  73D5D  f5 09 00                 inicio de repeticao, 4x
+  73D60  01 19                    nota LA oitava 1 por 1 quadros
+  73D62  fd                       liga com a proxima nota
+  73D63  fb ff                    volume -1
+  73D65  f6 04 04 08 00           repete a partir de 73D60
+  73D6A  f4 00 01 01 d8 ff fa     vibrato espera=1 periodo=1 passo=-40 profundidade=250
+  73D71  f5 09 00                 inicio de repeticao, 6x
+  73D74  02 29                    nota LA oitava 2 por 2 quadros
+  73D76  fd                       liga com a proxima nota
+  73D77  fb ff                    volume -1
+  73D79  f6 06 06 08 00           repete a partir de 73D74
+  73D7E  00                       fim do som

@@ -1,0 +1,147 @@
+{
+ "id": "CD",
+ "rom": "747A4",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "747AA",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "747D2",
+   "DT_MUL_30": [
+    104,
+    96,
+    100,
+    96
+   ],
+   "TL_40": [
+    28,
+    15,
+    41,
+    0
+   ],
+   "RS_AR_50": [
+    223,
+    159,
+    223,
+    159
+   ],
+   "AM_DR_60": [
+    143,
+    136,
+    138,
+    130
+   ],
+   "SR_70": [
+    28,
+    3,
+    15,
+    2
+   ],
+   "SL_RR_80": [
+    40,
+    24,
+    24,
+    248
+   ],
+   "FB_ALG_B0": 32
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "747AA",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "747AC",
+   "bytes": "f7 96 00 64 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [150, 0, 100, 0]"
+  },
+  {
+   "rom": "747B1",
+   "bytes": "f4 00 01 01 ec ff fa",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-20 profundidade=250"
+  },
+  {
+   "rom": "747B8",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "747BA",
+   "bytes": "f5 06 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 21x"
+  },
+  {
+   "rom": "747BD",
+   "bytes": "06 10",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "DO",
+   "oitava": 1,
+   "texto": "nota DO oitava 1 por 6 quadros"
+  },
+  {
+   "rom": "747BF",
+   "bytes": "f6 15 15 05 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 747BD"
+  },
+  {
+   "rom": "747C4",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 4x"
+  },
+  {
+   "rom": "747C7",
+   "bytes": "03 10",
+   "cmd": "nota",
+   "quadros": 3,
+   "nota": "DO",
+   "oitava": 1,
+   "texto": "nota DO oitava 1 por 3 quadros"
+  },
+  {
+   "rom": "747C9",
+   "bytes": "83",
+   "cmd": "pausa",
+   "quadros": 3,
+   "texto": "pausa por 3 quadros"
+  },
+  {
+   "rom": "747CA",
+   "bytes": "fb fc",
+   "cmd": "FB",
+   "texto": "volume -4"
+  },
+  {
+   "rom": "747CC",
+   "bytes": "f6 04 04 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 747C7"
+  },
+  {
+   "rom": "747D1",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "05B84"
+ ],
+ "medido": {
+  "ms": 2588,
+  "pico": 6132,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "viatura do especial: disparo (variante de A9)"
+}

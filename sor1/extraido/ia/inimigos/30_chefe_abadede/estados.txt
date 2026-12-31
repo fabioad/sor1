@@ -1,0 +1,91 @@
+Abadede (objeto $30) - maquina de estados
+Rotina do objeto: 0x143D0   Tabela de estados (deslocamentos relativos): 0x14466
+$30 = estado, $5B = subestado (tabela propria de cada estado), $54 = contador, $5C = jogador alvo.
+
+00  INICIO  (0x144E0)
+    Cria a segunda metade do corpo (objeto 31), le vida e dano (0x145BC; as copias, com $40 <> 0, tem +2 de dano) e corre em diagonal.
+    codigo: 01
+    velocidades: X 4, Y 3, Y 6, X 6
+
+01  CORRE EM DIAGONAL  (0x145EC)
+    6 px/quadro batendo nas bordas ate alinhar com o alvo; vai para 02.
+    subestados (tabela 0x145F4): 145F8 14616
+    codigo: 02
+
+02  DECIDE  (0x14656)
+    Espera 4 quadros. Se o alvo esta entre 0x50 e 0x70 pixels vai para 03; senao parte para a investida (07).
+    codigo: 01 07 03
+
+03  RECUA  (0x146F0)
+    Anda para tras por 20 quadros ou ate a borda da tela.
+    subestados (tabela 0x146F8): 146FC 1472E
+    codigo: 02
+    velocidades: Y 0
+
+04  ATINGIDO  (0x1477A)
+    Mostra o golpe e vai para 05.
+    codigo: 05
+
+05  TREME COM O GOLPE  (0x147A6)
+    10 quadros e vai para 03.
+    codigo: 03
+
+06  DERRUBADO  (0x14B0E)
+    Voa (X 3,5, Z -8), quica. Sem vida grita (DA) e vai para 0C; senao levanta (0A).
+    subestados (tabela 0x14B16): 14B1E 14B70 14B74 14B98
+    codigo: 0C
+    sons: DA
+    velocidades: Y 0, Z 0
+
+07  INVESTIDA (LARIAT)  (0x14BDC)
+    Corre a 12 px/quadro ate o alvo e golpeia.
+    subestados (tabela 0x14BE4): 14BEC 14C38 14CB4 14CDC
+    codigo: 02 03
+    velocidades: Y 0, X -12, Y 6, X 6
+
+08  AGARRA E JOGA  (0x14D04)
+    Segura o jogador ($7C=1, $7D=2), ergue e derruba em 4 quadros de animacao.
+
+09  ARREMESSADO  (0x1512E)
+    Segue os quadros do arremesso do jogador; perde 5 de vida.
+    subestados (tabela 0x15136): 1513C 15168 151C4
+    codigo: 06
+    sons: A3
+    velocidades: Z -4, X 6
+
+0A  LEVANTA  (0x14A8A)
+    8 quadros e volta a correr (01).
+    subestados (tabela 0x14A92): 14A96 14AFA
+    codigo: 01
+
+0B  NAS MAOS DO JOGADOR  (0x1485C)
+    Segue $7D por ate 40 quadros; se for agarrado sem golpe em seguida, reverte e joga o jogador (08).
+    subestados (tabela 0x14864): 1486E 148C8 14A10 14A42 14A56
+    codigo: 03 08 06
+    sons: B2
+    velocidades: Y 6, X 6, Z -8, X 3.5
+
+0C  MORTE  (0x15266)
+    Cai com tremor, pisca, soma os pontos; se e o ultimo chefe encerra a fase.
+    subestados (tabela 0x1526E): 1527A 1533A 15362 153C8 153F4 15444
+    sons: A3
+    velocidades: Y 0
+
+0D  SEGURADO PELAS COSTAS  (0x14EA2)
+    Ate 30 quadros.
+    subestados (tabela 0x14EAA): 14EAE 14F06
+    codigo: 03 09
+    velocidades: Y 0
+
+0E  LEVADO NO SUPLEX  (0x14F46)
+    Cai com tremor e perde 4 de vida.
+    subestados (tabela 0x14F4E): 14F58 14FF4 15048 15094 1510E
+    codigo: 0C 0A
+    sons: A3 DA
+    velocidades: Y 0, Z -10, X 4, Z 2.5, Z -3, Z 0
+
+0F  ATORDOADO PELO PIMENTEIRO  (0x147C0)
+    3 ciclos de 10 quadros esfregando os olhos.
+    subestados (tabela 0x147C8): 147D0 147D6 147FC 14826
+    codigo: 02
+    velocidades: Y 6, X 6

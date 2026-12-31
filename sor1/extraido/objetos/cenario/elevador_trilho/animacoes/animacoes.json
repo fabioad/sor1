@@ -1,0 +1,62 @@
+{
+ "nome": "Trilho do elevador (fase 7)",
+ "mapping_rom": "0x6e84c",
+ "nota": "IDs de objeto 52; visto em ['fase 7']; tile word 0000",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x0",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6e852",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": 40,
+       "y": -24,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x60ef"
+      },
+      {
+       "x": 32,
+       "y": -16,
+       "larg": 2,
+       "alt": 2,
+       "tile": "0x60f0"
+      },
+      {
+       "x": 32,
+       "y": 0,
+       "larg": 2,
+       "alt": 2,
+       "tile": "0x60f4"
+      },
+      {
+       "x": 32,
+       "y": 16,
+       "larg": 2,
+       "alt": 2,
+       "tile": "0x60f4"
+      },
+      {
+       "x": 0,
+       "y": 0,
+       "larg": 2,
+       "alt": 2,
+       "tile": "0x60f4"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x6e870"
+}

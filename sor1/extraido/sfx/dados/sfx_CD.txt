@@ -1,0 +1,14 @@
+SFX CD  ROM 747A4  canal FM3  instrumentos em 747D2
+  747AA  f0 00                    instrumento 0
+  747AC  f7 96 00 64 00           FM3 modo especial, desafinacao por operador [150, 0, 100, 0]
+  747B1  f4 00 01 01 ec ff fa     vibrato espera=1 periodo=1 passo=-20 profundidade=250
+  747B8  f1 13                    volume 19
+  747BA  f5 06 00                 inicio de repeticao, 21x
+  747BD  06 10                    nota DO oitava 1 por 6 quadros
+  747BF  f6 15 15 05 00           repete a partir de 747BD
+  747C4  f5 09 00                 inicio de repeticao, 4x
+  747C7  03 10                    nota DO oitava 1 por 3 quadros
+  747C9  83                       pausa por 3 quadros
+  747CA  fb fc                    volume -4
+  747CC  f6 04 04 08 00           repete a partir de 747C7
+  747D1  00                       fim do som

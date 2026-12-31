@@ -1,0 +1,36 @@
+SFX AC  ROM 73F34  canal FM3  instrumentos em 73FA3
+  73F3A  f0 00                    instrumento 0
+  73F3C  f1 0c                    volume 12
+  73F3E  f7 00 00 28 00           FM3 modo especial, desafinacao por operador [0, 0, 40, 0]
+  73F43  f4 00 0a 01 fb ff fa     vibrato espera=10 periodo=1 passo=-5 profundidade=250
+  73F4A  f5 09 00                 inicio de repeticao, 4x
+  73F4D  18 6b                    nota SI oitava 6 por 24 quadros
+  73F4F  fd                       liga com a proxima nota
+  73F50  fb 01                    volume +1
+  73F52  f6 04 04 08 00           repete a partir de 73F4D
+  73F57  9c                       pausa por 28 quadros
+  73F58  f0 01                    instrumento 1
+  73F5A  f1 13                    volume 19
+  73F5C  f7 b4 f6 00 00           FM3 modo especial, desafinacao por operador [180, 246, 0, 0]
+  73F61  f4 00 01 01 20 fe 8c     vibrato espera=1 periodo=1 passo=-480 profundidade=140
+  73F68  f1 13                    volume 19
+  73F6A  f1 05                    volume 5
+  73F6C  f3 01                    corta nota faltando 1 quadros
+  73F6E  f5 0c 00                 inicio de repeticao, 7x
+  73F71  06 13                    nota RE# oitava 1 por 6 quadros
+  73F73  fb 02                    volume +2
+  73F75  f2 32 00 2b              desafinacao 50 (soma)
+  73F79  f6 07 07 0b 00           repete a partir de 73F71
+  73F7E  f1 13                    volume 19
+  73F80  f5 0c 00                 inicio de repeticao, 16x
+  73F83  06 13                    nota RE# oitava 1 por 6 quadros
+  73F85  06 13                    nota RE# oitava 1 por 6 quadros
+  73F87  f2 64 00 2b              desafinacao 100 (soma)
+  73F8B  f6 10 10 0b 00           repete a partir de 73F83
+  73F90  f5 0e 00                 inicio de repeticao, 15x
+  73F93  06 13                    nota RE# oitava 1 por 6 quadros
+  73F95  06 13                    nota RE# oitava 1 por 6 quadros
+  73F97  f2 9c ff 2b              desafinacao -100 (soma)
+  73F9B  fb ff                    volume -1
+  73F9D  f6 01 0f 0d 00           repete a partir de 73F93
+  73FA2  00                       fim do som

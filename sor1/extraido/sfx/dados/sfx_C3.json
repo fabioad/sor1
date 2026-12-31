@@ -1,0 +1,164 @@
+{
+ "id": "C3",
+ "rom": "744FC",
+ "canal": "FM3",
+ "transposicao": 0,
+ "trilha": "74502",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "73E56",
+   "DT_MUL_30": [
+    15,
+    10,
+    13,
+    1
+   ],
+   "TL_40": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "RS_AR_50": [
+    31,
+    31,
+    31,
+    31
+   ],
+   "AM_DR_60": [
+    128,
+    128,
+    128,
+    146
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "SL_RR_80": [
+    0,
+    0,
+    0,
+    167
+   ],
+   "FB_ALG_B0": 56
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "74502",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "74504",
+   "bytes": "fa 6e 00",
+   "cmd": "FA",
+   "texto": "YM2612 reg $6E = $00"
+  },
+  {
+   "rom": "74507",
+   "bytes": "fa 7e 00",
+   "cmd": "FA",
+   "texto": "YM2612 reg $7E = $00"
+  },
+  {
+   "rom": "7450A",
+   "bytes": "fa 8e 0f",
+   "cmd": "FA",
+   "texto": "YM2612 reg $8E = $0F"
+  },
+  {
+   "rom": "7450D",
+   "bytes": "f1 0b",
+   "cmd": "F1",
+   "texto": "volume 11"
+  },
+  {
+   "rom": "7450F",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 7x"
+  },
+  {
+   "rom": "74512",
+   "bytes": "06 00",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "DO",
+   "oitava": 0,
+   "texto": "nota DO oitava 0 por 6 quadros"
+  },
+  {
+   "rom": "74514",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74515",
+   "bytes": "fb 01",
+   "cmd": "FB",
+   "texto": "volume +1"
+  },
+  {
+   "rom": "74517",
+   "bytes": "f6 07 07 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 74512"
+  },
+  {
+   "rom": "7451C",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 13x"
+  },
+  {
+   "rom": "7451F",
+   "bytes": "06 00",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "DO",
+   "oitava": 0,
+   "texto": "nota DO oitava 0 por 6 quadros"
+  },
+  {
+   "rom": "74521",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74522",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "74524",
+   "bytes": "f6 0d 0d 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 7451F"
+  },
+  {
+   "rom": "74529",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "11328"
+ ],
+ "medido": {
+  "ms": 2083,
+  "pico": 5999,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "ambiente da fase 3 (0x11310)"
+}

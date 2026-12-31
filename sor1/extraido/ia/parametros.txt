@@ -1,0 +1,53 @@
+PARAMETROS DOS INIMIGOS
+
+Vida: 0x26FCE (6 bytes por tipo: 3 vidas e 3 danos, pela cor $49). Na dificuldade maxima (HARDEST) a vida ganha +4.
+Pontos: 0x27010 (3 bytes por tipo, indice na tabela BCD 0x10DDE).
+Dano: valor subtraido da vida do jogador, que comeca com 0x50 = 80.
+
+tipo                               cor  vida  dano  pontos
+20 Galsia com faca                   0     6     8     500
+20 Galsia com faca                   1     9     8     600
+20 Galsia com faca                   2    11     8     700
+21 Galsia que agarra por tras        0     4     4     500
+21 Galsia que agarra por tras        1     7     8     600
+21 Galsia que agarra por tras        2     9     8     700
+22 Galsia comum                      0     4     4     500
+22 Galsia comum                      1     7     8     600
+22 Galsia comum                      2     9     8     700
+23 Galsia com cano ou bastao         0     6    12     500
+23 Galsia com cano ou bastao         1     9    12     600
+23 Galsia com cano ou bastao         2    11    12     700
+24 Signal                            0     4     8     600
+24 Signal                            1     7     8     700
+24 Signal                            2     9    12     800
+25 Haku-Oh                           0     4    12     700
+25 Haku-Oh                           1     7    12     800
+25 Haku-Oh                           2     9    16     900
+26 Nora                              0     7     8     600
+26 Nora                              1    11     8     700
+26 Nora                              2    14     8     800
+27 Jack                              0     9    12     800
+27 Jack                              1    14    16     900
+27 Jack                              2    17    20    1000
+2A Haku-Oh em trio                   0     7    12     700
+2A Haku-Oh em trio                   1    11    12     800
+2A Haku-Oh em trio                   2    14    16     900
+
+CHEFES 55 a 58: dano 0x17F26, vida 0x17F2A (um byte por chefe).
+Dificuldade 0: metade do dano; 1: normal; 2: dobro do dano; 3: dobro do dano e +5 de vida. Com o bit 6 de $FA05 apagado: +2 de dano, e +2 de vida na fase 8.
+
+55 Souther              dano  20  vida  32
+56 Antonio              dano  20  vida  24
+57 Bongo                dano  32  vida  30
+58 Onihime / Yasha      dano  32  vida  32
+
+Abadede (30): tabela 0x145BC (vida, dano) por dificuldade: 0: 32, 16; 1: 32, 32; 2: 32, 64; 3: 52, 64
+
+Mr. X (35): tabela 0x13ED0 (vida, dano) por dificuldade: 0: 40, 30; 1: 50, 34; 2: 80, 40; 3: 80, 50
+
+PRIMEIRO ATAQUE PELO CAMPO $40 & 15 (rotina 0x933C): indice -> estado
+  Galsia com faca                  0x0D6BC: 0->0D, 1->0C
+  Galsia comum                     0x0DDDA: 0->09, 1->0F, 2->12, 3->0E, 4->13, 5->12
+  Haku-Oh                          0x0E94A: 0->11, 1->11, 2->0E, 3->13
+  Nora                             0x0F0F6: 0->09, 1->0A, 2->08
+  Jack                             0x0F2DE: 0->0C, 1->0D, 2->0F, 3->12

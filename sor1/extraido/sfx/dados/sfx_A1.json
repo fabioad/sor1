@@ -1,0 +1,137 @@
+{
+ "id": "A1",
+ "rom": "73C6A",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "73C70",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "73C83",
+   "DT_MUL_30": [
+    79,
+    18,
+    74,
+    112
+   ],
+   "TL_40": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "RS_AR_50": [
+    31,
+    31,
+    31,
+    31
+   ],
+   "AM_DR_60": [
+    128,
+    149,
+    147,
+    145
+   ],
+   "SR_70": [
+    0,
+    0,
+    14,
+    17
+   ],
+   "SL_RR_80": [
+    15,
+    191,
+    63,
+    47
+   ],
+   "FB_ALG_B0": 60
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "73C70",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "73C72",
+   "bytes": "f7 64 00 64 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [100, 0, 100, 0]"
+  },
+  {
+   "rom": "73C77",
+   "bytes": "fa 46 0a",
+   "cmd": "FA",
+   "texto": "YM2612 reg $46 = $0A"
+  },
+  {
+   "rom": "73C7A",
+   "bytes": "f1 11",
+   "cmd": "F1",
+   "texto": "volume 17"
+  },
+  {
+   "rom": "73C7C",
+   "bytes": "01 20",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "DO",
+   "oitava": 2,
+   "texto": "nota DO oitava 2 por 1 quadros"
+  },
+  {
+   "rom": "73C7E",
+   "bytes": "81",
+   "cmd": "pausa",
+   "quadros": 1,
+   "texto": "pausa por 1 quadros"
+  },
+  {
+   "rom": "73C7F",
+   "bytes": "01 3b",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "SI",
+   "oitava": 3,
+   "texto": "nota SI oitava 3 por 1 quadros"
+  },
+  {
+   "rom": "73C81",
+   "bytes": "81",
+   "cmd": "pausa",
+   "quadros": 1,
+   "texto": "pausa por 1 quadros"
+  },
+  {
+   "rom": "73C82",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "01BAE",
+  "02784",
+  "03EE8",
+  "0CACA",
+  "0CE10",
+  "0CECC",
+  "0EA46",
+  "0EC32",
+  "0EE44",
+  "0EEF8",
+  "11D80",
+  "11DE0",
+  "15B0C",
+  "15DF4"
+ ],
+ "medido": {
+  "ms": 134,
+  "pico": 4677,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "pouso no chao; tambem cada letra das fichas da introducao e do dialogo do Mr. X"
+}

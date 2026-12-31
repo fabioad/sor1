@@ -1,0 +1,12 @@
+SFX BF  ROM 743FA  canal FM3  instrumentos em 7441C
+  74400  f0 00                    instrumento 0
+  74402  f1 13                    volume 19
+  74404  f4 00 01 01 88 ff fe     vibrato espera=1 periodo=1 passo=-120 profundidade=254
+  7440B  f1 13                    volume 19
+  7440D  f5 09 00                 inicio de repeticao, 5x
+  74410  09 3b                    nota SI oitava 3 por 9 quadros
+  74412  fd                       liga com a proxima nota
+  74413  fb ff                    volume -1
+  74415  f6 05 05 08 00           repete a partir de 74410
+  7441A  92                       pausa por 18 quadros
+  7441B  00                       fim do som

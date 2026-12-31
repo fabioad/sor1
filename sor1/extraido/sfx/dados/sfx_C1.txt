@@ -1,0 +1,17 @@
+SFX C1  ROM 74484  canal FM3  instrumentos em 744B2
+  7448A  f0 00                    instrumento 0
+  7448C  f7 fa 64 00 00           FM3 modo especial, desafinacao por operador [250, 100, 0, 0]
+  74491  f1 13                    volume 19
+  74493  f5 09 00                 inicio de repeticao, 3x
+  74496  01 20                    nota DO oitava 2 por 1 quadros
+  74498  fd                       liga com a proxima nota
+  74499  fb ff                    volume -1
+  7449B  f6 03 03 08 00           repete a partir de 74496
+  744A0  01 20                    nota DO oitava 2 por 1 quadros
+  744A2  f1 13                    volume 19
+  744A4  f5 09 00                 inicio de repeticao, 16x
+  744A7  02 2b                    nota SI oitava 2 por 2 quadros
+  744A9  fd                       liga com a proxima nota
+  744AA  fb ff                    volume -1
+  744AC  f6 10 10 08 00           repete a partir de 744A7
+  744B1  00                       fim do som

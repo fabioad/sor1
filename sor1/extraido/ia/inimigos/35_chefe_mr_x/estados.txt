@@ -1,0 +1,91 @@
+Mr. X (objeto $35) - maquina de estados
+Rotina do objeto: 0x1306A   Tabela de estados (deslocamentos relativos): 0x130B8
+$30 = estado, $5B = subestado (tabela propria de cada estado), $54 = contador, $5C = jogador alvo.
+
+00  INICIO  (0x13E3E)
+    Le vida e dano (0x13ED0), define o mapping 0x3468A e liga a barra de vida ($F502/$F50E). Espera 5 quadros e vai para 03.
+    subestados (tabela 0x13E46): 13E4C 13E6C 13E9E
+    codigo: 03
+    velocidades: X 8, Y 8
+
+01  AJEITA-SE  (0x130D6)
+    Espera 10 quadros e vai para 03.
+    codigo: 03
+    velocidades: X 8, Y 8
+
+02  DESLIZA PARA O ALVO  (0x13D86)
+    X -18 com freio de 2 por quadro, por 5 quadros; vai para 05 ou, 1 vez em 4, para 07.
+    subestados (tabela 0x13D8E): 13D94 13DE6 13E0C
+    codigo: 05 07
+    velocidades: Y 0, X -18
+
+03  MIRA E DECIDE  (0x130EE)
+    Encara o alvo. Alvo a menos de 0x80 pixels: 06. Tempo (10) acabou: 07. Fora da tela sorteia 06 ou 04.
+    codigo: 04 06 07
+
+04  CORRE EM DIAGONAL  (0x1314C)
+    8 px/quadro em X e Y, batendo nas bordas da faixa de chao; quando sai do meio da tela volta a 03.
+    subestados (tabela 0x13154): 1315A 13188 13204
+    codigo: 02 03
+    velocidades: Y 8, X 8, Y 0
+
+05  RECUA  (0x13AFA)
+    Inverte X e anda 40 quadros ou ate a borda.
+    subestados (tabela 0x13B02): 13B06 13B22
+    codigo: 01
+    velocidades: Y 0, X 8, Y 8
+
+06  ENCOSTA NO ALVO  (0x13B54)
+    Corre a 8 px/quadro ate alinhar com o alvo (0x40 x 0x10) e vai para 02.
+    subestados (tabela 0x13B5C): 13B60 13B6C
+    codigo: 02
+    velocidades: X 8, Y 8
+
+07  RAJADA DE METRALHADORA  (0x13BD0)
+    Sobe ate a linha do fundo (Y 2,5), vira para o alvo e varre a tela: cria tiros (objeto 36, som B8) e capsulas (37) a cada dois quadros da animacao. Depois vai para 04.
+    subestados (tabela 0x13BD8): 13BE0 13BFC 13C4E 13CAE
+    codigo: 04
+    velocidades: Y -8, X 0, X 8, Y 8
+
+08  ATINGIDO  (0x1371C)
+    Recua 10 quadros e vai para 05.
+    subestados (tabela 0x13724): 13728 1375E
+    codigo: 05
+
+09  DERRUBADO  (0x13778)
+    Voa (X 4, Z -8), quica e volta a 00.
+    subestados (tabela 0x13780): 13788 137C6 137CA 137EE
+    codigo: 00
+    velocidades: Y 0, Z 0
+
+0A  NAS MAOS DO JOGADOR  (0x1353A)
+    Segue os comandos de $7D; escapa em 40 quadros.
+    subestados (tabela 0x13542): 1354C 13598 136A8 136E2 136F6
+    codigo: 05 09 0E
+    sons: B2
+    velocidades: X 8, Y 8, Z -8, X 4
+
+0B  SEGURADO PELAS COSTAS  (0x13218)
+    Segue os comandos do jogador por ate 30 quadros.
+    subestados (tabela 0x13220): 13224 13272
+    codigo: 05 0D
+    velocidades: Y 0
+
+0C  LEVADO NO SUPLEX  (0x132B2)
+    Gira, cai com tremor de tela (0x4D40) e perde 4 de vida.
+    subestados (tabela 0x132BA): 132C4 13356 133AA 133EC 1342A
+    codigo: 0E 00
+    velocidades: Y 0, Z -10, X 4, Z 2.5, Z -3
+
+0D  ARREMESSADO  (0x1344A)
+    Segue os quadros do arremesso, som A3, perde 5 de vida.
+    subestados (tabela 0x13452): 13458 13484 134DA
+    codigo: 09 0E
+    sons: A3
+    velocidades: Z -6, X 6
+
+0E  MORTE  (0x13808)
+    Som B2, voa a 7 px/quadro soltando destrocos, quica, se levanta, toca o grito DA, cai, treme e soma os pontos; depois de 60 quadros encerra a fase ($FA71) e vai para o final.
+    subestados (tabela 0x13810): 13822 13886 138E8 13942 13996 139B0 139E4 13A14 13A60
+    sons: B2 A3 DA
+    velocidades: Y 0, X 7, Z -4, X 0, Z 4

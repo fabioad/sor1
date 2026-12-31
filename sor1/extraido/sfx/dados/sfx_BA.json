@@ -1,0 +1,137 @@
+{
+ "id": "BA",
+ "rom": "742F0",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "742F6",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "74312",
+   "DT_MUL_30": [
+    65,
+    97,
+    81,
+    67
+   ],
+   "TL_40": [
+    8,
+    18,
+    18,
+    0
+   ],
+   "RS_AR_50": [
+    27,
+    19,
+    26,
+    16
+   ],
+   "AM_DR_60": [
+    159,
+    159,
+    159,
+    143
+   ],
+   "SR_70": [
+    5,
+    0,
+    4,
+    0
+   ],
+   "SL_RR_80": [
+    85,
+    37,
+    69,
+    38
+   ],
+   "FB_ALG_B0": 56
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "742F6",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "742F8",
+   "bytes": "fa 8e 09",
+   "cmd": "FA",
+   "texto": "YM2612 reg $8E = $09"
+  },
+  {
+   "rom": "742FB",
+   "bytes": "f7 00 64 64 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [0, 100, 100, 0]"
+  },
+  {
+   "rom": "74300",
+   "bytes": "f1 11",
+   "cmd": "F1",
+   "texto": "volume 17"
+  },
+  {
+   "rom": "74302",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 6x"
+  },
+  {
+   "rom": "74305",
+   "bytes": "03 5b",
+   "cmd": "nota",
+   "quadros": 3,
+   "nota": "SI",
+   "oitava": 5,
+   "texto": "nota SI oitava 5 por 3 quadros"
+  },
+  {
+   "rom": "74307",
+   "bytes": "82",
+   "cmd": "pausa",
+   "quadros": 2,
+   "texto": "pausa por 2 quadros"
+  },
+  {
+   "rom": "74308",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "7430A",
+   "bytes": "f6 06 06 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 74305"
+  },
+  {
+   "rom": "7430F",
+   "bytes": "03 5b",
+   "cmd": "nota",
+   "quadros": 3,
+   "nota": "SI",
+   "oitava": 5,
+   "texto": "nota SI oitava 5 por 3 quadros"
+  },
+  {
+   "rom": "74311",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "01118",
+  "019DE",
+  "12152"
+ ],
+ "medido": {
+  "ms": 637,
+  "pico": 2747,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "confirma a escolha"
+}

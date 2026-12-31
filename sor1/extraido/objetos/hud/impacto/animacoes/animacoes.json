@@ -1,0 +1,107 @@
+{
+ "nome": "Faisca de impacto",
+ "mapping_rom": "0x6f0a2",
+ "nota": "IDs de objeto 49; visto em ['fase 1']; tile word 06E0",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x0",
+   "codigo_duracao": 4,
+   "banco_tiles": "0x6e0",
+   "quadros": [
+    {
+     "quadro": "6f0b2",
+     "espelhado": false,
+     "duracao": 4,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -8,
+       "y": -8,
+       "larg": 2,
+       "alt": 2,
+       "tile": "0x0"
+      }
+     ]
+    },
+    {
+     "quadro": "6f0bc",
+     "espelhado": false,
+     "duracao": 4,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -14,
+       "y": -12,
+       "larg": 3,
+       "alt": 2,
+       "tile": "0x4"
+      },
+      {
+       "x": -6,
+       "y": 4,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0xa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "indice": 1,
+   "d0": "0x2",
+   "codigo_duracao": 4,
+   "banco_tiles": "0x6e0",
+   "quadros": [
+    {
+     "quadro": "6f0b2",
+     "espelhado": true,
+     "duracao": 4,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -8,
+       "y": -8,
+       "larg": 2,
+       "alt": 2,
+       "tile": "0x800"
+      }
+     ]
+    },
+    {
+     "quadro": "6f0bc",
+     "espelhado": true,
+     "duracao": 4,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -10,
+       "y": -12,
+       "larg": 3,
+       "alt": 2,
+       "tile": "0x804"
+      },
+      {
+       "x": -10,
+       "y": 4,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0x80a"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x6f0cb"
+}

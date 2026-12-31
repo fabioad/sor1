@@ -1,0 +1,19 @@
+SELECAO DE PERSONAGEM (modos $20 e $22)
+0x1634 selecao_monta    paleta 0x71F30, arte 03/20/35, nametable 0x71C6C (Kosinski), mapas crus 4 e mapas 11h-16h (fichas de atributos)
+                        objetos: 06 = etiqueta 1P/2P ($B800/$B880), 07 = os tres personagens animados ($B900/$B980/$BA00)
+0x170A selecao_executa  passos em $F904 (tabela 0x171A)
+  00 toca a musica 8A
+  02 fade de entrada
+  04 espera as escolhas ($F908 = confirmados)
+  06 pausa   08 fade de saida
+  0A 0x17A2: vidas = 2*$FFCA+1, zera especiais, $FF1A/$FF1C = 3 (continues), $FF00 = 28h (ROUND START), som E1
+
+Objeto 06 (0x18D4) - cursor:
+  posicao do cursor $58: 0, 1, 2  -> personagem ($FF1E/$FF1F) = [1, 0, 2] (0 Axel, 1 Adam, 2 Blaze)
+  X do cursor: ['0x20', '0x80', '0xe0']
+  anterior: [1, 2, 0]   proximo: [2, 0, 1]
+  com 2 jogadores o cursor pula o personagem do outro jogador (0x194A-0x196A)
+  mover = som B9 (0x19B2), confirmar = som BA (0x19DC)
+
+Objeto 07 (0x1A12) - personagem na vitrine: $51 = precisa enviar DMA, $52/$53 = segmentos de arte (0x1A160/0x1A53E),
+  $5C = 1 quando o cursor esta sobre ele: executa a sequencia de golpes; estados na tabela 0x1A20.

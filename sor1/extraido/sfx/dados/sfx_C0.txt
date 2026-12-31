@@ -1,0 +1,18 @@
+SFX C0  ROM 74436  canal FM3  instrumentos em 7446A
+  7443C  f0 00                    instrumento 0
+  7443E  f1 13                    volume 19
+  74440  f4 00 01 01 9c ff fe     vibrato espera=1 periodo=1 passo=-100 profundidade=254
+  74447  f1 13                    volume 19
+  74449  f5 09 00                 inicio de repeticao, 8x
+  7444C  06 7b                    nota SI oitava 7 por 6 quadros
+  7444E  fd                       liga com a proxima nota
+  7444F  fb ff                    volume -1
+  74451  f6 08 08 08 00           repete a partir de 7444C
+  74456  f5 0f 00                 inicio de repeticao, 10x
+  74459  01 74                    nota MI oitava 7 por 1 quadros
+  7445B  81                       pausa por 1 quadros
+  7445C  01 7b                    nota SI oitava 7 por 1 quadros
+  7445E  fb ff                    volume -1
+  74460  f2 38 ff 2b              desafinacao -200 (soma)
+  74464  f6 0a 0a 0e 00           repete a partir de 74459
+  74469  00                       fim do som

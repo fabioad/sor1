@@ -1,0 +1,131 @@
+EFEITOS SONOROS E VOZES
+
+wav/   som gravado no emulador (YM2612 + SN76489), um arquivo por ID
+dados/ sequencia do driver: .bin (bytes da ROM), .txt e .json (comandos decodificados, instrumentos FM)
+pcm/   amostras digitais do Z80 decodificadas direto dos dados
+
+Tabela de ponteiros dos efeitos: 0x73B56 (A0 a CF). Prioridade: 0x72824 (maior vence).
+"uso" foi deduzido da rotina que toca o som; o nome oficial e so o do SOUND TEST.
+DC a DF existem na faixa do driver, mas nao produzem som.
+
+ID  SOUND TEST     ms prior.  uso
+
+A0  SE 1          370     3F  pulo e golpe no ar (jogadores, Haku-Oh, Onihime/Yasha)
+                              tocado em 0267E 02FD6 02FEE 0301A 0EBC2 0EDE2 0EE94 15AEA 15CD4 15D88
+A1  SE 2          134     3F  pouso no chao; tambem cada letra das fichas da introducao e do dialogo do Mr. X
+                              tocado em 01BAE 02784 03EE8 0CACA 0CE10 0CECC 0EA46 0EC32 0EE44 0EEF8 11D80 11DE0 15B0C 15DF4
+A2  SE 3          498     4F  jogador atingido
+                              tocado em 0255A 03478 03496
+A3  SE 4          717     3F  corpo bate no chao
+                              tocado em 03F04 03F5A 04D5A 09A82 09AB8 0A328 129A4 134BE 13920 13966 15068 151A8 153AA 16414 166B8 1682A 169C4
+A4  SE 5          349     4F  jogador atingido pela Nora
+                              tocado em 034A6
+A5  SE 6          247     4F  facada do Galsia; golpes na introducao
+                              tocado em 0CDE2 0CEA0 0CF50 0D874
+A6  SE 7          272     3F  golpe no vazio dos jogadores; chute do Antonio; pose na selecao
+                              tocado em 01B16 01C02 02244 04472 16F1C
+A7  SE 8          379     3F  golpe com cano ou bastao
+                              tocado em 0311E 0E4BE
+A8  SE 9          243     3F  arremesso de arma
+                              tocado em 02228 0D934
+A9  SE 10         697     6F  viatura do especial: disparo (variante de CD, conforme $FA1C)
+                              tocado em 05B8E
+AA  SE 11        2884     6F  ataque especial: objeto 0E entra em cena
+                              tocado em 065BA
+AB  SE 12        1514     6F  fim da introducao
+                              tocado em 0D55A
+AC  SE 13        9043     6F  ataque especial: fogo (objeto 0D), 9 segundos
+                              tocado em 0642E
+AD  SE 14        2575     6F  ataque especial: segunda fase do objeto 0E
+                              tocado em 06628
+AE  SE 15         370     6F  viatura do especial freia
+                              tocado em 05AB2
+AF  SE 16         357     5F  passo do Axel
+                              tocado em 03608
+B0  SE 17         513     5F  passo do Adam
+                              tocado em 03608
+B1  SE 18         788     5F  passo da Blaze
+                              tocado em 03608
+B2  SE 19         238     4F  golpe acerta um inimigo
+                              tocado em 0992A 09AE6 09BC8 0A170 0A1EA 0EA94 135EC 136AC 13832 13F12 13F72 14954 14A14 15568 155C6 17C0A 17C64
+B3  SE 20        1181     2F  carrinho do Signal
+                              tocado em 0E852
+B4  SE 21         229     2F  garras do Souther
+                              tocado em 16CDE
+B5  SE 22        1048     2F  bumerangue do Antonio; retratos saindo na introducao
+                              tocado em 0CFD2 17316 17480
+B6  SE 23        3886     2F  fogo do Bongo
+                              tocado em 176F2
+B7  SE 24         582     5F  bumerangue rebatido; cancela atingida
+                              tocado em 073FE 172AC
+B8  SE 25         581     2F  metralhadora do Mr. X
+                              tocado em 140EE
+B9  SE 26         153     6F  cursor muda de opcao
+                              tocado em 0153E 01592 019B4 052CC 12146
+BA  SE 27         637     6F  confirma a escolha
+                              tocado em 01118 019DE 12152
+BB  SE 28         548     77  come carne ou maca
+                              tocado em 06A10
+BC  SE 29         180     6F  contagem dos bonus no ROUND CLEAR
+                              tocado em 1881E
+BD  -             584     7F  pausa
+                              tocado em 10D92
+BE  SE 30        1082     77  vida extra ou especial extra
+                              tocado em 04D9A 06A16
+BF  SE 31        1022     7F  tempo esgotado
+                              tocado em 1097E
+C0  SE 32        1378     5F  garrafa ou vidro quebra (arma 09, cabine telefonica)
+                              tocado em 0616A 06B58
+C1  SE 33         678     5F  objeto do cenario quebra (barril, cavalete, duto)
+                              tocado em 06CFA 074C6 07D36
+C2  SE 34         483     5F  madeira quebra (mesa, caixote) e alcapao
+                              tocado em 0767A 077F8 07980 073EE
+C3  SE 35        2083     4F  ambiente da fase 3 (0x11310)
+                              tocado em 11328
+C4  SE 36         579     5F  pneus
+                              tocado em 0713C 07162
+C5  SE 37         314     5F  cone atingido
+                              tocado em 073E2
+C6  SE 38         632     5F  prensa hidraulica da fase 6
+                              tocado em 07C16
+C7  SE 39         885     77  pega dinheiro ou item de pontos
+                              tocado em 06A62
+C8  SE 40        4084     77  porta do elevador (fase 7) sobe
+                              tocado em 07DBE
+C9  SE 41         932     77  porta do elevador (fase 7) desce
+                              tocado em 07DEC
+CA  SE 42        2315     5F  barra verde (objeto 54) por onde um Galsia entra
+                              tocado em 102B8
+CB  SE 43        1579     5F  mesa lancada contra os jogadores (fase 8)
+                              tocado em 07586
+CC  SE 44        2353     4F  ambiente da fase 5, a cada 768 quadros (0x1132E)
+                              tocado em 1133C
+CD  SE 45        2588     6F  viatura do especial: disparo (variante de A9)
+                              tocado em 05B84
+CE  SE 46        1025     6F  viatura do especial chega
+                              tocado em 05A1A
+CF  -             344     4F  objeto 48 aparece
+                              tocado em 067FA
+D0  VOICE1        573     72  grito de esforco do Adam (tabela 0x106D6)
+                              tocado em 106D4
+D1  -             514     72  nenhuma chamada encontrada; tambem fica fora do SOUND TEST
+D2  VOICE3        349     72  grito de esforco da Blaze (tabela 0x106D6)
+                              tocado em 106D4
+D3  VOICE4        377     74  Onihime/Yasha ao arremessar
+                              tocado em 15DC4 15E68
+D4  VOICE5        523     78  grito de dor ou morte da Blaze (tabela 0x106E6)
+                              tocado em 106E4
+D5  VOICE6        552     74  grito das inimigas; Nora pedindo clemencia
+                              tocado em 0F092 166FC 09986 166DC
+D6  VOICE7        326     78  grito de dor ou morte do Axel (tabela 0x106E6)
+                              tocado em 106E4
+D7  VOICE8        274     78  grito de dor ou morte do Adam (tabela 0x106E6)
+                              tocado em 106E4
+D8  VOICE9        375     74  grito de morte dos inimigos 1
+                              tocado em 09990
+D9  VOICE10       312     74  grito de morte dos inimigos 2
+                              tocado em 0999C
+DA  -             434     76  grito de morte dos chefes
+                              tocado em 139DC 14B28 150B0 166D4
+DB  VOICE2        470     72  grito de esforco do Axel (tabela 0x106D6)
+                              tocado em 106D4

@@ -1,0 +1,17 @@
+SFX A8  ROM 73E24  canal FM3  instrumentos em 73E56
+  73E2A  f0 00                    instrumento 0
+  73E2C  fa 6e 00                 YM2612 reg $6E = $00
+  73E2F  fa 8e 0f                 YM2612 reg $8E = $0F
+  73E32  f4 00 01 01 d8 ff fa     vibrato espera=1 periodo=1 passo=-40 profundidade=250
+  73E39  f1 0f                    volume 15
+  73E3B  f5 09 00                 inicio de repeticao, 2x
+  73E3E  01 5b                    nota SI oitava 5 por 1 quadros
+  73E40  fd                       liga com a proxima nota
+  73E41  fb 01                    volume +1
+  73E43  f6 02 02 08 00           repete a partir de 73E3E
+  73E48  f5 09 00                 inicio de repeticao, 7x
+  73E4B  01 5b                    nota SI oitava 5 por 1 quadros
+  73E4D  fd                       liga com a proxima nota
+  73E4E  fb fe                    volume -2
+  73E50  f6 07 07 08 00           repete a partir de 73E4B
+  73E55  00                       fim do som

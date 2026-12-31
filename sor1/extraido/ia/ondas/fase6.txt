@@ -1,0 +1,138 @@
+FASE 6 - ondas de inimigos e objetos
+ROM 0x1BA8C (Nemesis) -> $FF6800, 736 bytes. Interpretador: 0x436 (tabela de estados 0x44C).
+Chefe: Bongo e Souther
+X e a posicao absoluta no plano A; Y e a profundidade no chao (na tela y = Y/2 + altura do chao).
+dif = dificuldade minima para aparecer (0..3); 2J = so aparece com 2 jogadores.
+
+== Cena 1
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X=  936  21 Galsia (21)            Y= 88 cor=2 $40=80 $41=FA dif=0
+   lista 1  X=  968  21 Galsia (21)            Y=104 cor=2 $40=80 $41=1E dif=0 2J
+   lista 2  X= 1256  24 Signal                 Y= 49 cor=1 $40=00 $41=6A dif=1
+   lista 2  X= 1272  22 Galsia (22)            Y= 96 cor=2 $40=00 $41=3D dif=0
+   lista 2  X= 1160  41 Caixote                Y= 48 cor=0 $40=00 $41=0B dif=0
+   lista 3  X= 1408  22 Galsia (22)            Y=104 cor=2 $40=00 $41=48 dif=0
+   lista 3  X= 1352  41 Caixote                Y= 64 cor=0 $40=00 $41=0A dif=0
+   lista 3  X= 1464  22 Galsia (22)            Y= 98 cor=2 $40=00 $41=1E dif=2 2J
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   48 pela esquerda 21 Galsia (21)            Y= 80 cor=2 $40=80 $41=2E dif=0
+   espera   80 pela direita  24 Signal                 Y= 88 cor=1 $40=00 $41=3E dif=0
+   espera   48 pela direita  22 Galsia (22)            Y= 48 cor=2 $40=00 $41=2E dif=0 2J
+  Reserva (entram um a um conforme abre vaga):
+   pela esquerda 22 Galsia (22)            Y=104 cor=0 $40=80 $41=4C dif=0
+   pela direita  26 Nora                   Y= 48 cor=1 $40=10 $41=FC dif=0
+   pela esquerda 21 Galsia (21)            Y= 90 cor=1 $40=80 $41=3C dif=2
+   pela direita  20 Galsia (20)            Y=104 cor=2 $40=00 $41=2B dif=0
+
+== Cena 2
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 1544  21 Galsia (21)            Y=104 cor=2 $40=80 $41=FB dif=0
+   lista 1  X= 1744  20 Galsia (20)            Y= 80 cor=2 $40=01 $41=5C dif=0
+   lista 1  X= 1584  24 Signal                 Y= 89 cor=1 $40=81 $41=3B dif=1
+   lista 1  X= 1688  22 Galsia (22)            Y= 96 cor=2 $40=00 $41=2E dif=0 2J
+   lista 2  X= 1928  24 Signal                 Y= 48 cor=1 $40=00 $41=48 dif=0
+   lista 2  X= 2024  22 Galsia (22)            Y=104 cor=2 $40=00 $41=5B dif=0
+   lista 2  X= 1928  22 Galsia (22)            Y= 82 cor=2 $40=80 $41=6E dif=2
+   lista 2  X= 1912  41 Caixote                Y= 80 cor=0 $40=00 $41=02 dif=0
+   lista 2  X= 1832  42 Prensa hidraulica      Y=112 cor=0 $40=00 $41=00 dif=0
+   lista 3  X= 2248  24 Signal                 Y= 88 cor=1 $40=01 $41=F2 dif=0
+   lista 3  X= 2184  41 Caixote                Y= 32 cor=0 $40=00 $41=02 dif=0 2J
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   48 pela esquerda 24 Signal                 Y=104 cor=1 $40=01 $41=49 dif=0
+   espera   80 pela direita  22 Galsia (22)            Y= 80 cor=2 $40=00 $41=49 dif=0
+  Reserva (entram um a um conforme abre vaga):
+   pela esquerda 57 Bongo                  Y= 16 cor=18 $40=00 $41=02 dif=0
+   pela direita  57 Bongo                  Y= 16 cor=18 $40=01 $41=03 dif=0 2J
+
+== Cena 3
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 2456  25 Haku-Oh                Y=106 cor=1 $40=80 $41=5A dif=2
+   lista 1  X= 2328  21 Galsia (21)            Y=104 cor=2 $40=80 $41=2D dif=0
+   lista 1  X= 2360  41 Caixote                Y= 80 cor=0 $40=00 $41=01 dif=0
+   lista 1  X= 2392  41 Caixote                Y=104 cor=0 $40=00 $41=01 dif=0 2J
+   lista 2  X= 2744  25 Haku-Oh                Y= 49 cor=1 $40=00 $41=3C dif=1
+   lista 2  X= 2808  20 Galsia (20)            Y= 88 cor=2 $40=01 $41=2C dif=0
+   lista 2  X= 2632  42 Prensa hidraulica      Y=112 cor=0 $40=01 $41=00 dif=0
+   lista 2  X= 2760  22 Galsia (22)            Y=104 cor=2 $40=00 $41=01 dif=0 2J
+   lista 3  X= 2888  23 Galsia (23)            Y= 80 cor=2 $40=00 $41=58 dif=0
+   lista 3  X= 2960  23 Galsia (23)            Y=104 cor=2 $40=00 $41=01 dif=0 2J
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   16 pela esquerda 21 Galsia (21)            Y= 80 cor=2 $40=00 $41=FB dif=0
+   espera   80 pela direita  22 Galsia (22)            Y= 80 cor=2 $40=00 $41=3B dif=0
+   espera   48 pela esquerda 22 Galsia (22)            Y=104 cor=2 $40=00 $41=3B dif=0 2J
+  Reserva (entram um a um conforme abre vaga):
+   pela esquerda 24 Signal                 Y=104 cor=0 $40=00 $41=4E dif=0
+   pela esquerda 25 Haku-Oh                Y= 50 cor=0 $40=00 $41=3C dif=2
+   pela direita  25 Haku-Oh                Y= 64 cor=0 $40=00 $41=39 dif=0
+
+== Cena 4
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 3184  26 Nora                   Y= 64 cor=1 $40=00 $41=4A dif=0
+   lista 1  X= 3256  26 Nora                   Y=104 cor=1 $40=00 $41=F8 dif=0
+   lista 2  X= 3360  24 Signal                 Y=105 cor=1 $40=00 $41=5B dif=1
+   lista 2  X= 3456  24 Signal                 Y= 90 cor=1 $40=01 $41=2E dif=2
+   lista 2  X= 3576  26 Nora                   Y=104 cor=1 $40=00 $41=3C dif=0
+   lista 2  X= 3392  41 Caixote                Y= 32 cor=0 $40=00 $41=09 dif=0
+   lista 2  X= 3536  24 Signal                 Y= 88 cor=1 $40=01 $41=3B dif=0 2J
+   lista 3  X= 3784  26 Nora                   Y= 88 cor=1 $40=00 $41=6A dif=0
+   lista 3  X= 3616  41 Caixote                Y=104 cor=0 $40=00 $41=00 dif=0
+   lista 3  X= 3688  42 Prensa hidraulica      Y=112 cor=0 $40=02 $41=00 dif=0
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   48 pela direita  23 Galsia (23)            Y=104 cor=2 $40=00 $41=5B dif=0
+   espera  128 pela direita  22 Galsia (22)            Y= 64 cor=2 $40=00 $41=1E dif=0
+  Reserva (entram um a um conforme abre vaga):
+   pela direita  21 Galsia (21)            Y= 72 cor=1 $40=00 $41=4A dif=0
+   pela direita  26 Nora                   Y= 88 cor=0 $40=00 $41=7C dif=0
+
+== Cena 5
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 4080  25 Haku-Oh                Y= 80 cor=1 $40=12 $41=FC dif=0
+   lista 1  X= 4024  27 Jack                   Y= 97 cor=1 $40=00 $41=3B dif=1 2J
+   lista 1  X= 4032  41 Caixote                Y= 32 cor=0 $40=00 $41=04 dif=0
+   lista 2  X= 4104  41 Caixote                Y= 32 cor=0 $40=00 $41=03 dif=0
+   lista 2  X= 4160  41 Caixote                Y=104 cor=0 $40=00 $41=08 dif=0
+   lista 2  X= 4224  27 Jack                   Y= 66 cor=1 $40=80 $41=59 dif=2
+   lista 3  X= 4480  27 Jack                   Y=105 cor=1 $40=01 $41=4A dif=1
+   lista 3  X= 4520  42 Prensa hidraulica      Y=112 cor=0 $40=03 $41=00 dif=0
+   lista 3  X= 4368  26 Nora                   Y= 98 cor=1 $40=00 $41=3B dif=2 2J
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   16 pela esquerda 26 Nora                   Y= 80 cor=1 $40=00 $41=3E dif=0
+   espera   96 pela direita  26 Nora                   Y= 72 cor=1 $40=00 $41=2E dif=0
+   espera   48 pela esquerda 25 Haku-Oh                Y= 32 cor=1 $40=00 $41=3B dif=0 2J
+  Reserva (entram um a um conforme abre vaga):
+   pela esquerda 20 Galsia (20)            Y=104 cor=2 $40=01 $41=78 dif=0
+   pela esquerda 24 Signal                 Y= 34 cor=0 $40=00 $41=1D dif=2
+   pela direita  22 Galsia (22)            Y= 32 cor=1 $40=00 $41=3C dif=0
+
+== Cena 6
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 4664  24 Signal                 Y=104 cor=1 $40=00 $41=F8 dif=0
+   lista 1  X= 4720  25 Haku-Oh                Y=106 cor=1 $40=00 $41=FC dif=2
+   lista 1  X= 4856  24 Signal                 Y= 89 cor=1 $40=00 $41=3D dif=1
+   lista 1  X= 4776  42 Prensa hidraulica      Y=112 cor=0 $40=04 $41=00 dif=0
+   lista 2  X= 5000  41 Caixote                Y= 48 cor=0 $40=00 $41=03 dif=0 2J
+   lista 2  X= 4872  25 Haku-Oh                Y=104 cor=1 $40=81 $41=6B dif=0
+   lista 2  X= 4904  42 Prensa hidraulica      Y=112 cor=0 $40=05 $41=00 dif=0
+   lista 3  X= 5256  41 Caixote                Y= 80 cor=0 $40=00 $41=01 dif=0
+   lista 3  X= 5200  24 Signal                 Y=104 cor=1 $40=01 $41=2A dif=0
+   lista 3  X= 5296  25 Haku-Oh                Y= 42 cor=1 $40=00 $41=3B dif=2 2J
+   lista 3  X= 5136  41 Caixote                Y= 32 cor=0 $40=00 $41=01 dif=0 2J
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   32 pela esquerda 27 Jack                   Y= 98 cor=1 $40=00 $41=FD dif=2
+   espera  128 pela direita  24 Signal                 Y= 72 cor=1 $40=00 $41=5D dif=0
+   espera   48 pela esquerda 24 Signal                 Y=104 cor=1 $40=00 $41=5D dif=0 2J
+  Reserva (entram um a um conforme abre vaga):
+   pela esquerda 21 Galsia (21)            Y= 48 cor=2 $40=00 $41=5D dif=0
+   pela direita  22 Galsia (22)            Y= 88 cor=0 $40=00 $41=5B dif=0
+   pela esquerda 24 Signal                 Y=105 cor=0 $40=01 $41=2C dif=1
+   pela direita  26 Nora                   Y=106 cor=0 $40=10 $41=49 dif=2
+
+== Cena 7 (cena do chefe)
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   16 pela direita  55 Souther                Y= 16 cor=16 $40=00 $41=08 dif=0
+   espera   16 pela esquerda 55 Souther                Y= 16 cor=16 $40=01 $41=09 dif=0
+   espera   96 pela direita  20 Galsia (20)            Y= 48 cor=0 $40=00 $41=4D dif=0 2J
+  Reserva (entram um a um conforme abre vaga):
+   pela esquerda 21 Galsia (21)            Y= 96 cor=0 $40=00 $41=48 dif=0 2J
+   pela direita  22 Galsia (22)            Y= 32 cor=0 $40=00 $41=6E dif=0 2J
+   pela direita  20 Galsia (20)            Y= 65 cor=1 $40=00 $41=5C dif=1 2J

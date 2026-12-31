@@ -1,0 +1,12 @@
+SFX AE  ROM 74032  canal FM4  instrumentos em 7405A
+  74038  f0 00                    instrumento 0
+  7403A  f2 32 00 00              desafinacao 50
+  7403E  f1 13                    volume 19
+  74040  f4 00 01 01 f4 ff 50     vibrato espera=1 periodo=1 passo=-12 profundidade=80
+  74047  f3 01                    corta nota faltando 1 quadros
+  74049  f5 0c 00                 inicio de repeticao, 3x
+  7404C  06 70                    nota DO oitava 7 por 6 quadros
+  7404E  fb ff                    volume -1
+  74050  f2 fe ff 2b              desafinacao -2 (soma)
+  74054  f6 03 03 0b 00           repete a partir de 7404C
+  74059  00                       fim do som

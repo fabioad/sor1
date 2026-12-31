@@ -1,0 +1,131 @@
+{
+ "id": "AE",
+ "rom": "74032",
+ "canal": "FM4",
+ "transposicao": 5,
+ "trilha": "74038",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "7405A",
+   "DT_MUL_30": [
+    122,
+    49,
+    10,
+    49
+   ],
+   "TL_40": [
+    40,
+    20,
+    55,
+    0
+   ],
+   "RS_AR_50": [
+    20,
+    21,
+    20,
+    17
+   ],
+   "AM_DR_60": [
+    128,
+    128,
+    128,
+    128
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "SL_RR_80": [
+    15,
+    15,
+    15,
+    15
+   ],
+   "FB_ALG_B0": 0
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "74038",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "7403A",
+   "bytes": "f2 32 00 00",
+   "cmd": "F2",
+   "texto": "desafinacao 50"
+  },
+  {
+   "rom": "7403E",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "74040",
+   "bytes": "f4 00 01 01 f4 ff 50",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-12 profundidade=80"
+  },
+  {
+   "rom": "74047",
+   "bytes": "f3 01",
+   "cmd": "F3",
+   "texto": "corta nota faltando 1 quadros"
+  },
+  {
+   "rom": "74049",
+   "bytes": "f5 0c 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 3x"
+  },
+  {
+   "rom": "7404C",
+   "bytes": "06 70",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "DO",
+   "oitava": 7,
+   "texto": "nota DO oitava 7 por 6 quadros"
+  },
+  {
+   "rom": "7404E",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "74050",
+   "bytes": "f2 fe ff 2b",
+   "cmd": "F2",
+   "texto": "desafinacao -2 (soma)"
+  },
+  {
+   "rom": "74054",
+   "bytes": "f6 03 03 0b 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 7404C"
+  },
+  {
+   "rom": "74059",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "05AB2"
+ ],
+ "medido": {
+  "ms": 370,
+  "pico": 4511,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "viatura do especial freia"
+}

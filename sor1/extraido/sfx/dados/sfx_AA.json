@@ -1,0 +1,134 @@
+{
+ "id": "AA",
+ "rom": "73EAE",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "73EB4",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "73ED4",
+   "DT_MUL_30": [
+    114,
+    50,
+    114,
+    50
+   ],
+   "TL_40": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "RS_AR_50": [
+    31,
+    31,
+    17,
+    17
+   ],
+   "AM_DR_60": [
+    128,
+    128,
+    128,
+    128
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "SL_RR_80": [
+    7,
+    7,
+    23,
+    23
+   ],
+   "FB_ALG_B0": 7
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "73EB4",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "73EB6",
+   "bytes": "f1 0c",
+   "cmd": "F1",
+   "texto": "volume 12"
+  },
+  {
+   "rom": "73EB8",
+   "bytes": "f7 00 00 28 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [0, 0, 40, 0]"
+  },
+  {
+   "rom": "73EBD",
+   "bytes": "f4 00 0a 01 fb ff fa",
+   "cmd": "F4",
+   "texto": "vibrato espera=10 periodo=1 passo=-5 profundidade=250"
+  },
+  {
+   "rom": "73EC4",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 5x"
+  },
+  {
+   "rom": "73EC7",
+   "bytes": "18 6b",
+   "cmd": "nota",
+   "quadros": 24,
+   "nota": "SI",
+   "oitava": 6,
+   "texto": "nota SI oitava 6 por 24 quadros"
+  },
+  {
+   "rom": "73EC9",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73ECA",
+   "bytes": "fb 01",
+   "cmd": "FB",
+   "texto": "volume +1"
+  },
+  {
+   "rom": "73ECC",
+   "bytes": "f6 05 05 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 73EC7"
+  },
+  {
+   "rom": "73ED1",
+   "bytes": "30 60",
+   "cmd": "nota",
+   "quadros": 48,
+   "nota": "DO",
+   "oitava": 6,
+   "texto": "nota DO oitava 6 por 48 quadros"
+  },
+  {
+   "rom": "73ED3",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "065BA"
+ ],
+ "medido": {
+  "ms": 2884,
+  "pico": 8327,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "ataque especial: objeto 0E entra em cena"
+}

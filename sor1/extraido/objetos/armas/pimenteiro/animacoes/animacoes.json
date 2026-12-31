@@ -1,0 +1,177 @@
+{
+ "nome": "Pimenteiro e nuvem",
+ "mapping_rom": "0x6fd42",
+ "nota": "IDs de objeto 0C 1E; visto em ['fase 5', 'fase 8']; tile word 0000",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x0",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6fd76",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 247,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -2,
+       "y": -4,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x55f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "indice": 1,
+   "d0": "0x2",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6fd76",
+     "espelhado": true,
+     "duracao": 0,
+     "caixa_ataque": 247,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -6,
+       "y": -4,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0xd5f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "indice": 2,
+   "d0": "0x4",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6fd80",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": 0,
+       "y": 0,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x55e"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "indice": 3,
+   "d0": "0x6",
+   "codigo_duracao": 2,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6fd8a",
+     "espelhado": false,
+     "duracao": 2,
+     "caixa_ataque": 232,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -4,
+       "y": -4,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x560"
+      }
+     ]
+    },
+    {
+     "quadro": "6fd94",
+     "espelhado": false,
+     "duracao": 2,
+     "caixa_ataque": 232,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -8,
+       "y": -8,
+       "larg": 2,
+       "alt": 2,
+       "tile": "0x573"
+      }
+     ]
+    },
+    {
+     "quadro": "6fd9e",
+     "espelhado": false,
+     "duracao": 2,
+     "caixa_ataque": 232,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -12,
+       "y": -12,
+       "larg": 3,
+       "alt": 3,
+       "tile": "0x56a"
+      }
+     ]
+    },
+    {
+     "quadro": "6fda8",
+     "espelhado": false,
+     "duracao": 2,
+     "caixa_ataque": 232,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -12,
+       "y": -12,
+       "larg": 3,
+       "alt": 3,
+       "tile": "0x561"
+      }
+     ]
+    },
+    {
+     "quadro": "6fda8",
+     "espelhado": false,
+     "duracao": 2,
+     "caixa_ataque": 232,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -12,
+       "y": -12,
+       "larg": 3,
+       "alt": 3,
+       "tile": "0x561"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x6fdb2"
+}

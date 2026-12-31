@@ -1,0 +1,85 @@
+Galsia com faca (objeto $20) - maquina de estados
+Rotina do objeto: 0x0D606   Tabela de estados: 0x0D60E
+O byte $30 do objeto e o estado; $31 guarda as marcas do estado (bit 0 = ja inicializado).
+"Quadros vistos" e "vai para" foram medidos no emulador; "codigo" sao as trocas escritas na rotina.
+
+00  INICIO  (0x0937A)
+    Espera aparecer na tela (0xA59C). Le vida, dano e pontos nas tabelas pela cor ($49), ajusta pela dificuldade, define o mapping e escolhe o primeiro estado.
+    quadros vistos: 5839; animacoes: 00
+    vai para: 01 (15x)
+
+01  ESCOLHE ACAO  (0x0D6AC)
+    Escolhe o alvo mais proximo (0x96EC) e o proximo estado por $40 & 15.
+    quadros vistos: 600; animacoes: 1C 1E 28 2C 38
+    vai para: 0D (251x), 0C (49x)
+
+02  ATINGIDO  (0x09B36)
+    Levou golpe: toca B2, tira a vida (dano em $34 do atacante) e recua 2 pixels. Fica 24 quadros parado e volta ao estado 01; se a vida acaba ou o golpe derruba, vai para 03. $4A escolhe a variante (soco, golpe que levanta, queda no ar).
+    quadros vistos: 298; animacoes: 08 0A 1E 38 2C
+    vai para: 03 (9x), 01 (5x)
+
+03  DERRUBADO, LARGA A ARMA  (0x0D948)
+    Se estava armado solta a arma no chao, vira o tipo sem arma (ID 22, comportamento 0) e segue pela queda comum (0x991A).
+    quadros vistos: 28; animacoes: 0A 1C 04 08 12
+    vai para: 0B (13x)
+    codigo: 0B 03
+
+04  ATORDOADO / CONGELADO  (0x0A43E)
+    160 quadros atordoado pelo pimenteiro (animacao 0C). A mesma rotina segura o inimigo durante o ataque especial do carro ($FA1A) e quando nao ha jogador vivo.
+    codigo: 01
+
+05  NAS MAOS DO JOGADOR  (0x0A04A)
+    Agarrado: posicao e animacao comandadas pelo jogador por $7D (joelhadas, suplex, arremesso, salto por cima). Sai para 03 (derrubado) ou 01 (solto).
+    quadros vistos: 128; animacoes: 12 04 10 38 1E
+    vai para: 03 (3x), 01 (2x)
+
+06  MORTO, LARGA A ARMA  (0x0D62A)
+    Avisa a arma ($51=2) e segue pela morte comum (0x9D16).
+    quadros vistos: 962; animacoes: 06 04
+    vai para: 00 (1x)
+
+07  AFASTA E REPOSICIONA  (0x0DBCC)
+    Recuo: anda para longe do alvo e para cima ou para baixo ate Y 0x18 ou 0x58; depois passeia por tempo e velocidade sorteados (tabelas 0x1033A e 0xDD68) ate ficar longe. Se e chamado varias vezes seguidas ($6E) o passo vertical acelera.
+    quadros vistos: 20268; animacoes: 1C 1E 3A 38
+    vai para: 01 (162x), 02 (5x), 05 (3x)
+    codigo: 01 07 06 0C 0D
+    velocidades: Z 16
+
+08  MEDE E DECIDE (FACA)  (0x0D7BE)
+    Para 24 quadros. Se esta alinhado em profundidade: perto (< 0x60) da facada (09), longe arremessa (0A); desalinhado recua (07).
+    quadros vistos: 12630; animacoes: 1C 1E 3A 38
+    vai para: 07 (140x), 0A (61x), 09 (42x), 01 (20x), 03 (1x)
+    codigo: 0A 09 07 01
+
+09  FACADA  (0x0D856)
+    Anda ate o alcance, toca A5 e da a estocada; repete enquanto o alvo esta perto.
+    quadros vistos: 1608; animacoes: 1C 2C 1E 2E
+    vai para: 01 (35x), 02 (4x), 07 (3x)
+    codigo: 01 07
+    sons: A5
+
+0A  ARREMESSA A FACA  (0x0D8EC)
+    No quadro 1 solta a faca com o som A8 e volta a escolher.
+    quadros vistos: 1342; animacoes: 28 1C 2A 1E
+    vai para: 01 (61x)
+    codigo: 01
+    sons: A8
+
+0B  DERRUBADO  (0x0991A)
+    Voa para tras (X 7, Z -9; X 10 quando morre), quica no chao com o som A3, espera um tempo sorteado e levanta. Com a vida negativa toca o grito de morte (D5 mulher; D8 ou D9 homem) e vai para o estado de morte.
+    quadros vistos: 575; animacoes: 06 04 10
+    vai para: 06 (13x)
+    sons: B2 D9
+    velocidades: X 7, Z -9, X 10
+
+0C  AVANCA COM A ARMA (CORRIDA)  (0x0D6C0)
+    Corre no alvo a 5 px/quadro com a faca a frente, dano por contato; passa por ele e freia.
+    quadros vistos: 1822; animacoes: 38 3A 00 10 08
+    vai para: 07 (24x), 08 (20x), 02 (3x), 05 (2x)
+    codigo: 08
+
+0D  APROXIMA ARMADO  (0x0D76A)
+    Cria a faca se ainda nao tem e anda ate o ponto ao lado do alvo a 2,25 px/quadro.
+    quadros vistos: 5422; animacoes: 1C 1E 28 2C 00
+    vai para: 08 (244x), 07 (4x), 02 (2x), 03 (1x)
+    codigo: 08

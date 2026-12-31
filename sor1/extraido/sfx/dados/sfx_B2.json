@@ -1,0 +1,180 @@
+{
+ "id": "B2",
+ "rom": "7412C",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "74132",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "73CCE",
+   "DT_MUL_30": [
+    108,
+    96,
+    105,
+    97
+   ],
+   "TL_40": [
+    33,
+    7,
+    34,
+    0
+   ],
+   "RS_AR_50": [
+    223,
+    31,
+    31,
+    223
+   ],
+   "AM_DR_60": [
+    132,
+    132,
+    133,
+    129
+   ],
+   "SR_70": [
+    4,
+    4,
+    4,
+    2
+   ],
+   "SL_RR_80": [
+    247,
+    23,
+    7,
+    172
+   ],
+   "FB_ALG_B0": 59
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "74132",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "74134",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "74136",
+   "bytes": "f7 64 f3 00 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [100, 243, 0, 0]"
+  },
+  {
+   "rom": "7413B",
+   "bytes": "f1 12",
+   "cmd": "F1",
+   "texto": "volume 18"
+  },
+  {
+   "rom": "7413D",
+   "bytes": "f4 00 01 01 9c ff c8",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-100 profundidade=200"
+  },
+  {
+   "rom": "74144",
+   "bytes": "02 27",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "SOL",
+   "oitava": 2,
+   "texto": "nota SOL oitava 2 por 2 quadros"
+  },
+  {
+   "rom": "74146",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74147",
+   "bytes": "02 00",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "DO",
+   "oitava": 0,
+   "texto": "nota DO oitava 0 por 2 quadros"
+  },
+  {
+   "rom": "74149",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "7414A",
+   "bytes": "02 1b",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "SI",
+   "oitava": 1,
+   "texto": "nota SI oitava 1 por 2 quadros"
+  },
+  {
+   "rom": "7414C",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "7414D",
+   "bytes": "fb fd",
+   "cmd": "FB",
+   "texto": "volume -3"
+  },
+  {
+   "rom": "7414F",
+   "bytes": "04 2b",
+   "cmd": "nota",
+   "quadros": 4,
+   "nota": "SI",
+   "oitava": 2,
+   "texto": "nota SI oitava 2 por 4 quadros"
+  },
+  {
+   "rom": "74151",
+   "bytes": "fb fe",
+   "cmd": "FB",
+   "texto": "volume -2"
+  },
+  {
+   "rom": "74153",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "0992A",
+  "09AE6",
+  "09BC8",
+  "0A170",
+  "0A1EA",
+  "0EA94",
+  "135EC",
+  "136AC",
+  "13832",
+  "13F12",
+  "13F72",
+  "14954",
+  "14A14",
+  "15568",
+  "155C6",
+  "17C0A",
+  "17C64"
+ ],
+ "medido": {
+  "ms": 238,
+  "pico": 4787,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "golpe acerta um inimigo"
+}

@@ -1,0 +1,40 @@
+Machados e tochas de Jack (projetil/malabarismo) (objeto $28) - maquina de estados
+Rotina do objeto: 0x0FC14   Tabela de estados: 0x103A2
+O byte $30 do objeto e o estado; $31 guarda as marcas do estado (bit 0 = ja inicializado).
+"Quadros vistos" e "vai para" foram medidos no emulador; "codigo" sao as trocas escritas na rotina.
+
+00  NASCE NA MAO  (0x0FC66)
+    Escolhe machado ou tocha pelo bit 4 de $40 do dono e comeca o arco.
+    quadros vistos: 154; animacoes: 00
+    vai para: 04 (77x)
+    codigo: 04 01 02 03
+    velocidades: Z -9, X -1, X 4
+
+01  NO MALABARISMO, SUBINDO  (0x0FCB6)
+    Segue a mao do dono; acerta quem encosta.
+    quadros vistos: 12826; animacoes: 18
+    vai para: 02 (48x), 04 (48x), 03 (2x)
+    codigo: 01 02 04 03
+    velocidades: Z -9, X -1, X 4
+
+02  NO MALABARISMO, ALTO  (0x0FE46)
+    Arco com Z -22.
+    quadros vistos: 4608; animacoes: 18
+    vai para: 04 (48x)
+    codigo: 04 03
+    velocidades: Z -22
+
+03  CAINDO  (0x0FED6)
+    Cai e some no chao.
+    quadros vistos: 828; animacoes: 18 1A
+
+04  ARREMESSADO  (0x0FEE4)
+    Voa a 10 px/quadro; pode ser rebatido por golpe do jogador e cair.
+    quadros vistos: 14579; animacoes: 1A 18
+    vai para: 03 (28x)
+    codigo: 03
+    velocidades: Z -5
+
+05  GERADOR  (0x0FC1C)
+    Objeto invisivel que cria os projeteis do malabarismo a cada 8 quadros.
+    quadros vistos: 800; animacoes: 00

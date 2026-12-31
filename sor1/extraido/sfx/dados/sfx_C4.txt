@@ -1,0 +1,8 @@
+SFX C4  ROM 7452A  canal FM3  instrumentos em 74544
+  74530  f0 00                    instrumento 0
+  74532  f1 13                    volume 19
+  74534  f7 64 fa 64 00           FM3 modo especial, desafinacao por operador [100, 250, 100, 0]
+  74539  f4 00 01 01 b0 ff fa     vibrato espera=1 periodo=1 passo=-80 profundidade=250
+  74540  0c 19                    nota LA oitava 1 por 12 quadros
+  74542  92                       pausa por 18 quadros
+  74543  00                       fim do som

@@ -1,0 +1,124 @@
+{
+ "fase": 7,
+ "cabecalho_rom": "0x5f718",
+ "tiles": [
+  {
+   "rom": "0x69c20",
+   "fim": "0x6a04c",
+   "compressao": "Kosinski",
+   "vram": "0x0",
+   "bytes": 2496
+  },
+  {
+   "rom": "0x6a050",
+   "fim": "0x6a737",
+   "compressao": "Kosinski",
+   "vram": "0x9c0",
+   "bytes": 4896
+  }
+ ],
+ "planos": {
+  "A": {
+   "largura_blocos": 80,
+   "altura": 96,
+   "modo": 2,
+   "x0": 768,
+   "y0": 0,
+   "estado": 3,
+   "chunks_rom": "0x6abfc",
+   "n_chunks": 19,
+   "faixas": [
+    {
+     "altura": 96,
+     "chunks": [
+      0,
+      0,
+      1,
+      2,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "B": {
+   "largura_blocos": 80,
+   "altura": 96,
+   "modo": 2,
+   "x0": 768,
+   "y0": 1280,
+   "estado": 3,
+   "chunks_rom": "0x6abfc",
+   "n_chunks": 19,
+   "faixas": [
+    {
+     "altura": 96,
+     "chunks": [
+      0,
+      0,
+      0,
+      17,
+      18,
+      0,
+      0,
+      0,
+      15,
+      16,
+      0,
+      0,
+      0,
+      13,
+      14,
+      0,
+      0,
+      0,
+      11,
+      12,
+      0,
+      0,
+      0,
+      9,
+      10,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ]
+  }
+ },
+ "blocos_A": "0x6a740",
+ "blocos_B": "0x6a83e",
+ "colisao": "0x5ff8a",
+ "paleta": "0x69bf2",
+ "tiles_vram": [
+  0,
+  231
+ ]
+}

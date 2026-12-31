@@ -1,0 +1,16 @@
+SFX A5  ROM 73D98  canal FM3  instrumentos em 73CCE
+  73D9E  f0 00                    instrumento 0
+  73DA0  f1 13                    volume 19
+  73DA2  f7 64 f3 00 00           FM3 modo especial, desafinacao por operador [100, 243, 0, 0]
+  73DA7  f1 12                    volume 18
+  73DA9  f4 00 01 01 9c ff c8     vibrato espera=1 periodo=1 passo=-100 profundidade=200
+  73DB0  02 57                    nota SOL oitava 5 por 2 quadros
+  73DB2  fd                       liga com a proxima nota
+  73DB3  02 2d                    nota ?13 oitava 2 por 2 quadros
+  73DB5  fd                       liga com a proxima nota
+  73DB6  02 47                    nota SOL oitava 4 por 2 quadros
+  73DB8  fd                       liga com a proxima nota
+  73DB9  fb fd                    volume -3
+  73DBB  04 03                    nota RE# oitava 0 por 4 quadros
+  73DBD  fb fe                    volume -2
+  73DBF  00                       fim do som

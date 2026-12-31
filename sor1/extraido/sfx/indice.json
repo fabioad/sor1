@@ -1,0 +1,749 @@
+[
+ {
+  "id": "A0",
+  "sound_test": "SE 1",
+  "ms": 370,
+  "prioridade": 63,
+  "uso": "pulo e golpe no ar (jogadores, Haku-Oh, Onihime/Yasha)",
+  "tocado_em": [
+   "0x0267E",
+   "0x02FD6",
+   "0x02FEE",
+   "0x0301A",
+   "0x0EBC2",
+   "0x0EDE2",
+   "0x0EE94",
+   "0x15AEA",
+   "0x15CD4",
+   "0x15D88"
+  ],
+  "wav": "wav/sfx_A0.wav"
+ },
+ {
+  "id": "A1",
+  "sound_test": "SE 2",
+  "ms": 134,
+  "prioridade": 63,
+  "uso": "pouso no chao; tambem cada letra das fichas da introducao e do dialogo do Mr. X",
+  "tocado_em": [
+   "0x01BAE",
+   "0x02784",
+   "0x03EE8",
+   "0x0CACA",
+   "0x0CE10",
+   "0x0CECC",
+   "0x0EA46",
+   "0x0EC32",
+   "0x0EE44",
+   "0x0EEF8",
+   "0x11D80",
+   "0x11DE0",
+   "0x15B0C",
+   "0x15DF4"
+  ],
+  "wav": "wav/sfx_A1.wav"
+ },
+ {
+  "id": "A2",
+  "sound_test": "SE 3",
+  "ms": 498,
+  "prioridade": 79,
+  "uso": "jogador atingido",
+  "tocado_em": [
+   "0x0255A",
+   "0x03478",
+   "0x03496"
+  ],
+  "wav": "wav/sfx_A2.wav"
+ },
+ {
+  "id": "A3",
+  "sound_test": "SE 4",
+  "ms": 717,
+  "prioridade": 63,
+  "uso": "corpo bate no chao",
+  "tocado_em": [
+   "0x03F04",
+   "0x03F5A",
+   "0x04D5A",
+   "0x09A82",
+   "0x09AB8",
+   "0x0A328",
+   "0x129A4",
+   "0x134BE",
+   "0x13920",
+   "0x13966",
+   "0x15068",
+   "0x151A8",
+   "0x153AA",
+   "0x16414",
+   "0x166B8",
+   "0x1682A",
+   "0x169C4"
+  ],
+  "wav": "wav/sfx_A3.wav"
+ },
+ {
+  "id": "A4",
+  "sound_test": "SE 5",
+  "ms": 349,
+  "prioridade": 79,
+  "uso": "jogador atingido pela Nora",
+  "tocado_em": [
+   "0x034A6"
+  ],
+  "wav": "wav/sfx_A4.wav"
+ },
+ {
+  "id": "A5",
+  "sound_test": "SE 6",
+  "ms": 247,
+  "prioridade": 79,
+  "uso": "facada do Galsia; golpes na introducao",
+  "tocado_em": [
+   "0x0CDE2",
+   "0x0CEA0",
+   "0x0CF50",
+   "0x0D874"
+  ],
+  "wav": "wav/sfx_A5.wav"
+ },
+ {
+  "id": "A6",
+  "sound_test": "SE 7",
+  "ms": 272,
+  "prioridade": 63,
+  "uso": "golpe no vazio dos jogadores; chute do Antonio; pose na selecao",
+  "tocado_em": [
+   "0x01B16",
+   "0x01C02",
+   "0x02244",
+   "0x04472",
+   "0x16F1C"
+  ],
+  "wav": "wav/sfx_A6.wav"
+ },
+ {
+  "id": "A7",
+  "sound_test": "SE 8",
+  "ms": 379,
+  "prioridade": 63,
+  "uso": "golpe com cano ou bastao",
+  "tocado_em": [
+   "0x0311E",
+   "0x0E4BE"
+  ],
+  "wav": "wav/sfx_A7.wav"
+ },
+ {
+  "id": "A8",
+  "sound_test": "SE 9",
+  "ms": 243,
+  "prioridade": 63,
+  "uso": "arremesso de arma",
+  "tocado_em": [
+   "0x02228",
+   "0x0D934"
+  ],
+  "wav": "wav/sfx_A8.wav"
+ },
+ {
+  "id": "A9",
+  "sound_test": "SE 10",
+  "ms": 697,
+  "prioridade": 111,
+  "uso": "viatura do especial: disparo (variante de CD, conforme $FA1C)",
+  "tocado_em": [
+   "0x05B8E"
+  ],
+  "wav": "wav/sfx_A9.wav"
+ },
+ {
+  "id": "AA",
+  "sound_test": "SE 11",
+  "ms": 2884,
+  "prioridade": 111,
+  "uso": "ataque especial: objeto 0E entra em cena",
+  "tocado_em": [
+   "0x065BA"
+  ],
+  "wav": "wav/sfx_AA.wav"
+ },
+ {
+  "id": "AB",
+  "sound_test": "SE 12",
+  "ms": 1514,
+  "prioridade": 111,
+  "uso": "fim da introducao",
+  "tocado_em": [
+   "0x0D55A"
+  ],
+  "wav": "wav/sfx_AB.wav"
+ },
+ {
+  "id": "AC",
+  "sound_test": "SE 13",
+  "ms": 9043,
+  "prioridade": 111,
+  "uso": "ataque especial: fogo (objeto 0D), 9 segundos",
+  "tocado_em": [
+   "0x0642E"
+  ],
+  "wav": "wav/sfx_AC.wav"
+ },
+ {
+  "id": "AD",
+  "sound_test": "SE 14",
+  "ms": 2575,
+  "prioridade": 111,
+  "uso": "ataque especial: segunda fase do objeto 0E",
+  "tocado_em": [
+   "0x06628"
+  ],
+  "wav": "wav/sfx_AD.wav"
+ },
+ {
+  "id": "AE",
+  "sound_test": "SE 15",
+  "ms": 370,
+  "prioridade": 111,
+  "uso": "viatura do especial freia",
+  "tocado_em": [
+   "0x05AB2"
+  ],
+  "wav": "wav/sfx_AE.wav"
+ },
+ {
+  "id": "AF",
+  "sound_test": "SE 16",
+  "ms": 357,
+  "prioridade": 95,
+  "uso": "passo do Axel",
+  "tocado_em": [
+   "0x03608"
+  ],
+  "wav": "wav/sfx_AF.wav"
+ },
+ {
+  "id": "B0",
+  "sound_test": "SE 17",
+  "ms": 513,
+  "prioridade": 95,
+  "uso": "passo do Adam",
+  "tocado_em": [
+   "0x03608"
+  ],
+  "wav": "wav/sfx_B0.wav"
+ },
+ {
+  "id": "B1",
+  "sound_test": "SE 18",
+  "ms": 788,
+  "prioridade": 95,
+  "uso": "passo da Blaze",
+  "tocado_em": [
+   "0x03608"
+  ],
+  "wav": "wav/sfx_B1.wav"
+ },
+ {
+  "id": "B2",
+  "sound_test": "SE 19",
+  "ms": 238,
+  "prioridade": 79,
+  "uso": "golpe acerta um inimigo",
+  "tocado_em": [
+   "0x0992A",
+   "0x09AE6",
+   "0x09BC8",
+   "0x0A170",
+   "0x0A1EA",
+   "0x0EA94",
+   "0x135EC",
+   "0x136AC",
+   "0x13832",
+   "0x13F12",
+   "0x13F72",
+   "0x14954",
+   "0x14A14",
+   "0x15568",
+   "0x155C6",
+   "0x17C0A",
+   "0x17C64"
+  ],
+  "wav": "wav/sfx_B2.wav"
+ },
+ {
+  "id": "B3",
+  "sound_test": "SE 20",
+  "ms": 1181,
+  "prioridade": 47,
+  "uso": "carrinho do Signal",
+  "tocado_em": [
+   "0x0E852"
+  ],
+  "wav": "wav/sfx_B3.wav"
+ },
+ {
+  "id": "B4",
+  "sound_test": "SE 21",
+  "ms": 229,
+  "prioridade": 47,
+  "uso": "garras do Souther",
+  "tocado_em": [
+   "0x16CDE"
+  ],
+  "wav": "wav/sfx_B4.wav"
+ },
+ {
+  "id": "B5",
+  "sound_test": "SE 22",
+  "ms": 1048,
+  "prioridade": 47,
+  "uso": "bumerangue do Antonio; retratos saindo na introducao",
+  "tocado_em": [
+   "0x0CFD2",
+   "0x17316",
+   "0x17480"
+  ],
+  "wav": "wav/sfx_B5.wav"
+ },
+ {
+  "id": "B6",
+  "sound_test": "SE 23",
+  "ms": 3886,
+  "prioridade": 47,
+  "uso": "fogo do Bongo",
+  "tocado_em": [
+   "0x176F2"
+  ],
+  "wav": "wav/sfx_B6.wav"
+ },
+ {
+  "id": "B7",
+  "sound_test": "SE 24",
+  "ms": 582,
+  "prioridade": 95,
+  "uso": "bumerangue rebatido; cancela atingida",
+  "tocado_em": [
+   "0x073FE",
+   "0x172AC"
+  ],
+  "wav": "wav/sfx_B7.wav"
+ },
+ {
+  "id": "B8",
+  "sound_test": "SE 25",
+  "ms": 581,
+  "prioridade": 47,
+  "uso": "metralhadora do Mr. X",
+  "tocado_em": [
+   "0x140EE"
+  ],
+  "wav": "wav/sfx_B8.wav"
+ },
+ {
+  "id": "B9",
+  "sound_test": "SE 26",
+  "ms": 153,
+  "prioridade": 111,
+  "uso": "cursor muda de opcao",
+  "tocado_em": [
+   "0x0153E",
+   "0x01592",
+   "0x019B4",
+   "0x052CC",
+   "0x12146"
+  ],
+  "wav": "wav/sfx_B9.wav"
+ },
+ {
+  "id": "BA",
+  "sound_test": "SE 27",
+  "ms": 637,
+  "prioridade": 111,
+  "uso": "confirma a escolha",
+  "tocado_em": [
+   "0x01118",
+   "0x019DE",
+   "0x12152"
+  ],
+  "wav": "wav/sfx_BA.wav"
+ },
+ {
+  "id": "BB",
+  "sound_test": "SE 28",
+  "ms": 548,
+  "prioridade": 119,
+  "uso": "come carne ou maca",
+  "tocado_em": [
+   "0x06A10"
+  ],
+  "wav": "wav/sfx_BB.wav"
+ },
+ {
+  "id": "BC",
+  "sound_test": "SE 29",
+  "ms": 180,
+  "prioridade": 111,
+  "uso": "contagem dos bonus no ROUND CLEAR",
+  "tocado_em": [
+   "0x1881E"
+  ],
+  "wav": "wav/sfx_BC.wav"
+ },
+ {
+  "id": "BD",
+  "sound_test": null,
+  "ms": 584,
+  "prioridade": 127,
+  "uso": "pausa",
+  "tocado_em": [
+   "0x10D92"
+  ],
+  "wav": "wav/sfx_BD.wav"
+ },
+ {
+  "id": "BE",
+  "sound_test": "SE 30",
+  "ms": 1082,
+  "prioridade": 119,
+  "uso": "vida extra ou especial extra",
+  "tocado_em": [
+   "0x04D9A",
+   "0x06A16"
+  ],
+  "wav": "wav/sfx_BE.wav"
+ },
+ {
+  "id": "BF",
+  "sound_test": "SE 31",
+  "ms": 1022,
+  "prioridade": 127,
+  "uso": "tempo esgotado",
+  "tocado_em": [
+   "0x1097E"
+  ],
+  "wav": "wav/sfx_BF.wav"
+ },
+ {
+  "id": "C0",
+  "sound_test": "SE 32",
+  "ms": 1378,
+  "prioridade": 95,
+  "uso": "garrafa ou vidro quebra (arma 09, cabine telefonica)",
+  "tocado_em": [
+   "0x0616A",
+   "0x06B58"
+  ],
+  "wav": "wav/sfx_C0.wav"
+ },
+ {
+  "id": "C1",
+  "sound_test": "SE 33",
+  "ms": 678,
+  "prioridade": 95,
+  "uso": "objeto do cenario quebra (barril, cavalete, duto)",
+  "tocado_em": [
+   "0x06CFA",
+   "0x074C6",
+   "0x07D36"
+  ],
+  "wav": "wav/sfx_C1.wav"
+ },
+ {
+  "id": "C2",
+  "sound_test": "SE 34",
+  "ms": 483,
+  "prioridade": 95,
+  "uso": "madeira quebra (mesa, caixote) e alcapao",
+  "tocado_em": [
+   "0x0767A",
+   "0x077F8",
+   "0x07980",
+   "0x073EE"
+  ],
+  "wav": "wav/sfx_C2.wav"
+ },
+ {
+  "id": "C3",
+  "sound_test": "SE 35",
+  "ms": 2083,
+  "prioridade": 79,
+  "uso": "ambiente da fase 3 (0x11310)",
+  "tocado_em": [
+   "0x11328"
+  ],
+  "wav": "wav/sfx_C3.wav"
+ },
+ {
+  "id": "C4",
+  "sound_test": "SE 36",
+  "ms": 579,
+  "prioridade": 95,
+  "uso": "pneus",
+  "tocado_em": [
+   "0x0713C",
+   "0x07162"
+  ],
+  "wav": "wav/sfx_C4.wav"
+ },
+ {
+  "id": "C5",
+  "sound_test": "SE 37",
+  "ms": 314,
+  "prioridade": 95,
+  "uso": "cone atingido",
+  "tocado_em": [
+   "0x073E2"
+  ],
+  "wav": "wav/sfx_C5.wav"
+ },
+ {
+  "id": "C6",
+  "sound_test": "SE 38",
+  "ms": 632,
+  "prioridade": 95,
+  "uso": "prensa hidraulica da fase 6",
+  "tocado_em": [
+   "0x07C16"
+  ],
+  "wav": "wav/sfx_C6.wav"
+ },
+ {
+  "id": "C7",
+  "sound_test": "SE 39",
+  "ms": 885,
+  "prioridade": 119,
+  "uso": "pega dinheiro ou item de pontos",
+  "tocado_em": [
+   "0x06A62"
+  ],
+  "wav": "wav/sfx_C7.wav"
+ },
+ {
+  "id": "C8",
+  "sound_test": "SE 40",
+  "ms": 4084,
+  "prioridade": 119,
+  "uso": "porta do elevador (fase 7) sobe",
+  "tocado_em": [
+   "0x07DBE"
+  ],
+  "wav": "wav/sfx_C8.wav"
+ },
+ {
+  "id": "C9",
+  "sound_test": "SE 41",
+  "ms": 932,
+  "prioridade": 119,
+  "uso": "porta do elevador (fase 7) desce",
+  "tocado_em": [
+   "0x07DEC"
+  ],
+  "wav": "wav/sfx_C9.wav"
+ },
+ {
+  "id": "CA",
+  "sound_test": "SE 42",
+  "ms": 2315,
+  "prioridade": 95,
+  "uso": "barra verde (objeto 54) por onde um Galsia entra",
+  "tocado_em": [
+   "0x102B8"
+  ],
+  "wav": "wav/sfx_CA.wav"
+ },
+ {
+  "id": "CB",
+  "sound_test": "SE 43",
+  "ms": 1579,
+  "prioridade": 95,
+  "uso": "mesa lancada contra os jogadores (fase 8)",
+  "tocado_em": [
+   "0x07586"
+  ],
+  "wav": "wav/sfx_CB.wav"
+ },
+ {
+  "id": "CC",
+  "sound_test": "SE 44",
+  "ms": 2353,
+  "prioridade": 79,
+  "uso": "ambiente da fase 5, a cada 768 quadros (0x1132E)",
+  "tocado_em": [
+   "0x1133C"
+  ],
+  "wav": "wav/sfx_CC.wav"
+ },
+ {
+  "id": "CD",
+  "sound_test": "SE 45",
+  "ms": 2588,
+  "prioridade": 111,
+  "uso": "viatura do especial: disparo (variante de A9)",
+  "tocado_em": [
+   "0x05B84"
+  ],
+  "wav": "wav/sfx_CD.wav"
+ },
+ {
+  "id": "CE",
+  "sound_test": "SE 46",
+  "ms": 1025,
+  "prioridade": 111,
+  "uso": "viatura do especial chega",
+  "tocado_em": [
+   "0x05A1A"
+  ],
+  "wav": "wav/sfx_CE.wav"
+ },
+ {
+  "id": "CF",
+  "sound_test": null,
+  "ms": 344,
+  "prioridade": 79,
+  "uso": "objeto 48 aparece",
+  "tocado_em": [
+   "0x067FA"
+  ],
+  "wav": "wav/sfx_CF.wav"
+ },
+ {
+  "id": "D0",
+  "sound_test": "VOICE1",
+  "ms": 573,
+  "prioridade": 114,
+  "uso": "grito de esforco do Adam (tabela 0x106D6)",
+  "tocado_em": [
+   "0x106D4"
+  ],
+  "wav": "wav/voz_D0.wav"
+ },
+ {
+  "id": "D1",
+  "sound_test": null,
+  "ms": 514,
+  "prioridade": 114,
+  "uso": "nenhuma chamada encontrada; tambem fica fora do SOUND TEST",
+  "tocado_em": [],
+  "wav": "wav/voz_D1.wav"
+ },
+ {
+  "id": "D2",
+  "sound_test": "VOICE3",
+  "ms": 349,
+  "prioridade": 114,
+  "uso": "grito de esforco da Blaze (tabela 0x106D6)",
+  "tocado_em": [
+   "0x106D4"
+  ],
+  "wav": "wav/voz_D2.wav"
+ },
+ {
+  "id": "D3",
+  "sound_test": "VOICE4",
+  "ms": 377,
+  "prioridade": 116,
+  "uso": "Onihime/Yasha ao arremessar",
+  "tocado_em": [
+   "0x15DC4",
+   "0x15E68"
+  ],
+  "wav": "wav/voz_D3.wav"
+ },
+ {
+  "id": "D4",
+  "sound_test": "VOICE5",
+  "ms": 523,
+  "prioridade": 120,
+  "uso": "grito de dor ou morte da Blaze (tabela 0x106E6)",
+  "tocado_em": [
+   "0x106E4"
+  ],
+  "wav": "wav/voz_D4.wav"
+ },
+ {
+  "id": "D5",
+  "sound_test": "VOICE6",
+  "ms": 552,
+  "prioridade": 116,
+  "uso": "grito das inimigas; Nora pedindo clemencia",
+  "tocado_em": [
+   "0x0F092",
+   "0x166FC",
+   "0x09986",
+   "0x166DC"
+  ],
+  "wav": "wav/voz_D5.wav"
+ },
+ {
+  "id": "D6",
+  "sound_test": "VOICE7",
+  "ms": 326,
+  "prioridade": 120,
+  "uso": "grito de dor ou morte do Axel (tabela 0x106E6)",
+  "tocado_em": [
+   "0x106E4"
+  ],
+  "wav": "wav/voz_D6.wav"
+ },
+ {
+  "id": "D7",
+  "sound_test": "VOICE8",
+  "ms": 274,
+  "prioridade": 120,
+  "uso": "grito de dor ou morte do Adam (tabela 0x106E6)",
+  "tocado_em": [
+   "0x106E4"
+  ],
+  "wav": "wav/voz_D7.wav"
+ },
+ {
+  "id": "D8",
+  "sound_test": "VOICE9",
+  "ms": 375,
+  "prioridade": 116,
+  "uso": "grito de morte dos inimigos 1",
+  "tocado_em": [
+   "0x09990"
+  ],
+  "wav": "wav/voz_D8.wav"
+ },
+ {
+  "id": "D9",
+  "sound_test": "VOICE10",
+  "ms": 312,
+  "prioridade": 116,
+  "uso": "grito de morte dos inimigos 2",
+  "tocado_em": [
+   "0x0999C"
+  ],
+  "wav": "wav/voz_D9.wav"
+ },
+ {
+  "id": "DA",
+  "sound_test": null,
+  "ms": 434,
+  "prioridade": 118,
+  "uso": "grito de morte dos chefes",
+  "tocado_em": [
+   "0x139DC",
+   "0x14B28",
+   "0x150B0",
+   "0x166D4"
+  ],
+  "wav": "wav/voz_DA.wav"
+ },
+ {
+  "id": "DB",
+  "sound_test": "VOICE2",
+  "ms": 470,
+  "prioridade": 114,
+  "uso": "grito de esforco do Axel (tabela 0x106D6)",
+  "tocado_em": [
+   "0x106D4"
+  ],
+  "wav": "wav/voz_DB.wav"
+ }
+]

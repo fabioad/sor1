@@ -1,0 +1,104 @@
+Haku-Oh em trio (objeto $2A) - maquina de estados
+Rotina do objeto: 0x0F7D0   Tabela de estados: 0x103AE
+O byte $30 do objeto e o estado; $31 guarda as marcas do estado (bit 0 = ja inicializado).
+"Quadros vistos" e "vai para" foram medidos no emulador; "codigo" sao as trocas escritas na rotina.
+
+00  INICIO (TRIO)  (0x0F7D8)
+    O primeiro cria outros dois objetos 2A e guarda os ponteiros em $70, $72 e $74: os tres atacam em grupo.
+    quadros vistos: 5006; animacoes: 00
+    vai para: 08 (1x)
+    codigo: 08
+
+01  TOMA POSICAO NO TRIO  (0x0F876)
+    Cada um vai para sua marca (0x60 a 0xA0 do centro). Quando os tres chegaram ($76 = 7) atacam juntos (08).
+    quadros vistos: 174; animacoes: 02 14 1C 0A 06
+    vai para: 0F (11x), 10 (4x)
+    codigo: 0F 08 10
+
+02  ATINGIDO  (0x09B36)
+    Levou golpe: toca B2, tira a vida (dano em $34 do atacante) e recua 2 pixels. Fica 24 quadros parado e volta ao estado 01; se a vida acaba ou o golpe derruba, vai para 03. $4A escolhe a variante (soco, golpe que levanta, queda no ar).
+    quadros vistos: 158; animacoes: 0A 02
+    vai para: 01 (2x), 03 (1x)
+
+03  DERRUBADO  (0x0991A)
+    Voa para tras (X 7, Z -9; X 10 quando morre), quica no chao com o som A3, espera um tempo sorteado e levanta. Com a vida negativa toca o grito de morte (D5 mulher; D8 ou D9 homem) e vai para o estado de morte.
+    quadros vistos: 249; animacoes: 06 1A 0A
+    vai para: 01 (2x), 06 (1x)
+    sons: B2 D9
+    velocidades: X 7, Z -9, X 10
+
+04  ATORDOADO / CONGELADO  (0x0A43E)
+    160 quadros atordoado pelo pimenteiro (animacao 0C). A mesma rotina segura o inimigo durante o ataque especial do carro ($FA1A) e quando nao ha jogador vivo.
+    codigo: 01
+
+05  NAS MAOS DO JOGADOR  (0x0A04A)
+    Agarrado: posicao e animacao comandadas pelo jogador por $7D (joelhadas, suplex, arremesso, salto por cima). Sai para 03 (derrubado) ou 01 (solto).
+
+06  MORTO  (0x09D16)
+    Pisca (bit 0 de $01) por alguns quadros, soma os pontos ao jogador que matou, desconta os contadores da onda e apaga o objeto.
+    quadros vistos: 74; animacoes: 06
+
+07  AFASTA E REPOSICIONA  (0x0DBCC)
+    Recuo: anda para longe do alvo e para cima ou para baixo ate Y 0x18 ou 0x58; depois passeia por tempo e velocidade sorteados (tabelas 0x1033A e 0xDD68) ate ficar longe. Se e chamado varias vezes seguidas ($6E) o passo vertical acelera.
+    codigo: 01 07 06 0C 0D
+    velocidades: Z 16
+
+08  ATAQUE EM GRUPO  (0x0FB40)
+    Corre no alvo a 4 px/quadro; perto o 0 vai para 09, o 1 da a voadora (0B) e o 2 o salto mortal (0C).
+    quadros vistos: 531; animacoes: 02 06 00
+    vai para: 0C (3x), 0B (3x), 09 (3x)
+    codigo: 08
+    velocidades: X 4
+
+09  PARA E SOLTA O GOLPE  (0x0F9B6)
+    Parado 16 quadros e vai para 0E.
+    quadros vistos: 24; animacoes: 02
+    vai para: 02 (3x)
+    codigo: 0E
+
+0A  SOCO ANTES DO SALTO  (0x0EB6E)
+    Animacao 14 e emenda no salto mortal (0C).
+    codigo: 0C
+
+0B  VOADORA  (0x0EDD8)
+    Salto com chute, X 10 e Z -10; volta a tentar se acerta.
+    quadros vistos: 42; animacoes: 1A 02
+    vai para: 03 (2x), 0E (1x)
+    codigo: 01 0E 0B 03
+    sons: A0 A1
+    velocidades: Z -10
+
+0C  SALTO MORTAL  (0x0EE8A)
+    Pula por cima do alvo (Z -16 e X 5, ou Z -14 e X -3 para tras).
+    quadros vistos: 265; animacoes: 1E 1C 02 14
+    vai para: 0E (5x)
+    codigo: 0E
+    sons: A0 A1
+    velocidades: Z -16, Z -14
+
+0D  CHUTE VOADOR CURTO  (0x0EBAC)
+    Avanca a 7 px/quadro com salto baixo (sons A0 e A1); depois sorteia 01, 0C ou 0F.
+    quadros vistos: 165; animacoes: 14 00
+    vai para: 01 (4x), 0C (2x)
+    codigo: 01 0F 0C
+    sons: A0 A1
+    velocidades: X 7, Z -3
+
+0E  CORRE PARA BATER  (0x0EF0A)
+    Ate 128 quadros a 4,5 px/quadro; conforme o alcance soca (0A) ou chuta (0D).
+    quadros vistos: 72; animacoes: 00 1E 1C 1A
+    vai para: 0D (6x)
+    codigo: 0D 0A 01
+
+0F  ESPERA OS COMPANHEIROS  (0x0FA92)
+    Parado na marca. Se um companheiro sumiu vira um Haku-Oh comum (ID 25).
+    quadros vistos: 264; animacoes: 02
+    vai para: 08 (6x), 01 (3x)
+    codigo: 10 01 08
+
+10  SALTO PARA TROCAR DE LADO  (0x0F9F0)
+    Salto mortal para o outro lado da tela.
+    quadros vistos: 224; animacoes: 1C 00
+    vai para: 01 (4x)
+    codigo: 01 0E
+    velocidades: Z -16

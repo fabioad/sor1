@@ -1,0 +1,15 @@
+SFX B8  ROM 7427E  canal FM3  instrumentos em 747D2
+  74284  f0 00                    instrumento 0
+  74286  f2 c8 00 00              desafinacao 200
+  7428A  f7 96 00 64 00           FM3 modo especial, desafinacao por operador [150, 0, 100, 0]
+  7428F  f4 00 01 01 b0 ff fa     vibrato espera=1 periodo=1 passo=-80 profundidade=250
+  74296  f1 13                    volume 19
+  74298  f5 06 00                 inicio de repeticao, 3x
+  7429B  04 10                    nota DO oitava 1 por 4 quadros
+  7429D  f6 03 03 05 00           repete a partir de 7429B
+  742A2  f5 09 00                 inicio de repeticao, 3x
+  742A5  03 10                    nota DO oitava 1 por 3 quadros
+  742A7  83                       pausa por 3 quadros
+  742A8  fb fc                    volume -4
+  742AA  f6 03 03 08 00           repete a partir de 742A5
+  742AF  00                       fim do som

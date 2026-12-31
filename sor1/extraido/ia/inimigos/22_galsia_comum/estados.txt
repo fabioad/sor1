@@ -1,0 +1,110 @@
+Galsia comum (objeto $22) - maquina de estados
+Rotina do objeto: 0x0DD78   Tabela de estados: 0x0DD80
+O byte $30 do objeto e o estado; $31 guarda as marcas do estado (bit 0 = ja inicializado).
+"Quadros vistos" e "vai para" foram medidos no emulador; "codigo" sao as trocas escritas na rotina.
+
+00  INICIO (22)  (0x0DDA8)
+    Inicio comum; o comportamento 4 ja nasce ativo fora da tela.
+    quadros vistos: 70044; animacoes: 00
+    vai para: 01 (59x)
+
+01  ESCOLHE ACAO  (0x0DDCA)
+    Escolhe o alvo e o proximo estado por $40 & 15 (tabela logo apos a rotina).
+    quadros vistos: 648; animacoes: 00 02 14 0A 06
+    vai para: 0E (163x), 09 (157x), 12 (2x), 13 (2x)
+
+02  ATINGIDO  (0x09B36)
+    Levou golpe: toca B2, tira a vida (dano em $34 do atacante) e recua 2 pixels. Fica 24 quadros parado e volta ao estado 01; se a vida acaba ou o golpe derruba, vai para 03. $4A escolhe a variante (soco, golpe que levanta, queda no ar).
+    quadros vistos: 2606; animacoes: 0A 08 02 06 16
+    vai para: 03 (54x), 01 (23x), 05 (6x)
+
+03  DERRUBADO  (0x0991A)
+    Voa para tras (X 7, Z -9; X 10 quando morre), quica no chao com o som A3, espera um tempo sorteado e levanta. Com a vida negativa toca o grito de morte (D5 mulher; D8 ou D9 homem) e vai para o estado de morte.
+    quadros vistos: 4509; animacoes: 06 04 0A 08 10
+    vai para: 06 (66x), 01 (17x)
+    sons: B2 D9
+    velocidades: X 7, Z -9, X 10
+
+04  ATORDOADO / CONGELADO  (0x0A43E)
+    160 quadros atordoado pelo pimenteiro (animacao 0C). A mesma rotina segura o inimigo durante o ataque especial do carro ($FA1A) e quando nao ha jogador vivo.
+    codigo: 01
+
+05  NAS MAOS DO JOGADOR  (0x0A04A)
+    Agarrado: posicao e animacao comandadas pelo jogador por $7D (joelhadas, suplex, arremesso, salto por cima). Sai para 03 (derrubado) ou 01 (solto).
+    quadros vistos: 772; animacoes: 12 10 0A 04 06
+    vai para: 03 (15x), 01 (8x)
+
+06  MORTO  (0x09D16)
+    Pisca (bit 0 de $01) por alguns quadros, soma os pontos ao jogador que matou, desconta os contadores da onda e apaga o objeto.
+    quadros vistos: 4969; animacoes: 06 04 02
+    vai para: 00 (1x)
+
+07  AFASTA E REPOSICIONA  (0x0DBCC)
+    Recuo: anda para longe do alvo e para cima ou para baixo ate Y 0x18 ou 0x58; depois passeia por tempo e velocidade sorteados (tabelas 0x1033A e 0xDD68) ate ficar longe. Se e chamado varias vezes seguidas ($6E) o passo vertical acelera.
+    quadros vistos: 14174; animacoes: 02 00
+    vai para: 01 (114x), 02 (20x), 05 (8x), 06 (1x)
+    codigo: 01 07 06 0C 0D
+    velocidades: Z 16
+
+08  MEDE E DECIDE  (0x0E07C)
+    Para 16 quadros; alinhado avanca (09), senao volta a escolher (01).
+    codigo: 01 09
+
+09  AVANCA PARA BATER  (0x0E124)
+    Ate 48 quadros a 4,5 px/quadro (3 com o bit 5 de $40); com o alvo no alcance do golpe vai para 0A.
+    quadros vistos: 7742; animacoes: 00 02 14 06 0A
+    vai para: 0A (122x), 07 (106x), 02 (30x), 01 (5x), 03 (2x)
+    codigo: 07 01
+
+0A  SOCO  (0x0E190)
+    Animacao 14; se o primeiro golpe acerta sai o segundo, senao volta a escolher.
+    quadros vistos: 5229; animacoes: 14 16 00 02
+    vai para: 01 (59x), 02 (29x), 07 (29x), 05 (9x), 03 (2x)
+    codigo: 01
+
+0B  ANDA PARA UM PONTO SORTEADO  (0x0E20A)
+    Vai a um ponto perto do alvo com deslocamento, velocidade e proximo estado sorteados (0x1031A, 0x10342, 0x10352).
+    quadros vistos: 15507; animacoes: 00 02
+    vai para: 0C (122x), 09 (108x), 01 (35x), 0A (6x), 07 (2x), 02 (1x), 03 (1x)
+
+0C  PARADO  (0x0E2DC)
+    Espera um tempo sorteado e volta a andar (0B); bate se o alvo chega no alcance.
+    quadros vistos: 6364; animacoes: 00 02
+    vai para: 0B (118x), 07 (6x), 02 (1x)
+    codigo: 0B
+
+0D  AFASTA E REPOSICIONA  (0x0DBCC)
+    Recuo: anda para longe do alvo e para cima ou para baixo ate Y 0x18 ou 0x58; depois passeia por tempo e velocidade sorteados (tabelas 0x1033A e 0xDD68) ate ficar longe. Se e chamado varias vezes seguidas ($6E) o passo vertical acelera.
+    codigo: 01 07 06 0C 0D
+    velocidades: Z 16
+
+0E  APROXIMA  (0x0E01E)
+    Vai ate o lado do alvo a 2,5 px/quadro por ate 80 quadros.
+    quadros vistos: 7417; animacoes: 00 02 14 0A 08
+    vai para: 0B (157x), 0C (3x), 02 (2x), 03 (1x)
+    codigo: 0B 0C
+
+0F  RONDA NA BEIRADA DA TELA  (0x0DF52)
+    Fica do lado oposto da tela a 4 px/quadro; ataca quando o alvo chega perto e corre (10) se o alvo cai.
+    codigo: 0A 10 07
+
+10  APROXIMA RAPIDO  (0x0DEC6)
+    Aproxima a 5 px/quadro e vai para 11.
+    codigo: 11 07 01
+
+11  SEQUENCIA DE SOCOS  (0x0DF0A)
+    Animacao 14 repetida 3 vezes.
+    codigo: 01
+
+12  CAIDO, ESPERA  (0x0DE78)
+    Fica caido 128 quadros ou ate o alvo chegar perto (< 0x50) e levanta.
+    quadros vistos: 484; animacoes: 06 00
+    vai para: 01 (2x)
+    codigo: 01
+
+13  ENTRA PELA BORDA (SOBE NA BALAUSTRADA)  (0x0DDE6)
+    Nasce atras do cenario preso a um objeto 54, salta e so depois entra no chao de jogo.
+    quadros vistos: 1389; animacoes: 02 00
+    vai para: 01 (2x)
+    codigo: 01
+    velocidades: Z 1

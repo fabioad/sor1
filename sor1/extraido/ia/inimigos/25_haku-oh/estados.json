@@ -1,0 +1,547 @@
+{
+ "id": "25",
+ "nome": "Haku-Oh",
+ "rotina": "0x0E8F0",
+ "tabela": "0x0E8F8",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x0E920",
+   "nome": "inicio (25)",
+   "descricao": "Inicio comum; o comportamento 3 ja nasce ativo.",
+   "quadros_vistos": 4250,
+   "transicoes_vistas": {
+    "01": 18
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "01",
+   "rom": "0x0E942",
+   "nome": "escolhe acao",
+   "descricao": "Escolhe o proximo estado por $40 & 15.",
+   "quadros_vistos": 274,
+   "transicoes_vistas": {
+    "11": 122,
+    "13": 12,
+    "0E": 3
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "00",
+    "14",
+    "02",
+    "08",
+    "0A",
+    "06",
+    "18",
+    "16"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x09B36",
+   "nome": "atingido",
+   "descricao": "Levou golpe: toca B2, tira a vida (dano em $34 do atacante) e recua 2 pixels. Fica 24 quadros parado e volta ao estado 01; se a vida acaba ou o golpe derruba, vai para 03. $4A escolhe a variante (soco, golpe que levanta, queda no ar).",
+   "quadros_vistos": 1127,
+   "transicoes_vistas": {
+    "01": 16,
+    "03": 16,
+    "05": 2
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "08",
+    "0A",
+    "02",
+    "00",
+    "14",
+    "16"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x0EA5C",
+   "nome": "derrubado (tipo 25)",
+   "descricao": "Queda comum; com o bit 4 de $40 e metade das vezes cai de pe no estado 10 (recuperacao com pirueta).",
+   "quadros_vistos": 42,
+   "transicoes_vistas": {
+    "12": 21
+   },
+   "transicoes_no_codigo": [
+    "12",
+    "10"
+   ],
+   "animacoes_vistas": [
+    "08",
+    "0A",
+    "12",
+    "06",
+    "10",
+    "18"
+   ],
+   "sons": [
+    "B2"
+   ],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 7.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -9.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 10.0
+    }
+   ]
+  },
+  {
+   "estado": "04",
+   "rom": "0x0A43E",
+   "nome": "atordoado / congelado",
+   "descricao": "160 quadros atordoado pelo pimenteiro (animacao 0C). A mesma rotina segura o inimigo durante o ataque especial do carro ($FA1A) e quando nao ha jogador vivo.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x0A04A",
+   "nome": "nas maos do jogador",
+   "descricao": "Agarrado: posicao e animacao comandadas pelo jogador por $7D (joelhadas, suplex, arremesso, salto por cima). Sai para 03 (derrubado) ou 01 (solto).",
+   "quadros_vistos": 98,
+   "transicoes_vistas": {
+    "03": 4,
+    "01": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "0A",
+    "12",
+    "10",
+    "00",
+    "02"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x09D16",
+   "nome": "morto",
+   "descricao": "Pisca (bit 0 de $01) por alguns quadros, soma os pontos ao jogador que matou, desconta os contadores da onda e apaga o objeto.",
+   "quadros_vistos": 1332,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "04",
+    "06"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "07",
+   "rom": "0x0DBCC",
+   "nome": "afasta e reposiciona",
+   "descricao": "Recuo: anda para longe do alvo e para cima ou para baixo ate Y 0x18 ou 0x58; depois passeia por tempo e velocidade sorteados (tabelas 0x1033A e 0xDD68) ate ficar longe. Se e chamado varias vezes seguidas ($6E) o passo vertical acelera.",
+   "quadros_vistos": 5610,
+   "transicoes_vistas": {
+    "01": 42,
+    "02": 4,
+    "05": 2
+   },
+   "transicoes_no_codigo": [
+    "01",
+    "07",
+    "06",
+    "0C",
+    "0D"
+   ],
+   "animacoes_vistas": [
+    "00",
+    "02"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": 16.0
+    }
+   ]
+  },
+  {
+   "estado": "08",
+   "rom": "0x0EC88",
+   "nome": "acompanha o alvo",
+   "descricao": "Segue o alvo e observa: se ele muda de direcao 5 vezes ou o tempo acaba parte para 09; se chega perto salta (0C).",
+   "quadros_vistos": 9662,
+   "transicoes_vistas": {
+    "09": 93,
+    "02": 9,
+    "0C": 1
+   },
+   "transicoes_no_codigo": [
+    "01",
+    "07",
+    "06",
+    "09",
+    "0C"
+   ],
+   "animacoes_vistas": [
+    "00",
+    "02"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": 16.0
+    }
+   ]
+  },
+  {
+   "estado": "09",
+   "rom": "0x0ED44",
+   "nome": "alinha a profundidade",
+   "descricao": "Anda na vertical a 4 px/quadro ate a linha do alvo e sorteia 0F, 0E (perto) ou 0B (longe).",
+   "quadros_vistos": 978,
+   "transicoes_vistas": {
+    "0E": 43,
+    "07": 35,
+    "0F": 9,
+    "02": 3,
+    "0B": 3
+   },
+   "transicoes_no_codigo": [
+    "01",
+    "07",
+    "0E",
+    "0B",
+    "0F"
+   ],
+   "animacoes_vistas": [
+    "00",
+    "02"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x0EB6E",
+   "nome": "soco antes do salto",
+   "descricao": "Animacao 14 e emenda no salto mortal (0C).",
+   "quadros_vistos": 52,
+   "transicoes_vistas": {
+    "0C": 2
+   },
+   "transicoes_no_codigo": [
+    "0C"
+   ],
+   "animacoes_vistas": [
+    "16",
+    "02"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x0EDD8",
+   "nome": "voadora",
+   "descricao": "Salto com chute, X 10 e Z -10; volta a tentar se acerta.",
+   "quadros_vistos": 68,
+   "transicoes_vistas": {
+    "01": 2,
+    "03": 1
+   },
+   "transicoes_no_codigo": [
+    "01",
+    "0E",
+    "0B",
+    "03"
+   ],
+   "animacoes_vistas": [
+    "18",
+    "00"
+   ],
+   "sons": [
+    "A0",
+    "A1"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": -10.0
+    }
+   ]
+  },
+  {
+   "estado": "0C",
+   "rom": "0x0EE8A",
+   "nome": "salto mortal",
+   "descricao": "Pula por cima do alvo (Z -16 e X 5, ou Z -14 e X -3 para tras).",
+   "quadros_vistos": 1496,
+   "transicoes_vistas": {
+    "0E": 31
+   },
+   "transicoes_no_codigo": [
+    "0E"
+   ],
+   "animacoes_vistas": [
+    "1C",
+    "1E",
+    "14",
+    "16",
+    "00"
+   ],
+   "sons": [
+    "A0",
+    "A1"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": -16.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -14.0
+    }
+   ]
+  },
+  {
+   "estado": "0D",
+   "rom": "0x0EBAC",
+   "nome": "chute voador curto",
+   "descricao": "Avanca a 7 px/quadro com salto baixo (sons A0 e A1); depois sorteia 01, 0C ou 0F.",
+   "quadros_vistos": 2137,
+   "transicoes_vistas": {
+    "0C": 28,
+    "0F": 24,
+    "01": 23,
+    "02": 11
+   },
+   "transicoes_no_codigo": [
+    "01",
+    "0F",
+    "0C"
+   ],
+   "animacoes_vistas": [
+    "14",
+    "00",
+    "16",
+    "02"
+   ],
+   "sons": [
+    "A0",
+    "A1"
+   ],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 7.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -3.0
+    }
+   ]
+  },
+  {
+   "estado": "0E",
+   "rom": "0x0EF0A",
+   "nome": "corre para bater",
+   "descricao": "Ate 128 quadros a 4,5 px/quadro; conforme o alcance soca (0A) ou chuta (0D).",
+   "quadros_vistos": 1084,
+   "transicoes_vistas": {
+    "0D": 86,
+    "0A": 2,
+    "02": 1
+   },
+   "transicoes_no_codigo": [
+    "0D",
+    "0A",
+    "01"
+   ],
+   "animacoes_vistas": [
+    "00",
+    "02",
+    "1C",
+    "1E",
+    "14"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0F",
+   "rom": "0x0EFB6",
+   "nome": "avanca, para e recua",
+   "descricao": "Corre a 5 px/quadro ate 0x40 do alvo e volta em diagonal por 12 quadros.",
+   "quadros_vistos": 940,
+   "transicoes_vistas": {
+    "01": 30,
+    "02": 2,
+    "07": 1
+   },
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "animacoes_vistas": [
+    "00",
+    "14"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Y",
+     "px_por_quadro": -2.0
+    }
+   ]
+  },
+  {
+   "estado": "10",
+   "rom": "0x0EA8A",
+   "nome": "pirueta de recuperacao",
+   "descricao": "Depois de derrubado gira no ar e cai de pe; segue para o chute ou para a aproximacao.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0B",
+    "0E"
+   ],
+   "animacoes_vistas": [],
+   "sons": [
+    "B2"
+   ],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 5.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -10.0
+    }
+   ]
+  },
+  {
+   "estado": "11",
+   "rom": "0x0EB2A",
+   "nome": "aproxima",
+   "descricao": "Vai ate o alvo a 2 px/quadro.",
+   "quadros_vistos": 5298,
+   "transicoes_vistas": {
+    "08": 103,
+    "07": 13,
+    "02": 5,
+    "05": 1
+   },
+   "transicoes_no_codigo": [
+    "08",
+    "07",
+    "01"
+   ],
+   "animacoes_vistas": [
+    "00",
+    "02",
+    "14",
+    "08",
+    "0A",
+    "06",
+    "18",
+    "10"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "12",
+   "rom": "0x0991A",
+   "nome": "derrubado",
+   "descricao": "Voa para tras (X 7, Z -9; X 10 quando morre), quica no chao com o som A3, espera um tempo sorteado e levanta. Com a vida negativa toca o grito de morte (D5 mulher; D8 ou D9 homem) e vai para o estado de morte.",
+   "quadros_vistos": 1195,
+   "transicoes_vistas": {
+    "06": 18,
+    "01": 3
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "04",
+    "06",
+    "08",
+    "0A",
+    "10",
+    "12",
+    "18"
+   ],
+   "sons": [
+    "B2",
+    "D9"
+   ],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 7.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -9.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 10.0
+    }
+   ]
+  },
+  {
+   "estado": "13",
+   "rom": "0x0E952",
+   "nome": "entra saltando",
+   "descricao": "Pula do fundo do cenario ou cai do teto (bit 6 de $40) e pousa com o som A1.",
+   "quadros_vistos": 384,
+   "transicoes_vistas": {
+    "0E": 12
+   },
+   "transicoes_no_codigo": [
+    "0E"
+   ],
+   "animacoes_vistas": [
+    "1C",
+    "00"
+   ],
+   "sons": [
+    "A1"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": -19.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": 0.0
+    }
+   ]
+  }
+ ]
+}

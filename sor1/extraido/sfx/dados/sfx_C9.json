@@ -1,0 +1,167 @@
+{
+ "id": "C9",
+ "rom": "7465E",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "74664",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "74644",
+   "DT_MUL_30": [
+    49,
+    51,
+    50,
+    52
+   ],
+   "TL_40": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "RS_AR_50": [
+    31,
+    31,
+    31,
+    31
+   ],
+   "AM_DR_60": [
+    128,
+    128,
+    128,
+    128
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "SL_RR_80": [
+    31,
+    31,
+    31,
+    31
+   ],
+   "FB_ALG_B0": 7
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "74664",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "74666",
+   "bytes": "f1 0f",
+   "cmd": "F1",
+   "texto": "volume 15"
+  },
+  {
+   "rom": "74668",
+   "bytes": "fa 5a 1f",
+   "cmd": "FA",
+   "texto": "YM2612 reg $5A = $1F"
+  },
+  {
+   "rom": "7466B",
+   "bytes": "fa 5e 1f",
+   "cmd": "FA",
+   "texto": "YM2612 reg $5E = $1F"
+  },
+  {
+   "rom": "7466E",
+   "bytes": "fa 8a 0f",
+   "cmd": "FA",
+   "texto": "YM2612 reg $8A = $0F"
+  },
+  {
+   "rom": "74671",
+   "bytes": "fa 8e 0f",
+   "cmd": "FA",
+   "texto": "YM2612 reg $8E = $0F"
+  },
+  {
+   "rom": "74674",
+   "bytes": "f4 00 01 01 18 00 04",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=24 profundidade=4"
+  },
+  {
+   "rom": "7467B",
+   "bytes": "f7 64 00 c8 08",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [100, 0, 200, 8]"
+  },
+  {
+   "rom": "74680",
+   "bytes": "f1 12",
+   "cmd": "F1",
+   "texto": "volume 18"
+  },
+  {
+   "rom": "74682",
+   "bytes": "f2 08 02 2b",
+   "cmd": "F2",
+   "texto": "desafinacao 520 (soma)"
+  },
+  {
+   "rom": "74686",
+   "bytes": "f5 0d 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 13x"
+  },
+  {
+   "rom": "74689",
+   "bytes": "04 25",
+   "cmd": "nota",
+   "quadros": 4,
+   "nota": "FA",
+   "oitava": 2,
+   "texto": "nota FA oitava 2 por 4 quadros"
+  },
+  {
+   "rom": "7468B",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "7468C",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "7468E",
+   "bytes": "f2 b0 ff 2b",
+   "cmd": "F2",
+   "texto": "desafinacao -80 (soma)"
+  },
+  {
+   "rom": "74692",
+   "bytes": "f6 0d 0d 0c 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 74689"
+  },
+  {
+   "rom": "74697",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "07DEC"
+ ],
+ "medido": {
+  "ms": 932,
+  "pico": 8982,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "porta do elevador (fase 7) desce"
+}

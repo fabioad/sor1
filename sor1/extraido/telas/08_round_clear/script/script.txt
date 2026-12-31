@@ -1,0 +1,52 @@
+ROUND CLEAR (modos $18 e $1A) - passos em $FB4C, tabela 0x18350
+Conta bonus de tempo, nivel e fase (0x181EA monta; musica 8E). Fase 8: $DE10 = 1 leva ao final ruim (1Ch), senao ao final bom (24h).
+Cada linha: passo, rotina, sons e sub-rotinas chamadas.
+
+ 00   0x183DC  fade_para_alvo
+ 02   0x183F0  
+ 04   0x18476  
+ 06   0x18482  
+ 08   0x1848E  sub_18532, sub_18500
+ 0A   0x1849E  sub_18532, sub_18500
+ 0C   0x184AE  
+ 0E   0x184C8  
+ 10   0x184DC  
+ 12   0x184F6  
+ 14   0x18476  
+ 16   0x18482  
+ 18   0x1860C  sub_1852C, sub_1850C
+ 1A   0x187CA  sub_10DA6, sub_1881C
+ 1C   0x18476  
+ 1E   0x18482  
+ 20   0x18670  sub_18532
+ 22   0x18620  sub_1852C, sub_1850C
+ 24   0x18476  
+ 26   0x18482  
+ 28   0x18758  sub_10DCA, sub_10CCC, sub_1881C
+ 2A   0x18476  
+ 2C   0x18482  
+ 2E   0x18678  sub_18532
+ 30   0x18634  sub_1852C, sub_1850C
+ 32   0x18476  
+ 34   0x18482  
+ 36   0x18778  
+ 38   0x18476  
+ 3A   0x18482  
+ 3C   0x18680  sub_18532
+ 3E   0x18648  sub_1852C, sub_1850C
+ 40   0x18476  
+ 42   0x18482  
+ 44   0x18780  
+ 46   0x186B0  sub_18532, sub_12730
+ 48   0x1865C  sub_1852C, sub_1850C
+ 4A   0x18476  
+ 4C   0x18482  
+ 4E   0x18788  sub_10DA6, sub_1881C
+ 50   0x18708  sub_18532, sub_12730
+ 52   0x18476  
+ 54   0x18482  
+ 56   0x18476  
+ 58   0x18482  
+ 5A   0x183D4  fade_para_preto
+ 5C   0x183B0  MODO <- #$28
+ 5E   0x189BC  

@@ -1,0 +1,12 @@
+SFX BA  ROM 742F0  canal FM3  instrumentos em 74312
+  742F6  f0 00                    instrumento 0
+  742F8  fa 8e 09                 YM2612 reg $8E = $09
+  742FB  f7 00 64 64 00           FM3 modo especial, desafinacao por operador [0, 100, 100, 0]
+  74300  f1 11                    volume 17
+  74302  f5 09 00                 inicio de repeticao, 6x
+  74305  03 5b                    nota SI oitava 5 por 3 quadros
+  74307  82                       pausa por 2 quadros
+  74308  fb ff                    volume -1
+  7430A  f6 06 06 08 00           repete a partir de 74305
+  7430F  03 5b                    nota SI oitava 5 por 3 quadros
+  74311  00                       fim do som

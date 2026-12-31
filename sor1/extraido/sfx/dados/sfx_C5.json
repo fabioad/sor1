@@ -1,0 +1,185 @@
+{
+ "id": "C5",
+ "rom": "7455E",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "74564",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "7458D",
+   "DT_MUL_30": [
+    4,
+    4,
+    2,
+    2
+   ],
+   "TL_40": [
+    24,
+    40,
+    50,
+    0
+   ],
+   "RS_AR_50": [
+    31,
+    31,
+    31,
+    31
+   ],
+   "AM_DR_60": [
+    128,
+    128,
+    128,
+    128
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "SL_RR_80": [
+    15,
+    15,
+    15,
+    15
+   ],
+   "FB_ALG_B0": 57
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "74564",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "74566",
+   "bytes": "f1 1a",
+   "cmd": "F1",
+   "texto": "volume 26"
+  },
+  {
+   "rom": "74568",
+   "bytes": "f4 00 01 01 e8 fe c8",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-280 profundidade=200"
+  },
+  {
+   "rom": "7456F",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 3x"
+  },
+  {
+   "rom": "74572",
+   "bytes": "02 27",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "SOL",
+   "oitava": 2,
+   "texto": "nota SOL oitava 2 por 2 quadros"
+  },
+  {
+   "rom": "74574",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74575",
+   "bytes": "fb fc",
+   "cmd": "FB",
+   "texto": "volume -4"
+  },
+  {
+   "rom": "74577",
+   "bytes": "f6 03 03 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 74572"
+  },
+  {
+   "rom": "7457C",
+   "bytes": "02 27",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "SOL",
+   "oitava": 2,
+   "texto": "nota SOL oitava 2 por 2 quadros"
+  },
+  {
+   "rom": "7457E",
+   "bytes": "f1 0c",
+   "cmd": "F1",
+   "texto": "volume 12"
+  },
+  {
+   "rom": "74580",
+   "bytes": "02 27",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "SOL",
+   "oitava": 2,
+   "texto": "nota SOL oitava 2 por 2 quadros"
+  },
+  {
+   "rom": "74582",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74583",
+   "bytes": "fb fc",
+   "cmd": "FB",
+   "texto": "volume -4"
+  },
+  {
+   "rom": "74585",
+   "bytes": "02 27",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "SOL",
+   "oitava": 2,
+   "texto": "nota SOL oitava 2 por 2 quadros"
+  },
+  {
+   "rom": "74587",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74588",
+   "bytes": "fb fd",
+   "cmd": "FB",
+   "texto": "volume -3"
+  },
+  {
+   "rom": "7458A",
+   "bytes": "02 27",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "SOL",
+   "oitava": 2,
+   "texto": "nota SOL oitava 2 por 2 quadros"
+  },
+  {
+   "rom": "7458C",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "073E2"
+ ],
+ "medido": {
+  "ms": 314,
+  "pico": 5794,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "cone atingido"
+}

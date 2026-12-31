@@ -1,0 +1,12 @@
+SFX B1  ROM 740E2  canal FM3  instrumentos em 74113
+  740E8  f0 00                    instrumento 0
+  740EA  fa 6e 07                 YM2612 reg $6E = $07
+  740ED  f1 13                    volume 19
+  740EF  f7 96 fa 64 c8           FM3 modo especial, desafinacao por operador [150, 250, 100, 200]
+  740F4  f4 00 01 01 b0 ff fa     vibrato espera=1 periodo=1 passo=-80 profundidade=250
+  740FB  06 1a                    nota LA# oitava 1 por 6 quadros
+  740FD  f5 08 00                 inicio de repeticao, 3x
+  74100  0c 27                    nota SOL oitava 2 por 12 quadros
+  74102  fb fc                    volume -4
+  74104  f6 03 03 07 00           repete a partir de 74100
+  74109  00                       fim do som

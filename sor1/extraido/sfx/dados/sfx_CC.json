@@ -1,0 +1,173 @@
+{
+ "id": "CC",
+ "rom": "74758",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "7475E",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "7478A",
+   "DT_MUL_30": [
+    114,
+    52,
+    120,
+    52
+   ],
+   "TL_40": [
+    22,
+    23,
+    16,
+    16
+   ],
+   "RS_AR_50": [
+    31,
+    31,
+    18,
+    18
+   ],
+   "AM_DR_60": [
+    128,
+    128,
+    138,
+    138
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "SL_RR_80": [
+    0,
+    0,
+    22,
+    22
+   ],
+   "FB_ALG_B0": 44
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "7475E",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "74760",
+   "bytes": "f7 00 08 04 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [0, 8, 4, 0]"
+  },
+  {
+   "rom": "74765",
+   "bytes": "f1 0c",
+   "cmd": "F1",
+   "texto": "volume 12"
+  },
+  {
+   "rom": "74767",
+   "bytes": "f2 00 00 00",
+   "cmd": "F2",
+   "texto": "desafinacao 0"
+  },
+  {
+   "rom": "7476B",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 6x"
+  },
+  {
+   "rom": "7476E",
+   "bytes": "08 15",
+   "cmd": "nota",
+   "quadros": 8,
+   "nota": "FA",
+   "oitava": 1,
+   "texto": "nota FA oitava 1 por 8 quadros"
+  },
+  {
+   "rom": "74770",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74771",
+   "bytes": "fb 01",
+   "cmd": "FB",
+   "texto": "volume +1"
+  },
+  {
+   "rom": "74773",
+   "bytes": "f6 06 06 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 7476E"
+  },
+  {
+   "rom": "74778",
+   "bytes": "20 15",
+   "cmd": "nota",
+   "quadros": 32,
+   "nota": "FA",
+   "oitava": 1,
+   "texto": "nota FA oitava 1 por 32 quadros"
+  },
+  {
+   "rom": "7477A",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "7477B",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 14x"
+  },
+  {
+   "rom": "7477E",
+   "bytes": "04 15",
+   "cmd": "nota",
+   "quadros": 4,
+   "nota": "FA",
+   "oitava": 1,
+   "texto": "nota FA oitava 1 por 4 quadros"
+  },
+  {
+   "rom": "74780",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74781",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "74783",
+   "bytes": "f6 0e 0e 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 7477E"
+  },
+  {
+   "rom": "74788",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "1133C"
+ ],
+ "medido": {
+  "ms": 2353,
+  "pico": 5303,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "ambiente da fase 5, a cada 768 quadros (0x1132E)"
+}

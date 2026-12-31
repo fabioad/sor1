@@ -1,0 +1,7 @@
+GAME OVER / CONTINUE
+Os textos sao sprites grandes (0x10B2E texto_sprites_grandes). $FF1A/$FF1C = continues de cada jogador (3 no inicio).
+$FA71 = 1 encerra a partida (0x108CC): fade de saida, som E1 e
+  - fase concluida ($FA4B bit 0 limpo, $FF34 = 0)  -> modo 18h (ROUND CLEAR)
+  - $FF34 = 1 (alcapao do Mr. X)                    -> fase 6 ($FF02 = 5) e modo 28h
+  - derrota                                         -> modo 0Ch (RANKING)
+  - demonstracao ($FF2A = 80h)                      -> modo 00h (SEGA)

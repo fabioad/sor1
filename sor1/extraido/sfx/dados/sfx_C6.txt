@@ -1,0 +1,12 @@
+SFX C6  ROM 745A6  canal FM3  instrumentos em 745C7
+  745AC  f0 00                    instrumento 0
+  745AE  f7 64 96 fa 00           FM3 modo especial, desafinacao por operador [100, 150, 250, 0]
+  745B3  f1 12                    volume 18
+  745B5  fa 4a 0c                 YM2612 reg $4A = $0C
+  745B8  fa 6a 12                 YM2612 reg $6A = $12
+  745BB  fa 8e 0f                 YM2612 reg $8E = $0F
+  745BE  fa 36 00                 YM2612 reg $36 = $00
+  745C1  09 00                    nota DO oitava 0 por 9 quadros
+  745C3  18 0b                    nota SI oitava 0 por 24 quadros
+  745C5  92                       pausa por 18 quadros
+  745C6  00                       fim do som

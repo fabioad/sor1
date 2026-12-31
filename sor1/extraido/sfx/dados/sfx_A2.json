@@ -1,0 +1,193 @@
+{
+ "id": "A2",
+ "rom": "73C9C",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "73CA2",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "73CCE",
+   "DT_MUL_30": [
+    108,
+    96,
+    105,
+    97
+   ],
+   "TL_40": [
+    33,
+    7,
+    34,
+    0
+   ],
+   "RS_AR_50": [
+    223,
+    31,
+    31,
+    223
+   ],
+   "AM_DR_60": [
+    132,
+    132,
+    133,
+    129
+   ],
+   "SR_70": [
+    4,
+    4,
+    4,
+    2
+   ],
+   "SL_RR_80": [
+    247,
+    23,
+    7,
+    172
+   ],
+   "FB_ALG_B0": 59
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "73CA2",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "73CA4",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "73CA6",
+   "bytes": "f7 64 f3 00 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [100, 243, 0, 0]"
+  },
+  {
+   "rom": "73CAB",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "73CAD",
+   "bytes": "01 07",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "SOL",
+   "oitava": 0,
+   "texto": "nota SOL oitava 0 por 1 quadros"
+  },
+  {
+   "rom": "73CAF",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73CB0",
+   "bytes": "01 47",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "SOL",
+   "oitava": 4,
+   "texto": "nota SOL oitava 4 por 1 quadros"
+  },
+  {
+   "rom": "73CB2",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73CB3",
+   "bytes": "01 37",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "SOL",
+   "oitava": 3,
+   "texto": "nota SOL oitava 3 por 1 quadros"
+  },
+  {
+   "rom": "73CB5",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73CB6",
+   "bytes": "01 27",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "SOL",
+   "oitava": 2,
+   "texto": "nota SOL oitava 2 por 1 quadros"
+  },
+  {
+   "rom": "73CB8",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73CB9",
+   "bytes": "f4 00 01 01 0a 00 50",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=10 profundidade=80"
+  },
+  {
+   "rom": "73CC0",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 7x"
+  },
+  {
+   "rom": "73CC3",
+   "bytes": "03 17",
+   "cmd": "nota",
+   "quadros": 3,
+   "nota": "SOL",
+   "oitava": 1,
+   "texto": "nota SOL oitava 1 por 3 quadros"
+  },
+  {
+   "rom": "73CC5",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73CC6",
+   "bytes": "fb fe",
+   "cmd": "FB",
+   "texto": "volume -2"
+  },
+  {
+   "rom": "73CC8",
+   "bytes": "f6 07 07 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 73CC3"
+  },
+  {
+   "rom": "73CCD",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "0255A",
+  "03478",
+  "03496"
+ ],
+ "medido": {
+  "ms": 498,
+  "pico": 5190,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "jogador atingido"
+}

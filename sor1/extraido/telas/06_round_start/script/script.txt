@@ -1,0 +1,7 @@
+ROUND START (modos $28 e $2A)
+0x106EA fase_init   limpa a RAM, carrega driver de som, fase (0x19848), HUD (0x110AC), ciclo de paleta (0x1119E), sombra (0x10E42),
+                    artes extras (0x11564) e as ondas de inimigos (0x0E5C)
+0x1077C fase_roundstart_loop   mostra ROUND n por $FB58 = 5Ah (90) quadros com o jogo ja rodando e passa para o modo 14h (jogo)
+0x10840 jogo_init   modo 14h; se $FF2A = 1 e a demonstracao: descomprime 0x1CAEC (gravacao dos controles) em $FF7000
+0x1087A jogo_loop   ordem de cada quadro: pausa, tempo, dialogo do Mr. X, HUD, ciclo de paleta, objetos, camera, PLC, ondas
+Musica por fase: tabela 0x11B44 = 81 8B 84 8C 85 89 86 88

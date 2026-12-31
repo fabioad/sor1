@@ -1,0 +1,167 @@
+FASE 8 - ondas de inimigos e objetos
+ROM 0x1BEBE (Nemesis) -> $FF6800, 896 bytes. Interpretador: 0x436 (tabela de estados 0x44C).
+Chefe: todos os chefes, depois Mr. X
+X e a posicao absoluta no plano A; Y e a profundidade no chao (na tela y = Y/2 + altura do chao).
+dif = dificuldade minima para aparecer (0..3); 2J = so aparece com 2 jogadores.
+
+== Cena 1
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 4920  21 Galsia (21)            Y= 64 cor=0 $40=00 $41=49 dif=0
+   lista 1  X= 5016  22 Galsia (22)            Y= 96 cor=0 $40=00 $41=5C dif=0
+   lista 2  X= 4752  15 Estatua com luminaria  Y=  0 cor=0 $40=00 $41=00 dif=0
+   lista 2  X= 4712  45 Mesa                   Y= 80 cor=0 $40=02 $41=00 dif=0
+   lista 2  X= 4624  20 Galsia (20)            Y= 32 cor=0 $40=80 $41=4B dif=0
+   lista 2  X= 4688  24 Signal                 Y= 34 cor=0 $40=81 $41=2C dif=2
+   lista 2  X= 4672  45 Mesa                   Y= 72 cor=0 $40=02 $41=00 dif=0 2J
+   lista 2  X= 4704  22 Galsia (22)            Y= 88 cor=0 $40=00 $41=58 dif=0 2J
+   lista 3  X= 4512  26 Nora                   Y= 72 cor=0 $40=80 $41=4B dif=0
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   16 pela esquerda 21 Galsia (21)            Y= 40 cor=0 $40=80 $41=49 dif=0
+   espera   80 pela direita  21 Galsia (21)            Y= 72 cor=0 $40=80 $41=3B dif=0
+  Reserva (entram um a um conforme abre vaga):
+   pela esquerda 21 Galsia (21)            Y= 72 cor=0 $40=80 $41=5D dif=0
+   pela direita  21 Galsia (21)            Y= 96 cor=0 $40=80 $41=3C dif=0
+   pela esquerda 22 Galsia (22)            Y=104 cor=2 $40=80 $41=49 dif=0 2J
+
+== Cena 2
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 4312  45 Mesa                   Y= 32 cor=0 $40=00 $41=00 dif=0
+   lista 1  X= 4320  45 Mesa                   Y=104 cor=0 $40=03 $41=06 dif=0
+   lista 1  X= 4200  45 Mesa                   Y= 80 cor=0 $40=00 $41=00 dif=0
+   lista 1  X= 4336  20 Galsia (20)            Y= 72 cor=1 $40=00 $41=4B dif=0
+   lista 1  X= 4280  22 Galsia (22)            Y=104 cor=1 $40=00 $41=3B dif=0
+   lista 1  X= 4152  24 Signal                 Y= 42 cor=1 $40=81 $41=4B dif=2
+   lista 2  X= 4000  45 Mesa                   Y= 96 cor=0 $40=01 $41=06 dif=0
+   lista 2  X= 3968  45 Mesa                   Y= 32 cor=0 $40=00 $41=02 dif=0
+   lista 2  X= 3904  23 Galsia (23)            Y= 56 cor=1 $40=81 $41=39 dif=0
+   lista 2  X= 3848  21 Galsia (21)            Y= 64 cor=1 $40=80 $41=4E dif=0
+   lista 2  X= 4040  45 Mesa                   Y= 32 cor=0 $40=00 $41=02 dif=0 2J
+   lista 3  X= 3768  24 Signal                 Y= 64 cor=1 $40=81 $41=49 dif=0 2J
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   16 pela esquerda 24 Signal                 Y= 56 cor=1 $40=81 $41=4C dif=0
+   espera    1 pela direita  24 Signal                 Y= 56 cor=1 $40=81 $41=28 dif=0
+  Reserva (entram um a um conforme abre vaga):
+   pela direita  56 Antonio                Y= 16 cor=17 $40=80 $41=04 dif=0
+   pela esquerda 56 Antonio                Y= 16 cor=17 $40=81 $41=05 dif=0 2J
+   pela esquerda 24 Signal                 Y= 40 cor=1 $40=80 $41=5B dif=0
+   pela direita  24 Signal                 Y= 40 cor=1 $40=81 $41=2D dif=0
+
+== Cena 3
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 3440  22 Galsia (22)            Y= 40 cor=2 $40=00 $41=1B dif=0
+   lista 1  X= 3408  23 Galsia (23)            Y= 96 cor=2 $40=01 $41=59 dif=0
+   lista 1  X= 3352  27 Jack                   Y= 96 cor=1 $40=81 $41=5A dif=0
+   lista 2  X= 3200  15 Estatua com luminaria  Y=  0 cor=0 $40=00 $41=00 dif=0
+   lista 2  X= 3200  45 Mesa                   Y= 32 cor=0 $40=00 $41=01 dif=0
+   lista 2  X= 3248  45 Mesa                   Y= 56 cor=0 $40=03 $41=00 dif=0
+   lista 2  X= 3200  20 Galsia (20)            Y= 82 cor=2 $40=80 $41=2E dif=2
+   lista 2  X= 3128  21 Galsia (21)            Y= 72 cor=2 $40=80 $41=58 dif=0
+   lista 2  X= 3088  22 Galsia (22)            Y= 56 cor=2 $40=80 $41=3A dif=0 2J
+   lista 3  X= 3016  45 Mesa                   Y=104 cor=0 $40=02 $41=00 dif=0
+   lista 3  X= 2920  45 Mesa                   Y=104 cor=0 $40=00 $41=01 dif=0 2J
+   lista 3  X= 2992  22 Galsia (22)            Y= 80 cor=2 $40=80 $41=2E dif=0
+   lista 3  X= 2880  22 Galsia (22)            Y=104 cor=2 $40=80 $41=1B dif=0
+   lista 3  X= 3016  45 Mesa                   Y= 40 cor=0 $40=02 $41=00 dif=0 2J
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   16 pela direita  24 Signal                 Y= 80 cor=1 $40=80 $41=3B dif=0
+   espera   32 pela esquerda 24 Signal                 Y= 32 cor=1 $40=80 $41=3A dif=0
+  Reserva (entram um a um conforme abre vaga):
+   pela direita  55 Souther                Y= 16 cor=32 $40=80 $41=08 dif=0
+   pela esquerda 55 Souther                Y= 16 cor=32 $40=81 $41=09 dif=0 2J
+   pela direita  24 Signal                 Y=104 cor=1 $40=80 $41=5A dif=0
+   pela esquerda 24 Signal                 Y=104 cor=1 $40=80 $41=4D dif=0
+
+== Cena 4
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 2656  15 Estatua com luminaria  Y=  0 cor=0 $40=00 $41=00 dif=0
+   lista 1  X= 2584  45 Mesa                   Y= 32 cor=0 $40=00 $41=09 dif=0
+   lista 1  X= 2760  24 Signal                 Y= 58 cor=1 $40=00 $41=59 dif=2
+   lista 1  X= 2576  24 Signal                 Y=104 cor=2 $40=01 $41=2E dif=0
+   lista 2  X= 2400  45 Mesa                   Y=104 cor=0 $40=00 $41=01 dif=0
+   lista 2  X= 2360  24 Signal                 Y= 82 cor=1 $40=81 $41=6B dif=2
+   lista 2  X= 2360  24 Signal                 Y=  0 cor=2 $40=81 $41=3A dif=0 2J
+   lista 2  X= 2416  45 Mesa                   Y= 32 cor=0 $40=00 $41=01 dif=0 2J
+   lista 3  X= 2224  15 Estatua com luminaria  Y=  0 cor=0 $40=00 $41=00 dif=0
+   lista 3  X= 2248  24 Signal                 Y= 41 cor=1 $40=80 $41=68 dif=1
+   lista 3  X= 2096  24 Signal                 Y= 32 cor=1 $40=80 $41=3B dif=0
+   lista 3  X= 2152  27 Jack                   Y=  3 cor=1 $40=81 $41=3A dif=3 2J
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   80 pela direita  24 Signal                 Y= 32 cor=1 $40=80 $41=4D dif=0
+   espera   32 pela esquerda 24 Signal                 Y= 80 cor=1 $40=80 $41=3C dif=0
+  Reserva (entram um a um conforme abre vaga):
+   pela direita  30 Abadede                Y= 16 cor=36 $40=81 $41=00 dif=0
+   pela esquerda 30 Abadede                Y= 16 cor=36 $40=81 $41=01 dif=0 2J
+   pela direita  24 Signal                 Y= 80 cor=1 $40=80 $41=6A dif=0
+   pela esquerda 24 Signal                 Y= 32 cor=1 $40=80 $41=7D dif=0
+
+== Cena 5
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 1904  45 Mesa                   Y= 32 cor=0 $40=00 $41=01 dif=0
+   lista 1  X= 1800  45 Mesa                   Y= 88 cor=0 $40=00 $41=01 dif=0 2J
+   lista 1  X= 2040  25 Haku-Oh                Y= 73 cor=2 $40=10 $41=5C dif=1
+   lista 1  X= 2008  25 Haku-Oh                Y=104 cor=1 $40=11 $41=1D dif=0
+   lista 1  X= 1936  26 Nora                   Y= 98 cor=1 $40=80 $41=1A dif=2
+   lista 2  X= 1576  45 Mesa                   Y=104 cor=0 $40=00 $41=05 dif=0
+   lista 2  X= 1664  25 Haku-Oh                Y= 73 cor=2 $40=12 $41=38 dif=1
+   lista 3  X= 1512  45 Mesa                   Y= 40 cor=0 $40=00 $41=09 dif=0
+   lista 3  X= 1360  45 Mesa                   Y=104 cor=0 $40=00 $41=02 dif=0
+   lista 3  X= 1352  25 Haku-Oh                Y=106 cor=2 $40=82 $41=59 dif=2
+   lista 3  X= 1304  26 Nora                   Y= 32 cor=1 $40=80 $41=5D dif=0
+   lista 3  X= 1464  45 Mesa                   Y= 40 cor=0 $40=00 $41=02 dif=0 2J
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   64 pela direita  25 Haku-Oh                Y= 96 cor=1 $40=80 $41=2B dif=0
+   espera   96 pela esquerda 25 Haku-Oh                Y= 40 cor=1 $40=81 $41=3C dif=0
+  Reserva (entram um a um conforme abre vaga):
+   pela direita  57 Bongo                  Y= 16 cor=34 $40=80 $41=02 dif=0
+   pela esquerda 57 Bongo                  Y= 16 cor=34 $40=81 $41=03 dif=0 2J
+   pela direita  25 Haku-Oh                Y= 40 cor=1 $40=82 $41=6B dif=0
+   pela esquerda 25 Haku-Oh                Y= 96 cor=1 $40=81 $41=5E dif=0
+
+== Cena 6
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X= 1248  45 Mesa                   Y=104 cor=0 $40=03 $41=00 dif=0
+   lista 1  X= 1128  45 Mesa                   Y=104 cor=0 $40=00 $41=00 dif=0
+   lista 1  X= 1064  45 Mesa                   Y= 40 cor=0 $40=03 $41=00 dif=0
+   lista 1  X= 1136  26 Nora                   Y= 48 cor=2 $40=80 $41=79 dif=0
+   lista 1  X= 1048  27 Jack                   Y= 81 cor=2 $40=00 $41=5D dif=1
+   lista 2  X=  944  15 Estatua com luminaria  Y=  0 cor=0 $40=00 $41=00 dif=0
+   lista 2  X=  896  45 Mesa                   Y=104 cor=0 $40=00 $41=01 dif=0 2J
+   lista 2  X=  824  26 Nora                   Y=104 cor=2 $40=80 $41=1B dif=0
+   lista 2  X=  784  25 Haku-Oh                Y= 34 cor=2 $40=82 $41=7B dif=2
+   lista 2  X=  896  45 Mesa                   Y= 40 cor=0 $40=00 $41=01 dif=0
+   lista 3  X=  608  2A Haku-Oh (2A)           Y= 88 cor=2 $40=80 $41=3A dif=0
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   32 pela direita  25 Haku-Oh                Y= 40 cor=2 $40=80 $41=4A dif=0
+   espera  128 pela direita  25 Haku-Oh                Y= 48 cor=2 $40=92 $41=7B dif=0
+  Reserva (entram um a um conforme abre vaga):
+   pela direita  58 Onihime ou Yasha       Y= 16 cor=19 $40=80 $41=0A dif=0
+   pela direita  58 Onihime ou Yasha       Y= 96 cor=19 $40=81 $41=0B dif=0
+   pela direita  25 Haku-Oh                Y= 42 cor=2 $40=80 $41=3A dif=2
+   pela direita  24 Signal                 Y= 48 cor=1 $40=81 $41=3C dif=0
+   pela direita  22 Galsia (22)            Y= 96 cor=2 $40=80 $41=4D dif=0
+   pela direita  21 Galsia (21)            Y= 96 cor=2 $40=80 $41=1B dif=0
+
+== Cena 7
+  Posicionados (aparecem quando a camera chega):
+   lista 1  X=  292  33 Mr. X (33)             Y=  0 cor=0 $40=00 $41=00 dif=0
+   lista 1  X=  384  15 Estatua com luminaria  Y=  0 cor=0 $40=00 $41=00 dif=0
+   lista 2  X=  192  15 Estatua com luminaria  Y=  0 cor=0 $40=01 $41=00 dif=0
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   64 pela direita  22 Galsia (22)            Y= 40 cor=2 $40=80 $41=4A dif=0
+   espera    1 pela esquerda 22 Galsia (22)            Y= 40 cor=2 $40=80 $41=4A dif=0
+  Onda por tempo 2 (espera em quadros antes de cada um):
+   espera   32 pela direita  22 Galsia (22)            Y= 40 cor=2 $40=80 $41=4A dif=0
+   espera    1 pela esquerda 22 Galsia (22)            Y= 40 cor=2 $40=80 $41=4A dif=0
+  Onda por tempo 3 (espera em quadros antes de cada um):
+   espera    1 pela direita  22 Galsia (22)            Y= 40 cor=2 $40=80 $41=4A dif=0
+   espera    1 pela esquerda 22 Galsia (22)            Y= 40 cor=2 $40=80 $41=4A dif=0
+  Reserva (entram um a um conforme abre vaga):
+   pela esquerda 22 Galsia (22)            Y= 40 cor=2 $40=A3 $41=4A dif=0
+   pela esquerda 22 Galsia (22)            Y= 57 cor=2 $40=A0 $41=4A dif=1
+   pela direita  22 Galsia (22)            Y= 48 cor=2 $40=80 $41=4A dif=0 2J
+   pela esquerda 22 Galsia (22)            Y= 42 cor=2 $40=80 $41=4A dif=2
+   pela direita  22 Galsia (22)            Y= 72 cor=2 $40=80 $41=4A dif=0
+   pela direita  22 Galsia (22)            Y= 42 cor=2 $40=80 $41=4A dif=2
+   pela direita  21 Galsia (21)            Y= 88 cor=2 $40=80 $41=4A dif=0
+   pela esquerda 22 Galsia (22)            Y= 72 cor=2 $40=83 $41=4A dif=0
+   pela direita  22 Galsia (22)            Y= 80 cor=2 $40=83 $41=4A dif=0

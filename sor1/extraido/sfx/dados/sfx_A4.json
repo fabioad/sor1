@@ -1,0 +1,158 @@
+{
+ "id": "A4",
+ "rom": "73D4E",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "73D54",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "73D7F",
+   "DT_MUL_30": [
+    98,
+    96,
+    100,
+    97
+   ],
+   "TL_40": [
+    17,
+    7,
+    27,
+    0
+   ],
+   "RS_AR_50": [
+    223,
+    31,
+    31,
+    223
+   ],
+   "AM_DR_60": [
+    128,
+    132,
+    133,
+    129
+   ],
+   "SR_70": [
+    0,
+    4,
+    4,
+    2
+   ],
+   "SL_RR_80": [
+    7,
+    23,
+    7,
+    172
+   ],
+   "FB_ALG_B0": 34
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "73D54",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "73D56",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "73D58",
+   "bytes": "f7 96 fa 64 c8",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [150, 250, 100, 200]"
+  },
+  {
+   "rom": "73D5D",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 4x"
+  },
+  {
+   "rom": "73D60",
+   "bytes": "01 19",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "LA",
+   "oitava": 1,
+   "texto": "nota LA oitava 1 por 1 quadros"
+  },
+  {
+   "rom": "73D62",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73D63",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "73D65",
+   "bytes": "f6 04 04 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 73D60"
+  },
+  {
+   "rom": "73D6A",
+   "bytes": "f4 00 01 01 d8 ff fa",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-40 profundidade=250"
+  },
+  {
+   "rom": "73D71",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 6x"
+  },
+  {
+   "rom": "73D74",
+   "bytes": "02 29",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "LA",
+   "oitava": 2,
+   "texto": "nota LA oitava 2 por 2 quadros"
+  },
+  {
+   "rom": "73D76",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73D77",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "73D79",
+   "bytes": "f6 06 06 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 73D74"
+  },
+  {
+   "rom": "73D7E",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "034A6"
+ ],
+ "medido": {
+  "ms": 349,
+  "pico": 4658,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "jogador atingido pela Nora"
+}

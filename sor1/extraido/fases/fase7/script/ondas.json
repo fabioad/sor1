@@ -1,0 +1,813 @@
+{
+ "fase": 7,
+ "rom": "0x1bd12",
+ "ram": "0xFF6800",
+ "chefe": null,
+ "cenas": [
+  {
+   "cena": 1,
+   "inicio": "0x0",
+   "posicionados": [],
+   "por_tempo": [
+    [
+     {
+      "id": "22",
+      "nome": "Galsia (22)",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 3,
+      "campo41": 88,
+      "cor": 1,
+      "bytes": "22 03 58 01 68 01",
+      "espera_quadros": 1,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "22",
+      "nome": "Galsia (22)",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 3,
+      "campo41": 110,
+      "cor": 1,
+      "bytes": "22 03 6e 01 68 01",
+      "espera_quadros": 2,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "22",
+      "nome": "Galsia (22)",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 3,
+      "campo41": 248,
+      "cor": 1,
+      "bytes": "22 03 f8 01 68 01",
+      "espera_quadros": 3,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "25",
+      "nome": "Haku-Oh",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 1,
+      "campo40": 67,
+      "campo41": 59,
+      "cor": 0,
+      "bytes": "25 43 3b 00 69 01",
+      "espera_quadros": 16,
+      "y_profundidade": 105,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "22",
+      "nome": "Galsia (22)",
+      "so_com_2_jogadores": true,
+      "dificuldade_minima": 0,
+      "campo40": 0,
+      "campo41": 88,
+      "cor": 1,
+      "bytes": "a2 00 58 01 40 01",
+      "espera_quadros": 1,
+      "y_profundidade": 64,
+      "entra_por": "esquerda"
+     }
+    ]
+   ],
+   "reserva": [
+    {
+     "id": "25",
+     "nome": "Haku-Oh",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 67,
+     "campo41": 59,
+     "cor": 0,
+     "bytes": "25 43 3b 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "20",
+     "nome": "Galsia (20)",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 93,
+     "cor": 0,
+     "bytes": "20 00 5d 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "24",
+     "nome": "Signal",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 89,
+     "cor": 0,
+     "bytes": "24 00 59 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "24",
+     "nome": "Signal",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 76,
+     "cor": 1,
+     "bytes": "24 00 4c 01 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "24",
+     "nome": "Signal",
+     "so_com_2_jogadores": true,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 88,
+     "cor": 0,
+     "bytes": "a4 00 58 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    }
+   ],
+   "chefe": false,
+   "fim": "0x52"
+  },
+  {
+   "cena": 2,
+   "inicio": "0x52",
+   "posicionados": [],
+   "por_tempo": [
+    [
+     {
+      "id": "22",
+      "nome": "Galsia (22)",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 0,
+      "campo41": 74,
+      "cor": 1,
+      "bytes": "22 00 4a 01 68 01",
+      "espera_quadros": 16,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "25",
+      "nome": "Haku-Oh",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 67,
+      "campo41": 76,
+      "cor": 0,
+      "bytes": "25 43 4c 00 68 01",
+      "espera_quadros": 16,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "22",
+      "nome": "Galsia (22)",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 3,
+      "campo41": 90,
+      "cor": 1,
+      "bytes": "22 03 5a 01 68 01",
+      "espera_quadros": 32,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "25",
+      "nome": "Haku-Oh",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 67,
+      "campo41": 0,
+      "cor": 0,
+      "bytes": "25 43 00 00 68 01",
+      "espera_quadros": 16,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     }
+    ]
+   ],
+   "reserva": [
+    {
+     "id": "21",
+     "nome": "Galsia (21)",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 89,
+     "cor": 0,
+     "bytes": "21 00 59 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "21",
+     "nome": "Galsia (21)",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 60,
+     "cor": 1,
+     "bytes": "21 00 3c 01 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "25",
+     "nome": "Haku-Oh",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 67,
+     "campo41": 59,
+     "cor": 0,
+     "bytes": "25 43 3b 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "21",
+     "nome": "Galsia (21)",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 77,
+     "cor": 1,
+     "bytes": "21 00 4d 01 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "20",
+     "nome": "Galsia (20)",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 91,
+     "cor": 0,
+     "bytes": "20 00 5b 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "25",
+     "nome": "Haku-Oh",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 67,
+     "campo41": 42,
+     "cor": 0,
+     "bytes": "25 43 2a 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "24",
+     "nome": "Signal",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 1,
+     "campo41": 46,
+     "cor": 0,
+     "bytes": "24 01 2e 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "20",
+     "nome": "Galsia (20)",
+     "so_com_2_jogadores": true,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 88,
+     "cor": 1,
+     "bytes": "a0 00 58 01 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    }
+   ],
+   "chefe": false,
+   "fim": "0xae"
+  },
+  {
+   "cena": 3,
+   "inicio": "0xae",
+   "posicionados": [],
+   "por_tempo": [
+    [
+     {
+      "id": "25",
+      "nome": "Haku-Oh",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 67,
+      "campo41": 91,
+      "cor": 1,
+      "bytes": "25 43 5b 01 68 01",
+      "espera_quadros": 16,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "25",
+      "nome": "Haku-Oh",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 67,
+      "campo41": 249,
+      "cor": 1,
+      "bytes": "25 43 f9 01 68 01",
+      "espera_quadros": 16,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "24",
+      "nome": "Signal",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 0,
+      "campo41": 45,
+      "cor": 0,
+      "bytes": "24 00 2d 00 68 01",
+      "espera_quadros": 2,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "24",
+      "nome": "Signal",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 0,
+      "campo41": 122,
+      "cor": 0,
+      "bytes": "24 00 7a 00 68 01",
+      "espera_quadros": 1,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     }
+    ]
+   ],
+   "reserva": [
+    {
+     "id": "25",
+     "nome": "Haku-Oh",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 67,
+     "campo41": 0,
+     "cor": 0,
+     "bytes": "25 43 00 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "22",
+     "nome": "Galsia (22)",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 3,
+     "campo41": 72,
+     "cor": 1,
+     "bytes": "22 03 48 01 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "22",
+     "nome": "Galsia (22)",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 91,
+     "cor": 1,
+     "bytes": "22 00 5b 01 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "23",
+     "nome": "Galsia (23)",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 250,
+     "cor": 1,
+     "bytes": "23 00 fa 01 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "24",
+     "nome": "Signal",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 1,
+     "campo41": 254,
+     "cor": 0,
+     "bytes": "24 01 fe 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "24",
+     "nome": "Signal",
+     "so_com_2_jogadores": true,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 88,
+     "cor": 0,
+     "bytes": "a4 00 58 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    }
+   ],
+   "chefe": false,
+   "fim": "0xfe"
+  },
+  {
+   "cena": 4,
+   "inicio": "0xfe",
+   "posicionados": [],
+   "por_tempo": [
+    [
+     {
+      "id": "26",
+      "nome": "Nora",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 16,
+      "campo41": 89,
+      "cor": 1,
+      "bytes": "26 10 59 01 68 01",
+      "espera_quadros": 16,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "24",
+      "nome": "Signal",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 0,
+      "campo41": 57,
+      "cor": 1,
+      "bytes": "24 00 39 01 68 01",
+      "espera_quadros": 1,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "25",
+      "nome": "Haku-Oh",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 67,
+      "campo41": 249,
+      "cor": 1,
+      "bytes": "25 43 f9 01 68 01",
+      "espera_quadros": 8,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "25",
+      "nome": "Haku-Oh",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 1,
+      "campo40": 67,
+      "campo41": 76,
+      "cor": 1,
+      "bytes": "25 43 4c 01 69 01",
+      "espera_quadros": 3,
+      "y_profundidade": 105,
+      "entra_por": "esquerda"
+     }
+    ]
+   ],
+   "reserva": [
+    {
+     "id": "22",
+     "nome": "Galsia (22)",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 249,
+     "cor": 0,
+     "bytes": "22 00 f9 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "24",
+     "nome": "Signal",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 1,
+     "campo41": 42,
+     "cor": 0,
+     "bytes": "24 01 2a 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "24",
+     "nome": "Signal",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 1,
+     "campo41": 109,
+     "cor": 1,
+     "bytes": "24 01 6d 01 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "26",
+     "nome": "Nora",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 72,
+     "cor": 1,
+     "bytes": "26 00 48 01 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "26",
+     "nome": "Nora",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 94,
+     "cor": 1,
+     "bytes": "26 00 5e 01 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "24",
+     "nome": "Signal",
+     "so_com_2_jogadores": true,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 88,
+     "cor": 1,
+     "bytes": "a4 00 58 01 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "25",
+     "nome": "Haku-Oh",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 67,
+     "campo41": 76,
+     "cor": 0,
+     "bytes": "25 43 4c 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    }
+   ],
+   "chefe": false,
+   "fim": "0x154"
+  },
+  {
+   "cena": 5,
+   "inicio": "0x154",
+   "posicionados": [],
+   "por_tempo": [
+    [
+     {
+      "id": "24",
+      "nome": "Signal",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 0,
+      "campo41": 26,
+      "cor": 0,
+      "bytes": "24 00 1a 00 68 01",
+      "espera_quadros": 1,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "24",
+      "nome": "Signal",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 1,
+      "campo41": 46,
+      "cor": 0,
+      "bytes": "24 01 2e 00 68 01",
+      "espera_quadros": 3,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "26",
+      "nome": "Nora",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 0,
+      "campo41": 75,
+      "cor": 0,
+      "bytes": "26 00 4b 00 68 01",
+      "espera_quadros": 3,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "25",
+      "nome": "Haku-Oh",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 67,
+      "campo41": 91,
+      "cor": 1,
+      "bytes": "25 43 5b 01 68 01",
+      "espera_quadros": 3,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "25",
+      "nome": "Haku-Oh",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 0,
+      "campo40": 67,
+      "campo41": 249,
+      "cor": 1,
+      "bytes": "25 43 f9 01 68 01",
+      "espera_quadros": 3,
+      "y_profundidade": 104,
+      "entra_por": "esquerda"
+     },
+     {
+      "id": "25",
+      "nome": "Haku-Oh",
+      "so_com_2_jogadores": false,
+      "dificuldade_minima": 1,
+      "campo40": 67,
+      "campo41": 76,
+      "cor": 1,
+      "bytes": "25 43 4c 01 69 01",
+      "espera_quadros": 3,
+      "y_profundidade": 105,
+      "entra_por": "esquerda"
+     }
+    ]
+   ],
+   "reserva": [
+    {
+     "id": "24",
+     "nome": "Signal",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 2,
+     "campo40": 1,
+     "campo41": 72,
+     "cor": 0,
+     "bytes": "24 01 48 00 6a 01",
+     "y_profundidade": 106,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "24",
+     "nome": "Signal",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 2,
+     "campo40": 1,
+     "campo41": 56,
+     "cor": 0,
+     "bytes": "24 01 38 00 6a 01",
+     "y_profundidade": 106,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "24",
+     "nome": "Signal",
+     "so_com_2_jogadores": true,
+     "dificuldade_minima": 2,
+     "campo40": 1,
+     "campo41": 88,
+     "cor": 0,
+     "bytes": "a4 01 58 00 6a 01",
+     "y_profundidade": 106,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "22",
+     "nome": "Galsia (22)",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 105,
+     "cor": 0,
+     "bytes": "22 00 69 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "21",
+     "nome": "Galsia (21)",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 107,
+     "cor": 1,
+     "bytes": "21 00 6b 01 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "20",
+     "nome": "Galsia (20)",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 1,
+     "campo41": 109,
+     "cor": 1,
+     "bytes": "20 01 6d 01 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "24",
+     "nome": "Signal",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 254,
+     "cor": 1,
+     "bytes": "24 00 fe 01 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "24",
+     "nome": "Signal",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 1,
+     "campo40": 1,
+     "campo41": 107,
+     "cor": 1,
+     "bytes": "24 01 6b 01 69 01",
+     "y_profundidade": 105,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "26",
+     "nome": "Nora",
+     "so_com_2_jogadores": false,
+     "dificuldade_minima": 0,
+     "campo40": 0,
+     "campo41": 74,
+     "cor": 1,
+     "bytes": "26 00 4a 01 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    },
+    {
+     "id": "24",
+     "nome": "Signal",
+     "so_com_2_jogadores": true,
+     "dificuldade_minima": 0,
+     "campo40": 1,
+     "campo41": 88,
+     "cor": 0,
+     "bytes": "a4 01 58 00 68 01",
+     "y_profundidade": 104,
+     "entra_por": "esquerda"
+    }
+   ],
+   "chefe": false,
+   "fim": "0x1cc"
+  },
+  {
+   "cena": 6,
+   "inicio": "0x1cc",
+   "posicionados": [],
+   "por_tempo": [],
+   "reserva": [],
+   "chefe": false,
+   "fim": "0x1d8"
+  }
+ ]
+}

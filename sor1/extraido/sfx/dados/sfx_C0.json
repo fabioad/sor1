@@ -1,0 +1,175 @@
+{
+ "id": "C0",
+ "rom": "74436",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "7443C",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "7446A",
+   "DT_MUL_30": [
+    50,
+    115,
+    50,
+    115
+   ],
+   "TL_40": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "RS_AR_50": [
+    31,
+    31,
+    31,
+    31
+   ],
+   "AM_DR_60": [
+    128,
+    128,
+    136,
+    136
+   ],
+   "SR_70": [
+    0,
+    31,
+    4,
+    4
+   ],
+   "SL_RR_80": [
+    63,
+    47,
+    47,
+    79
+   ],
+   "FB_ALG_B0": 60
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "7443C",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "7443E",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "74440",
+   "bytes": "f4 00 01 01 9c ff fe",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-100 profundidade=254"
+  },
+  {
+   "rom": "74447",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "74449",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 8x"
+  },
+  {
+   "rom": "7444C",
+   "bytes": "06 7b",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "SI",
+   "oitava": 7,
+   "texto": "nota SI oitava 7 por 6 quadros"
+  },
+  {
+   "rom": "7444E",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "7444F",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "74451",
+   "bytes": "f6 08 08 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 7444C"
+  },
+  {
+   "rom": "74456",
+   "bytes": "f5 0f 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 10x"
+  },
+  {
+   "rom": "74459",
+   "bytes": "01 74",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "MI",
+   "oitava": 7,
+   "texto": "nota MI oitava 7 por 1 quadros"
+  },
+  {
+   "rom": "7445B",
+   "bytes": "81",
+   "cmd": "pausa",
+   "quadros": 1,
+   "texto": "pausa por 1 quadros"
+  },
+  {
+   "rom": "7445C",
+   "bytes": "01 7b",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "SI",
+   "oitava": 7,
+   "texto": "nota SI oitava 7 por 1 quadros"
+  },
+  {
+   "rom": "7445E",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "74460",
+   "bytes": "f2 38 ff 2b",
+   "cmd": "F2",
+   "texto": "desafinacao -200 (soma)"
+  },
+  {
+   "rom": "74464",
+   "bytes": "f6 0a 0a 0e 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 74459"
+  },
+  {
+   "rom": "74469",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "0616A",
+  "06B58"
+ ],
+ "medido": {
+  "ms": 1378,
+  "pico": 8274,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "garrafa ou vidro quebra (arma 09, cabine telefonica)"
+}

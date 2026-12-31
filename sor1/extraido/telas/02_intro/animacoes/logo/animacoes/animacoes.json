@@ -1,0 +1,65 @@
+{
+ "nome": "Letreiro STREETS / OF (sprites)",
+ "mapping_rom": "0x3a300",
+ "nota": "objetos 75 e 76; a palavra RAGE e plano (mapas 9 e 10 da tabela 0x3F5B6)",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x6",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x4e6",
+   "quadros": [
+    {
+     "quadro": "3a4ca",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -48,
+       "y": -16,
+       "larg": 4,
+       "alt": 2,
+       "tile": "0x8"
+      },
+      {
+       "x": -16,
+       "y": -16,
+       "larg": 4,
+       "alt": 2,
+       "tile": "0x10"
+      },
+      {
+       "x": 16,
+       "y": -16,
+       "larg": 4,
+       "alt": 2,
+       "tile": "0x18"
+      }
+     ]
+    },
+    {
+     "quadro": "3a4e3",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -16,
+       "y": -16,
+       "larg": 4,
+       "alt": 2,
+       "tile": "0x0"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x3a4ed"
+}

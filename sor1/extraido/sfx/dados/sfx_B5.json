@@ -1,0 +1,178 @@
+{
+ "id": "B5",
+ "rom": "741D6",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "741DC",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "741BD",
+   "DT_MUL_30": [
+    98,
+    96,
+    100,
+    97
+   ],
+   "TL_40": [
+    17,
+    7,
+    27,
+    0
+   ],
+   "RS_AR_50": [
+    223,
+    31,
+    31,
+    223
+   ],
+   "AM_DR_60": [
+    128,
+    132,
+    133,
+    129
+   ],
+   "SR_70": [
+    0,
+    4,
+    4,
+    2
+   ],
+   "SL_RR_80": [
+    7,
+    23,
+    7,
+    172
+   ],
+   "FB_ALG_B0": 34
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "741DC",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "741DE",
+   "bytes": "f1 12",
+   "cmd": "F1",
+   "texto": "volume 18"
+  },
+  {
+   "rom": "741E0",
+   "bytes": "f7 96 c8 5a 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [150, 200, 90, 0]"
+  },
+  {
+   "rom": "741E5",
+   "bytes": "f3 00",
+   "cmd": "F3",
+   "texto": "corta nota faltando 0 quadros"
+  },
+  {
+   "rom": "741E7",
+   "bytes": "fa 5e 11",
+   "cmd": "FA",
+   "texto": "YM2612 reg $5E = $11"
+  },
+  {
+   "rom": "741EA",
+   "bytes": "fa 66 00",
+   "cmd": "FA",
+   "texto": "YM2612 reg $66 = $00"
+  },
+  {
+   "rom": "741ED",
+   "bytes": "04 45",
+   "cmd": "nota",
+   "quadros": 4,
+   "nota": "FA",
+   "oitava": 4,
+   "texto": "nota FA oitava 4 por 4 quadros"
+  },
+  {
+   "rom": "741EF",
+   "bytes": "82",
+   "cmd": "pausa",
+   "quadros": 2,
+   "texto": "pausa por 2 quadros"
+  },
+  {
+   "rom": "741F0",
+   "bytes": "03 45",
+   "cmd": "nota",
+   "quadros": 3,
+   "nota": "FA",
+   "oitava": 4,
+   "texto": "nota FA oitava 4 por 3 quadros"
+  },
+  {
+   "rom": "741F2",
+   "bytes": "82",
+   "cmd": "pausa",
+   "quadros": 2,
+   "texto": "pausa por 2 quadros"
+  },
+  {
+   "rom": "741F3",
+   "bytes": "f5 0d 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 12x"
+  },
+  {
+   "rom": "741F6",
+   "bytes": "02 45",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "FA",
+   "oitava": 4,
+   "texto": "nota FA oitava 4 por 2 quadros"
+  },
+  {
+   "rom": "741F8",
+   "bytes": "82",
+   "cmd": "pausa",
+   "quadros": 2,
+   "texto": "pausa por 2 quadros"
+  },
+  {
+   "rom": "741F9",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "741FB",
+   "bytes": "f2 64 00 2b",
+   "cmd": "F2",
+   "texto": "desafinacao 100 (soma)"
+  },
+  {
+   "rom": "741FF",
+   "bytes": "f6 0c 0c 0c 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 741F6"
+  },
+  {
+   "rom": "74204",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "0CFD2",
+  "17316",
+  "17480"
+ ],
+ "medido": {
+  "ms": 1048,
+  "pico": 3762,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "bumerangue do Antonio; retratos saindo na introducao"
+}

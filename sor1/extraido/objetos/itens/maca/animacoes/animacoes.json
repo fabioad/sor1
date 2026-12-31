@@ -1,0 +1,34 @@
+{
+ "nome": "Maca (+0x14 de energia)",
+ "mapping_rom": "0x6f2c0",
+ "nota": "IDs de objeto 4B; visto em ['fase 4']; tile word 0000",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x0",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6f2c6",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 235,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -8,
+       "y": -16,
+       "larg": 2,
+       "alt": 2,
+       "tile": "0x4ba"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x6f2d0"
+}

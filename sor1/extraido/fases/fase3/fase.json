@@ -1,0 +1,209 @@
+{
+ "fase": 3,
+ "cabecalho_rom": "0x5f638",
+ "tiles": [
+  {
+   "rom": "0x641fe",
+   "fim": "0x64837",
+   "compressao": "Kosinski",
+   "vram": "0x0",
+   "bytes": 3424
+  },
+  {
+   "rom": "0x6483e",
+   "fim": "0x65360",
+   "compressao": "Kosinski",
+   "vram": "0xe00",
+   "bytes": 4896
+  }
+ ],
+ "planos": {
+  "A": {
+   "largura_blocos": 336,
+   "altura": 16,
+   "modo": 0,
+   "x0": 768,
+   "y0": 0,
+   "estado": 0,
+   "chunks_rom": "0x65726",
+   "n_chunks": 11,
+   "faixas": [
+    {
+     "altura": 6,
+     "parametros": [
+      1,
+      2,
+      0
+     ],
+     "chunks": [
+      4,
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "altura": 9,
+     "parametros": [
+      1,
+      1,
+      6
+     ],
+     "chunks": [
+      8,
+      9,
+      10,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ]
+  },
+  "B": {
+   "largura_blocos": 336,
+   "altura": 16,
+   "modo": 0,
+   "x0": 768,
+   "y0": 0,
+   "estado": 0,
+   "chunks_rom": "0x65886",
+   "n_chunks": 7,
+   "faixas": [
+    {
+     "altura": 6,
+     "parametros": [
+      1,
+      4,
+      0
+     ],
+     "chunks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "altura": 3,
+     "parametros": [
+      1,
+      2,
+      6
+     ],
+     "chunks": [
+      5,
+      1,
+      2,
+      3,
+      4,
+      5,
+      1,
+      2,
+      3,
+      4,
+      5,
+      1,
+      2,
+      3,
+      4,
+      5,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "altura": 6,
+     "parametros": [
+      1,
+      1,
+      9
+     ],
+     "chunks": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+     ]
+    }
+   ]
+  }
+ },
+ "blocos_A": "0x6536e",
+ "blocos_B": "0x654da",
+ "colisao": "0x5fd1a",
+ "paleta": "0x641d2",
+ "tiles_vram": [
+  0,
+  265
+ ]
+}

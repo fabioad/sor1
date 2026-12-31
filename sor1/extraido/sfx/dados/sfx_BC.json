@@ -1,0 +1,98 @@
+{
+ "id": "BC",
+ "rom": "7435E",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "74364",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "74370",
+   "DT_MUL_30": [
+    98,
+    99,
+    99,
+    97
+   ],
+   "TL_40": [
+    41,
+    43,
+    35,
+    0
+   ],
+   "RS_AR_50": [
+    223,
+    223,
+    223,
+    159
+   ],
+   "AM_DR_60": [
+    135,
+    132,
+    132,
+    138
+   ],
+   "SR_70": [
+    4,
+    4,
+    4,
+    3
+   ],
+   "SL_RR_80": [
+    247,
+    251,
+    251,
+    11
+   ],
+   "FB_ALG_B0": 57
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "74364",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "74366",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "74368",
+   "bytes": "03 62",
+   "cmd": "nota",
+   "quadros": 3,
+   "nota": "RE",
+   "oitava": 6,
+   "texto": "nota RE oitava 6 por 3 quadros"
+  },
+  {
+   "rom": "7436A",
+   "bytes": "03 67",
+   "cmd": "nota",
+   "quadros": 3,
+   "nota": "SOL",
+   "oitava": 6,
+   "texto": "nota SOL oitava 6 por 3 quadros"
+  },
+  {
+   "rom": "7436C",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "1881E"
+ ],
+ "medido": {
+  "ms": 180,
+  "pico": 4632,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "contagem dos bonus no ROUND CLEAR"
+}

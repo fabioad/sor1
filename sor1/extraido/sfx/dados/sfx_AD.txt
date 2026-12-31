@@ -1,0 +1,39 @@
+SFX AD  ROM 73FD6  canal FM3  instrumentos em 73C51
+  73FDC  fa 26 c6                 YM2612 reg $26 = $C6
+  73FDF  f0 00                    instrumento 0
+  73FE1  f1 13                    volume 19
+  73FE3  f7 32 fa 64 c8           FM3 modo especial, desafinacao por operador [50, 250, 100, 200]
+  73FE8  f4 00 01 01 b0 ff 02     vibrato espera=1 periodo=1 passo=-80 profundidade=2
+  73FEF  fa 4e 00                 YM2612 reg $4E = $00
+  73FF2  fa 42 1b                 YM2612 reg $42 = $1B
+  73FF5  fa 52 1f                 YM2612 reg $52 = $1F
+  73FF8  fa 62 1f                 YM2612 reg $62 = $1F
+  73FFB  02 10                    nota DO oitava 1 por 2 quadros
+  73FFD  fd                       liga com a proxima nota
+  73FFE  02 14                    nota MI oitava 1 por 2 quadros
+  74000  fd                       liga com a proxima nota
+  74001  02 17                    nota SOL oitava 1 por 2 quadros
+  74003  fd                       liga com a proxima nota
+  74004  f5 10 00                 inicio de repeticao, 10x
+  74007  02 20                    nota DO oitava 2 por 2 quadros
+  74009  fd                       liga com a proxima nota
+  7400A  02 21                    nota DO# oitava 2 por 2 quadros
+  7400C  fd                       liga com a proxima nota
+  7400D  02 22                    nota RE oitava 2 por 2 quadros
+  7400F  fd                       liga com a proxima nota
+  74010  02 21                    nota DO# oitava 2 por 2 quadros
+  74012  fd                       liga com a proxima nota
+  74013  f6 0a 0a 0f 00           repete a partir de 74007
+  74018  f5 14 00                 inicio de repeticao, 8x
+  7401B  02 20                    nota DO oitava 2 por 2 quadros
+  7401D  fd                       liga com a proxima nota
+  7401E  02 21                    nota DO# oitava 2 por 2 quadros
+  74020  fd                       liga com a proxima nota
+  74021  fb ff                    volume -1
+  74023  02 22                    nota RE oitava 2 por 2 quadros
+  74025  fd                       liga com a proxima nota
+  74026  02 21                    nota DO# oitava 2 por 2 quadros
+  74028  fd                       liga com a proxima nota
+  74029  fb ff                    volume -1
+  7402B  f6 08 08 13 00           repete a partir de 7401B
+  74030  00                       fim do som

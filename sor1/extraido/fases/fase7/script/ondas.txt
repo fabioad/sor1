@@ -1,0 +1,86 @@
+FASE 7 - ondas de inimigos e objetos
+ROM 0x1BD12 (Nemesis) -> $FF6800, 480 bytes. Interpretador: 0x436 (tabela de estados 0x44C).
+Chefe: nenhum (fase do elevador)
+X e a posicao absoluta no plano A; Y e a profundidade no chao (na tela y = Y/2 + altura do chao).
+dif = dificuldade minima para aparecer (0..3); 2J = so aparece com 2 jogadores.
+
+== Cena 1
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera    1 pela esquerda 22 Galsia (22)            Y=104 cor=1 $40=03 $41=58 dif=0
+   espera    2 pela esquerda 22 Galsia (22)            Y=104 cor=1 $40=03 $41=6E dif=0
+   espera    3 pela esquerda 22 Galsia (22)            Y=104 cor=1 $40=03 $41=F8 dif=0
+   espera   16 pela esquerda 25 Haku-Oh                Y=105 cor=0 $40=43 $41=3B dif=1
+   espera    1 pela esquerda 22 Galsia (22)            Y= 64 cor=1 $40=00 $41=58 dif=0 2J
+  Reserva (entram um a um conforme abre vaga):
+   pela esquerda 25 Haku-Oh                Y=104 cor=0 $40=43 $41=3B dif=0
+   pela esquerda 20 Galsia (20)            Y=104 cor=0 $40=00 $41=5D dif=0
+   pela esquerda 24 Signal                 Y=104 cor=0 $40=00 $41=59 dif=0
+   pela esquerda 24 Signal                 Y=104 cor=1 $40=00 $41=4C dif=0
+   pela esquerda 24 Signal                 Y=104 cor=0 $40=00 $41=58 dif=0 2J
+
+== Cena 2
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   16 pela esquerda 22 Galsia (22)            Y=104 cor=1 $40=00 $41=4A dif=0
+   espera   16 pela esquerda 25 Haku-Oh                Y=104 cor=0 $40=43 $41=4C dif=0
+   espera   32 pela esquerda 22 Galsia (22)            Y=104 cor=1 $40=03 $41=5A dif=0
+   espera   16 pela esquerda 25 Haku-Oh                Y=104 cor=0 $40=43 $41=00 dif=0
+  Reserva (entram um a um conforme abre vaga):
+   pela esquerda 21 Galsia (21)            Y=104 cor=0 $40=00 $41=59 dif=0
+   pela esquerda 21 Galsia (21)            Y=104 cor=1 $40=00 $41=3C dif=0
+   pela esquerda 25 Haku-Oh                Y=104 cor=0 $40=43 $41=3B dif=0
+   pela esquerda 21 Galsia (21)            Y=104 cor=1 $40=00 $41=4D dif=0
+   pela esquerda 20 Galsia (20)            Y=104 cor=0 $40=00 $41=5B dif=0
+   pela esquerda 25 Haku-Oh                Y=104 cor=0 $40=43 $41=2A dif=0
+   pela esquerda 24 Signal                 Y=104 cor=0 $40=01 $41=2E dif=0
+   pela esquerda 20 Galsia (20)            Y=104 cor=1 $40=00 $41=58 dif=0 2J
+
+== Cena 3
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   16 pela esquerda 25 Haku-Oh                Y=104 cor=1 $40=43 $41=5B dif=0
+   espera   16 pela esquerda 25 Haku-Oh                Y=104 cor=1 $40=43 $41=F9 dif=0
+   espera    2 pela esquerda 24 Signal                 Y=104 cor=0 $40=00 $41=2D dif=0
+   espera    1 pela esquerda 24 Signal                 Y=104 cor=0 $40=00 $41=7A dif=0
+  Reserva (entram um a um conforme abre vaga):
+   pela esquerda 25 Haku-Oh                Y=104 cor=0 $40=43 $41=00 dif=0
+   pela esquerda 22 Galsia (22)            Y=104 cor=1 $40=03 $41=48 dif=0
+   pela esquerda 22 Galsia (22)            Y=104 cor=1 $40=00 $41=5B dif=0
+   pela esquerda 23 Galsia (23)            Y=104 cor=1 $40=00 $41=FA dif=0
+   pela esquerda 24 Signal                 Y=104 cor=0 $40=01 $41=FE dif=0
+   pela esquerda 24 Signal                 Y=104 cor=0 $40=00 $41=58 dif=0 2J
+
+== Cena 4
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera   16 pela esquerda 26 Nora                   Y=104 cor=1 $40=10 $41=59 dif=0
+   espera    1 pela esquerda 24 Signal                 Y=104 cor=1 $40=00 $41=39 dif=0
+   espera    8 pela esquerda 25 Haku-Oh                Y=104 cor=1 $40=43 $41=F9 dif=0
+   espera    3 pela esquerda 25 Haku-Oh                Y=105 cor=1 $40=43 $41=4C dif=1
+  Reserva (entram um a um conforme abre vaga):
+   pela esquerda 22 Galsia (22)            Y=104 cor=0 $40=00 $41=F9 dif=0
+   pela esquerda 24 Signal                 Y=104 cor=0 $40=01 $41=2A dif=0
+   pela esquerda 24 Signal                 Y=104 cor=1 $40=01 $41=6D dif=0
+   pela esquerda 26 Nora                   Y=104 cor=1 $40=00 $41=48 dif=0
+   pela esquerda 26 Nora                   Y=104 cor=1 $40=00 $41=5E dif=0
+   pela esquerda 24 Signal                 Y=104 cor=1 $40=00 $41=58 dif=0 2J
+   pela esquerda 25 Haku-Oh                Y=104 cor=0 $40=43 $41=4C dif=0
+
+== Cena 5
+  Onda por tempo 1 (espera em quadros antes de cada um):
+   espera    1 pela esquerda 24 Signal                 Y=104 cor=0 $40=00 $41=1A dif=0
+   espera    3 pela esquerda 24 Signal                 Y=104 cor=0 $40=01 $41=2E dif=0
+   espera    3 pela esquerda 26 Nora                   Y=104 cor=0 $40=00 $41=4B dif=0
+   espera    3 pela esquerda 25 Haku-Oh                Y=104 cor=1 $40=43 $41=5B dif=0
+   espera    3 pela esquerda 25 Haku-Oh                Y=104 cor=1 $40=43 $41=F9 dif=0
+   espera    3 pela esquerda 25 Haku-Oh                Y=105 cor=1 $40=43 $41=4C dif=1
+  Reserva (entram um a um conforme abre vaga):
+   pela esquerda 24 Signal                 Y=106 cor=0 $40=01 $41=48 dif=2
+   pela esquerda 24 Signal                 Y=106 cor=0 $40=01 $41=38 dif=2
+   pela esquerda 24 Signal                 Y=106 cor=0 $40=01 $41=58 dif=2 2J
+   pela esquerda 22 Galsia (22)            Y=104 cor=0 $40=00 $41=69 dif=0
+   pela esquerda 21 Galsia (21)            Y=104 cor=1 $40=00 $41=6B dif=0
+   pela esquerda 20 Galsia (20)            Y=104 cor=1 $40=01 $41=6D dif=0
+   pela esquerda 24 Signal                 Y=104 cor=1 $40=00 $41=FE dif=0
+   pela esquerda 24 Signal                 Y=105 cor=1 $40=01 $41=6B dif=1
+   pela esquerda 26 Nora                   Y=104 cor=1 $40=00 $41=4A dif=0
+   pela esquerda 24 Signal                 Y=104 cor=0 $40=01 $41=58 dif=0 2J
+
+== Cena 6

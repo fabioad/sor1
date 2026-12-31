@@ -1,0 +1,306 @@
+{
+ "id": "A3",
+ "rom": "73CE8",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "73CEE",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "73D34",
+   "DT_MUL_30": [
+    106,
+    96,
+    105,
+    97
+   ],
+   "TL_40": [
+    33,
+    7,
+    34,
+    0
+   ],
+   "RS_AR_50": [
+    223,
+    31,
+    31,
+    223
+   ],
+   "AM_DR_60": [
+    128,
+    132,
+    133,
+    129
+   ],
+   "SR_70": [
+    0,
+    4,
+    4,
+    2
+   ],
+   "SL_RR_80": [
+    7,
+    23,
+    7,
+    172
+   ],
+   "FB_ALG_B0": 59
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "73CEE",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "73CF0",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "73CF2",
+   "bytes": "f7 b4 f6 00 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [180, 246, 0, 0]"
+  },
+  {
+   "rom": "73CF7",
+   "bytes": "f4 00 01 01 f6 ff fa",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-10 profundidade=250"
+  },
+  {
+   "rom": "73CFE",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "73D00",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "73D02",
+   "bytes": "f2 70 fe 00",
+   "cmd": "F2",
+   "texto": "desafinacao -400"
+  },
+  {
+   "rom": "73D06",
+   "bytes": "01 24",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "MI",
+   "oitava": 2,
+   "texto": "nota MI oitava 2 por 1 quadros"
+  },
+  {
+   "rom": "73D08",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73D09",
+   "bytes": "01 10",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "DO",
+   "oitava": 1,
+   "texto": "nota DO oitava 1 por 1 quadros"
+  },
+  {
+   "rom": "73D0B",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73D0C",
+   "bytes": "01 12",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "RE",
+   "oitava": 1,
+   "texto": "nota RE oitava 1 por 1 quadros"
+  },
+  {
+   "rom": "73D0E",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73D0F",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "73D11",
+   "bytes": "01 10",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "DO",
+   "oitava": 1,
+   "texto": "nota DO oitava 1 por 1 quadros"
+  },
+  {
+   "rom": "73D13",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73D14",
+   "bytes": "01 07",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "SOL",
+   "oitava": 0,
+   "texto": "nota SOL oitava 0 por 1 quadros"
+  },
+  {
+   "rom": "73D16",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "73D18",
+   "bytes": "01 24",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "MI",
+   "oitava": 2,
+   "texto": "nota MI oitava 2 por 1 quadros"
+  },
+  {
+   "rom": "73D1A",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73D1B",
+   "bytes": "f5 14 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 8x"
+  },
+  {
+   "rom": "73D1E",
+   "bytes": "01 10",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "DO",
+   "oitava": 1,
+   "texto": "nota DO oitava 1 por 1 quadros"
+  },
+  {
+   "rom": "73D20",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73D21",
+   "bytes": "01 12",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "RE",
+   "oitava": 1,
+   "texto": "nota RE oitava 1 por 1 quadros"
+  },
+  {
+   "rom": "73D23",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73D24",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "73D26",
+   "bytes": "01 10",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "DO",
+   "oitava": 1,
+   "texto": "nota DO oitava 1 por 1 quadros"
+  },
+  {
+   "rom": "73D28",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73D29",
+   "bytes": "01 0b",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "SI",
+   "oitava": 0,
+   "texto": "nota SI oitava 0 por 1 quadros"
+  },
+  {
+   "rom": "73D2B",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73D2C",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "73D2E",
+   "bytes": "f6 08 08 13 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 73D1E"
+  },
+  {
+   "rom": "73D33",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "03F04",
+  "03F5A",
+  "04D5A",
+  "09A82",
+  "09AB8",
+  "0A328",
+  "129A4",
+  "134BE",
+  "13920",
+  "13966",
+  "15068",
+  "151A8",
+  "153AA",
+  "16414",
+  "166B8",
+  "1682A",
+  "169C4"
+ ],
+ "medido": {
+  "ms": 717,
+  "pico": 5869,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "corpo bate no chao"
+}

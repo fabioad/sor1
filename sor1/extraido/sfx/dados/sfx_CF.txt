@@ -1,0 +1,12 @@
+SFX CF  ROM 7483A  canal FM3  instrumentos em 7485C
+  74840  f0 00                    instrumento 0
+  74842  fa 8e 09                 YM2612 reg $8E = $09
+  74845  f7 00 64 64 00           FM3 modo especial, desafinacao por operador [0, 100, 100, 0]
+  7484A  f1 13                    volume 19
+  7484C  f5 09 00                 inicio de repeticao, 7x
+  7484F  02 5b                    nota SI oitava 5 por 2 quadros
+  74851  fd                       liga com a proxima nota
+  74852  fb ff                    volume -1
+  74854  f6 07 07 08 00           repete a partir de 7484F
+  74859  01 5b                    nota SI oitava 5 por 1 quadros
+  7485B  00                       fim do som

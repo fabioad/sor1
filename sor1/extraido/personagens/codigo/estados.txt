@@ -1,0 +1,328 @@
+ESTADOS DOS JOGADORES
+
+Laco do jogador: 0x1C44. Tabela de estados: 0x1CE2 (words, banco 0). Animacao de cada estado: 0x2F2C (byte = deslocamento no mapping).
+Cada estado ocupa dois indices: par = virado para a direita, impar = virado para a esquerda.
+$54 = botoes seguros, $55 = botoes apertados agora: bit 0 cima, 1 baixo, 2 esquerda, 3 direita, 4 = B, 5 = C, 6 = A.
+$7C/$7D/$7E = quem me atingiu ou segura, comando recebido, ponteiro. $4C = inimigo que estou segurando.
+
+Impulso do pulo (0x3842): axel -7.5, adam -8.5, blaze -9.5 px/quadro.
+
+00/01  ENTRA NA FASE  (0x01E0E)   animacao 00/00
+    Posiciona o jogador (tabela 0x1F2C por fase, ou queda pelo topo ao renascer), enche a energia (0x50) e devolve os especiais.
+
+02/03  PARADO  (0x01F7C)   animacao 00/02
+    Aceita comandos (0x2CD2): ataque traseiro, pulo, soco, pegar item, andar.
+    quadros vistos: axel 4407, adam 4476, blaze 2744
+    vai para: 06 (810x), 18 (705x), 08 (141x), 0A (100x), 0C (97x), 20 (76x), 10 (73x)
+
+04/05  PARADO (VARIANTE)  (0x01F8E)   animacao 04/06
+    Animacao de espera; volta a 02.
+
+06/07  ANDA NA HORIZONTAL  (0x01FB0)   animacao 08/0A
+    D-pad esquerda ou direita. Velocidade na tabela 0x3664.
+    velocidade inicial (X, Y): axel 3, 0, adam 2.5, 0, blaze 3.25, 0
+    quadros vistos: axel 5752, adam 5647, blaze 3703
+    vai para: 18 (959x), 02 (545x), 10 (151x), 0C (150x), 08 (115x), 0A (77x), 20 (72x)
+
+08/09  ANDA NA DIAGONAL PARA CIMA  (0x01FB0)   animacao 08/0A
+    D-pad horizontal + cima.
+    velocidade inicial (X, Y): axel 2.25, -2, adam 1.75, -1.25, blaze 3.25, -1.625
+    quadros vistos: axel 986, adam 1040, blaze 623
+    vai para: 18 (164x), 06 (132x), 02 (90x), 10 (28x), 20 (19x), 0A (16x), 0E (14x)
+
+0A/0B  ANDA PARA CIMA  (0x01FB0)   animacao 08/0A
+    D-pad cima.
+    velocidade inicial (X, Y): axel 0, -2.375, adam 0, -1.5, blaze 0, -1.625
+    quadros vistos: axel 634, adam 694, blaze 404
+    vai para: 18 (129x), 02 (74x), 06 (70x), 0C (21x), 10 (16x), 08 (11x), 5A (7x)
+
+0C/0D  ANDA NA DIAGONAL PARA BAIXO  (0x01FB0)   animacao 08/0A
+    D-pad horizontal + baixo.
+    velocidade inicial (X, Y): axel 2.25, 2, adam 1.75, 1.25, blaze 3.25, 1.625
+    quadros vistos: axel 832, adam 844, blaze 598
+    vai para: 18 (164x), 06 (99x), 02 (73x), 0A (33x), 08 (30x), 20 (12x), 22 (7x)
+
+0E/0F  ANDA PARA BAIXO  (0x01FB0)   animacao 08/0A
+    D-pad baixo.
+    velocidade inicial (X, Y): axel 0, 2.375, adam 0, 1.5, blaze 0, 1.625
+    quadros vistos: axel 424, adam 460, blaze 245
+    vai para: 18 (82x), 06 (57x), 02 (37x), 0C (23x), 0A (7x), 10 (7x), 20 (4x)
+
+10/11  AGACHA PARA PULAR  (0x01FC0)   animacao 0C/0E
+    Botao C, som A0; no fim recebe Z da tabela 0x3842 e X +-3.
+    quadros vistos: axel 1068, adam 1040, blaze 701
+    vai para: 12 (280x), 5A (2x)
+
+12/13  PULO  (0x01FDC)   animacao 10/12
+    Gravidade 0xE800 por quadro; o D-pad corrige o X no ar; o botao B vira 16.
+    quadros vistos: axel 973, adam 1066, blaze 680
+    vai para: 16 (266x), 14 (9x), 5C (4x), 52 (1x)
+
+14/15  ATERRISSA  (0x01FE8)   animacao 0C/0E
+    Volta a 02.
+    quadros vistos: axel 1198, adam 1994, blaze 791
+    vai para: 02 (396x), 5C (2x), 5A (1x), 78 (1x), 7A (1x)
+
+16/17  VOADORA  (0x02000)   animacao 14/16
+    Ataque no ar.
+    quadros vistos: axel 3103, adam 3521, blaze 2665
+    vai para: 14 (262x), 5C (4x)
+
+18/19  SOCO 1  (0x0201E)   animacao 18/1A
+    Botao B. $5D guarda o passo do combo: so avanca se o golpe anterior acertou ha menos de 10 quadros.
+    quadros vistos: axel 34067, adam 36774, blaze 24875
+    vai para: 06 (849x), 02 (581x), 1A (163x), 08 (161x), 5C (126x), 0C (94x), 5A (82x)
+
+1A/1B  SOCO 2  (0x0201E)   animacao 18/1A
+    Segundo passo do combo.
+    quadros vistos: axel 1150, adam 674, blaze 772
+    vai para: 06 (92x), 02 (42x), 08 (16x), 0A (10x), 0C (9x), 0E (7x), 5C (2x)
+
+1C/1D  GOLPE 3  (0x0201E)   animacao 1C/1E
+    Terceiro passo do combo.
+    quadros vistos: axel 280, adam 360, blaze 456
+    vai para: 06 (16x), 02 (11x), 0C (6x), 1E (6x), 0A (3x), 20 (3x), 18 (3x)
+
+1E/1F  GOLPE FINAL  (0x02096)   animacao 20/22
+    Derruba. Blaze da um salto (Z -7).
+    quadros vistos: axel 0, adam 90, blaze 274
+    vai para: 14 (5x), 06 (2x), 02 (1x), 5A (1x)
+
+20/21  ATAQUE PARA TRAS  (0x020EC)   animacao 24/26
+    B + C (Axel e Blaze). Nao depende do lado do inimigo.
+    quadros vistos: axel 1792, adam 0, blaze 2045
+    vai para: 06 (78x), 02 (55x), 0C (21x), 08 (16x), 5A (8x), 5C (5x), 0E (4x)
+
+22/23  ATAQUE PARA TRAS, IMPULSO  (0x02100)   animacao 0C/0E
+    Adam: agacha e sobe com Z -6,25.
+    quadros vistos: axel 0, adam 987, blaze 0
+    vai para: 24 (98x), 78 (1x), 5A (1x)
+
+24/25  ATAQUE PARA TRAS NO AR  (0x0211C)   animacao 24/26
+    Adam: chute no ar.
+    quadros vistos: axel 0, adam 2674, blaze 0
+    vai para: 14 (94x), 5C (4x)
+
+28/29  PEGA ITEM OU ARMA  (0x0212C)   animacao 44/46
+    Botao B sobre o objeto (IDs 08-0C armas, 3F, 40, 47, 4B, 4C, 4F itens).
+    quadros vistos: axel 112, adam 224, blaze 156
+    vai para: 32 (17x), 30 (7x), 06 (4x), 34 (2x), 3A (1x), 38 (1x), 36 (1x)
+
+30/31  PARADO ARMADO  (0x02140)   animacao 28/2A
+    $60 = arma, $5E = objeto da arma.
+    quadros vistos: axel 368, adam 300, blaze 329
+    vai para: 48 (60x), 32 (53x), 44 (15x), 34 (13x), 36 (9x), 4A (7x), 38 (5x)
+
+32/33  ANDA ARMADO, HORIZONTAL  (0x02148)   animacao 30/32
+    velocidade inicial (X, Y): axel 3, 0, adam 2.5, 0, blaze 3.25, 0
+    quadros vistos: axel 563, adam 410, blaze 620
+    vai para: 48 (78x), 30 (37x), 44 (29x), 38 (15x), 46 (10x), 4A (9x), 3C (9x)
+
+34/35  ANDA ARMADO, DIAGONAL  (0x02148)   animacao 30/32
+    velocidade inicial (X, Y): axel 2.25, -2, adam 1.75, -1.25, blaze 3.25, -1.625
+    quadros vistos: axel 84, adam 50, blaze 96
+    vai para: 32 (11x), 48 (11x), 3A (4x), 44 (4x), 3C (4x), 46 (4x), 30 (3x)
+
+36/37  ANDA ARMADO, CIMA  (0x02148)   animacao 30/32
+    velocidade inicial (X, Y): axel 0, -2.375, adam 0, -1.5, blaze 0, -1.625
+    quadros vistos: axel 50, adam 44, blaze 87
+    vai para: 48 (13x), 32 (10x), 30 (4x), 44 (2x), 4A (1x), 28 (1x), 38 (1x)
+
+38/39  ANDA ARMADO, DIAGONAL  (0x02148)   animacao 30/32
+    velocidade inicial (X, Y): axel 2.25, 2, adam 1.75, 1.25, blaze 3.25, 1.625
+    quadros vistos: axel 68, adam 42, blaze 86
+    vai para: 48 (11x), 32 (7x), 30 (6x), 4A (3x), 3A (3x), 34 (3x), 46 (2x)
+
+3A/3B  ANDA ARMADO, BAIXO  (0x02148)   animacao 30/32
+    velocidade inicial (X, Y): axel 0, 2.375, adam 0, 1.5, blaze 0, 1.625
+    quadros vistos: axel 58, adam 24, blaze 62
+    vai para: 32 (6x), 48 (6x), 30 (4x), 44 (3x), 46 (3x), 3C (2x), 5C (1x)
+
+3C/3D  AGACHA PARA PULAR ARMADO  (0x02158)   animacao 0C/0E
+    quadros vistos: axel 80, adam 110, blaze 90
+    vai para: 3E (28x)
+
+3E/3F  PULO ARMADO  (0x02174)   animacao 10/12
+    quadros vistos: axel 150, adam 100, blaze 68
+    vai para: 42 (26x), 40 (1x), 5C (1x)
+
+40/41  ATERRISSA ARMADO  (0x02180)   animacao 0C/0E
+    quadros vistos: axel 80, adam 230, blaze 80
+    vai para: 30 (39x)
+
+42/43  VOADORA ARMADO  (0x02198)   animacao 14/16
+    quadros vistos: axel 144, adam 390, blaze 320
+    vai para: 40 (26x)
+
+44/45  ARREMESSA A ARMA OU ESTOCADA  (0x021E6)   animacao 38/3A
+    Faca com inimigo longe, pimenteiro (sempre) e garrafa quebrada (estocada). Som A8 ao soltar.
+    quadros vistos: axel 738, adam 96, blaze 52
+    vai para: 30 (18x), 32 (18x), 34 (6x), 02 (3x), 06 (3x), 38 (2x), 36 (2x)
+
+46/47  GOLPE DE PERTO COM A ARMA  (0x021E6)   animacao 3C/3E
+    Faca com inimigo a menos de 0x90 pixels na mesma linha, e garrafa inteira.
+    quadros vistos: axel 337, adam 16, blaze 16
+    vai para: 32 (6x), 30 (6x), 38 (5x), 3A (3x), 36 (2x), 34 (1x)
+
+48/49  GOLPE COM CANO OU BASTAO  (0x0225C)   animacao 40/42
+    Som A7.
+    quadros vistos: axel 652, adam 1625, blaze 3010
+    vai para: 32 (74x), 30 (49x), 34 (13x), 36 (9x), 4A (8x), 4C (6x), 38 (6x)
+
+4A/4B  ATAQUE PARA TRAS ARMADO  (0x0225C)   animacao 24/26
+    Axel e Blaze.
+    quadros vistos: axel 194, adam 0, blaze 504
+    vai para: 32 (17x), 30 (8x), 34 (2x), 38 (2x), 3A (1x), 5A (1x)
+
+4C/4D  ATAQUE PARA TRAS ARMADO, IMPULSO  (0x02100)   animacao 0C/0E
+    Adam.
+    quadros vistos: axel 0, adam 120, blaze 0
+    vai para: 4E (12x)
+
+4E/4F  ATAQUE PARA TRAS ARMADO NO AR  (0x0211C)   animacao 24/26
+    Adam.
+    quadros vistos: axel 0, adam 336, blaze 0
+    vai para: 40 (12x)
+
+50/51  FIM DA VIDA  (0x02AE0)   animacao 00/00
+    Espera e chama a rotina que renasce ou acaba o jogo (0x2B48).
+
+52/53  CAI DE UMA BEIRADA OU E SOLTO  (0x02ADC)   animacao 10/12
+    Gravidade comum.
+    quadros vistos: axel 297, adam 119, blaze 80
+    vai para: 14 (24x)
+
+54/55  CAIDO NO CHAO  (0x02B14)   animacao 54/56
+    Espera $41 e levanta (5E).
+    quadros vistos: axel 2120, adam 1381, blaze 520
+    vai para: 5E (201x)
+
+56/57  MORRENDO  (0x02B38)   animacao 50/52
+    Voa com Z -9 e quica; perde a vida.
+    velocidade inicial (X, Y): axel -4, 0, adam -4, 0, blaze -4, 0
+
+58/59  MORTO NO CHAO  (0x02B3C)   animacao 88/8A
+    Depois de $41 quadros renasce se ainda ha vidas (0x2B48).
+
+5A/5B  ATINGIDO  (0x02AF0)   animacao 4C/4E
+    Som A2 (A4 se foi a Nora); fica 10 quadros parado e perde a arma.
+    quadros vistos: axel 2251, adam 1080, blaze 270
+    vai para: 02 (200x)
+
+5C/5D  DERRUBADO  (0x02B10)   animacao 50/52
+    Z -5, quica no chao (som A3) e fica caido (54). Cair segurando cima + C no arremesso evita o dano (0x3D5C).
+    velocidade inicial (X, Y): axel -2.25, 0, adam -2.25, 0, blaze -2.25, 0
+    quadros vistos: axel 3266, adam 2198, blaze 896
+    vai para: 54 (201x), 14 (6x)
+
+5E/5F  LEVANTA  (0x02B20)   animacao 84/86
+    Ao fim fica invulneravel por um tempo (0x4F62).
+    quadros vistos: axel 5088, adam 3312, blaze 1248
+    vai para: 74 (201x)
+
+60/61  SEGURA O INIMIGO PELA FRENTE  (0x02260)   animacao 5C/5E
+    Entrou em contato de frente ($7C=3). B golpeia (6A), B + tras arremessa (62/64), C salta por cima (76). Soltar: D-pad para tras por alguns quadros.
+    quadros vistos: axel 216, adam 204, blaze 206
+    vai para: 6A (36x), 02 (28x), 76 (12x), 62 (7x), 6C (6x), 6E (2x), 5A (2x)
+
+62/63  ARREMESSO PARA TRAS  (0x023B4)   animacao 58/5A
+    Axel e Adam.
+    quadros vistos: axel 120, adam 160, blaze 0
+    vai para: 06 (5x), 0A (1x), 02 (1x)
+
+64/65  ARREMESSO PARA TRAS (BLAZE)  (0x023B8)   animacao 58/5A
+    Tem um quadro a mais.
+    quadros vistos: axel 0, adam 0, blaze 88
+    vai para: 06 (1x), 0E (1x)
+
+66/67  SEGURA O INIMIGO POR TRAS  (0x022E0)   animacao 60/62
+    B da o suplex (68); C salta por cima (80).
+    quadros vistos: axel 18, adam 34, blaze 42
+    vai para: 68 (6x), 5A (1x), 30 (1x), 02 (1x)
+
+68/69  SUPLEX  (0x023D6)   animacao 64/66
+    Levanta e joga para tras; $7D=4 no inimigo.
+    quadros vistos: axel 128, adam 192, blaze 64
+    vai para: 70 (6x)
+
+6A/6B  GOLPE NO AGARRAO 1  (0x02444)   animacao 68/6A
+    Joelhada ou soco; sem direcao ou para a frente + B.
+    quadros vistos: axel 184, adam 206, blaze 176
+    vai para: 60 (34x), 5C (2x)
+
+6C/6D  GOLPE NO AGARRAO 2  (0x02444)   animacao 68/6A
+    quadros vistos: axel 16, adam 48, blaze 32
+    vai para: 60 (6x)
+
+6E/6F  GOLPE FINAL DO AGARRAO  (0x02452)   animacao 6C/6E
+    Derruba ($7D=0C). Blaze salta.
+    quadros vistos: axel 28, adam 0, blaze 54
+    vai para: 02 (1x), 14 (1x)
+
+70/71  FIM DO SUPLEX  (0x023F8)   animacao 64/66
+    Animacao de volta.
+    velocidade inicial (X, Y): axel -1.75, 0, adam -1.75, 0, blaze -1.75, 0
+    quadros vistos: axel 24, adam 36, blaze 12
+    vai para: 06 (3x), 02 (2x), 0C (1x)
+
+72/73  ARREMESSADO POR UM INIMIGO  (0x02A10)   animacao 64/66
+    Queda depois do arremesso; perde $56 de energia ao bater no chao.
+
+74/75  VOLTA A GUARDA  (0x02426)   animacao 48/4A
+    Fim do levantar; aceita comandos em 2 quadros.
+    quadros vistos: axel 2544, adam 1656, blaze 624
+    vai para: 06 (73x), 02 (56x), 18 (21x), 08 (15x), 0C (14x), 0E (12x), 0A (4x)
+
+76/77  SALTO POR CIMA DO INIMIGO  (0x026E2)   animacao 7C/7E
+    Mao no ombro; o bit 0 de $51 confere se ha espaco (0x27CE).
+    quadros vistos: axel 216, adam 144, blaze 72
+    vai para: 66 (8x), 52 (4x)
+
+78/79  PRESO PELA FRENTE  (0x024C4)   animacao 70/72
+    Comandado pelo inimigo por $7D (chefes e Signal).
+    quadros vistos: axel 192, adam 96, blaze 64
+    vai para: 82 (18x), 5A (2x), 02 (1x)
+
+7A/7B  PRESO POR TRAS  (0x025B8)   animacao 74/76
+    Galsia 21 segura; C chuta quem vem pela frente (7C) e B, dentro da janela de 8 quadros, arremessa quem segura (7E).
+    quadros vistos: axel 414, adam 248, blaze 250
+    vai para: 7C (14x), 7E (10x), 02 (7x), 5A (2x), 5C (1x)
+
+7C/7D  CHUTE DUPLO ENQUANTO PRESO  (0x026B0)   animacao 78/7A
+    Som A0.
+    quadros vistos: axel 168, adam 144, blaze 24
+    vai para: 7A (14x)
+
+7E/7F  ARREMESSA QUEM O SEGURA  (0x023B4)   animacao 58/5A
+    Por cima do ombro.
+    quadros vistos: axel 190, adam 152, blaze 38
+    vai para: 06 (3x), 0A (2x), 0E (2x), 02 (2x), 08 (1x)
+
+80/81  SALTO POR CIMA, A PARTIR DAS COSTAS  (0x026E2)   animacao 7C/7E
+
+82/83  LEVADO NO ARREMESSO DO INIMIGO  (0x0284A)   animacao 8C/8E
+    3 quadros de animacao e cai (72).
+    quadros vistos: axel 176, adam 132, blaze 88
+    vai para: 5C (18x)
+
+84/85  ERGUIDO POR CHEFE  (0x0291E)   animacao 74/76
+    Sequencia de posicoes a cada 4 quadros e queda.
+
+88/89  LEVADO NO ARREMESSO (VARIANTE)  (0x028A2)   animacao 8C/8E
+
+8A/8B  PRESO, SOLTA EM SEGUIDA  (0x02A14)   animacao 4C/4E
+    Volta a 78.
+
+8C/8D  QUEDA SEM CONTROLE  (0x02AA4)   animacao 54/56
+
+8E/8F  LEVADO NO ARREMESSO DO INIMIGO (IGUAL A 82)  (0x0284A)   animacao 8C/8E
+
+90/91  ARREMESSADO PELO OUTRO JOGADOR  (0x02A22)   animacao 9C/9E
+    Modo de duelo ou parceiro: gira e cai (92).
+
+92/93  NO AR DEPOIS DO ARREMESSO  (0x02A6E)   animacao 94/96
+    velocidade inicial (X, Y): axel 3.5, 0, adam 3.5, 0, blaze 3.5, 0
+
+94/95  QUEDA, AINDA PODE CAIR DE PE  (0x02AA0)   animacao 98/9A
+    Cima + C cai de pe.
+    velocidade inicial (X, Y): axel 5, 0, adam 5, 0, blaze 5, 0

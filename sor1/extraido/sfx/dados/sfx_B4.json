@@ -1,0 +1,113 @@
+{
+ "id": "B4",
+ "rom": "74196",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "7419C",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "741BD",
+   "DT_MUL_30": [
+    98,
+    96,
+    100,
+    97
+   ],
+   "TL_40": [
+    17,
+    7,
+    27,
+    0
+   ],
+   "RS_AR_50": [
+    223,
+    31,
+    31,
+    223
+   ],
+   "AM_DR_60": [
+    128,
+    132,
+    133,
+    129
+   ],
+   "SR_70": [
+    0,
+    4,
+    4,
+    2
+   ],
+   "SL_RR_80": [
+    7,
+    23,
+    7,
+    172
+   ],
+   "FB_ALG_B0": 34
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "7419C",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "7419E",
+   "bytes": "f1 11",
+   "cmd": "F1",
+   "texto": "volume 17"
+  },
+  {
+   "rom": "741A0",
+   "bytes": "f7 96 c8 5a 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [150, 200, 90, 0]"
+  },
+  {
+   "rom": "741A5",
+   "bytes": "f3 00",
+   "cmd": "F3",
+   "texto": "corta nota faltando 0 quadros"
+  },
+  {
+   "rom": "741A7",
+   "bytes": "fa 66 00",
+   "cmd": "FA",
+   "texto": "YM2612 reg $66 = $00"
+  },
+  {
+   "rom": "741AA",
+   "bytes": "f4 00 01 01 b0 ff fa",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-80 profundidade=250"
+  },
+  {
+   "rom": "741B1",
+   "bytes": "09 31",
+   "cmd": "nota",
+   "quadros": 9,
+   "nota": "DO#",
+   "oitava": 3,
+   "texto": "nota DO# oitava 3 por 9 quadros"
+  },
+  {
+   "rom": "741B3",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "16CDE"
+ ],
+ "medido": {
+  "ms": 229,
+  "pico": 2850,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "garras do Souther"
+}

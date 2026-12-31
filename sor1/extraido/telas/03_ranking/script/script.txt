@@ -1,0 +1,6 @@
+RANKING (modos $0C e $0E)
+0x1260E ranking_monta   ordena a tabela ($FF4A, 10 registros de 12 bytes) com ordenacao por selecao em 0x127BA,
+                        depois desenha titulo/colunas (mapas 1, 2 e 3) e as 10 linhas; musica 8D
+0x9152  ranking_loop    fica 600 quadros ($FB06 = 0x258) ou ate START; volta para o modo 0 (SEGA)
+Registro (12 bytes): [byte de marcas: bits 7/6 = entrada nova do jogador 1/2][3 bytes: pontos em BCD][word: round][0][3 letras: nome][word: nivel, nomes em 0x12714]
+A tabela inicial vem de 0x12842 (Enigma) copiada por 0x12832.

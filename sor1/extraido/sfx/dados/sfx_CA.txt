@@ -1,0 +1,34 @@
+SFX CA  ROM 74698  canal FM3  instrumentos em 746EF
+  7469E  f0 00                    instrumento 0
+  746A0  f1 11                    volume 17
+  746A2  f7 64 fa 64 00           FM3 modo especial, desafinacao por operador [100, 250, 100, 0]
+  746A7  f3 00                    corta nota faltando 0 quadros
+  746A9  fa 5e 14                 YM2612 reg $5E = $14
+  746AC  fa 66 00                 YM2612 reg $66 = $00
+  746AF  06 28                    nota SOL# oitava 2 por 6 quadros
+  746B1  03 37                    nota SOL oitava 3 por 3 quadros
+  746B3  f5 2a 00                 inicio de repeticao, 3x
+  746B6  f1 11                    volume 17
+  746B8  03 35                    nota FA oitava 3 por 3 quadros
+  746BA  fd                       liga com a proxima nota
+  746BB  f5 0f 00                 inicio de repeticao, 5x
+  746BE  01 45                    nota FA oitava 4 por 1 quadros
+  746C0  fd                       liga com a proxima nota
+  746C1  01 34                    nota MI oitava 3 por 1 quadros
+  746C3  fd                       liga com a proxima nota
+  746C4  01 43                    nota RE# oitava 4 por 1 quadros
+  746C6  fd                       liga com a proxima nota
+  746C7  01 42                    nota RE oitava 4 por 1 quadros
+  746C9  f6 05 05 0e 00           repete a partir de 746BE
+  746CE  fe 0e 00                 sai da repeticao na ultima volta
+  746D1  f5 07 00                 inicio de repeticao, 4x
+  746D4  02 45                    nota FA oitava 4 por 2 quadros
+  746D6  82                       pausa por 2 quadros
+  746D7  f6 04 04 06 00           repete a partir de 746D4
+  746DC  f6 01 03 29 00           repete a partir de 746B6
+  746E1  f5 09 00                 inicio de repeticao, 6x
+  746E4  02 45                    nota FA oitava 4 por 2 quadros
+  746E6  82                       pausa por 2 quadros
+  746E7  fb fe                    volume -2
+  746E9  f6 06 06 08 00           repete a partir de 746E4
+  746EE  00                       fim do som

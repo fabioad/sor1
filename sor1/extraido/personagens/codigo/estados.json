@@ -1,0 +1,2000 @@
+[
+ {
+  "estado": "00",
+  "rom": "0x01E0E",
+  "nome": "entra na fase",
+  "descricao": "Posiciona o jogador (tabela 0x1F2C por fase, ou queda pelo topo ao renascer), enche a energia (0x50) e devolve os especiais.",
+  "animacao_direita": "00",
+  "animacao_esquerda": "00",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {}
+ },
+ {
+  "estado": "02",
+  "rom": "0x01F7C",
+  "nome": "parado",
+  "descricao": "Aceita comandos (0x2CD2): ataque traseiro, pulo, soco, pegar item, andar.",
+  "animacao_direita": "00",
+  "animacao_esquerda": "02",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "06": 810,
+   "18": 705,
+   "08": 141,
+   "0A": 100,
+   "0C": 97,
+   "20": 76,
+   "10": 73,
+   "0E": 51,
+   "22": 46,
+   "5A": 38,
+   "5C": 23,
+   "1C": 20,
+   "28": 13,
+   "1A": 6,
+   "78": 5,
+   "52": 2,
+   "1E": 1
+  }
+ },
+ {
+  "estado": "04",
+  "rom": "0x01F8E",
+  "nome": "parado (variante)",
+  "descricao": "Animacao de espera; volta a 02.",
+  "animacao_direita": "04",
+  "animacao_esquerda": "06",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {}
+ },
+ {
+  "estado": "06",
+  "rom": "0x01FB0",
+  "nome": "anda na horizontal",
+  "descricao": "D-pad esquerda ou direita. Velocidade na tabela 0x3664.",
+  "animacao_direita": "08",
+  "animacao_esquerda": "0A",
+  "velocidade": {
+   "axel": [
+    3.0,
+    0.0
+   ],
+   "adam": [
+    2.5,
+    0.0
+   ],
+   "blaze": [
+    3.25,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "18": 959,
+   "02": 545,
+   "10": 151,
+   "0C": 150,
+   "08": 115,
+   "0A": 77,
+   "20": 72,
+   "0E": 69,
+   "60": 41,
+   "22": 35,
+   "5A": 31,
+   "1C": 21,
+   "28": 8,
+   "5C": 7,
+   "1A": 5,
+   "7A": 4,
+   "52": 4,
+   "1E": 1,
+   "66": 1,
+   "78": 1
+  }
+ },
+ {
+  "estado": "08",
+  "rom": "0x01FB0",
+  "nome": "anda na diagonal para cima",
+  "descricao": "D-pad horizontal + cima.",
+  "animacao_direita": "08",
+  "animacao_esquerda": "0A",
+  "velocidade": {
+   "axel": [
+    2.25,
+    -2.0
+   ],
+   "adam": [
+    1.75,
+    -1.25
+   ],
+   "blaze": [
+    3.25,
+    -1.625
+   ]
+  },
+  "transicoes_vistas": {
+   "18": 164,
+   "06": 132,
+   "02": 90,
+   "10": 28,
+   "20": 19,
+   "0A": 16,
+   "0E": 14,
+   "0C": 13,
+   "22": 10,
+   "60": 8,
+   "5A": 7,
+   "28": 5,
+   "1A": 1,
+   "5C": 1,
+   "1E": 1,
+   "1C": 1
+  }
+ },
+ {
+  "estado": "0A",
+  "rom": "0x01FB0",
+  "nome": "anda para cima",
+  "descricao": "D-pad cima.",
+  "animacao_direita": "08",
+  "animacao_esquerda": "0A",
+  "velocidade": {
+   "axel": [
+    0.0,
+    -2.375
+   ],
+   "adam": [
+    0.0,
+    -1.5
+   ],
+   "blaze": [
+    0.0,
+    -1.625
+   ]
+  },
+  "transicoes_vistas": {
+   "18": 129,
+   "02": 74,
+   "06": 70,
+   "0C": 21,
+   "10": 16,
+   "08": 11,
+   "5A": 7,
+   "1C": 5,
+   "20": 5,
+   "1A": 1
+  }
+ },
+ {
+  "estado": "0C",
+  "rom": "0x01FB0",
+  "nome": "anda na diagonal para baixo",
+  "descricao": "D-pad horizontal + baixo.",
+  "animacao_direita": "08",
+  "animacao_esquerda": "0A",
+  "velocidade": {
+   "axel": [
+    2.25,
+    2.0
+   ],
+   "adam": [
+    1.75,
+    1.25
+   ],
+   "blaze": [
+    3.25,
+    1.625
+   ]
+  },
+  "transicoes_vistas": {
+   "18": 164,
+   "06": 99,
+   "02": 73,
+   "0A": 33,
+   "08": 30,
+   "20": 12,
+   "22": 7,
+   "5A": 6,
+   "0E": 6,
+   "10": 5,
+   "1A": 4,
+   "28": 4,
+   "1C": 4,
+   "60": 3
+  }
+ },
+ {
+  "estado": "0E",
+  "rom": "0x01FB0",
+  "nome": "anda para baixo",
+  "descricao": "D-pad baixo.",
+  "animacao_direita": "08",
+  "animacao_esquerda": "0A",
+  "velocidade": {
+   "axel": [
+    0.0,
+    2.375
+   ],
+   "adam": [
+    0.0,
+    1.5
+   ],
+   "blaze": [
+    0.0,
+    1.625
+   ]
+  },
+  "transicoes_vistas": {
+   "18": 82,
+   "06": 57,
+   "02": 37,
+   "0C": 23,
+   "0A": 7,
+   "10": 7,
+   "20": 4,
+   "60": 2,
+   "08": 1,
+   "22": 1,
+   "5A": 1,
+   "5C": 1,
+   "7A": 1
+  }
+ },
+ {
+  "estado": "10",
+  "rom": "0x01FC0",
+  "nome": "agacha para pular",
+  "descricao": "Botao C, som A0; no fim recebe Z da tabela 0x3842 e X +-3.",
+  "animacao_direita": "0C",
+  "animacao_esquerda": "0E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "12": 280,
+   "5A": 2
+  }
+ },
+ {
+  "estado": "12",
+  "rom": "0x01FDC",
+  "nome": "pulo",
+  "descricao": "Gravidade 0xE800 por quadro; o D-pad corrige o X no ar; o botao B vira 16.",
+  "animacao_direita": "10",
+  "animacao_esquerda": "12",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "16": 266,
+   "14": 9,
+   "5C": 4,
+   "52": 1
+  }
+ },
+ {
+  "estado": "14",
+  "rom": "0x01FE8",
+  "nome": "aterrissa",
+  "descricao": "Volta a 02.",
+  "animacao_direita": "0C",
+  "animacao_esquerda": "0E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "02": 396,
+   "5C": 2,
+   "5A": 1,
+   "78": 1,
+   "7A": 1
+  }
+ },
+ {
+  "estado": "16",
+  "rom": "0x02000",
+  "nome": "voadora",
+  "descricao": "Ataque no ar.",
+  "animacao_direita": "14",
+  "animacao_esquerda": "16",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "14": 262,
+   "5C": 4
+  }
+ },
+ {
+  "estado": "18",
+  "rom": "0x0201E",
+  "nome": "soco 1",
+  "descricao": "Botao B. $5D guarda o passo do combo: so avanca se o golpe anterior acertou ha menos de 10 quadros.",
+  "animacao_direita": "18",
+  "animacao_esquerda": "1A",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "06": 849,
+   "02": 581,
+   "1A": 163,
+   "08": 161,
+   "5C": 126,
+   "0C": 94,
+   "5A": 82,
+   "0A": 81,
+   "0E": 58,
+   "7A": 12,
+   "78": 10,
+   "52": 2
+  }
+ },
+ {
+  "estado": "1A",
+  "rom": "0x0201E",
+  "nome": "soco 2",
+  "descricao": "Segundo passo do combo.",
+  "animacao_direita": "18",
+  "animacao_esquerda": "1A",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "06": 92,
+   "02": 42,
+   "08": 16,
+   "0A": 10,
+   "0C": 9,
+   "0E": 7,
+   "5C": 2,
+   "78": 1,
+   "20": 1
+  }
+ },
+ {
+  "estado": "1C",
+  "rom": "0x0201E",
+  "nome": "golpe 3",
+  "descricao": "Terceiro passo do combo.",
+  "animacao_direita": "1C",
+  "animacao_esquerda": "1E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "06": 16,
+   "02": 11,
+   "0C": 6,
+   "1E": 6,
+   "0A": 3,
+   "20": 3,
+   "18": 3,
+   "22": 1,
+   "08": 1,
+   "5C": 1
+  }
+ },
+ {
+  "estado": "1E",
+  "rom": "0x02096",
+  "nome": "golpe final",
+  "descricao": "Derruba. Blaze da um salto (Z -7).",
+  "animacao_direita": "20",
+  "animacao_esquerda": "22",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "14": 5,
+   "06": 2,
+   "02": 1,
+   "5A": 1
+  }
+ },
+ {
+  "estado": "20",
+  "rom": "0x020EC",
+  "nome": "ataque para tras",
+  "descricao": "B + C (Axel e Blaze). Nao depende do lado do inimigo.",
+  "animacao_direita": "24",
+  "animacao_esquerda": "26",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "06": 78,
+   "02": 55,
+   "0C": 21,
+   "08": 16,
+   "5A": 8,
+   "5C": 5,
+   "0E": 4,
+   "0A": 4,
+   "52": 1,
+   "7A": 1
+  }
+ },
+ {
+  "estado": "22",
+  "rom": "0x02100",
+  "nome": "ataque para tras, impulso",
+  "descricao": "Adam: agacha e sobe com Z -6,25.",
+  "animacao_direita": "0C",
+  "animacao_esquerda": "0E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "24": 98,
+   "78": 1,
+   "5A": 1
+  }
+ },
+ {
+  "estado": "24",
+  "rom": "0x0211C",
+  "nome": "ataque para tras no ar",
+  "descricao": "Adam: chute no ar.",
+  "animacao_direita": "24",
+  "animacao_esquerda": "26",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "14": 94,
+   "5C": 4
+  }
+ },
+ {
+  "estado": "28",
+  "rom": "0x0212C",
+  "nome": "pega item ou arma",
+  "descricao": "Botao B sobre o objeto (IDs 08-0C armas, 3F, 40, 47, 4B, 4C, 4F itens).",
+  "animacao_direita": "44",
+  "animacao_esquerda": "46",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "32": 17,
+   "30": 7,
+   "06": 4,
+   "34": 2,
+   "3A": 1,
+   "38": 1,
+   "36": 1,
+   "0A": 1,
+   "08": 1
+  }
+ },
+ {
+  "estado": "30",
+  "rom": "0x02140",
+  "nome": "parado armado",
+  "descricao": "$60 = arma, $5E = objeto da arma.",
+  "animacao_direita": "28",
+  "animacao_esquerda": "2A",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "48": 60,
+   "32": 53,
+   "44": 15,
+   "34": 13,
+   "36": 9,
+   "4A": 7,
+   "38": 5,
+   "3A": 5,
+   "3C": 5,
+   "46": 4,
+   "4C": 4,
+   "5A": 2,
+   "5C": 1
+  }
+ },
+ {
+  "estado": "32",
+  "rom": "0x02148",
+  "nome": "anda armado, horizontal",
+  "descricao": "",
+  "animacao_direita": "30",
+  "animacao_esquerda": "32",
+  "velocidade": {
+   "axel": [
+    3.0,
+    0.0
+   ],
+   "adam": [
+    2.5,
+    0.0
+   ],
+   "blaze": [
+    3.25,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "48": 78,
+   "30": 37,
+   "44": 29,
+   "38": 15,
+   "46": 10,
+   "4A": 9,
+   "3C": 9,
+   "36": 9,
+   "34": 6,
+   "3A": 5,
+   "5A": 3,
+   "60": 3,
+   "28": 2,
+   "4C": 2,
+   "5C": 1,
+   "78": 1
+  }
+ },
+ {
+  "estado": "34",
+  "rom": "0x02148",
+  "nome": "anda armado, diagonal",
+  "descricao": "",
+  "animacao_direita": "30",
+  "animacao_esquerda": "32",
+  "velocidade": {
+   "axel": [
+    2.25,
+    -2.0
+   ],
+   "adam": [
+    1.75,
+    -1.25
+   ],
+   "blaze": [
+    3.25,
+    -1.625
+   ]
+  },
+  "transicoes_vistas": {
+   "32": 11,
+   "48": 11,
+   "3A": 4,
+   "44": 4,
+   "3C": 4,
+   "46": 4,
+   "30": 3,
+   "4A": 3,
+   "36": 2,
+   "5A": 1
+  }
+ },
+ {
+  "estado": "36",
+  "rom": "0x02148",
+  "nome": "anda armado, cima",
+  "descricao": "",
+  "animacao_direita": "30",
+  "animacao_esquerda": "32",
+  "velocidade": {
+   "axel": [
+    0.0,
+    -2.375
+   ],
+   "adam": [
+    0.0,
+    -1.5
+   ],
+   "blaze": [
+    0.0,
+    -1.625
+   ]
+  },
+  "transicoes_vistas": {
+   "48": 13,
+   "32": 10,
+   "30": 4,
+   "44": 2,
+   "4A": 1,
+   "28": 1,
+   "38": 1,
+   "3C": 1,
+   "34": 1
+  }
+ },
+ {
+  "estado": "38",
+  "rom": "0x02148",
+  "nome": "anda armado, diagonal",
+  "descricao": "",
+  "animacao_direita": "30",
+  "animacao_esquerda": "32",
+  "velocidade": {
+   "axel": [
+    2.25,
+    2.0
+   ],
+   "adam": [
+    1.75,
+    1.25
+   ],
+   "blaze": [
+    3.25,
+    1.625
+   ]
+  },
+  "transicoes_vistas": {
+   "48": 11,
+   "32": 7,
+   "30": 6,
+   "4A": 3,
+   "3A": 3,
+   "34": 3,
+   "46": 2,
+   "44": 2,
+   "3C": 1
+  }
+ },
+ {
+  "estado": "3A",
+  "rom": "0x02148",
+  "nome": "anda armado, baixo",
+  "descricao": "",
+  "animacao_direita": "30",
+  "animacao_esquerda": "32",
+  "velocidade": {
+   "axel": [
+    0.0,
+    2.375
+   ],
+   "adam": [
+    0.0,
+    1.5
+   ],
+   "blaze": [
+    0.0,
+    1.625
+   ]
+  },
+  "transicoes_vistas": {
+   "32": 6,
+   "48": 6,
+   "30": 4,
+   "44": 3,
+   "46": 3,
+   "3C": 2,
+   "5C": 1,
+   "28": 1,
+   "38": 1
+  }
+ },
+ {
+  "estado": "3C",
+  "rom": "0x02158",
+  "nome": "agacha para pular armado",
+  "descricao": "",
+  "animacao_direita": "0C",
+  "animacao_esquerda": "0E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "3E": 28
+  }
+ },
+ {
+  "estado": "3E",
+  "rom": "0x02174",
+  "nome": "pulo armado",
+  "descricao": "",
+  "animacao_direita": "10",
+  "animacao_esquerda": "12",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "42": 26,
+   "40": 1,
+   "5C": 1
+  }
+ },
+ {
+  "estado": "40",
+  "rom": "0x02180",
+  "nome": "aterrissa armado",
+  "descricao": "",
+  "animacao_direita": "0C",
+  "animacao_esquerda": "0E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "30": 39
+  }
+ },
+ {
+  "estado": "42",
+  "rom": "0x02198",
+  "nome": "voadora armado",
+  "descricao": "",
+  "animacao_direita": "14",
+  "animacao_esquerda": "16",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "40": 26
+  }
+ },
+ {
+  "estado": "44",
+  "rom": "0x021E6",
+  "nome": "arremessa a arma ou estocada",
+  "descricao": "Faca com inimigo longe, pimenteiro (sempre) e garrafa quebrada (estocada). Som A8 ao soltar.",
+  "animacao_direita": "38",
+  "animacao_esquerda": "3A",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "30": 18,
+   "32": 18,
+   "34": 6,
+   "02": 3,
+   "06": 3,
+   "38": 2,
+   "36": 2,
+   "3A": 1,
+   "08": 1,
+   "0C": 1
+  }
+ },
+ {
+  "estado": "46",
+  "rom": "0x021E6",
+  "nome": "golpe de perto com a arma",
+  "descricao": "Faca com inimigo a menos de 0x90 pixels na mesma linha, e garrafa inteira.",
+  "animacao_direita": "3C",
+  "animacao_esquerda": "3E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "32": 6,
+   "30": 6,
+   "38": 5,
+   "3A": 3,
+   "36": 2,
+   "34": 1
+  }
+ },
+ {
+  "estado": "48",
+  "rom": "0x0225C",
+  "nome": "golpe com cano ou bastao",
+  "descricao": "Som A7.",
+  "animacao_direita": "40",
+  "animacao_esquerda": "42",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "32": 74,
+   "30": 49,
+   "34": 13,
+   "36": 9,
+   "4A": 8,
+   "4C": 6,
+   "38": 6,
+   "3C": 6,
+   "3A": 4,
+   "5C": 1,
+   "7A": 1,
+   "78": 1,
+   "5A": 1
+  }
+ },
+ {
+  "estado": "4A",
+  "rom": "0x0225C",
+  "nome": "ataque para tras armado",
+  "descricao": "Axel e Blaze.",
+  "animacao_direita": "24",
+  "animacao_esquerda": "26",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "32": 17,
+   "30": 8,
+   "34": 2,
+   "38": 2,
+   "3A": 1,
+   "5A": 1
+  }
+ },
+ {
+  "estado": "4C",
+  "rom": "0x02100",
+  "nome": "ataque para tras armado, impulso",
+  "descricao": "Adam.",
+  "animacao_direita": "0C",
+  "animacao_esquerda": "0E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "4E": 12
+  }
+ },
+ {
+  "estado": "4E",
+  "rom": "0x0211C",
+  "nome": "ataque para tras armado no ar",
+  "descricao": "Adam.",
+  "animacao_direita": "24",
+  "animacao_esquerda": "26",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "40": 12
+  }
+ },
+ {
+  "estado": "50",
+  "rom": "0x02AE0",
+  "nome": "fim da vida",
+  "descricao": "Espera e chama a rotina que renasce ou acaba o jogo (0x2B48).",
+  "animacao_direita": "00",
+  "animacao_esquerda": "00",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {}
+ },
+ {
+  "estado": "52",
+  "rom": "0x02ADC",
+  "nome": "cai de uma beirada ou e solto",
+  "descricao": "Gravidade comum.",
+  "animacao_direita": "10",
+  "animacao_esquerda": "12",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "14": 24
+  }
+ },
+ {
+  "estado": "54",
+  "rom": "0x02B14",
+  "nome": "caido no chao",
+  "descricao": "Espera $41 e levanta (5E).",
+  "animacao_direita": "54",
+  "animacao_esquerda": "56",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "5E": 201
+  }
+ },
+ {
+  "estado": "56",
+  "rom": "0x02B38",
+  "nome": "morrendo",
+  "descricao": "Voa com Z -9 e quica; perde a vida.",
+  "animacao_direita": "50",
+  "animacao_esquerda": "52",
+  "velocidade": {
+   "axel": [
+    -4.0,
+    0.0
+   ],
+   "adam": [
+    -4.0,
+    0.0
+   ],
+   "blaze": [
+    -4.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {}
+ },
+ {
+  "estado": "58",
+  "rom": "0x02B3C",
+  "nome": "morto no chao",
+  "descricao": "Depois de $41 quadros renasce se ainda ha vidas (0x2B48).",
+  "animacao_direita": "88",
+  "animacao_esquerda": "8A",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {}
+ },
+ {
+  "estado": "5A",
+  "rom": "0x02AF0",
+  "nome": "atingido",
+  "descricao": "Som A2 (A4 se foi a Nora); fica 10 quadros parado e perde a arma.",
+  "animacao_direita": "4C",
+  "animacao_esquerda": "4E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "02": 200
+  }
+ },
+ {
+  "estado": "5C",
+  "rom": "0x02B10",
+  "nome": "derrubado",
+  "descricao": "Z -5, quica no chao (som A3) e fica caido (54). Cair segurando cima + C no arremesso evita o dano (0x3D5C).",
+  "animacao_direita": "50",
+  "animacao_esquerda": "52",
+  "velocidade": {
+   "axel": [
+    -2.25,
+    0.0
+   ],
+   "adam": [
+    -2.25,
+    0.0
+   ],
+   "blaze": [
+    -2.25,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "54": 201,
+   "14": 6
+  }
+ },
+ {
+  "estado": "5E",
+  "rom": "0x02B20",
+  "nome": "levanta",
+  "descricao": "Ao fim fica invulneravel por um tempo (0x4F62).",
+  "animacao_direita": "84",
+  "animacao_esquerda": "86",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "74": 201
+  }
+ },
+ {
+  "estado": "60",
+  "rom": "0x02260",
+  "nome": "segura o inimigo pela frente",
+  "descricao": "Entrou em contato de frente ($7C=3). B golpeia (6A), B + tras arremessa (62/64), C salta por cima (76). Soltar: D-pad para tras por alguns quadros.",
+  "animacao_direita": "5C",
+  "animacao_esquerda": "5E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "6A": 36,
+   "02": 28,
+   "76": 12,
+   "62": 7,
+   "6C": 6,
+   "6E": 2,
+   "5A": 2,
+   "64": 2,
+   "5C": 1,
+   "30": 1
+  }
+ },
+ {
+  "estado": "62",
+  "rom": "0x023B4",
+  "nome": "arremesso para tras",
+  "descricao": "Axel e Adam.",
+  "animacao_direita": "58",
+  "animacao_esquerda": "5A",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "06": 5,
+   "0A": 1,
+   "02": 1
+  }
+ },
+ {
+  "estado": "64",
+  "rom": "0x023B8",
+  "nome": "arremesso para tras (Blaze)",
+  "descricao": "Tem um quadro a mais.",
+  "animacao_direita": "58",
+  "animacao_esquerda": "5A",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "06": 1,
+   "0E": 1
+  }
+ },
+ {
+  "estado": "66",
+  "rom": "0x022E0",
+  "nome": "segura o inimigo por tras",
+  "descricao": "B da o suplex (68); C salta por cima (80).",
+  "animacao_direita": "60",
+  "animacao_esquerda": "62",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "68": 6,
+   "5A": 1,
+   "30": 1,
+   "02": 1
+  }
+ },
+ {
+  "estado": "68",
+  "rom": "0x023D6",
+  "nome": "suplex",
+  "descricao": "Levanta e joga para tras; $7D=4 no inimigo.",
+  "animacao_direita": "64",
+  "animacao_esquerda": "66",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "70": 6
+  }
+ },
+ {
+  "estado": "6A",
+  "rom": "0x02444",
+  "nome": "golpe no agarrao 1",
+  "descricao": "Joelhada ou soco; sem direcao ou para a frente + B.",
+  "animacao_direita": "68",
+  "animacao_esquerda": "6A",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "60": 34,
+   "5C": 2
+  }
+ },
+ {
+  "estado": "6C",
+  "rom": "0x02444",
+  "nome": "golpe no agarrao 2",
+  "descricao": "",
+  "animacao_direita": "68",
+  "animacao_esquerda": "6A",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "60": 6
+  }
+ },
+ {
+  "estado": "6E",
+  "rom": "0x02452",
+  "nome": "golpe final do agarrao",
+  "descricao": "Derruba ($7D=0C). Blaze salta.",
+  "animacao_direita": "6C",
+  "animacao_esquerda": "6E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "02": 1,
+   "14": 1
+  }
+ },
+ {
+  "estado": "70",
+  "rom": "0x023F8",
+  "nome": "fim do suplex",
+  "descricao": "Animacao de volta.",
+  "animacao_direita": "64",
+  "animacao_esquerda": "66",
+  "velocidade": {
+   "axel": [
+    -1.75,
+    0.0
+   ],
+   "adam": [
+    -1.75,
+    0.0
+   ],
+   "blaze": [
+    -1.75,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "06": 3,
+   "02": 2,
+   "0C": 1
+  }
+ },
+ {
+  "estado": "72",
+  "rom": "0x02A10",
+  "nome": "arremessado por um inimigo",
+  "descricao": "Queda depois do arremesso; perde $56 de energia ao bater no chao.",
+  "animacao_direita": "64",
+  "animacao_esquerda": "66",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {}
+ },
+ {
+  "estado": "74",
+  "rom": "0x02426",
+  "nome": "volta a guarda",
+  "descricao": "Fim do levantar; aceita comandos em 2 quadros.",
+  "animacao_direita": "48",
+  "animacao_esquerda": "4A",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "06": 73,
+   "02": 56,
+   "18": 21,
+   "08": 15,
+   "0C": 14,
+   "0E": 12,
+   "0A": 4,
+   "10": 2,
+   "52": 2,
+   "20": 1,
+   "28": 1
+  }
+ },
+ {
+  "estado": "76",
+  "rom": "0x026E2",
+  "nome": "salto por cima do inimigo",
+  "descricao": "Mao no ombro; o bit 0 de $51 confere se ha espaco (0x27CE).",
+  "animacao_direita": "7C",
+  "animacao_esquerda": "7E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "66": 8,
+   "52": 4
+  }
+ },
+ {
+  "estado": "78",
+  "rom": "0x024C4",
+  "nome": "preso pela frente",
+  "descricao": "Comandado pelo inimigo por $7D (chefes e Signal).",
+  "animacao_direita": "70",
+  "animacao_esquerda": "72",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "82": 18,
+   "5A": 2,
+   "02": 1
+  }
+ },
+ {
+  "estado": "7A",
+  "rom": "0x025B8",
+  "nome": "preso por tras",
+  "descricao": "Galsia 21 segura; C chuta quem vem pela frente (7C) e B, dentro da janela de 8 quadros, arremessa quem segura (7E).",
+  "animacao_direita": "74",
+  "animacao_esquerda": "76",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "7C": 14,
+   "7E": 10,
+   "02": 7,
+   "5A": 2,
+   "5C": 1
+  }
+ },
+ {
+  "estado": "7C",
+  "rom": "0x026B0",
+  "nome": "chute duplo enquanto preso",
+  "descricao": "Som A0.",
+  "animacao_direita": "78",
+  "animacao_esquerda": "7A",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "7A": 14
+  }
+ },
+ {
+  "estado": "7E",
+  "rom": "0x023B4",
+  "nome": "arremessa quem o segura",
+  "descricao": "Por cima do ombro.",
+  "animacao_direita": "58",
+  "animacao_esquerda": "5A",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "06": 3,
+   "0A": 2,
+   "0E": 2,
+   "02": 2,
+   "08": 1
+  }
+ },
+ {
+  "estado": "80",
+  "rom": "0x026E2",
+  "nome": "salto por cima, a partir das costas",
+  "descricao": "",
+  "animacao_direita": "7C",
+  "animacao_esquerda": "7E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {}
+ },
+ {
+  "estado": "82",
+  "rom": "0x0284A",
+  "nome": "levado no arremesso do inimigo",
+  "descricao": "3 quadros de animacao e cai (72).",
+  "animacao_direita": "8C",
+  "animacao_esquerda": "8E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {
+   "5C": 18
+  }
+ },
+ {
+  "estado": "84",
+  "rom": "0x0291E",
+  "nome": "erguido por chefe",
+  "descricao": "Sequencia de posicoes a cada 4 quadros e queda.",
+  "animacao_direita": "74",
+  "animacao_esquerda": "76",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {}
+ },
+ {
+  "estado": "88",
+  "rom": "0x028A2",
+  "nome": "levado no arremesso (variante)",
+  "descricao": "",
+  "animacao_direita": "8C",
+  "animacao_esquerda": "8E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {}
+ },
+ {
+  "estado": "8A",
+  "rom": "0x02A14",
+  "nome": "preso, solta em seguida",
+  "descricao": "Volta a 78.",
+  "animacao_direita": "4C",
+  "animacao_esquerda": "4E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {}
+ },
+ {
+  "estado": "8C",
+  "rom": "0x02AA4",
+  "nome": "queda sem controle",
+  "descricao": "",
+  "animacao_direita": "54",
+  "animacao_esquerda": "56",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {}
+ },
+ {
+  "estado": "8E",
+  "rom": "0x0284A",
+  "nome": "levado no arremesso do inimigo (igual a 82)",
+  "descricao": "",
+  "animacao_direita": "8C",
+  "animacao_esquerda": "8E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {}
+ },
+ {
+  "estado": "90",
+  "rom": "0x02A22",
+  "nome": "arremessado pelo outro jogador",
+  "descricao": "Modo de duelo ou parceiro: gira e cai (92).",
+  "animacao_direita": "9C",
+  "animacao_esquerda": "9E",
+  "velocidade": {
+   "axel": [
+    0.0,
+    0.0
+   ],
+   "adam": [
+    0.0,
+    0.0
+   ],
+   "blaze": [
+    0.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {}
+ },
+ {
+  "estado": "92",
+  "rom": "0x02A6E",
+  "nome": "no ar depois do arremesso",
+  "descricao": "",
+  "animacao_direita": "94",
+  "animacao_esquerda": "96",
+  "velocidade": {
+   "axel": [
+    3.5,
+    0.0
+   ],
+   "adam": [
+    3.5,
+    0.0
+   ],
+   "blaze": [
+    3.5,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {}
+ },
+ {
+  "estado": "94",
+  "rom": "0x02AA0",
+  "nome": "queda, ainda pode cair de pe",
+  "descricao": "Cima + C cai de pe.",
+  "animacao_direita": "98",
+  "animacao_esquerda": "9A",
+  "velocidade": {
+   "axel": [
+    5.0,
+    0.0
+   ],
+   "adam": [
+    5.0,
+    0.0
+   ],
+   "blaze": [
+    5.0,
+    0.0
+   ]
+  },
+  "transicoes_vistas": {}
+ }
+]

@@ -1,0 +1,84 @@
+Signal (objeto $24) - maquina de estados
+Rotina do objeto: 0x0E4D2   Tabela de estados: 0x0E4DA
+O byte $30 do objeto e o estado; $31 guarda as marcas do estado (bit 0 = ja inicializado).
+"Quadros vistos" e "vai para" foram medidos no emulador; "codigo" sao as trocas escritas na rotina.
+
+00  INICIO  (0x0937A)
+    Espera aparecer na tela (0xA59C). Le vida, dano e pontos nas tabelas pela cor ($49), ajusta pela dificuldade, define o mapping e escolhe o primeiro estado.
+    quadros vistos: 67919; animacoes: 00
+    vai para: 01 (33x)
+
+01  APROXIMA  (0x0E4F6)
+    Vai ate o alvo a 2 px/quadro por ate 96 quadros; em contato tenta agarrar (0C).
+    quadros vistos: 7286; animacoes: 00 02 14 16 08
+    vai para: 0A (120x), 0D (24x), 07 (8x), 08 (5x), 05 (5x), 02 (4x), 0C (3x)
+    codigo: 0A 07 01 0C 0D 08
+
+02  ATINGIDO  (0x09B36)
+    Levou golpe: toca B2, tira a vida (dano em $34 do atacante) e recua 2 pixels. Fica 24 quadros parado e volta ao estado 01; se a vida acaba ou o golpe derruba, vai para 03. $4A escolhe a variante (soco, golpe que levanta, queda no ar).
+    quadros vistos: 1362; animacoes: 0A 08 02 06 04
+    vai para: 03 (23x), 01 (10x), 05 (6x)
+
+03  DERRUBADO  (0x0991A)
+    Voa para tras (X 7, Z -9; X 10 quando morre), quica no chao com o som A3, espera um tempo sorteado e levanta. Com a vida negativa toca o grito de morte (D5 mulher; D8 ou D9 homem) e vai para o estado de morte.
+    quadros vistos: 1894; animacoes: 06 04 12 0A 10
+    vai para: 06 (31x), 01 (5x)
+    sons: B2 D9
+    velocidades: X 7, Z -9, X 10
+
+04  ATORDOADO / CONGELADO  (0x0A43E)
+    160 quadros atordoado pelo pimenteiro (animacao 0C). A mesma rotina segura o inimigo durante o ataque especial do carro ($FA1A) e quando nao ha jogador vivo.
+    codigo: 01
+
+05  NAS MAOS DO JOGADOR  (0x0A04A)
+    Agarrado: posicao e animacao comandadas pelo jogador por $7D (joelhadas, suplex, arremesso, salto por cima). Sai para 03 (derrubado) ou 01 (solto).
+    quadros vistos: 328; animacoes: 12 06 10 08 02
+    vai para: 03 (10x), 01 (7x)
+
+06  MORTO  (0x09D16)
+    Pisca (bit 0 de $01) por alguns quadros, soma os pontos ao jogador que matou, desconta os contadores da onda e apaga o objeto.
+    quadros vistos: 2368; animacoes: 06 04 02
+
+07  AFASTA E REPOSICIONA  (0x0DBCC)
+    Recuo: anda para longe do alvo e para cima ou para baixo ate Y 0x18 ou 0x58; depois passeia por tempo e velocidade sorteados (tabelas 0x1033A e 0xDD68) ate ficar longe. Se e chamado varias vezes seguidas ($6E) o passo vertical acelera.
+    quadros vistos: 3913; animacoes: 00 02
+    vai para: 01 (22x), 02 (10x), 0C (9x), 0D (5x), 05 (2x)
+    codigo: 01 07 06 0C 0D
+    velocidades: Z 16
+
+08  MEDE E DECIDE  (0x0E5EC)
+    Para 24 quadros; perto avanca (09) ou da carrinho (0B se $40 <> 0 e alinhado); longe volta a 01.
+    quadros vistos: 4723; animacoes: 00 02
+    vai para: 09 (54x), 01 (34x), 07 (27x), 02 (5x), 0D (2x), 0B (1x), 03 (1x)
+    codigo: 0B 09 01 07 0C 0D
+
+09  AVANCA PARA AGARRAR  (0x0E684)
+    Ate 48 quadros a 3,5 px/quadro; desiste se o alvo ataca (estados 4A, 5C, 78, 82 do jogador).
+    quadros vistos: 1761; animacoes: 00 02
+    vai para: 02 (20x), 07 (13x), 0C (9x), 01 (7x), 05 (4x), 03 (1x)
+    codigo: 01 0C 0D
+
+0A  CONTORNA  (0x0E54E)
+    Anda com velocidade fixa (2,5 e 2) ate passar do ponto marcado.
+    quadros vistos: 390; animacoes: 00 02
+    vai para: 08 (120x)
+    codigo: 08 0C 0D
+
+0B  CARRINHO  (0x0E80A)
+    Desliza a 7 px/quadro com atrito, som B3.
+    quadros vistos: 82; animacoes: 18 00
+    vai para: 01 (1x)
+    codigo: 01 07
+    sons: B3
+
+0C  ARREMESSO  (0x0E6F2)
+    Agarra e joga o jogador para o lado do centro da tela (alvo $7D=2 e depois 6).
+    quadros vistos: 912; animacoes: 14 16 00 02
+    vai para: 01 (21x)
+    codigo: 01
+
+0D  ESPERA O ALVO LEVANTAR  (0x0E8B8)
+    Parado enquanto o jogador esta no estado 5C (derrubado).
+    quadros vistos: 772; animacoes: 00 02
+    vai para: 01 (31x)
+    codigo: 01

@@ -1,0 +1,214 @@
+{
+ "nome": "Cabine telefonica e estilhacos",
+ "mapping_rom": "0x6cce8",
+ "nota": "IDs de objeto 11; visto em ['fase 1']; tile word 0000",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x0",
+   "codigo_duracao": 2,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6cd08",
+     "espelhado": false,
+     "duracao": 2,
+     "caixa_ataque": 0,
+     "caixa_corpo": 246,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -20,
+       "y": -80,
+       "larg": 3,
+       "alt": 2,
+       "tile": "0x223"
+      },
+      {
+       "x": 4,
+       "y": -80,
+       "larg": 2,
+       "alt": 4,
+       "tile": "0x229"
+      },
+      {
+       "x": -20,
+       "y": -64,
+       "larg": 3,
+       "alt": 1,
+       "tile": "0x231"
+      },
+      {
+       "x": -20,
+       "y": -56,
+       "larg": 3,
+       "alt": 1,
+       "tile": "0x231"
+      },
+      {
+       "x": -20,
+       "y": -48,
+       "larg": 3,
+       "alt": 2,
+       "tile": "0x234"
+      },
+      {
+       "x": 4,
+       "y": -48,
+       "larg": 2,
+       "alt": 2,
+       "tile": "0x23a"
+      },
+      {
+       "x": -20,
+       "y": -32,
+       "larg": 4,
+       "alt": 1,
+       "tile": "0x23e"
+      },
+      {
+       "x": -20,
+       "y": -24,
+       "larg": 4,
+       "alt": 1,
+       "tile": "0x23e"
+      },
+      {
+       "x": 12,
+       "y": -32,
+       "larg": 1,
+       "alt": 4,
+       "tile": "0x242"
+      },
+      {
+       "x": -20,
+       "y": -16,
+       "larg": 4,
+       "alt": 2,
+       "tile": "0x246"
+      }
+     ]
+    },
+    {
+     "quadro": "6eddd",
+     "espelhado": false,
+     "duracao": 2,
+     "caixa_ataque": 0,
+     "caixa_corpo": 242,
+     "dma": null,
+     "sprites": [
+      {
+       "x": 0,
+       "y": 0,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "indice": 1,
+   "d0": "0x2",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6cd3f",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -8,
+       "y": -16,
+       "larg": 2,
+       "alt": 2,
+       "tile": "0x24e"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "indice": 2,
+   "d0": "0x4",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6cd49",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -4,
+       "y": -16,
+       "larg": 1,
+       "alt": 2,
+       "tile": "0x252"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "indice": 3,
+   "d0": "0x6",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6cd53",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -4,
+       "y": -16,
+       "larg": 1,
+       "alt": 2,
+       "tile": "0x254"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "indice": 4,
+   "d0": "0x8",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6cd5d",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -4,
+       "y": -24,
+       "larg": 1,
+       "alt": 3,
+       "tile": "0x256"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x6ede7"
+}

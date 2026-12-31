@@ -1,0 +1,27 @@
+SFX A9  ROM 73E70  canal FM3  instrumentos em 73D34
+  73E76  f0 00                    instrumento 0
+  73E78  f1 13                    volume 19
+  73E7A  f7 b4 f6 00 00           FM3 modo especial, desafinacao por operador [180, 246, 0, 0]
+  73E7F  f4 00 01 01 f6 ff 8c     vibrato espera=1 periodo=1 passo=-10 profundidade=140
+  73E86  f1 13                    volume 19
+  73E88  f1 13                    volume 19
+  73E8A  01 20                    nota DO oitava 2 por 1 quadros
+  73E8C  fd                       liga com a proxima nota
+  73E8D  01 1a                    nota LA# oitava 1 por 1 quadros
+  73E8F  fd                       liga com a proxima nota
+  73E90  fb ff                    volume -1
+  73E92  f5 17 00                 inicio de repeticao, 7x
+  73E95  01 08                    nota SOL# oitava 0 por 1 quadros
+  73E97  fd                       liga com a proxima nota
+  73E98  01 0a                    nota LA# oitava 0 por 1 quadros
+  73E9A  fd                       liga com a proxima nota
+  73E9B  fb ff                    volume -1
+  73E9D  01 08                    nota SOL# oitava 0 por 1 quadros
+  73E9F  fd                       liga com a proxima nota
+  73EA0  01 07                    nota SOL oitava 0 por 1 quadros
+  73EA2  fd                       liga com a proxima nota
+  73EA3  fb ff                    volume -1
+  73EA5  01 07                    nota SOL oitava 0 por 1 quadros
+  73EA7  fd                       liga com a proxima nota
+  73EA8  f6 07 07 16 00           repete a partir de 73E95
+  73EAD  00                       fim do som

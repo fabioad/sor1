@@ -1,0 +1,378 @@
+{
+ "cenas": [
+  {
+   "cena": "cena01",
+   "quadros": [
+    30,
+    390
+   ],
+   "quadro_exportado": 360,
+   "modo": "0x16",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 212
+  },
+  {
+   "cena": "cena02",
+   "quadros": [
+    420,
+    450
+   ],
+   "quadro_exportado": 450,
+   "modo": "0x16",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 252
+  },
+  {
+   "cena": "cena03",
+   "quadros": [
+    480,
+    480
+   ],
+   "quadro_exportado": 480,
+   "modo": "0x16",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 230
+  },
+  {
+   "cena": "cena04",
+   "quadros": [
+    510,
+    510
+   ],
+   "quadro_exportado": 510,
+   "modo": "0x16",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 252
+  },
+  {
+   "cena": "cena05",
+   "quadros": [
+    540,
+    540
+   ],
+   "quadro_exportado": 540,
+   "modo": "0x16",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 247
+  },
+  {
+   "cena": "cena06",
+   "quadros": [
+    570,
+    600
+   ],
+   "quadro_exportado": 600,
+   "modo": "0x16",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 252
+  },
+  {
+   "cena": "cena07",
+   "quadros": [
+    630,
+    630
+   ],
+   "quadro_exportado": 630,
+   "modo": "0x16",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 246
+  },
+  {
+   "cena": "cena08",
+   "quadros": [
+    660,
+    660
+   ],
+   "quadro_exportado": 660,
+   "modo": "0x16",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 252
+  },
+  {
+   "cena": "cena09",
+   "quadros": [
+    690,
+    690
+   ],
+   "quadro_exportado": 690,
+   "modo": "0x16",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 247
+  },
+  {
+   "cena": "cena10",
+   "quadros": [
+    720,
+    750
+   ],
+   "quadro_exportado": 750,
+   "modo": "0x16",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 252
+  },
+  {
+   "cena": "cena11",
+   "quadros": [
+    780,
+    780
+   ],
+   "quadro_exportado": 780,
+   "modo": "0x16",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 246
+  },
+  {
+   "cena": "cena12",
+   "quadros": [
+    810,
+    810
+   ],
+   "quadro_exportado": 810,
+   "modo": "0x16",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 252
+  },
+  {
+   "cena": "cena13",
+   "quadros": [
+    840,
+    840
+   ],
+   "quadro_exportado": 840,
+   "modo": "0x16",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 247
+  },
+  {
+   "cena": "cena14",
+   "quadros": [
+    870,
+    900
+   ],
+   "quadro_exportado": 900,
+   "modo": "0x16",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 252
+  }
+ ],
+ "blocos_rom": [
+  {
+   "rom": "1CEC0",
+   "fim": "1D0D9",
+   "compressao": "Nemesis",
+   "bytes": 1568,
+   "chamado_por": [
+    "ART 02",
+    "ART 03"
+   ],
+   "tile_vram": [
+    "0x0",
+    "0x7c0"
+   ],
+   "desenhado_na_captura": false
+  },
+  {
+   "rom": "20172",
+   "fim": "21708",
+   "compressao": "Nemesis",
+   "bytes": 9440,
+   "chamado_por": [
+    "ART 06",
+    "PLC 01",
+    "PLC 02",
+    "PLC 03",
+    "PLC 04",
+    "PLC 0B",
+    "PLC 0C",
+    "PLC 0D"
+   ],
+   "tile_vram": [
+    "0x130",
+    "0x200",
+    "0x25c",
+    "0x388"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "22BFE",
+   "fim": "2402B",
+   "compressao": "Nemesis",
+   "bytes": 9472,
+   "chamado_por": [
+    "ART 1B",
+    "PLC 11",
+    "PLC 12",
+    "PLC 13"
+   ],
+   "tile_vram": [
+    "0x130",
+    "0x25c",
+    "0x388",
+    "0x458"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "6D366",
+   "fim": "6D5D1",
+   "compressao": "Nemesis",
+   "bytes": 1056,
+   "chamado_por": [
+    "ART 0E"
+   ],
+   "tile_vram": [
+    "0x109"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "6EEC0",
+   "fim": "6F06D",
+   "compressao": "Nemesis",
+   "bytes": 832,
+   "chamado_por": [
+    "ART 34"
+   ],
+   "tile_vram": [
+    "0x6e0"
+   ],
+   "desenhado_na_captura": false
+  },
+  {
+   "rom": "6F0DC",
+   "fim": "6F2B0",
+   "compressao": "Nemesis",
+   "bytes": 480,
+   "chamado_por": [
+    "ART 36"
+   ],
+   "tile_vram": [
+    "0x4b6"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "6F2FC",
+   "fim": "6F371",
+   "compressao": "Nemesis",
+   "bytes": 128,
+   "chamado_por": [
+    "ART 21"
+   ],
+   "tile_vram": [
+    "0x6dc"
+   ],
+   "desenhado_na_captura": false
+  },
+  {
+   "rom": "6F3D4",
+   "fim": "6F51B",
+   "compressao": "Nemesis",
+   "bytes": 832,
+   "chamado_por": [
+    "ART 04"
+   ],
+   "tile_vram": [
+    "0x6bf"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "6F552",
+   "fim": "6FA05",
+   "compressao": "Nemesis",
+   "bytes": 2784,
+   "chamado_por": [
+    "ART 05"
+   ],
+   "tile_vram": [
+    "0x520"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "72146",
+   "fim": "7222B",
+   "compressao": "Nemesis",
+   "bytes": 256,
+   "chamado_por": [
+    "ART 39"
+   ],
+   "tile_vram": [
+    "0x578"
+   ],
+   "desenhado_na_captura": false
+  }
+ ]
+}

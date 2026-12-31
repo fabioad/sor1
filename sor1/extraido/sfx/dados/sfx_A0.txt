@@ -1,0 +1,21 @@
+SFX A0  ROM 73C16  canal FM3  instrumentos em 73C51
+  73C1C  f0 00                    instrumento 0
+  73C1E  f1 09                    volume 9
+  73C20  f7 64 00 64 00           FM3 modo especial, desafinacao por operador [100, 0, 100, 0]
+  73C25  fa 46 0a                 YM2612 reg $46 = $0A
+  73C28  f4 00 01 01 3c 00 50     vibrato espera=1 periodo=1 passo=60 profundidade=80
+  73C2F  f1 11                    volume 17
+  73C31  01 40                    nota DO oitava 4 por 1 quadros
+  73C33  81                       pausa por 1 quadros
+  73C34  f1 09                    volume 9
+  73C36  f5 09 00                 inicio de repeticao, 2x
+  73C39  03 5b                    nota SI oitava 5 por 3 quadros
+  73C3B  fd                       liga com a proxima nota
+  73C3C  fb 04                    volume +4
+  73C3E  f6 02 02 08 00           repete a partir de 73C39
+  73C43  f5 09 00                 inicio de repeticao, 3x
+  73C46  03 5b                    nota SI oitava 5 por 3 quadros
+  73C48  fd                       liga com a proxima nota
+  73C49  fb fb                    volume -5
+  73C4B  f6 03 03 08 00           repete a partir de 73C46
+  73C50  00                       fim do som

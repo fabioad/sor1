@@ -1,0 +1,10 @@
+SFX A1  ROM 73C6A  canal FM3  instrumentos em 73C83
+  73C70  f0 00                    instrumento 0
+  73C72  f7 64 00 64 00           FM3 modo especial, desafinacao por operador [100, 0, 100, 0]
+  73C77  fa 46 0a                 YM2612 reg $46 = $0A
+  73C7A  f1 11                    volume 17
+  73C7C  01 20                    nota DO oitava 2 por 1 quadros
+  73C7E  81                       pausa por 1 quadros
+  73C7F  01 3b                    nota SI oitava 3 por 1 quadros
+  73C81  81                       pausa por 1 quadros
+  73C82  00                       fim do som

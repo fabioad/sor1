@@ -1,0 +1,72 @@
+Galsia com cano ou bastao (objeto $23) - maquina de estados
+Rotina do objeto: 0x0E326   Tabela de estados: 0x0E32E
+O byte $30 do objeto e o estado; $31 guarda as marcas do estado (bit 0 = ja inicializado).
+"Quadros vistos" e "vai para" foram medidos no emulador; "codigo" sao as trocas escritas na rotina.
+
+00  INICIO  (0x0937A)
+    Espera aparecer na tela (0xA59C). Le vida, dano e pontos nas tabelas pela cor ($49), ajusta pela dificuldade, define o mapping e escolhe o primeiro estado.
+    quadros vistos: 12405; animacoes: 00
+    vai para: 01 (7x)
+
+01  APROXIMA ARMADO  (0x0E3A0)
+    Cria o cano ou bastao ($40 = 0 ou 1) e anda ate o alvo a 2,5 px/quadro.
+    quadros vistos: 1425; animacoes: 20 22 26 24 30
+    vai para: 08 (44x), 07 (2x)
+    codigo: 08
+
+02  ATINGIDO  (0x09B36)
+    Levou golpe: toca B2, tira a vida (dano em $34 do atacante) e recua 2 pixels. Fica 24 quadros parado e volta ao estado 01; se a vida acaba ou o golpe derruba, vai para 03. $4A escolhe a variante (soco, golpe que levanta, queda no ar).
+    quadros vistos: 242; animacoes: 0A 08 22 30 26
+    vai para: 03 (4x), 01 (3x), 05 (1x)
+
+03  DERRUBADO, LARGA A ARMA  (0x0D948)
+    Se estava armado solta a arma no chao, vira o tipo sem arma (ID 22, comportamento 0) e segue pela queda comum (0x991A).
+    quadros vistos: 14; animacoes: 0A 06 08 24 36
+    codigo: 0B 03
+
+04  ATORDOADO / CONGELADO  (0x0A43E)
+    160 quadros atordoado pelo pimenteiro (animacao 0C). A mesma rotina segura o inimigo durante o ataque especial do carro ($FA1A) e quando nao ha jogador vivo.
+    codigo: 01
+
+05  NAS MAOS DO JOGADOR  (0x0A04A)
+    Agarrado: posicao e animacao comandadas pelo jogador por $7D (joelhadas, suplex, arremesso, salto por cima). Sai para 03 (derrubado) ou 01 (solto).
+    quadros vistos: 120; animacoes: 12 06 0A
+    vai para: 03 (1x)
+
+06  MORTO, LARGA A ARMA  (0x0D62A)
+    Avisa a arma ($51=2) e segue pela morte comum (0x9D16).
+
+07  AFASTA E REPOSICIONA  (0x0DBCC)
+    Recuo: anda para longe do alvo e para cima ou para baixo ate Y 0x18 ou 0x58; depois passeia por tempo e velocidade sorteados (tabelas 0x1033A e 0xDD68) ate ficar longe. Se e chamado varias vezes seguidas ($6E) o passo vertical acelera.
+    quadros vistos: 1190; animacoes: 20 22
+    vai para: 01 (12x), 02 (3x)
+    codigo: 01 07 06 0C
+    velocidades: Z 16
+
+08  MEDE E DECIDE (CANO)  (0x0E404)
+    Para 16 quadros; alinhado avanca (0C), senao recua (07) ou avanca.
+    quadros vistos: 1415; animacoes: 20 22 26 24
+    vai para: 0C (31x), 07 (13x)
+    codigo: 07 0C
+
+09  GOLPE COM CANO OU BASTAO  (0x0E47E)
+    Animacao 30 ou 34 com o som A7.
+    quadros vistos: 814; animacoes: 30 20 34 36 24
+    vai para: 01 (24x), 02 (3x), 03 (1x)
+    codigo: 01
+    sons: A7
+
+0A  APROXIMA ARMADO  (0x0E3A0)
+    Cria o cano ou bastao ($40 = 0 ou 1) e anda ate o alvo a 2,5 px/quadro.
+    codigo: 08
+
+0B  DERRUBADO  (0x0991A)
+    Voa para tras (X 7, Z -9; X 10 quando morre), quica no chao com o som A3, espera um tempo sorteado e levanta. Com a vida negativa toca o grito de morte (D5 mulher; D8 ou D9 homem) e vai para o estado de morte.
+    sons: B2 D9
+    velocidades: X 7, Z -9, X 10
+
+0C  AVANCA COM A ARMA  (0x0E348)
+    Ate 48 quadros a 3,5 px/quadro; chegando a 0x40 do alvo bate (09).
+    quadros vistos: 475; animacoes: 20 24 26 22
+    vai para: 09 (28x), 02 (2x), 03 (1x)
+    codigo: 09 01

@@ -1,0 +1,5 @@
+TELA SEGA (modos $FF00 = 0 e 2)
+0x8EAC sega_init   limpa a RAM ($FF0000-$FFFD80), carrega paleta 0x7228A, arte (IDs 1 e 3 da tabela 0xA662), mapa Enigma ID 1 (0x7228E) e mapa cru ID 1
+0x8F44 sega_loop   cicla 1 cor da paleta por vez (0x8F98) para fazer o brilho percorrer o logotipo
+                   ao terminar o contador: $FF00 = 4 (introducao)
+O texto extra por regiao depende do bit 7 de $FF44 (copia de $A10001).

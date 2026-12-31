@@ -1,0 +1,201 @@
+{
+ "id": "A0",
+ "rom": "73C16",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "73C1C",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "73C51",
+   "DT_MUL_30": [
+    99,
+    49,
+    49,
+    49
+   ],
+   "TL_40": [
+    26,
+    26,
+    25,
+    0
+   ],
+   "RS_AR_50": [
+    16,
+    26,
+    19,
+    27
+   ],
+   "AM_DR_60": [
+    142,
+    128,
+    128,
+    128
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "SL_RR_80": [
+    51,
+    3,
+    5,
+    11
+   ],
+   "FB_ALG_B0": 56
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "73C1C",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "73C1E",
+   "bytes": "f1 09",
+   "cmd": "F1",
+   "texto": "volume 9"
+  },
+  {
+   "rom": "73C20",
+   "bytes": "f7 64 00 64 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [100, 0, 100, 0]"
+  },
+  {
+   "rom": "73C25",
+   "bytes": "fa 46 0a",
+   "cmd": "FA",
+   "texto": "YM2612 reg $46 = $0A"
+  },
+  {
+   "rom": "73C28",
+   "bytes": "f4 00 01 01 3c 00 50",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=60 profundidade=80"
+  },
+  {
+   "rom": "73C2F",
+   "bytes": "f1 11",
+   "cmd": "F1",
+   "texto": "volume 17"
+  },
+  {
+   "rom": "73C31",
+   "bytes": "01 40",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "DO",
+   "oitava": 4,
+   "texto": "nota DO oitava 4 por 1 quadros"
+  },
+  {
+   "rom": "73C33",
+   "bytes": "81",
+   "cmd": "pausa",
+   "quadros": 1,
+   "texto": "pausa por 1 quadros"
+  },
+  {
+   "rom": "73C34",
+   "bytes": "f1 09",
+   "cmd": "F1",
+   "texto": "volume 9"
+  },
+  {
+   "rom": "73C36",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 2x"
+  },
+  {
+   "rom": "73C39",
+   "bytes": "03 5b",
+   "cmd": "nota",
+   "quadros": 3,
+   "nota": "SI",
+   "oitava": 5,
+   "texto": "nota SI oitava 5 por 3 quadros"
+  },
+  {
+   "rom": "73C3B",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73C3C",
+   "bytes": "fb 04",
+   "cmd": "FB",
+   "texto": "volume +4"
+  },
+  {
+   "rom": "73C3E",
+   "bytes": "f6 02 02 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 73C39"
+  },
+  {
+   "rom": "73C43",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 3x"
+  },
+  {
+   "rom": "73C46",
+   "bytes": "03 5b",
+   "cmd": "nota",
+   "quadros": 3,
+   "nota": "SI",
+   "oitava": 5,
+   "texto": "nota SI oitava 5 por 3 quadros"
+  },
+  {
+   "rom": "73C48",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73C49",
+   "bytes": "fb fb",
+   "cmd": "FB",
+   "texto": "volume -5"
+  },
+  {
+   "rom": "73C4B",
+   "bytes": "f6 03 03 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 73C46"
+  },
+  {
+   "rom": "73C50",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "0267E",
+  "02FD6",
+  "02FEE",
+  "0301A",
+  "0EBC2",
+  "0EDE2",
+  "0EE94",
+  "15AEA",
+  "15CD4",
+  "15D88"
+ ],
+ "medido": {
+  "ms": 370,
+  "pico": 3063,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "pulo e golpe no ar (jogadores, Haku-Oh, Onihime/Yasha)"
+}

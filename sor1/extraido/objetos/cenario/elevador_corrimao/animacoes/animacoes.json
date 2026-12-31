@@ -1,0 +1,90 @@
+{
+ "nome": "Corrimao do elevador (fase 7)",
+ "mapping_rom": "0x6e7ea",
+ "nota": "IDs de objeto 50; visto em ['fase 7']; tile word 0000",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x0",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6e7f0",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": 112,
+       "y": -16,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0x40fe"
+      },
+      {
+       "x": 96,
+       "y": -8,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0x40fe"
+      },
+      {
+       "x": 80,
+       "y": 0,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0x40fe"
+      },
+      {
+       "x": 64,
+       "y": 8,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0x40fe"
+      },
+      {
+       "x": 48,
+       "y": 16,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0x40fe"
+      },
+      {
+       "x": 32,
+       "y": 24,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0x40fe"
+      },
+      {
+       "x": 16,
+       "y": 32,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0x40fe"
+      },
+      {
+       "x": 0,
+       "y": 40,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0x40fe"
+      },
+      {
+       "x": -16,
+       "y": 48,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0x40fe"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x6e822"
+}

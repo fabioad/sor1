@@ -1,0 +1,248 @@
+{
+ "id": "55",
+ "nome": "Souther",
+ "rotina": "0x0B3A2",
+ "tabela": "0x15E84",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x15E9A",
+   "nome": "inicio (Souther)",
+   "descricao": "Guarda a altura do chao, escolhe o alvo, le vida e dano.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": -1.0
+    }
+   ]
+  },
+  {
+   "estado": "01",
+   "rom": "0x15EDA",
+   "nome": "persegue",
+   "descricao": "Anda ate o alvo; quando a distancia em X e a profundidade ficam dentro do alcance da garra ataca (02). Desvia se o jogador esta na voadora (estados 16, 17, 42, 43 em $79).",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "02"
+   ],
+   "animacoes_vistas": [],
+   "sons": [
+    "B4"
+   ],
+   "velocidades": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x16118",
+   "nome": "garras",
+   "descricao": "Animacao de ataque de 19 quadros; recua 8 pixels no fim.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x163D0",
+   "nome": "derrubado",
+   "descricao": "Queda dos chefes; quica com o som A3. Com vida <= 0 vai para 05 (explosao/fim).",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "04",
+    "05",
+    "01"
+   ],
+   "animacoes_vistas": [],
+   "sons": [
+    "A3"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": -3.0
+    }
+   ]
+  },
+  {
+   "estado": "04",
+   "rom": "0x164CA",
+   "nome": "agarrado pelo jogador",
+   "descricao": "Segue os comandos de $7D do jogador.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x164FC",
+   "nome": "levanta ou morre",
+   "descricao": "Vivo: espera e volta a 01. Morto: pisca, soma pontos e, se e o ultimo chefe, encerra a fase ($FA71).",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x1659A",
+   "nome": "levado no suplex",
+   "descricao": "Segue os quadros do suplex e tira 4 de vida no impacto.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "05"
+   ],
+   "animacoes_vistas": [],
+   "sons": [
+    "A3"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": -5.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -8.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -2.0
+    }
+   ]
+  },
+  {
+   "estado": "07",
+   "rom": "0x16702",
+   "nome": "arremessado para tras",
+   "descricao": "Segue o arremesso do jogador e tira 5 de vida.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "05"
+   ],
+   "animacoes_vistas": [],
+   "sons": [
+    "A3"
+   ],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": -3.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -3.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": -6.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -6.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": -1.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -2.0
+    }
+   ]
+  },
+  {
+   "estado": "08",
+   "rom": "0x168CC",
+   "nome": "arremessado (variante)",
+   "descricao": "Arremesso alto; tira 4 de vida no impacto.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "05"
+   ],
+   "animacoes_vistas": [],
+   "sons": [
+    "A3"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": -2.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -6.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -4.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -8.0
+    }
+   ]
+  },
+  {
+   "estado": "09",
+   "rom": "0x16B88",
+   "nome": "atordoado pelo pimenteiro",
+   "descricao": "30 quadros alternando dois quadros de animacao.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x16A60",
+   "nome": "atingido pelo ataque especial",
+   "descricao": "Espera o especial (300 ou 390 quadros), perde 10 de vida e cai.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "03"
+   ],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": -4.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -5.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": -3.0
+    }
+   ]
+  }
+ ]
+}

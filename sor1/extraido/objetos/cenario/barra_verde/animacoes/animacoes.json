@@ -1,0 +1,41 @@
+{
+ "nome": "Barra verde presa ao cenario",
+ "mapping_rom": "0x26f7a",
+ "nota": "IDs de objeto 54; visto em ['fase 1']; tile word 6578",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x0",
+   "codigo_duracao": 1,
+   "banco_tiles": "0x6578",
+   "quadros": [
+    {
+     "quadro": "26f80",
+     "espelhado": false,
+     "duracao": 1,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": 0,
+       "y": 0,
+       "larg": 4,
+       "alt": 2,
+       "tile": "0x0"
+      },
+      {
+       "x": 32,
+       "y": 0,
+       "larg": 4,
+       "alt": 2,
+       "tile": "0x800"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x26f8f"
+}

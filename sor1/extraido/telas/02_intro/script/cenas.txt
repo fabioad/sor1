@@ -1,0 +1,27 @@
+INTRODUCAO E TITULO (modos 4 e 6; ao acabar, $FF00 = 14h -> demonstracao)
+Tabela em 0x3F690, 22 entradas de 8 bytes: [slot, objeto, espera, parametro]. Interpretador: 0xB6DE (script_cena_interpreta).
+A espera e contada em quadros (60 por segundo) antes da proxima entrada; o parametro vai para $66 do objeto (normalmente a duracao).
+
+  n  quadro  tempo   objeto  espera  param  acao
+  0       0    0.0s     60       0   2990  rolagem da cidade (plano B)
+  1       0    0.0s     63       0   2880  janelas dos predios piscando (cores em 0x3F53E)
+  2       0    0.0s     61       0    130  fade de entrada
+  3       0    0.0s     64       0   2760  escreve as 28 linhas da historia
+  4       0    0.0s     65    2940   2940  rolagem vertical do texto da historia
+  5    2940   49.1s     62      60     50  fade de saida e limpeza da VRAM
+  6    3000   50.1s     69     940    860  sequencia das fichas dos personagens (cria 66/67/68 e 6A)
+  7    3940   65.8s     6B      45     50  retratos saem da tela (som B5)
+  8    3985   66.5s     6C       2    100  monta a cena do titulo
+  9    3987   66.5s     6D     100    340  rolagem da cidade no titulo
+ 10    4087   68.2s     70     120    180  dissolve de paleta
+ 11    4207   70.2s     6E       0    100  entrada das figuras (sprites Adam e Blaze)
+ 12    4207   70.2s     6F      60    100  entrada das figuras (segunda parte)
+ 13    4267   71.2s     71       0    150  clarao 1
+ 14    4267   71.2s     72       0    150  clarao 2
+ 15    4267   71.2s     73     200    150  clarao 3
+ 16    4467   74.5s     74       0     50  desliza o cenario
+ 17    4467   74.5s     7E     140    100  escolhe o logotipo pela regiao: 77 ocidental ou 81 japones (bit 7 de $A10001)
+ 18    4607   76.9s     7B       0    100  credito (c) 1991 SEGA
+ 19    4607   76.9s     7C      10    100  credito MUSIC (c) 1991
+ 20    4617   77.1s     7A     100    100  credito YUZO KOSHIRO
+ 21    4717   78.7s     78     600    100  PRESS START BUTTON piscando (20 quadros aceso, 20 apagado)

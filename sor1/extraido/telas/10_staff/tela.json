@@ -1,0 +1,292 @@
+{
+ "cenas": [
+  {
+   "cena": "cena01",
+   "quadros": [
+    120,
+    120
+   ],
+   "quadro_exportado": 120,
+   "modo": "0x26",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xb800"
+   },
+   "tamanho": "64x64",
+   "tiles_usados": 4
+  },
+  {
+   "cena": "cena02",
+   "quadros": [
+    180,
+    180
+   ],
+   "quadro_exportado": 180,
+   "modo": "0x26",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xb800"
+   },
+   "tamanho": "64x64",
+   "tiles_usados": 4
+  },
+  {
+   "cena": "cena03",
+   "quadros": [
+    240,
+    240
+   ],
+   "quadro_exportado": 240,
+   "modo": "0x26",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xb800"
+   },
+   "tamanho": "64x64",
+   "tiles_usados": 4
+  },
+  {
+   "cena": "cena04",
+   "quadros": [
+    300,
+    480
+   ],
+   "quadro_exportado": 300,
+   "modo": "0x26",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xb800"
+   },
+   "tamanho": "64x64",
+   "tiles_usados": 4
+  },
+  {
+   "cena": "cena05",
+   "quadros": [
+    540,
+    540
+   ],
+   "quadro_exportado": 540,
+   "modo": "0x26",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xb800"
+   },
+   "tamanho": "64x64",
+   "tiles_usados": 4
+  },
+  {
+   "cena": "cena06",
+   "quadros": [
+    600,
+    600
+   ],
+   "quadro_exportado": 600,
+   "modo": "0x26",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xb800"
+   },
+   "tamanho": "64x64",
+   "tiles_usados": 4
+  },
+  {
+   "cena": "cena07",
+   "quadros": [
+    660,
+    660
+   ],
+   "quadro_exportado": 660,
+   "modo": "0x26",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xb800"
+   },
+   "tamanho": "64x64",
+   "tiles_usados": 4
+  },
+  {
+   "cena": "cena08",
+   "quadros": [
+    720,
+    720
+   ],
+   "quadro_exportado": 720,
+   "modo": "0x26",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xb800"
+   },
+   "tamanho": "64x64",
+   "tiles_usados": 4
+  },
+  {
+   "cena": "cena09",
+   "quadros": [
+    780,
+    1860
+   ],
+   "quadro_exportado": 840,
+   "modo": "0x26",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xb800"
+   },
+   "tamanho": "64x64",
+   "tiles_usados": 197
+  },
+  {
+   "cena": "cena10",
+   "quadros": [
+    1920,
+    3120
+   ],
+   "quadro_exportado": 1980,
+   "modo": "0x26",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xb800"
+   },
+   "tamanho": "64x64",
+   "tiles_usados": 150
+  },
+  {
+   "cena": "cena11",
+   "quadros": [
+    3180,
+    4320
+   ],
+   "quadro_exportado": 3240,
+   "modo": "0x26",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xb800"
+   },
+   "tamanho": "64x64",
+   "tiles_usados": 196
+  },
+  {
+   "cena": "cena12",
+   "quadros": [
+    4380,
+    6000
+   ],
+   "quadro_exportado": 4980,
+   "modo": "0x26",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xb800"
+   },
+   "tamanho": "64x64",
+   "tiles_usados": 169
+  }
+ ],
+ "blocos_rom": [
+  {
+   "rom": "389A0",
+   "fim": "38BA2",
+   "compressao": "Kosinski",
+   "bytes": 1568,
+   "chamado_por": [
+    "ART 1A",
+    "ART 2A",
+    "KOS tabela B768 [0]"
+   ],
+   "tile_vram": [
+    "0x0",
+    "0x7c0"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "3BA78",
+   "fim": "3BD57",
+   "compressao": "Nemesis",
+   "bytes": 1472,
+   "chamado_por": [
+    "ART 2B"
+   ],
+   "tile_vram": [
+    "0x100"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "3BD58",
+   "fim": "3C743",
+   "compressao": "Nemesis",
+   "bytes": 4576,
+   "chamado_por": [
+    "ART 2C"
+   ],
+   "tile_vram": [
+    "0x12e"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "3C744",
+   "fim": "3C8BB",
+   "compressao": "Nemesis",
+   "bytes": 704,
+   "chamado_por": [
+    "ART 2D"
+   ],
+   "tile_vram": [
+    "0x1bd"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "3C8BC",
+   "fim": "3D68D",
+   "compressao": "Nemesis",
+   "bytes": 6336,
+   "chamado_por": [
+    "ART 2E"
+   ],
+   "tile_vram": [
+    "0x1d3"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "3D68E",
+   "fim": "3E3D1",
+   "compressao": "Nemesis",
+   "bytes": 6304,
+   "chamado_por": [
+    "ART 2F"
+   ],
+   "tile_vram": [
+    "0x299"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "3E3D2",
+   "fim": "3ED65",
+   "compressao": "Nemesis",
+   "bytes": 4832,
+   "chamado_por": [
+    "ART 30"
+   ],
+   "tile_vram": [
+    "0x35e"
+   ],
+   "desenhado_na_captura": true
+  }
+ ]
+}

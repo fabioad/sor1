@@ -1,0 +1,93 @@
+{
+ "id": "B9",
+ "rom": "742CA",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "742D0",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "742D7",
+   "DT_MUL_30": [
+    97,
+    20,
+    60,
+    49
+   ],
+   "TL_40": [
+    33,
+    49,
+    71,
+    0
+   ],
+   "RS_AR_50": [
+    156,
+    156,
+    219,
+    218
+   ],
+   "AM_DR_60": [
+    132,
+    132,
+    137,
+    131
+   ],
+   "SR_70": [
+    3,
+    3,
+    1,
+    0
+   ],
+   "SL_RR_80": [
+    23,
+    6,
+    2,
+    165
+   ],
+   "FB_ALG_B0": 58
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "742D0",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "742D2",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "742D4",
+   "bytes": "03 6a",
+   "cmd": "nota",
+   "quadros": 3,
+   "nota": "LA#",
+   "oitava": 6,
+   "texto": "nota LA# oitava 6 por 3 quadros"
+  },
+  {
+   "rom": "742D6",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "0153E",
+  "01592",
+  "019B4",
+  "052CC",
+  "12146"
+ ],
+ "medido": {
+  "ms": 153,
+  "pico": 4210,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "cursor muda de opcao"
+}

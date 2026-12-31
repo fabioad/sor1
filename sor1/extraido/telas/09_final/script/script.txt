@@ -1,0 +1,34 @@
+FINAL RUIM (modos $1C e $1E) - passos em $F910, tabela 0x88A0
+0x87C6 final_monta: musica 8F, imagem do trono (0x389A0 e arte 26h/27h), paleta do personagem que venceu (0x8884), objeto 04 = jogador no trono.
+
+Textos:
+  0x898E  "YOU BECAME THE BOSS!"
+  0x89A8  "YOU ARE GREAT."
+  0x8DE6  "BAD END"
+
+Passos (sons e sub-rotinas):
+ 00   0x088D2  fade_para_alvo
+ 02   0x088DE  sub_088F6
+ 04   0x088E8  sub_08946
+ 06   0x088F2  
+ 08   0x08942  
+ 0A   0x089BC  
+ 0C   0x089C8  
+ 0E   0x089D4  
+ 10   0x089DE  sub_088DE
+ 12   0x089F2  
+ 14   0x089F8  sub_088F2
+ 16   0x08A0C  
+ 18   0x08A4C  paleta_carrega
+ 1A   0x08A62  
+ 1C   0x08D6A  
+ 1E   0x08D74  
+ 20   0x089BC  
+ 22   0x089C8  
+ 24   0x08D76  
+ 26   0x08D82  paleta_carrega, paleta_carrega
+ 28   0x08DD4  sub_088F6
+ 2A   0x08DDC  sub_08946
+ 2C   0x08DF2  som E0, som_toca
+ 2E   0x08DF6  som E0, som_toca
+ 30   0x08E1E  fade_para_preto, MODO <- #$0

@@ -1,0 +1,140 @@
+{
+ "id": "CB",
+ "rom": "74708",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "7470E",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "7473E",
+   "DT_MUL_30": [
+    96,
+    96,
+    102,
+    97
+   ],
+   "TL_40": [
+    48,
+    48,
+    10,
+    4
+   ],
+   "RS_AR_50": [
+    31,
+    31,
+    159,
+    31
+   ],
+   "AM_DR_60": [
+    146,
+    133,
+    146,
+    141
+   ],
+   "SR_70": [
+    4,
+    6,
+    7,
+    7
+   ],
+   "SL_RR_80": [
+    40,
+    23,
+    71,
+    87
+   ],
+   "FB_ALG_B0": 34
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "7470E",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "74710",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "74712",
+   "bytes": "f7 64 fa 64 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [100, 250, 100, 0]"
+  },
+  {
+   "rom": "74717",
+   "bytes": "f4 00 01 01 d8 ff fa",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-40 profundidade=250"
+  },
+  {
+   "rom": "7471E",
+   "bytes": "f5 06 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 8x"
+  },
+  {
+   "rom": "74721",
+   "bytes": "06 19",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "LA",
+   "oitava": 1,
+   "texto": "nota LA oitava 1 por 6 quadros"
+  },
+  {
+   "rom": "74723",
+   "bytes": "f6 08 08 05 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 74721"
+  },
+  {
+   "rom": "74728",
+   "bytes": "f5 08 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 7x"
+  },
+  {
+   "rom": "7472B",
+   "bytes": "06 19",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "LA",
+   "oitava": 1,
+   "texto": "nota LA oitava 1 por 6 quadros"
+  },
+  {
+   "rom": "7472D",
+   "bytes": "fb fe",
+   "cmd": "FB",
+   "texto": "volume -2"
+  },
+  {
+   "rom": "7472F",
+   "bytes": "f6 07 07 07 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 7472B"
+  },
+  {
+   "rom": "74734",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "07586"
+ ],
+ "medido": {
+  "ms": 1579,
+  "pico": 5052,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "mesa lancada contra os jogadores (fase 8)"
+}

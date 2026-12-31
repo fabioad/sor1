@@ -1,0 +1,130 @@
+Haku-Oh (objeto $25) - maquina de estados
+Rotina do objeto: 0x0E8F0   Tabela de estados: 0x0E8F8
+O byte $30 do objeto e o estado; $31 guarda as marcas do estado (bit 0 = ja inicializado).
+"Quadros vistos" e "vai para" foram medidos no emulador; "codigo" sao as trocas escritas na rotina.
+
+00  INICIO (25)  (0x0E920)
+    Inicio comum; o comportamento 3 ja nasce ativo.
+    quadros vistos: 4250; animacoes: 00
+    vai para: 01 (18x)
+
+01  ESCOLHE ACAO  (0x0E942)
+    Escolhe o proximo estado por $40 & 15.
+    quadros vistos: 274; animacoes: 00 14 02 08 0A
+    vai para: 11 (122x), 13 (12x), 0E (3x)
+
+02  ATINGIDO  (0x09B36)
+    Levou golpe: toca B2, tira a vida (dano em $34 do atacante) e recua 2 pixels. Fica 24 quadros parado e volta ao estado 01; se a vida acaba ou o golpe derruba, vai para 03. $4A escolhe a variante (soco, golpe que levanta, queda no ar).
+    quadros vistos: 1127; animacoes: 08 0A 02 00 14
+    vai para: 01 (16x), 03 (16x), 05 (2x)
+
+03  DERRUBADO (TIPO 25)  (0x0EA5C)
+    Queda comum; com o bit 4 de $40 e metade das vezes cai de pe no estado 10 (recuperacao com pirueta).
+    quadros vistos: 42; animacoes: 08 0A 12 06 10
+    vai para: 12 (21x)
+    codigo: 12 10
+    sons: B2
+    velocidades: X 7, Z -9, X 10
+
+04  ATORDOADO / CONGELADO  (0x0A43E)
+    160 quadros atordoado pelo pimenteiro (animacao 0C). A mesma rotina segura o inimigo durante o ataque especial do carro ($FA1A) e quando nao ha jogador vivo.
+    codigo: 01
+
+05  NAS MAOS DO JOGADOR  (0x0A04A)
+    Agarrado: posicao e animacao comandadas pelo jogador por $7D (joelhadas, suplex, arremesso, salto por cima). Sai para 03 (derrubado) ou 01 (solto).
+    quadros vistos: 98; animacoes: 0A 12 10 00 02
+    vai para: 03 (4x), 01 (1x)
+
+06  MORTO  (0x09D16)
+    Pisca (bit 0 de $01) por alguns quadros, soma os pontos ao jogador que matou, desconta os contadores da onda e apaga o objeto.
+    quadros vistos: 1332; animacoes: 04 06
+
+07  AFASTA E REPOSICIONA  (0x0DBCC)
+    Recuo: anda para longe do alvo e para cima ou para baixo ate Y 0x18 ou 0x58; depois passeia por tempo e velocidade sorteados (tabelas 0x1033A e 0xDD68) ate ficar longe. Se e chamado varias vezes seguidas ($6E) o passo vertical acelera.
+    quadros vistos: 5610; animacoes: 00 02
+    vai para: 01 (42x), 02 (4x), 05 (2x)
+    codigo: 01 07 06 0C 0D
+    velocidades: Z 16
+
+08  ACOMPANHA O ALVO  (0x0EC88)
+    Segue o alvo e observa: se ele muda de direcao 5 vezes ou o tempo acaba parte para 09; se chega perto salta (0C).
+    quadros vistos: 9662; animacoes: 00 02
+    vai para: 09 (93x), 02 (9x), 0C (1x)
+    codigo: 01 07 06 09 0C
+    velocidades: Z 16
+
+09  ALINHA A PROFUNDIDADE  (0x0ED44)
+    Anda na vertical a 4 px/quadro ate a linha do alvo e sorteia 0F, 0E (perto) ou 0B (longe).
+    quadros vistos: 978; animacoes: 00 02
+    vai para: 0E (43x), 07 (35x), 0F (9x), 02 (3x), 0B (3x)
+    codigo: 01 07 0E 0B 0F
+
+0A  SOCO ANTES DO SALTO  (0x0EB6E)
+    Animacao 14 e emenda no salto mortal (0C).
+    quadros vistos: 52; animacoes: 16 02
+    vai para: 0C (2x)
+    codigo: 0C
+
+0B  VOADORA  (0x0EDD8)
+    Salto com chute, X 10 e Z -10; volta a tentar se acerta.
+    quadros vistos: 68; animacoes: 18 00
+    vai para: 01 (2x), 03 (1x)
+    codigo: 01 0E 0B 03
+    sons: A0 A1
+    velocidades: Z -10
+
+0C  SALTO MORTAL  (0x0EE8A)
+    Pula por cima do alvo (Z -16 e X 5, ou Z -14 e X -3 para tras).
+    quadros vistos: 1496; animacoes: 1C 1E 14 16 00
+    vai para: 0E (31x)
+    codigo: 0E
+    sons: A0 A1
+    velocidades: Z -16, Z -14
+
+0D  CHUTE VOADOR CURTO  (0x0EBAC)
+    Avanca a 7 px/quadro com salto baixo (sons A0 e A1); depois sorteia 01, 0C ou 0F.
+    quadros vistos: 2137; animacoes: 14 00 16 02
+    vai para: 0C (28x), 0F (24x), 01 (23x), 02 (11x)
+    codigo: 01 0F 0C
+    sons: A0 A1
+    velocidades: X 7, Z -3
+
+0E  CORRE PARA BATER  (0x0EF0A)
+    Ate 128 quadros a 4,5 px/quadro; conforme o alcance soca (0A) ou chuta (0D).
+    quadros vistos: 1084; animacoes: 00 02 1C 1E 14
+    vai para: 0D (86x), 0A (2x), 02 (1x)
+    codigo: 0D 0A 01
+
+0F  AVANCA, PARA E RECUA  (0x0EFB6)
+    Corre a 5 px/quadro ate 0x40 do alvo e volta em diagonal por 12 quadros.
+    quadros vistos: 940; animacoes: 00 14
+    vai para: 01 (30x), 02 (2x), 07 (1x)
+    codigo: 01
+    velocidades: Y -2
+
+10  PIRUETA DE RECUPERACAO  (0x0EA8A)
+    Depois de derrubado gira no ar e cai de pe; segue para o chute ou para a aproximacao.
+    codigo: 0B 0E
+    sons: B2
+    velocidades: X 5, Z -10
+
+11  APROXIMA  (0x0EB2A)
+    Vai ate o alvo a 2 px/quadro.
+    quadros vistos: 5298; animacoes: 00 02 14 08 0A
+    vai para: 08 (103x), 07 (13x), 02 (5x), 05 (1x)
+    codigo: 08 07 01
+
+12  DERRUBADO  (0x0991A)
+    Voa para tras (X 7, Z -9; X 10 quando morre), quica no chao com o som A3, espera um tempo sorteado e levanta. Com a vida negativa toca o grito de morte (D5 mulher; D8 ou D9 homem) e vai para o estado de morte.
+    quadros vistos: 1195; animacoes: 04 06 08 0A 10
+    vai para: 06 (18x), 01 (3x)
+    sons: B2 D9
+    velocidades: X 7, Z -9, X 10
+
+13  ENTRA SALTANDO  (0x0E952)
+    Pula do fundo do cenario ou cai do teto (bit 6 de $40) e pousa com o som A1.
+    quadros vistos: 384; animacoes: 1C 00
+    vai para: 0E (12x)
+    codigo: 0E
+    sons: A1
+    velocidades: Z -19, Z 0

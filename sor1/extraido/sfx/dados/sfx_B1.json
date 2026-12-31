@@ -1,0 +1,134 @@
+{
+ "id": "B1",
+ "rom": "740E2",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "740E8",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "74113",
+   "DT_MUL_30": [
+    56,
+    64,
+    74,
+    49
+   ],
+   "TL_40": [
+    32,
+    13,
+    65,
+    0
+   ],
+   "RS_AR_50": [
+    31,
+    31,
+    223,
+    159
+   ],
+   "AM_DR_60": [
+    140,
+    140,
+    138,
+    143
+   ],
+   "SR_70": [
+    4,
+    4,
+    4,
+    10
+   ],
+   "SL_RR_80": [
+    26,
+    6,
+    246,
+    55
+   ],
+   "FB_ALG_B0": 58
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "740E8",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "740EA",
+   "bytes": "fa 6e 07",
+   "cmd": "FA",
+   "texto": "YM2612 reg $6E = $07"
+  },
+  {
+   "rom": "740ED",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "740EF",
+   "bytes": "f7 96 fa 64 c8",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [150, 250, 100, 200]"
+  },
+  {
+   "rom": "740F4",
+   "bytes": "f4 00 01 01 b0 ff fa",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-80 profundidade=250"
+  },
+  {
+   "rom": "740FB",
+   "bytes": "06 1a",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "LA#",
+   "oitava": 1,
+   "texto": "nota LA# oitava 1 por 6 quadros"
+  },
+  {
+   "rom": "740FD",
+   "bytes": "f5 08 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 3x"
+  },
+  {
+   "rom": "74100",
+   "bytes": "0c 27",
+   "cmd": "nota",
+   "quadros": 12,
+   "nota": "SOL",
+   "oitava": 2,
+   "texto": "nota SOL oitava 2 por 12 quadros"
+  },
+  {
+   "rom": "74102",
+   "bytes": "fb fc",
+   "cmd": "FB",
+   "texto": "volume -4"
+  },
+  {
+   "rom": "74104",
+   "bytes": "f6 03 03 07 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 74100"
+  },
+  {
+   "rom": "74109",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "03608"
+ ],
+ "medido": {
+  "ms": 788,
+  "pico": 5055,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "passo da Blaze"
+}

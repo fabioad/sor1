@@ -1,0 +1,51 @@
+{
+ "nome": "Lata no chao (fase 3)",
+ "mapping_rom": "0x6d5d2",
+ "nota": "IDs de objeto 16; visto em ['fase 3']; tile word 0000",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x0",
+   "codigo_duracao": 2,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6d5da",
+     "espelhado": false,
+     "duracao": 2,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -8,
+       "y": -8,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0x109"
+      }
+     ]
+    },
+    {
+     "quadro": "6d5e4",
+     "espelhado": false,
+     "duracao": 2,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -8,
+       "y": -8,
+       "larg": 2,
+       "alt": 1,
+       "tile": "0x10b"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x6d5ee"
+}

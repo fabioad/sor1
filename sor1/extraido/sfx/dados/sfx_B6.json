@@ -1,0 +1,191 @@
+{
+ "id": "B6",
+ "rom": "74208",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "7420E",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "741BD",
+   "DT_MUL_30": [
+    98,
+    96,
+    100,
+    97
+   ],
+   "TL_40": [
+    17,
+    7,
+    27,
+    0
+   ],
+   "RS_AR_50": [
+    223,
+    31,
+    31,
+    223
+   ],
+   "AM_DR_60": [
+    128,
+    132,
+    133,
+    129
+   ],
+   "SR_70": [
+    0,
+    4,
+    4,
+    2
+   ],
+   "SL_RR_80": [
+    7,
+    23,
+    7,
+    172
+   ],
+   "FB_ALG_B0": 34
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "7420E",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "74210",
+   "bytes": "f1 0b",
+   "cmd": "F1",
+   "texto": "volume 11"
+  },
+  {
+   "rom": "74212",
+   "bytes": "f7 96 c8 5a 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [150, 200, 90, 0]"
+  },
+  {
+   "rom": "74217",
+   "bytes": "f3 00",
+   "cmd": "F3",
+   "texto": "corta nota faltando 0 quadros"
+  },
+  {
+   "rom": "74219",
+   "bytes": "fa 66 00",
+   "cmd": "FA",
+   "texto": "YM2612 reg $66 = $00"
+  },
+  {
+   "rom": "7421C",
+   "bytes": "f4 00 96 01 fc ff fa",
+   "cmd": "F4",
+   "texto": "vibrato espera=150 periodo=1 passo=-4 profundidade=250"
+  },
+  {
+   "rom": "74223",
+   "bytes": "f2 ca fe 00",
+   "cmd": "F2",
+   "texto": "desafinacao -310"
+  },
+  {
+   "rom": "74227",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 8x"
+  },
+  {
+   "rom": "7422A",
+   "bytes": "06 01",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "DO#",
+   "oitava": 0,
+   "texto": "nota DO# oitava 0 por 6 quadros"
+  },
+  {
+   "rom": "7422C",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "7422D",
+   "bytes": "fb 01",
+   "cmd": "FB",
+   "texto": "volume +1"
+  },
+  {
+   "rom": "7422F",
+   "bytes": "f6 08 08 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 7422A"
+  },
+  {
+   "rom": "74234",
+   "bytes": "60 01",
+   "cmd": "nota",
+   "quadros": 96,
+   "nota": "DO#",
+   "oitava": 0,
+   "texto": "nota DO# oitava 0 por 96 quadros"
+  },
+  {
+   "rom": "74236",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74237",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 14x"
+  },
+  {
+   "rom": "7423A",
+   "bytes": "06 01",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "DO#",
+   "oitava": 0,
+   "texto": "nota DO# oitava 0 por 6 quadros"
+  },
+  {
+   "rom": "7423C",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "7423D",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "7423F",
+   "bytes": "f6 0e 0e 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 7423A"
+  },
+  {
+   "rom": "74244",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "176F2"
+ ],
+ "medido": {
+  "ms": 3886,
+  "pico": 5874,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "fogo do Bongo"
+}

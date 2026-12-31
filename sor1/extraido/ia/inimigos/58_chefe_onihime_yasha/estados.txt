@@ -1,0 +1,57 @@
+Onihime e Yasha (objeto $58) - maquina de estados
+Rotina do objeto: 0x0B3B4   Tabela de estados: 0x158D8
+O byte $30 do objeto e o estado; $31 guarda as marcas do estado (bit 0 = ja inicializado).
+"Quadros vistos" e "vai para" foram medidos no emulador; "codigo" sao as trocas escritas na rotina.
+
+00  INICIO (ONIHIME / YASHA)  (0x158EE)
+    A segunda espera $FA5A da primeira; as duas dividem o encontro.
+
+01  RONDA E SALTA  (0x159C2)
+    Anda, salta para perto (sons A0/A1) ou agarra; com o bit 1 de $7B tenta agarrar por tras ou pela frente.
+
+02  ARREMESSO OU VOADORA  (0x15D0C)
+    Agarrado: sequencia de arremesso com o grito D3. Solto: voadora a 2,67 px/quadro com Z -10.
+    codigo: 01
+    sons: D3 A1 A0
+    velocidades: Z -10, X 2.667
+
+03  DERRUBADO  (0x163D0)
+    Queda dos chefes; quica com o som A3. Com vida <= 0 vai para 05 (explosao/fim).
+    codigo: 04 05 01
+    sons: A3
+    velocidades: Z -3
+
+04  AGARRADO PELO JOGADOR  (0x164CA)
+    Segue os comandos de $7D do jogador.
+    codigo: 01
+
+05  LEVANTA OU MORRE  (0x164FC)
+    Vivo: espera e volta a 01. Morto: pisca, soma pontos e, se e o ultimo chefe, encerra a fase ($FA71).
+    codigo: 01
+
+06  LEVADO NO SUPLEX  (0x1659A)
+    Segue os quadros do suplex e tira 4 de vida no impacto.
+    codigo: 05
+    sons: A3
+    velocidades: Z -5, Z -8, Z -2
+
+07  ARREMESSADO PARA TRAS  (0x16702)
+    Segue o arremesso do jogador e tira 5 de vida.
+    codigo: 05
+    sons: A3
+    velocidades: X -3, Z -3, X -6, Z -6, X -1, Z -2
+
+08  ARREMESSADO (VARIANTE)  (0x168CC)
+    Arremesso alto; tira 4 de vida no impacto.
+    codigo: 05
+    sons: A3
+    velocidades: Z -2, Z -6, Z -4, Z -8
+
+09  ATORDOADO PELO PIMENTEIRO  (0x16B88)
+    30 quadros alternando dois quadros de animacao.
+    codigo: 01
+
+0A  ATINGIDO PELO ATAQUE ESPECIAL  (0x16A60)
+    Espera o especial (300 ou 390 quadros), perde 10 de vida e cai.
+    codigo: 03
+    velocidades: X -4, Z -5, X -3

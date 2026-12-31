@@ -1,0 +1,350 @@
+{
+ "id": "24",
+ "nome": "Signal",
+ "rotina": "0x0E4D2",
+ "tabela": "0x0E4DA",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x0937A",
+   "nome": "inicio",
+   "descricao": "Espera aparecer na tela (0xA59C). Le vida, dano e pontos nas tabelas pela cor ($49), ajusta pela dificuldade, define o mapping e escolhe o primeiro estado.",
+   "quadros_vistos": 67919,
+   "transicoes_vistas": {
+    "01": 33
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "01",
+   "rom": "0x0E4F6",
+   "nome": "aproxima",
+   "descricao": "Vai ate o alvo a 2 px/quadro por ate 96 quadros; em contato tenta agarrar (0C).",
+   "quadros_vistos": 7286,
+   "transicoes_vistas": {
+    "0A": 120,
+    "0D": 24,
+    "07": 8,
+    "08": 5,
+    "05": 5,
+    "02": 4,
+    "0C": 3,
+    "03": 1,
+    "06": 1
+   },
+   "transicoes_no_codigo": [
+    "0A",
+    "07",
+    "01",
+    "0C",
+    "0D",
+    "08"
+   ],
+   "animacoes_vistas": [
+    "00",
+    "02",
+    "14",
+    "16",
+    "08",
+    "0A",
+    "06",
+    "18"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x09B36",
+   "nome": "atingido",
+   "descricao": "Levou golpe: toca B2, tira a vida (dano em $34 do atacante) e recua 2 pixels. Fica 24 quadros parado e volta ao estado 01; se a vida acaba ou o golpe derruba, vai para 03. $4A escolhe a variante (soco, golpe que levanta, queda no ar).",
+   "quadros_vistos": 1362,
+   "transicoes_vistas": {
+    "03": 23,
+    "01": 10,
+    "05": 6
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "0A",
+    "08",
+    "02",
+    "06",
+    "04",
+    "00",
+    "10"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x0991A",
+   "nome": "derrubado",
+   "descricao": "Voa para tras (X 7, Z -9; X 10 quando morre), quica no chao com o som A3, espera um tempo sorteado e levanta. Com a vida negativa toca o grito de morte (D5 mulher; D8 ou D9 homem) e vai para o estado de morte.",
+   "quadros_vistos": 1894,
+   "transicoes_vistas": {
+    "06": 31,
+    "01": 5
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "06",
+    "04",
+    "12",
+    "0A",
+    "10",
+    "08",
+    "02",
+    "00"
+   ],
+   "sons": [
+    "B2",
+    "D9"
+   ],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 7.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -9.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 10.0
+    }
+   ]
+  },
+  {
+   "estado": "04",
+   "rom": "0x0A43E",
+   "nome": "atordoado / congelado",
+   "descricao": "160 quadros atordoado pelo pimenteiro (animacao 0C). A mesma rotina segura o inimigo durante o ataque especial do carro ($FA1A) e quando nao ha jogador vivo.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x0A04A",
+   "nome": "nas maos do jogador",
+   "descricao": "Agarrado: posicao e animacao comandadas pelo jogador por $7D (joelhadas, suplex, arremesso, salto por cima). Sai para 03 (derrubado) ou 01 (solto).",
+   "quadros_vistos": 328,
+   "transicoes_vistas": {
+    "03": 10,
+    "01": 7
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "12",
+    "06",
+    "10",
+    "08",
+    "02",
+    "0A",
+    "00"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x09D16",
+   "nome": "morto",
+   "descricao": "Pisca (bit 0 de $01) por alguns quadros, soma os pontos ao jogador que matou, desconta os contadores da onda e apaga o objeto.",
+   "quadros_vistos": 2368,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "06",
+    "04",
+    "02"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "07",
+   "rom": "0x0DBCC",
+   "nome": "afasta e reposiciona",
+   "descricao": "Recuo: anda para longe do alvo e para cima ou para baixo ate Y 0x18 ou 0x58; depois passeia por tempo e velocidade sorteados (tabelas 0x1033A e 0xDD68) ate ficar longe. Se e chamado varias vezes seguidas ($6E) o passo vertical acelera.",
+   "quadros_vistos": 3913,
+   "transicoes_vistas": {
+    "01": 22,
+    "02": 10,
+    "0C": 9,
+    "0D": 5,
+    "05": 2
+   },
+   "transicoes_no_codigo": [
+    "01",
+    "07",
+    "06",
+    "0C",
+    "0D"
+   ],
+   "animacoes_vistas": [
+    "00",
+    "02"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": 16.0
+    }
+   ]
+  },
+  {
+   "estado": "08",
+   "rom": "0x0E5EC",
+   "nome": "mede e decide",
+   "descricao": "Para 24 quadros; perto avanca (09) ou da carrinho (0B se $40 <> 0 e alinhado); longe volta a 01.",
+   "quadros_vistos": 4723,
+   "transicoes_vistas": {
+    "09": 54,
+    "01": 34,
+    "07": 27,
+    "02": 5,
+    "0D": 2,
+    "0B": 1,
+    "03": 1
+   },
+   "transicoes_no_codigo": [
+    "0B",
+    "09",
+    "01",
+    "07",
+    "0C",
+    "0D"
+   ],
+   "animacoes_vistas": [
+    "00",
+    "02"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "09",
+   "rom": "0x0E684",
+   "nome": "avanca para agarrar",
+   "descricao": "Ate 48 quadros a 3,5 px/quadro; desiste se o alvo ataca (estados 4A, 5C, 78, 82 do jogador).",
+   "quadros_vistos": 1761,
+   "transicoes_vistas": {
+    "02": 20,
+    "07": 13,
+    "0C": 9,
+    "01": 7,
+    "05": 4,
+    "03": 1
+   },
+   "transicoes_no_codigo": [
+    "01",
+    "0C",
+    "0D"
+   ],
+   "animacoes_vistas": [
+    "00",
+    "02"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x0E54E",
+   "nome": "contorna",
+   "descricao": "Anda com velocidade fixa (2,5 e 2) ate passar do ponto marcado.",
+   "quadros_vistos": 390,
+   "transicoes_vistas": {
+    "08": 120
+   },
+   "transicoes_no_codigo": [
+    "08",
+    "0C",
+    "0D"
+   ],
+   "animacoes_vistas": [
+    "00",
+    "02"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x0E80A",
+   "nome": "carrinho",
+   "descricao": "Desliza a 7 px/quadro com atrito, som B3.",
+   "quadros_vistos": 82,
+   "transicoes_vistas": {
+    "01": 1
+   },
+   "transicoes_no_codigo": [
+    "01",
+    "07"
+   ],
+   "animacoes_vistas": [
+    "18",
+    "00"
+   ],
+   "sons": [
+    "B3"
+   ],
+   "velocidades": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x0E6F2",
+   "nome": "arremesso",
+   "descricao": "Agarra e joga o jogador para o lado do centro da tela (alvo $7D=2 e depois 6).",
+   "quadros_vistos": 912,
+   "transicoes_vistas": {
+    "01": 21
+   },
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "animacoes_vistas": [
+    "14",
+    "16",
+    "00",
+    "02"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0D",
+   "rom": "0x0E8B8",
+   "nome": "espera o alvo levantar",
+   "descricao": "Parado enquanto o jogador esta no estado 5C (derrubado).",
+   "quadros_vistos": 772,
+   "transicoes_vistas": {
+    "01": 31
+   },
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "animacoes_vistas": [
+    "00",
+    "02"
+   ],
+   "sons": [],
+   "velocidades": []
+  }
+ ]
+}

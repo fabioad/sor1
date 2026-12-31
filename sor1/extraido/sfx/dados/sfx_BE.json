@@ -1,0 +1,123 @@
+{
+ "id": "BE",
+ "rom": "743BE",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "743C4",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "743E0",
+   "DT_MUL_30": [
+    4,
+    4,
+    2,
+    2
+   ],
+   "TL_40": [
+    24,
+    40,
+    50,
+    0
+   ],
+   "RS_AR_50": [
+    31,
+    31,
+    31,
+    31
+   ],
+   "AM_DR_60": [
+    128,
+    128,
+    128,
+    128
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "SL_RR_80": [
+    15,
+    15,
+    15,
+    15
+   ],
+   "FB_ALG_B0": 57
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "743C4",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "743C6",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "743C8",
+   "bytes": "f4 00 01 01 b4 00 c8",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=180 profundidade=200"
+  },
+  {
+   "rom": "743CF",
+   "bytes": "f5 0a 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 5x"
+  },
+  {
+   "rom": "743D2",
+   "bytes": "06 53",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "RE#",
+   "oitava": 5,
+   "texto": "nota RE# oitava 5 por 6 quadros"
+  },
+  {
+   "rom": "743D4",
+   "bytes": "06 38",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "SOL#",
+   "oitava": 3,
+   "texto": "nota SOL# oitava 3 por 6 quadros"
+  },
+  {
+   "rom": "743D6",
+   "bytes": "fb fd",
+   "cmd": "FB",
+   "texto": "volume -3"
+  },
+  {
+   "rom": "743D8",
+   "bytes": "f6 05 05 09 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 743D2"
+  },
+  {
+   "rom": "743DD",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "04D9A",
+  "06A16"
+ ],
+ "medido": {
+  "ms": 1082,
+  "pico": 4913,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "vida extra ou especial extra"
+}

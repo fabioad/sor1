@@ -1,0 +1,18 @@
+SFX B5  ROM 741D6  canal FM3  instrumentos em 741BD
+  741DC  f0 00                    instrumento 0
+  741DE  f1 12                    volume 18
+  741E0  f7 96 c8 5a 00           FM3 modo especial, desafinacao por operador [150, 200, 90, 0]
+  741E5  f3 00                    corta nota faltando 0 quadros
+  741E7  fa 5e 11                 YM2612 reg $5E = $11
+  741EA  fa 66 00                 YM2612 reg $66 = $00
+  741ED  04 45                    nota FA oitava 4 por 4 quadros
+  741EF  82                       pausa por 2 quadros
+  741F0  03 45                    nota FA oitava 4 por 3 quadros
+  741F2  82                       pausa por 2 quadros
+  741F3  f5 0d 00                 inicio de repeticao, 12x
+  741F6  02 45                    nota FA oitava 4 por 2 quadros
+  741F8  82                       pausa por 2 quadros
+  741F9  fb ff                    volume -1
+  741FB  f2 64 00 2b              desafinacao 100 (soma)
+  741FF  f6 0c 0c 0c 00           repete a partir de 741F6
+  74204  00                       fim do som

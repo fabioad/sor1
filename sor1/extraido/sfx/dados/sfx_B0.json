@@ -1,0 +1,230 @@
+{
+ "id": "B0",
+ "rom": "740A4",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "740AA",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "73D34",
+   "DT_MUL_30": [
+    106,
+    96,
+    105,
+    97
+   ],
+   "TL_40": [
+    33,
+    7,
+    34,
+    0
+   ],
+   "RS_AR_50": [
+    223,
+    31,
+    31,
+    223
+   ],
+   "AM_DR_60": [
+    128,
+    132,
+    133,
+    129
+   ],
+   "SR_70": [
+    0,
+    4,
+    4,
+    2
+   ],
+   "SL_RR_80": [
+    7,
+    23,
+    7,
+    172
+   ],
+   "FB_ALG_B0": 59
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "740AA",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "740AC",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "740AE",
+   "bytes": "f7 b4 f6 00 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [180, 246, 0, 0]"
+  },
+  {
+   "rom": "740B3",
+   "bytes": "f4 00 01 01 f6 ff 8c",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-10 profundidade=140"
+  },
+  {
+   "rom": "740BA",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "740BC",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "740BE",
+   "bytes": "01 24",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "MI",
+   "oitava": 2,
+   "texto": "nota MI oitava 2 por 1 quadros"
+  },
+  {
+   "rom": "740C0",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "740C1",
+   "bytes": "01 22",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "RE",
+   "oitava": 2,
+   "texto": "nota RE oitava 2 por 1 quadros"
+  },
+  {
+   "rom": "740C3",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "740C4",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "740C6",
+   "bytes": "f5 16 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 6x"
+  },
+  {
+   "rom": "740C9",
+   "bytes": "01 10",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "DO",
+   "oitava": 1,
+   "texto": "nota DO oitava 1 por 1 quadros"
+  },
+  {
+   "rom": "740CB",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "740CC",
+   "bytes": "01 12",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "RE",
+   "oitava": 1,
+   "texto": "nota RE oitava 1 por 1 quadros"
+  },
+  {
+   "rom": "740CE",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "740CF",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "740D1",
+   "bytes": "01 10",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "DO",
+   "oitava": 1,
+   "texto": "nota DO oitava 1 por 1 quadros"
+  },
+  {
+   "rom": "740D3",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "740D4",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "740D6",
+   "bytes": "01 0b",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "SI",
+   "oitava": 0,
+   "texto": "nota SI oitava 0 por 1 quadros"
+  },
+  {
+   "rom": "740D8",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "740D9",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "740DB",
+   "bytes": "f6 06 06 15 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 740C9"
+  },
+  {
+   "rom": "740E0",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "03608"
+ ],
+ "medido": {
+  "ms": 513,
+  "pico": 5033,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "passo do Adam"
+}

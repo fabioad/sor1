@@ -1,0 +1,98 @@
+Jack (objeto $27) - maquina de estados
+Rotina do objeto: 0x0F27E   Tabela de estados: 0x1037C
+O byte $30 do objeto e o estado; $31 guarda as marcas do estado (bit 0 = ja inicializado).
+"Quadros vistos" e "vai para" foram medidos no emulador; "codigo" sao as trocas escritas na rotina.
+
+00  INICIO  (0x0937A)
+    Espera aparecer na tela (0xA59C). Le vida, dano e pontos nas tabelas pela cor ($49), ajusta pela dificuldade, define o mapping e escolhe o primeiro estado.
+    quadros vistos: 572; animacoes: 00
+    vai para: 01 (2x)
+
+01  ESCOLHE ACAO  (0x0F2CE)
+    Escolhe o alvo e o proximo estado por $40 & 15.
+    quadros vistos: 230; animacoes: 14 16 00 02 0A
+    vai para: 0D (63x), 0C (52x)
+
+02  ATINGIDO  (0x09B36)
+    Levou golpe: toca B2, tira a vida (dano em $34 do atacante) e recua 2 pixels. Fica 24 quadros parado e volta ao estado 01; se a vida acaba ou o golpe derruba, vai para 03. $4A escolhe a variante (soco, golpe que levanta, queda no ar).
+    quadros vistos: 6; animacoes: 0A 02
+    vai para: 05 (1x)
+
+03  DERRUBADO (JACK)  (0x0F2AC)
+    Desliga o malabarismo ($52) e segue pela queda comum.
+    codigo: 11
+
+04  ATORDOADO / CONGELADO  (0x0A43E)
+    160 quadros atordoado pelo pimenteiro (animacao 0C). A mesma rotina segura o inimigo durante o ataque especial do carro ($FA1A) e quando nao ha jogador vivo.
+    codigo: 01
+
+05  NAS MAOS DO JOGADOR  (0x0A04A)
+    Agarrado: posicao e animacao comandadas pelo jogador por $7D (joelhadas, suplex, arremesso, salto por cima). Sai para 03 (derrubado) ou 01 (solto).
+    quadros vistos: 18; animacoes: 0A 12
+    vai para: 01 (1x)
+
+06  MORTO  (0x09D16)
+    Pisca (bit 0 de $01) por alguns quadros, soma os pontos ao jogador que matou, desconta os contadores da onda e apaga o objeto.
+
+07  AFASTA E REPOSICIONA  (0x0F2BC)
+    Rotina comum 0xDBCC; ao ser atingido para o malabarismo.
+    quadros vistos: 674; animacoes: 00 02 0A
+    vai para: 01 (4x), 02 (1x)
+
+08  TROCA DE LINHA  (0x0F5F2)
+    Anda para a faixa oposta de profundidade e cruza para o outro lado.
+    quadros vistos: 2732; animacoes: 00
+    vai para: 09 (50x)
+    codigo: 09 07 01
+
+09  AVALIA A DISTANCIA  (0x0F64A)
+    Longe (> 0x40) vai a 0A; medio volta a 01; perto recua a 3,5 px/quadro.
+    quadros vistos: 122; animacoes: 00
+    vai para: 0A (49x), 01 (1x)
+    codigo: 09 07 01 0A
+
+0A  APROXIMA EM DIAGONAL  (0x0F6BC)
+    2,75 px/quadro em X e 2,1 em Y ate alinhar a profundidade.
+    quadros vistos: 1350; animacoes: 00
+    vai para: 0B (48x)
+    codigo: 0B 07 01
+
+0B  ATACA COM AS ARMAS NA MAO  (0x0F728)
+    Sincroniza com os projeteis 28 presos a ele e estica o malabarismo no alvo 2 vezes.
+    quadros vistos: 8186; animacoes: 14 00
+    vai para: 01 (48x)
+    codigo: 01
+
+0C  POSICIONA AO LADO COM MALABARISMO  (0x0F55E)
+    Cria as armas do malabarismo e para a 0x6C pixels do alvo.
+    quadros vistos: 1464; animacoes: 00 14 0A
+    vai para: 08 (50x), 07 (2x)
+    codigo: 08 07 01
+
+0D  VAI PARA A BORDA DA TELA  (0x0F4A6)
+    Anda a pontos sorteados junto da borda (0xF53C) 8 vezes e depois arremessa (0E).
+    quadros vistos: 8698; animacoes: 02 00 16 14
+    vai para: 0E (59x), 07 (3x)
+    codigo: 0E 07
+
+0E  ARREMESSA MACHADOS OU TOCHAS  (0x0F410)
+    Animacao 14, cria um projetil 28 por ciclo, 4 vezes; se o alvo chega a 0x40 recua (07).
+    quadros vistos: 4369; animacoes: 16 14 02 00
+    vai para: 01 (59x)
+    codigo: 01 07
+
+0F  LEVITA  (0x0F2E6)
+    Animacao 20; flutua ate um ponto sorteado.
+    codigo: 03
+
+10  PARADO, VIRA DE LADO  (0x0F3B6)
+    Espera 10 a 17 quadros, as vezes virando a cada 3.
+    codigo: 0F
+
+11  DERRUBADO  (0x0991A)
+    Voa para tras (X 7, Z -9; X 10 quando morre), quica no chao com o som A3, espera um tempo sorteado e levanta. Com a vida negativa toca o grito de morte (D5 mulher; D8 ou D9 homem) e vai para o estado de morte.
+    sons: B2 D9
+    velocidades: X 7, Z -9, X 10
+
+12  ANDA PARA UM PONTO SORTEADO  (0x0F286)
+    Cria a arma do malabarismo se falta e usa a rotina 0xE20A.

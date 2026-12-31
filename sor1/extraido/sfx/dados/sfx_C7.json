@@ -1,0 +1,113 @@
+{
+ "id": "C7",
+ "rom": "745E0",
+ "canal": "FM4",
+ "transposicao": 10,
+ "trilha": "745E6",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "7458D",
+   "DT_MUL_30": [
+    4,
+    4,
+    2,
+    2
+   ],
+   "TL_40": [
+    24,
+    40,
+    50,
+    0
+   ],
+   "RS_AR_50": [
+    31,
+    31,
+    31,
+    31
+   ],
+   "AM_DR_60": [
+    128,
+    128,
+    128,
+    128
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "SL_RR_80": [
+    15,
+    15,
+    15,
+    15
+   ],
+   "FB_ALG_B0": 57
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "745E6",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "745E8",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "745EA",
+   "bytes": "f4 00 01 01 a0 00 fa",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=160 profundidade=250"
+  },
+  {
+   "rom": "745F1",
+   "bytes": "f5 08 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 8x"
+  },
+  {
+   "rom": "745F4",
+   "bytes": "06 65",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "FA",
+   "oitava": 6,
+   "texto": "nota FA oitava 6 por 6 quadros"
+  },
+  {
+   "rom": "745F6",
+   "bytes": "fb fe",
+   "cmd": "FB",
+   "texto": "volume -2"
+  },
+  {
+   "rom": "745F8",
+   "bytes": "f6 08 08 07 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 745F4"
+  },
+  {
+   "rom": "745FD",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "06A62"
+ ],
+ "medido": {
+  "ms": 885,
+  "pico": 2976,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "pega dinheiro ou item de pontos"
+}

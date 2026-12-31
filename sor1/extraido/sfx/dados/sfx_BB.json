@@ -1,0 +1,108 @@
+{
+ "id": "BB",
+ "rom": "7432C",
+ "canal": "FM3",
+ "transposicao": 15,
+ "trilha": "74332",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "74344",
+   "DT_MUL_30": [
+    52,
+    52,
+    52,
+    52
+   ],
+   "TL_40": [
+    35,
+    10,
+    12,
+    0
+   ],
+   "RS_AR_50": [
+    31,
+    20,
+    20,
+    20
+   ],
+   "AM_DR_60": [
+    138,
+    139,
+    134,
+    139
+   ],
+   "SR_70": [
+    15,
+    0,
+    0,
+    0
+   ],
+   "SL_RR_80": [
+    89,
+    25,
+    249,
+    25
+   ],
+   "FB_ALG_B0": 62
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "74332",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "74334",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "74336",
+   "bytes": "f4 00 01 01 7e ff 10",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-130 profundidade=16"
+  },
+  {
+   "rom": "7433D",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "7433F",
+   "bytes": "12 29",
+   "cmd": "nota",
+   "quadros": 18,
+   "nota": "LA",
+   "oitava": 2,
+   "texto": "nota LA oitava 2 por 18 quadros"
+  },
+  {
+   "rom": "74341",
+   "bytes": "92",
+   "cmd": "pausa",
+   "quadros": 18,
+   "texto": "pausa por 18 quadros"
+  },
+  {
+   "rom": "74342",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "06A10"
+ ],
+ "medido": {
+  "ms": 548,
+  "pico": 5661,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "come carne ou maca"
+}

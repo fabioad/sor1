@@ -1,0 +1,143 @@
+DIALOGO DO MR. X (fase 8) - maquina de passos em $DE04, tabela 0x11B94, executada por 0x11B4C a cada quadro
+Escolha do jogador: 0x120EC (cima = SIM, baixo = NAO, som B9; A/B/C confirma, som BA). SIM avanca 1 passo, NAO avanca 8.
+
+FLUXO
+ 1 jogador
+   T1 -> SIM -> T2 -> alcapao (objeto 1A, $FF34 = 1, $FF36 = 1): volta para a fase 6
+      -> NAO -> T3 -> luta com o Mr. X -> final bom
+   Na segunda visita ($FF36 = 1) nao ha pergunta: vai direto para T3 e a luta.
+ 2 jogadores (cada um responde: passos 1Eh e 1Fh; comparacao em 0x11F74, passo 21h)
+   os dois SIM -> T2 e alcapao;  os dois NAO -> T3 e luta
+   respostas diferentes -> T5, $FA43 = 1: os jogadores lutam entre si
+      vencedor recebe T4 -> SIM -> T2 e alcapao
+                         -> NAO -> T6, $DE10 = 1 -> luta com o Mr. X -> FINAL RUIM (o jogador vira o chefe)
+
+TEXTOS
+
+[T1 proposta]  ingles 0x12390 / japones 0x12286
+WELL,YOU FOUND YOUR WAY
+HERE. WOULD YOU CONSIDER
+BECOMING MY RIGHT-HAND
+MAN ?
+--
+よくぞ、ここまでたどりついた。
+どうだ、オレのかたうでにならないか?
+ 
+
+[T2 aceitou: recompensa]  ingles 0x123E2 / japones 0x122B2
+YOU SHOW A LOT OF
+POTENTIAL.
+HERE'S YOUR REWARD !
+ 
+--
+ほう、なかなかみどころのあるヤツだ。
+ほうびに、これをやろう!!
+
+[T3 recusou]  ingles 0x1241A / japones 0x122D8
+YOU REALLY WANT TO DIE,
+DON'T YOU...
+I'LL BE HAPPY TO
+OBLIGE !
+ 
+--
+そんなに しにたいのか?
+では、のぞみどうり、ころしてやろう。
+ 
+
+[T4 proposta ao vencedor do duelo]  ingles 0x1245E / japones 0x122FE
+YOU'RE NO ORDINARY MAN.
+IT WOULD BE A WASTE TO
+KILL YOU. WHY DON'T YOU
+JOIN MY ORGANIZATION ?
+--
+ふっ、いっぱしにつかうじゃないか。ころすには
+おしいヤツ。オレのてしたになれ!!
+ 
+
+[T5 respostas diferentes: duelo]  ingles 0x124C0 / japones 0x1232C
+AFTER WORKING AS A TEAM
+FOR SO LONG, YOU PART
+COMPANY. NOW, A FIGHT TO
+THE DEATH !
+ 
+--
+ここヘきて、うらぎりものがでたようだな。
+みうちどうしで ころしあうがいい。
+
+[T6 vencedor recusou]  ingles 0x12518 / japones 0x1235C
+YOU'RE AN EVIL MAN.
+I NEVER WOULD HAVE
+EXPECTED THIS FROM YOU.
+DIE, TRAITOR !
+--
+おまえもワルだな。このイスがほしくなったか。
+みのほどしらずめが!  ころしてくれる。
+ 
+
+PASSOS (numero*2, rotina, sons e sub-rotinas)
+ 00   0x11C2E  mapa_enigma_carrega, plc_enfileira
+ 02   0x11C7E  
+ 04   0x11C8A  
+ 06   0x11C18  
+ 08   0x11C22  
+ 0A   0x11CCA  sub_121DA
+ 0C   0x11CFE  
+ 0E   0x11C18  
+ 10   0x11C22  
+ 12   0x11DEC  sub_121B0
+ 14   0x11E1A  
+ 16   0x11E1C  
+ 18   0x11E28  sub_121DA
+ 1A   0x11CFE  
+ 1C   0x11C18  
+ 1E   0x11C22  
+ 20   0x11ED0  
+ 22   0x11E50  sub_07EBE
+ 24   0x11E1C  
+ 26   0x11EA8  sub_121DA
+ 28   0x11CFE  
+ 2A   0x11C18  
+ 2C   0x11C22  
+ 2E   0x11ED0  
+ 30   0x11F10  
+ 32   0x11CFE  
+ 34   0x11C18  
+ 36   0x11C22  
+ 38   0x11F1C  sub_121B0
+ 3A   0x11F4E  sub_121B0
+ 3C   0x11EA6  
+ 3E   0x11EA6  
+ 40   0x11E1C  
+ 42   0x11F74  
+ 44   0x11FA8  musica_fase_toca, sub_121DA
+ 46   0x11CFE  
+ 48   0x11C18  
+ 4A   0x11C22  
+ 4C   0x11FDA  
+ 4E   0x11E1C  
+ 50   0x12010  
+ 52   0x11E72  
+ 54   0x11C42  mapa_enigma_carrega, plc_enfileira
+ 56   0x11C7E  
+ 58   0x11C8A  
+ 5A   0x12028  sub_121DA
+ 5C   0x11CFE  
+ 5E   0x11C18  
+ 60   0x11C22  
+ 62   0x11DEC  sub_121B0
+ 64   0x12050  
+ 66   0x11EA6  
+ 68   0x1206C  
+ 6A   0x11EA6  
+ 6C   0x11EA6  
+ 6E   0x11EA6  
+ 70   0x11EA6  
+ 72   0x11EA6  
+ 74   0x11EA6  
+ 76   0x11E1C  
+ 78   0x12074  sub_121DA
+ 7A   0x11CFE  
+ 7C   0x11C18  
+ 7E   0x11C22  
+ 80   0x120A2  
+ 82   0x11F1A  

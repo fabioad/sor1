@@ -1,0 +1,289 @@
+{
+ "id": "CA",
+ "rom": "74698",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "7469E",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "746EF",
+   "DT_MUL_30": [
+    115,
+    49,
+    113,
+    49
+   ],
+   "TL_40": [
+    26,
+    26,
+    25,
+    0
+   ],
+   "RS_AR_50": [
+    31,
+    31,
+    31,
+    31
+   ],
+   "AM_DR_60": [
+    136,
+    128,
+    128,
+    128
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "SL_RR_80": [
+    51,
+    3,
+    5,
+    11
+   ],
+   "FB_ALG_B0": 56
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "7469E",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "746A0",
+   "bytes": "f1 11",
+   "cmd": "F1",
+   "texto": "volume 17"
+  },
+  {
+   "rom": "746A2",
+   "bytes": "f7 64 fa 64 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [100, 250, 100, 0]"
+  },
+  {
+   "rom": "746A7",
+   "bytes": "f3 00",
+   "cmd": "F3",
+   "texto": "corta nota faltando 0 quadros"
+  },
+  {
+   "rom": "746A9",
+   "bytes": "fa 5e 14",
+   "cmd": "FA",
+   "texto": "YM2612 reg $5E = $14"
+  },
+  {
+   "rom": "746AC",
+   "bytes": "fa 66 00",
+   "cmd": "FA",
+   "texto": "YM2612 reg $66 = $00"
+  },
+  {
+   "rom": "746AF",
+   "bytes": "06 28",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "SOL#",
+   "oitava": 2,
+   "texto": "nota SOL# oitava 2 por 6 quadros"
+  },
+  {
+   "rom": "746B1",
+   "bytes": "03 37",
+   "cmd": "nota",
+   "quadros": 3,
+   "nota": "SOL",
+   "oitava": 3,
+   "texto": "nota SOL oitava 3 por 3 quadros"
+  },
+  {
+   "rom": "746B3",
+   "bytes": "f5 2a 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 3x"
+  },
+  {
+   "rom": "746B6",
+   "bytes": "f1 11",
+   "cmd": "F1",
+   "texto": "volume 17"
+  },
+  {
+   "rom": "746B8",
+   "bytes": "03 35",
+   "cmd": "nota",
+   "quadros": 3,
+   "nota": "FA",
+   "oitava": 3,
+   "texto": "nota FA oitava 3 por 3 quadros"
+  },
+  {
+   "rom": "746BA",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "746BB",
+   "bytes": "f5 0f 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 5x"
+  },
+  {
+   "rom": "746BE",
+   "bytes": "01 45",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "FA",
+   "oitava": 4,
+   "texto": "nota FA oitava 4 por 1 quadros"
+  },
+  {
+   "rom": "746C0",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "746C1",
+   "bytes": "01 34",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "MI",
+   "oitava": 3,
+   "texto": "nota MI oitava 3 por 1 quadros"
+  },
+  {
+   "rom": "746C3",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "746C4",
+   "bytes": "01 43",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "RE#",
+   "oitava": 4,
+   "texto": "nota RE# oitava 4 por 1 quadros"
+  },
+  {
+   "rom": "746C6",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "746C7",
+   "bytes": "01 42",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "RE",
+   "oitava": 4,
+   "texto": "nota RE oitava 4 por 1 quadros"
+  },
+  {
+   "rom": "746C9",
+   "bytes": "f6 05 05 0e 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 746BE"
+  },
+  {
+   "rom": "746CE",
+   "bytes": "fe 0e 00",
+   "cmd": "FE",
+   "texto": "sai da repeticao na ultima volta"
+  },
+  {
+   "rom": "746D1",
+   "bytes": "f5 07 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 4x"
+  },
+  {
+   "rom": "746D4",
+   "bytes": "02 45",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "FA",
+   "oitava": 4,
+   "texto": "nota FA oitava 4 por 2 quadros"
+  },
+  {
+   "rom": "746D6",
+   "bytes": "82",
+   "cmd": "pausa",
+   "quadros": 2,
+   "texto": "pausa por 2 quadros"
+  },
+  {
+   "rom": "746D7",
+   "bytes": "f6 04 04 06 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 746D4"
+  },
+  {
+   "rom": "746DC",
+   "bytes": "f6 01 03 29 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 746B6"
+  },
+  {
+   "rom": "746E1",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 6x"
+  },
+  {
+   "rom": "746E4",
+   "bytes": "02 45",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "FA",
+   "oitava": 4,
+   "texto": "nota FA oitava 4 por 2 quadros"
+  },
+  {
+   "rom": "746E6",
+   "bytes": "82",
+   "cmd": "pausa",
+   "quadros": 2,
+   "texto": "pausa por 2 quadros"
+  },
+  {
+   "rom": "746E7",
+   "bytes": "fb fe",
+   "cmd": "FB",
+   "texto": "volume -2"
+  },
+  {
+   "rom": "746E9",
+   "bytes": "f6 06 06 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 746E4"
+  },
+  {
+   "rom": "746EE",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "102B8"
+ ],
+ "medido": {
+  "ms": 2315,
+  "pico": 3248,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "barra verde (objeto 54) por onde um Galsia entra"
+}

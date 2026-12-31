@@ -1,0 +1,9 @@
+SFX C7  ROM 745E0  canal FM4  instrumentos em 7458D
+  745E6  f0 00                    instrumento 0
+  745E8  f1 13                    volume 19
+  745EA  f4 00 01 01 a0 00 fa     vibrato espera=1 periodo=1 passo=160 profundidade=250
+  745F1  f5 08 00                 inicio de repeticao, 8x
+  745F4  06 65                    nota FA oitava 6 por 6 quadros
+  745F6  fb fe                    volume -2
+  745F8  f6 08 08 07 00           repete a partir de 745F4
+  745FD  00                       fim do som

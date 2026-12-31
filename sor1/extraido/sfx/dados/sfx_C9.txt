@@ -1,0 +1,18 @@
+SFX C9  ROM 7465E  canal FM3  instrumentos em 74644
+  74664  f0 00                    instrumento 0
+  74666  f1 0f                    volume 15
+  74668  fa 5a 1f                 YM2612 reg $5A = $1F
+  7466B  fa 5e 1f                 YM2612 reg $5E = $1F
+  7466E  fa 8a 0f                 YM2612 reg $8A = $0F
+  74671  fa 8e 0f                 YM2612 reg $8E = $0F
+  74674  f4 00 01 01 18 00 04     vibrato espera=1 periodo=1 passo=24 profundidade=4
+  7467B  f7 64 00 c8 08           FM3 modo especial, desafinacao por operador [100, 0, 200, 8]
+  74680  f1 12                    volume 18
+  74682  f2 08 02 2b              desafinacao 520 (soma)
+  74686  f5 0d 00                 inicio de repeticao, 13x
+  74689  04 25                    nota FA oitava 2 por 4 quadros
+  7468B  fd                       liga com a proxima nota
+  7468C  fb ff                    volume -1
+  7468E  f2 b0 ff 2b              desafinacao -80 (soma)
+  74692  f6 0d 0d 0c 00           repete a partir de 74689
+  74697  00                       fim do som

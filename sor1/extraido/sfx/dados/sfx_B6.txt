@@ -1,0 +1,21 @@
+SFX B6  ROM 74208  canal FM3  instrumentos em 741BD
+  7420E  f0 00                    instrumento 0
+  74210  f1 0b                    volume 11
+  74212  f7 96 c8 5a 00           FM3 modo especial, desafinacao por operador [150, 200, 90, 0]
+  74217  f3 00                    corta nota faltando 0 quadros
+  74219  fa 66 00                 YM2612 reg $66 = $00
+  7421C  f4 00 96 01 fc ff fa     vibrato espera=150 periodo=1 passo=-4 profundidade=250
+  74223  f2 ca fe 00              desafinacao -310
+  74227  f5 09 00                 inicio de repeticao, 8x
+  7422A  06 01                    nota DO# oitava 0 por 6 quadros
+  7422C  fd                       liga com a proxima nota
+  7422D  fb 01                    volume +1
+  7422F  f6 08 08 08 00           repete a partir de 7422A
+  74234  60 01                    nota DO# oitava 0 por 96 quadros
+  74236  fd                       liga com a proxima nota
+  74237  f5 09 00                 inicio de repeticao, 14x
+  7423A  06 01                    nota DO# oitava 0 por 6 quadros
+  7423C  fd                       liga com a proxima nota
+  7423D  fb ff                    volume -1
+  7423F  f6 0e 0e 08 00           repete a partir de 7423A
+  74244  00                       fim do som

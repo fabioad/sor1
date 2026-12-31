@@ -1,0 +1,281 @@
+{
+ "id": "23",
+ "nome": "Galsia com cano ou bastao",
+ "rotina": "0x0E326",
+ "tabela": "0x0E32E",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x0937A",
+   "nome": "inicio",
+   "descricao": "Espera aparecer na tela (0xA59C). Le vida, dano e pontos nas tabelas pela cor ($49), ajusta pela dificuldade, define o mapping e escolhe o primeiro estado.",
+   "quadros_vistos": 12405,
+   "transicoes_vistas": {
+    "01": 7
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "01",
+   "rom": "0x0E3A0",
+   "nome": "aproxima armado",
+   "descricao": "Cria o cano ou bastao ($40 = 0 ou 1) e anda ate o alvo a 2,5 px/quadro.",
+   "quadros_vistos": 1425,
+   "transicoes_vistas": {
+    "08": 44,
+    "07": 2
+   },
+   "transicoes_no_codigo": [
+    "08"
+   ],
+   "animacoes_vistas": [
+    "20",
+    "22",
+    "26",
+    "24",
+    "30",
+    "00",
+    "08",
+    "0A"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x09B36",
+   "nome": "atingido",
+   "descricao": "Levou golpe: toca B2, tira a vida (dano em $34 do atacante) e recua 2 pixels. Fica 24 quadros parado e volta ao estado 01; se a vida acaba ou o golpe derruba, vai para 03. $4A escolhe a variante (soco, golpe que levanta, queda no ar).",
+   "quadros_vistos": 242,
+   "transicoes_vistas": {
+    "03": 4,
+    "01": 3,
+    "05": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "0A",
+    "08",
+    "22",
+    "30",
+    "26"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x0D948",
+   "nome": "derrubado, larga a arma",
+   "descricao": "Se estava armado solta a arma no chao, vira o tipo sem arma (ID 22, comportamento 0) e segue pela queda comum (0x991A).",
+   "quadros_vistos": 14,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0B",
+    "03"
+   ],
+   "animacoes_vistas": [
+    "0A",
+    "06",
+    "08",
+    "24",
+    "36"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x0A43E",
+   "nome": "atordoado / congelado",
+   "descricao": "160 quadros atordoado pelo pimenteiro (animacao 0C). A mesma rotina segura o inimigo durante o ataque especial do carro ($FA1A) e quando nao ha jogador vivo.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x0A04A",
+   "nome": "nas maos do jogador",
+   "descricao": "Agarrado: posicao e animacao comandadas pelo jogador por $7D (joelhadas, suplex, arremesso, salto por cima). Sai para 03 (derrubado) ou 01 (solto).",
+   "quadros_vistos": 120,
+   "transicoes_vistas": {
+    "03": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "12",
+    "06",
+    "0A"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x0D62A",
+   "nome": "morto, larga a arma",
+   "descricao": "Avisa a arma ($51=2) e segue pela morte comum (0x9D16).",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "07",
+   "rom": "0x0DBCC",
+   "nome": "afasta e reposiciona",
+   "descricao": "Recuo: anda para longe do alvo e para cima ou para baixo ate Y 0x18 ou 0x58; depois passeia por tempo e velocidade sorteados (tabelas 0x1033A e 0xDD68) ate ficar longe. Se e chamado varias vezes seguidas ($6E) o passo vertical acelera.",
+   "quadros_vistos": 1190,
+   "transicoes_vistas": {
+    "01": 12,
+    "02": 3
+   },
+   "transicoes_no_codigo": [
+    "01",
+    "07",
+    "06",
+    "0C"
+   ],
+   "animacoes_vistas": [
+    "20",
+    "22"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": 16.0
+    }
+   ]
+  },
+  {
+   "estado": "08",
+   "rom": "0x0E404",
+   "nome": "mede e decide (cano)",
+   "descricao": "Para 16 quadros; alinhado avanca (0C), senao recua (07) ou avanca.",
+   "quadros_vistos": 1415,
+   "transicoes_vistas": {
+    "0C": 31,
+    "07": 13
+   },
+   "transicoes_no_codigo": [
+    "07",
+    "0C"
+   ],
+   "animacoes_vistas": [
+    "20",
+    "22",
+    "26",
+    "24"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "09",
+   "rom": "0x0E47E",
+   "nome": "golpe com cano ou bastao",
+   "descricao": "Animacao 30 ou 34 com o som A7.",
+   "quadros_vistos": 814,
+   "transicoes_vistas": {
+    "01": 24,
+    "02": 3,
+    "03": 1
+   },
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "animacoes_vistas": [
+    "30",
+    "20",
+    "34",
+    "36",
+    "24",
+    "26"
+   ],
+   "sons": [
+    "A7"
+   ],
+   "velocidades": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x0E3A0",
+   "nome": "aproxima armado",
+   "descricao": "Cria o cano ou bastao ($40 = 0 ou 1) e anda ate o alvo a 2,5 px/quadro.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "08"
+   ],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x0991A",
+   "nome": "derrubado",
+   "descricao": "Voa para tras (X 7, Z -9; X 10 quando morre), quica no chao com o som A3, espera um tempo sorteado e levanta. Com a vida negativa toca o grito de morte (D5 mulher; D8 ou D9 homem) e vai para o estado de morte.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "sons": [
+    "B2",
+    "D9"
+   ],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 7.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -9.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 10.0
+    }
+   ]
+  },
+  {
+   "estado": "0C",
+   "rom": "0x0E348",
+   "nome": "avanca com a arma",
+   "descricao": "Ate 48 quadros a 3,5 px/quadro; chegando a 0x40 do alvo bate (09).",
+   "quadros_vistos": 475,
+   "transicoes_vistas": {
+    "09": 28,
+    "02": 2,
+    "03": 1
+   },
+   "transicoes_no_codigo": [
+    "09",
+    "01"
+   ],
+   "animacoes_vistas": [
+    "20",
+    "24",
+    "26",
+    "22"
+   ],
+   "sons": [],
+   "velocidades": []
+  }
+ ]
+}

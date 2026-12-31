@@ -1,0 +1,135 @@
+{
+ "id": "C6",
+ "rom": "745A6",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "745AC",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "745C7",
+   "DT_MUL_30": [
+    50,
+    53,
+    120,
+    114
+   ],
+   "TL_40": [
+    26,
+    29,
+    32,
+    0
+   ],
+   "RS_AR_50": [
+    92,
+    90,
+    24,
+    152
+   ],
+   "AM_DR_60": [
+    143,
+    139,
+    144,
+    135
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "SL_RR_80": [
+    246,
+    247,
+    247,
+    246
+   ],
+   "FB_ALG_B0": 50
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "745AC",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "745AE",
+   "bytes": "f7 64 96 fa 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [100, 150, 250, 0]"
+  },
+  {
+   "rom": "745B3",
+   "bytes": "f1 12",
+   "cmd": "F1",
+   "texto": "volume 18"
+  },
+  {
+   "rom": "745B5",
+   "bytes": "fa 4a 0c",
+   "cmd": "FA",
+   "texto": "YM2612 reg $4A = $0C"
+  },
+  {
+   "rom": "745B8",
+   "bytes": "fa 6a 12",
+   "cmd": "FA",
+   "texto": "YM2612 reg $6A = $12"
+  },
+  {
+   "rom": "745BB",
+   "bytes": "fa 8e 0f",
+   "cmd": "FA",
+   "texto": "YM2612 reg $8E = $0F"
+  },
+  {
+   "rom": "745BE",
+   "bytes": "fa 36 00",
+   "cmd": "FA",
+   "texto": "YM2612 reg $36 = $00"
+  },
+  {
+   "rom": "745C1",
+   "bytes": "09 00",
+   "cmd": "nota",
+   "quadros": 9,
+   "nota": "DO",
+   "oitava": 0,
+   "texto": "nota DO oitava 0 por 9 quadros"
+  },
+  {
+   "rom": "745C3",
+   "bytes": "18 0b",
+   "cmd": "nota",
+   "quadros": 24,
+   "nota": "SI",
+   "oitava": 0,
+   "texto": "nota SI oitava 0 por 24 quadros"
+  },
+  {
+   "rom": "745C5",
+   "bytes": "92",
+   "cmd": "pausa",
+   "quadros": 18,
+   "texto": "pausa por 18 quadros"
+  },
+  {
+   "rom": "745C6",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "07C16"
+ ],
+ "medido": {
+  "ms": 632,
+  "pico": 5395,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "prensa hidraulica da fase 6"
+}

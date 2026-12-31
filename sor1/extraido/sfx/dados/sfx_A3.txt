@@ -1,0 +1,34 @@
+SFX A3  ROM 73CE8  canal FM3  instrumentos em 73D34
+  73CEE  f0 00                    instrumento 0
+  73CF0  f1 13                    volume 19
+  73CF2  f7 b4 f6 00 00           FM3 modo especial, desafinacao por operador [180, 246, 0, 0]
+  73CF7  f4 00 01 01 f6 ff fa     vibrato espera=1 periodo=1 passo=-10 profundidade=250
+  73CFE  f1 13                    volume 19
+  73D00  f1 13                    volume 19
+  73D02  f2 70 fe 00              desafinacao -400
+  73D06  01 24                    nota MI oitava 2 por 1 quadros
+  73D08  fd                       liga com a proxima nota
+  73D09  01 10                    nota DO oitava 1 por 1 quadros
+  73D0B  fd                       liga com a proxima nota
+  73D0C  01 12                    nota RE oitava 1 por 1 quadros
+  73D0E  fd                       liga com a proxima nota
+  73D0F  fb ff                    volume -1
+  73D11  01 10                    nota DO oitava 1 por 1 quadros
+  73D13  fd                       liga com a proxima nota
+  73D14  01 07                    nota SOL oitava 0 por 1 quadros
+  73D16  f1 13                    volume 19
+  73D18  01 24                    nota MI oitava 2 por 1 quadros
+  73D1A  fd                       liga com a proxima nota
+  73D1B  f5 14 00                 inicio de repeticao, 8x
+  73D1E  01 10                    nota DO oitava 1 por 1 quadros
+  73D20  fd                       liga com a proxima nota
+  73D21  01 12                    nota RE oitava 1 por 1 quadros
+  73D23  fd                       liga com a proxima nota
+  73D24  fb ff                    volume -1
+  73D26  01 10                    nota DO oitava 1 por 1 quadros
+  73D28  fd                       liga com a proxima nota
+  73D29  01 0b                    nota SI oitava 0 por 1 quadros
+  73D2B  fd                       liga com a proxima nota
+  73D2C  fb ff                    volume -1
+  73D2E  f6 08 08 13 00           repete a partir de 73D1E
+  73D33  00                       fim do som

@@ -1,0 +1,200 @@
+[
+ {
+  "n": 0,
+  "quadro": 0,
+  "objeto": "60",
+  "slot": 1,
+  "espera": 0,
+  "parametro": 2990,
+  "acao": "rolagem da cidade (plano B)"
+ },
+ {
+  "n": 1,
+  "quadro": 0,
+  "objeto": "63",
+  "slot": 1,
+  "espera": 0,
+  "parametro": 2880,
+  "acao": "janelas dos predios piscando (cores em 0x3F53E)"
+ },
+ {
+  "n": 2,
+  "quadro": 0,
+  "objeto": "61",
+  "slot": 1,
+  "espera": 0,
+  "parametro": 130,
+  "acao": "fade de entrada"
+ },
+ {
+  "n": 3,
+  "quadro": 0,
+  "objeto": "64",
+  "slot": 1,
+  "espera": 0,
+  "parametro": 2760,
+  "acao": "escreve as 28 linhas da historia"
+ },
+ {
+  "n": 4,
+  "quadro": 0,
+  "objeto": "65",
+  "slot": 1,
+  "espera": 2940,
+  "parametro": 2940,
+  "acao": "rolagem vertical do texto da historia"
+ },
+ {
+  "n": 5,
+  "quadro": 2940,
+  "objeto": "62",
+  "slot": 1,
+  "espera": 60,
+  "parametro": 50,
+  "acao": "fade de saida e limpeza da VRAM"
+ },
+ {
+  "n": 6,
+  "quadro": 3000,
+  "objeto": "69",
+  "slot": 1,
+  "espera": 940,
+  "parametro": 860,
+  "acao": "sequencia das fichas dos personagens (cria 66/67/68 e 6A)"
+ },
+ {
+  "n": 7,
+  "quadro": 3940,
+  "objeto": "6B",
+  "slot": 1,
+  "espera": 45,
+  "parametro": 50,
+  "acao": "retratos saem da tela (som B5)"
+ },
+ {
+  "n": 8,
+  "quadro": 3985,
+  "objeto": "6C",
+  "slot": 1,
+  "espera": 2,
+  "parametro": 100,
+  "acao": "monta a cena do titulo"
+ },
+ {
+  "n": 9,
+  "quadro": 3987,
+  "objeto": "6D",
+  "slot": 1,
+  "espera": 100,
+  "parametro": 340,
+  "acao": "rolagem da cidade no titulo"
+ },
+ {
+  "n": 10,
+  "quadro": 4087,
+  "objeto": "70",
+  "slot": 1,
+  "espera": 120,
+  "parametro": 180,
+  "acao": "dissolve de paleta"
+ },
+ {
+  "n": 11,
+  "quadro": 4207,
+  "objeto": "6E",
+  "slot": 2,
+  "espera": 0,
+  "parametro": 100,
+  "acao": "entrada das figuras (sprites Adam e Blaze)"
+ },
+ {
+  "n": 12,
+  "quadro": 4207,
+  "objeto": "6F",
+  "slot": 2,
+  "espera": 60,
+  "parametro": 100,
+  "acao": "entrada das figuras (segunda parte)"
+ },
+ {
+  "n": 13,
+  "quadro": 4267,
+  "objeto": "71",
+  "slot": 1,
+  "espera": 0,
+  "parametro": 150,
+  "acao": "clarao 1"
+ },
+ {
+  "n": 14,
+  "quadro": 4267,
+  "objeto": "72",
+  "slot": 1,
+  "espera": 0,
+  "parametro": 150,
+  "acao": "clarao 2"
+ },
+ {
+  "n": 15,
+  "quadro": 4267,
+  "objeto": "73",
+  "slot": 1,
+  "espera": 200,
+  "parametro": 150,
+  "acao": "clarao 3"
+ },
+ {
+  "n": 16,
+  "quadro": 4467,
+  "objeto": "74",
+  "slot": 1,
+  "espera": 0,
+  "parametro": 50,
+  "acao": "desliza o cenario"
+ },
+ {
+  "n": 17,
+  "quadro": 4467,
+  "objeto": "7E",
+  "slot": 1,
+  "espera": 140,
+  "parametro": 100,
+  "acao": "escolhe o logotipo pela regiao: 77 ocidental ou 81 japones (bit 7 de $A10001)"
+ },
+ {
+  "n": 18,
+  "quadro": 4607,
+  "objeto": "7B",
+  "slot": 1,
+  "espera": 0,
+  "parametro": 100,
+  "acao": "credito (c) 1991 SEGA"
+ },
+ {
+  "n": 19,
+  "quadro": 4607,
+  "objeto": "7C",
+  "slot": 1,
+  "espera": 10,
+  "parametro": 100,
+  "acao": "credito MUSIC (c) 1991"
+ },
+ {
+  "n": 20,
+  "quadro": 4617,
+  "objeto": "7A",
+  "slot": 1,
+  "espera": 100,
+  "parametro": 100,
+  "acao": "credito YUZO KOSHIRO"
+ },
+ {
+  "n": 21,
+  "quadro": 4717,
+  "objeto": "78",
+  "slot": 1,
+  "espera": 600,
+  "parametro": 100,
+  "acao": "PRESS START BUTTON piscando (20 quadros aceso, 20 apagado)"
+ }
+]

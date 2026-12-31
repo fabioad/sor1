@@ -1,0 +1,393 @@
+{
+ "id": "2A",
+ "nome": "Haku-Oh em trio",
+ "rotina": "0x0F7D0",
+ "tabela": "0x103AE",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x0F7D8",
+   "nome": "inicio (trio)",
+   "descricao": "O primeiro cria outros dois objetos 2A e guarda os ponteiros em $70, $72 e $74: os tres atacam em grupo.",
+   "quadros_vistos": 5006,
+   "transicoes_vistas": {
+    "08": 1
+   },
+   "transicoes_no_codigo": [
+    "08"
+   ],
+   "animacoes_vistas": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "01",
+   "rom": "0x0F876",
+   "nome": "toma posicao no trio",
+   "descricao": "Cada um vai para sua marca (0x60 a 0xA0 do centro). Quando os tres chegaram ($76 = 7) atacam juntos (08).",
+   "quadros_vistos": 174,
+   "transicoes_vistas": {
+    "0F": 11,
+    "10": 4
+   },
+   "transicoes_no_codigo": [
+    "0F",
+    "08",
+    "10"
+   ],
+   "animacoes_vistas": [
+    "02",
+    "14",
+    "1C",
+    "0A",
+    "06"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x09B36",
+   "nome": "atingido",
+   "descricao": "Levou golpe: toca B2, tira a vida (dano em $34 do atacante) e recua 2 pixels. Fica 24 quadros parado e volta ao estado 01; se a vida acaba ou o golpe derruba, vai para 03. $4A escolhe a variante (soco, golpe que levanta, queda no ar).",
+   "quadros_vistos": 158,
+   "transicoes_vistas": {
+    "01": 2,
+    "03": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "0A",
+    "02"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x0991A",
+   "nome": "derrubado",
+   "descricao": "Voa para tras (X 7, Z -9; X 10 quando morre), quica no chao com o som A3, espera um tempo sorteado e levanta. Com a vida negativa toca o grito de morte (D5 mulher; D8 ou D9 homem) e vai para o estado de morte.",
+   "quadros_vistos": 249,
+   "transicoes_vistas": {
+    "01": 2,
+    "06": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "06",
+    "1A",
+    "0A"
+   ],
+   "sons": [
+    "B2",
+    "D9"
+   ],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 7.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -9.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 10.0
+    }
+   ]
+  },
+  {
+   "estado": "04",
+   "rom": "0x0A43E",
+   "nome": "atordoado / congelado",
+   "descricao": "160 quadros atordoado pelo pimenteiro (animacao 0C). A mesma rotina segura o inimigo durante o ataque especial do carro ($FA1A) e quando nao ha jogador vivo.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x0A04A",
+   "nome": "nas maos do jogador",
+   "descricao": "Agarrado: posicao e animacao comandadas pelo jogador por $7D (joelhadas, suplex, arremesso, salto por cima). Sai para 03 (derrubado) ou 01 (solto).",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x09D16",
+   "nome": "morto",
+   "descricao": "Pisca (bit 0 de $01) por alguns quadros, soma os pontos ao jogador que matou, desconta os contadores da onda e apaga o objeto.",
+   "quadros_vistos": 74,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "06"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "07",
+   "rom": "0x0DBCC",
+   "nome": "afasta e reposiciona",
+   "descricao": "Recuo: anda para longe do alvo e para cima ou para baixo ate Y 0x18 ou 0x58; depois passeia por tempo e velocidade sorteados (tabelas 0x1033A e 0xDD68) ate ficar longe. Se e chamado varias vezes seguidas ($6E) o passo vertical acelera.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "01",
+    "07",
+    "06",
+    "0C",
+    "0D"
+   ],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": 16.0
+    }
+   ]
+  },
+  {
+   "estado": "08",
+   "rom": "0x0FB40",
+   "nome": "ataque em grupo",
+   "descricao": "Corre no alvo a 4 px/quadro; perto o 0 vai para 09, o 1 da a voadora (0B) e o 2 o salto mortal (0C).",
+   "quadros_vistos": 531,
+   "transicoes_vistas": {
+    "0C": 3,
+    "0B": 3,
+    "09": 3
+   },
+   "transicoes_no_codigo": [
+    "08"
+   ],
+   "animacoes_vistas": [
+    "02",
+    "06",
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 4.0
+    }
+   ]
+  },
+  {
+   "estado": "09",
+   "rom": "0x0F9B6",
+   "nome": "para e solta o golpe",
+   "descricao": "Parado 16 quadros e vai para 0E.",
+   "quadros_vistos": 24,
+   "transicoes_vistas": {
+    "02": 3
+   },
+   "transicoes_no_codigo": [
+    "0E"
+   ],
+   "animacoes_vistas": [
+    "02"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x0EB6E",
+   "nome": "soco antes do salto",
+   "descricao": "Animacao 14 e emenda no salto mortal (0C).",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0C"
+   ],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x0EDD8",
+   "nome": "voadora",
+   "descricao": "Salto com chute, X 10 e Z -10; volta a tentar se acerta.",
+   "quadros_vistos": 42,
+   "transicoes_vistas": {
+    "03": 2,
+    "0E": 1
+   },
+   "transicoes_no_codigo": [
+    "01",
+    "0E",
+    "0B",
+    "03"
+   ],
+   "animacoes_vistas": [
+    "1A",
+    "02"
+   ],
+   "sons": [
+    "A0",
+    "A1"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": -10.0
+    }
+   ]
+  },
+  {
+   "estado": "0C",
+   "rom": "0x0EE8A",
+   "nome": "salto mortal",
+   "descricao": "Pula por cima do alvo (Z -16 e X 5, ou Z -14 e X -3 para tras).",
+   "quadros_vistos": 265,
+   "transicoes_vistas": {
+    "0E": 5
+   },
+   "transicoes_no_codigo": [
+    "0E"
+   ],
+   "animacoes_vistas": [
+    "1E",
+    "1C",
+    "02",
+    "14"
+   ],
+   "sons": [
+    "A0",
+    "A1"
+   ],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": -16.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -14.0
+    }
+   ]
+  },
+  {
+   "estado": "0D",
+   "rom": "0x0EBAC",
+   "nome": "chute voador curto",
+   "descricao": "Avanca a 7 px/quadro com salto baixo (sons A0 e A1); depois sorteia 01, 0C ou 0F.",
+   "quadros_vistos": 165,
+   "transicoes_vistas": {
+    "01": 4,
+    "0C": 2
+   },
+   "transicoes_no_codigo": [
+    "01",
+    "0F",
+    "0C"
+   ],
+   "animacoes_vistas": [
+    "14",
+    "00"
+   ],
+   "sons": [
+    "A0",
+    "A1"
+   ],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 7.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -3.0
+    }
+   ]
+  },
+  {
+   "estado": "0E",
+   "rom": "0x0EF0A",
+   "nome": "corre para bater",
+   "descricao": "Ate 128 quadros a 4,5 px/quadro; conforme o alcance soca (0A) ou chuta (0D).",
+   "quadros_vistos": 72,
+   "transicoes_vistas": {
+    "0D": 6
+   },
+   "transicoes_no_codigo": [
+    "0D",
+    "0A",
+    "01"
+   ],
+   "animacoes_vistas": [
+    "00",
+    "1E",
+    "1C",
+    "1A"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0F",
+   "rom": "0x0FA92",
+   "nome": "espera os companheiros",
+   "descricao": "Parado na marca. Se um companheiro sumiu vira um Haku-Oh comum (ID 25).",
+   "quadros_vistos": 264,
+   "transicoes_vistas": {
+    "08": 6,
+    "01": 3
+   },
+   "transicoes_no_codigo": [
+    "10",
+    "01",
+    "08"
+   ],
+   "animacoes_vistas": [
+    "02"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x0F9F0",
+   "nome": "salto para trocar de lado",
+   "descricao": "Salto mortal para o outro lado da tela.",
+   "quadros_vistos": 224,
+   "transicoes_vistas": {
+    "01": 4
+   },
+   "transicoes_no_codigo": [
+    "01",
+    "0E"
+   ],
+   "animacoes_vistas": [
+    "1C",
+    "00"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": -16.0
+    }
+   ]
+  }
+ ]
+}

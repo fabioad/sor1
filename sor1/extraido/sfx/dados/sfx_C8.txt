@@ -1,0 +1,24 @@
+SFX C8  ROM 745FE  canal FM3  instrumentos em 74644
+  74604  f0 00                    instrumento 0
+  74606  fa 5a 1f                 YM2612 reg $5A = $1F
+  74609  fa 5e 1f                 YM2612 reg $5E = $1F
+  7460C  fa 8a 0f                 YM2612 reg $8A = $0F
+  7460F  fa 8e 0f                 YM2612 reg $8E = $0F
+  74612  f4 00 01 01 18 00 04     vibrato espera=1 periodo=1 passo=24 profundidade=4
+  74619  f7 64 00 c8 08           FM3 modo especial, desafinacao por operador [100, 0, 200, 8]
+  7461E  f1 08                    volume 8
+  74620  f5 0d 00                 inicio de repeticao, 8x
+  74623  03 22                    nota RE oitava 2 por 3 quadros
+  74625  fd                       liga com a proxima nota
+  74626  fb 01                    volume +1
+  74628  f2 3c 00 2b              desafinacao 60 (soma)
+  7462C  f6 08 08 0c 00           repete a partir de 74623
+  74631  7f 25                    nota FA oitava 2 por 127 quadros
+  74633  fd                       liga com a proxima nota
+  74634  11 25                    nota FA oitava 2 por 17 quadros
+  74636  f5 09 00                 inicio de repeticao, 12x
+  74639  06 25                    nota FA oitava 2 por 6 quadros
+  7463B  fd                       liga com a proxima nota
+  7463C  fb ff                    volume -1
+  7463E  f6 0c 0c 08 00           repete a partir de 74639
+  74643  00                       fim do som

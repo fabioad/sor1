@@ -1,0 +1,17 @@
+SFX C3  ROM 744FC  canal FM3  instrumentos em 73E56
+  74502  f0 00                    instrumento 0
+  74504  fa 6e 00                 YM2612 reg $6E = $00
+  74507  fa 7e 00                 YM2612 reg $7E = $00
+  7450A  fa 8e 0f                 YM2612 reg $8E = $0F
+  7450D  f1 0b                    volume 11
+  7450F  f5 09 00                 inicio de repeticao, 7x
+  74512  06 00                    nota DO oitava 0 por 6 quadros
+  74514  fd                       liga com a proxima nota
+  74515  fb 01                    volume +1
+  74517  f6 07 07 08 00           repete a partir de 74512
+  7451C  f5 09 00                 inicio de repeticao, 13x
+  7451F  06 00                    nota DO oitava 0 por 6 quadros
+  74521  fd                       liga com a proxima nota
+  74522  fb ff                    volume -1
+  74524  f6 0d 0d 08 00           repete a partir de 7451F
+  74529  00                       fim do som

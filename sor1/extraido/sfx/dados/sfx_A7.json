@@ -1,0 +1,96 @@
+{
+ "id": "A7",
+ "rom": "73DF6",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "73DFC",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "73E0A",
+   "DT_MUL_30": [
+    63,
+    48,
+    48,
+    48
+   ],
+   "TL_40": [
+    0,
+    19,
+    7,
+    0
+   ],
+   "RS_AR_50": [
+    31,
+    26,
+    16,
+    16
+   ],
+   "AM_DR_60": [
+    128,
+    152,
+    144,
+    141
+   ],
+   "SR_70": [
+    0,
+    0,
+    16,
+    14
+   ],
+   "SL_RR_80": [
+    8,
+    184,
+    44,
+    44
+   ],
+   "FB_ALG_B0": 60
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "73DFC",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "73DFE",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "73E00",
+   "bytes": "f4 00 01 01 de ff 32",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-34 profundidade=50"
+  },
+  {
+   "rom": "73E07",
+   "bytes": "12 4b",
+   "cmd": "nota",
+   "quadros": 18,
+   "nota": "SI",
+   "oitava": 4,
+   "texto": "nota SI oitava 4 por 18 quadros"
+  },
+  {
+   "rom": "73E09",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "0311E",
+  "0E4BE"
+ ],
+ "medido": {
+  "ms": 379,
+  "pico": 8166,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "golpe com cano ou bastao"
+}

@@ -1,0 +1,355 @@
+{
+ "id": "27",
+ "nome": "Jack",
+ "rotina": "0x0F27E",
+ "tabela": "0x1037C",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x0937A",
+   "nome": "inicio",
+   "descricao": "Espera aparecer na tela (0xA59C). Le vida, dano e pontos nas tabelas pela cor ($49), ajusta pela dificuldade, define o mapping e escolhe o primeiro estado.",
+   "quadros_vistos": 572,
+   "transicoes_vistas": {
+    "01": 2
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "01",
+   "rom": "0x0F2CE",
+   "nome": "escolhe acao",
+   "descricao": "Escolhe o alvo e o proximo estado por $40 & 15.",
+   "quadros_vistos": 230,
+   "transicoes_vistas": {
+    "0D": 63,
+    "0C": 52
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "14",
+    "16",
+    "00",
+    "02",
+    "0A"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x09B36",
+   "nome": "atingido",
+   "descricao": "Levou golpe: toca B2, tira a vida (dano em $34 do atacante) e recua 2 pixels. Fica 24 quadros parado e volta ao estado 01; se a vida acaba ou o golpe derruba, vai para 03. $4A escolhe a variante (soco, golpe que levanta, queda no ar).",
+   "quadros_vistos": 6,
+   "transicoes_vistas": {
+    "05": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "0A",
+    "02"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x0F2AC",
+   "nome": "derrubado (Jack)",
+   "descricao": "Desliga o malabarismo ($52) e segue pela queda comum.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "11"
+   ],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x0A43E",
+   "nome": "atordoado / congelado",
+   "descricao": "160 quadros atordoado pelo pimenteiro (animacao 0C). A mesma rotina segura o inimigo durante o ataque especial do carro ($FA1A) e quando nao ha jogador vivo.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x0A04A",
+   "nome": "nas maos do jogador",
+   "descricao": "Agarrado: posicao e animacao comandadas pelo jogador por $7D (joelhadas, suplex, arremesso, salto por cima). Sai para 03 (derrubado) ou 01 (solto).",
+   "quadros_vistos": 18,
+   "transicoes_vistas": {
+    "01": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "0A",
+    "12"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x09D16",
+   "nome": "morto",
+   "descricao": "Pisca (bit 0 de $01) por alguns quadros, soma os pontos ao jogador que matou, desconta os contadores da onda e apaga o objeto.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "07",
+   "rom": "0x0F2BC",
+   "nome": "afasta e reposiciona",
+   "descricao": "Rotina comum 0xDBCC; ao ser atingido para o malabarismo.",
+   "quadros_vistos": 674,
+   "transicoes_vistas": {
+    "01": 4,
+    "02": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "00",
+    "02",
+    "0A"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "08",
+   "rom": "0x0F5F2",
+   "nome": "troca de linha",
+   "descricao": "Anda para a faixa oposta de profundidade e cruza para o outro lado.",
+   "quadros_vistos": 2732,
+   "transicoes_vistas": {
+    "09": 50
+   },
+   "transicoes_no_codigo": [
+    "09",
+    "07",
+    "01"
+   ],
+   "animacoes_vistas": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "09",
+   "rom": "0x0F64A",
+   "nome": "avalia a distancia",
+   "descricao": "Longe (> 0x40) vai a 0A; medio volta a 01; perto recua a 3,5 px/quadro.",
+   "quadros_vistos": 122,
+   "transicoes_vistas": {
+    "0A": 49,
+    "01": 1
+   },
+   "transicoes_no_codigo": [
+    "09",
+    "07",
+    "01",
+    "0A"
+   ],
+   "animacoes_vistas": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x0F6BC",
+   "nome": "aproxima em diagonal",
+   "descricao": "2,75 px/quadro em X e 2,1 em Y ate alinhar a profundidade.",
+   "quadros_vistos": 1350,
+   "transicoes_vistas": {
+    "0B": 48
+   },
+   "transicoes_no_codigo": [
+    "0B",
+    "07",
+    "01"
+   ],
+   "animacoes_vistas": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x0F728",
+   "nome": "ataca com as armas na mao",
+   "descricao": "Sincroniza com os projeteis 28 presos a ele e estica o malabarismo no alvo 2 vezes.",
+   "quadros_vistos": 8186,
+   "transicoes_vistas": {
+    "01": 48
+   },
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "animacoes_vistas": [
+    "14",
+    "00"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0C",
+   "rom": "0x0F55E",
+   "nome": "posiciona ao lado com malabarismo",
+   "descricao": "Cria as armas do malabarismo e para a 0x6C pixels do alvo.",
+   "quadros_vistos": 1464,
+   "transicoes_vistas": {
+    "08": 50,
+    "07": 2
+   },
+   "transicoes_no_codigo": [
+    "08",
+    "07",
+    "01"
+   ],
+   "animacoes_vistas": [
+    "00",
+    "14",
+    "0A"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0D",
+   "rom": "0x0F4A6",
+   "nome": "vai para a borda da tela",
+   "descricao": "Anda a pontos sorteados junto da borda (0xF53C) 8 vezes e depois arremessa (0E).",
+   "quadros_vistos": 8698,
+   "transicoes_vistas": {
+    "0E": 59,
+    "07": 3
+   },
+   "transicoes_no_codigo": [
+    "0E",
+    "07"
+   ],
+   "animacoes_vistas": [
+    "02",
+    "00",
+    "16",
+    "14"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0E",
+   "rom": "0x0F410",
+   "nome": "arremessa machados ou tochas",
+   "descricao": "Animacao 14, cria um projetil 28 por ciclo, 4 vezes; se o alvo chega a 0x40 recua (07).",
+   "quadros_vistos": 4369,
+   "transicoes_vistas": {
+    "01": 59
+   },
+   "transicoes_no_codigo": [
+    "01",
+    "07"
+   ],
+   "animacoes_vistas": [
+    "16",
+    "14",
+    "02",
+    "00"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0F",
+   "rom": "0x0F2E6",
+   "nome": "levita",
+   "descricao": "Animacao 20; flutua ate um ponto sorteado.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "03"
+   ],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "10",
+   "rom": "0x0F3B6",
+   "nome": "parado, vira de lado",
+   "descricao": "Espera 10 a 17 quadros, as vezes virando a cada 3.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "0F"
+   ],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "11",
+   "rom": "0x0991A",
+   "nome": "derrubado",
+   "descricao": "Voa para tras (X 7, Z -9; X 10 quando morre), quica no chao com o som A3, espera um tempo sorteado e levanta. Com a vida negativa toca o grito de morte (D5 mulher; D8 ou D9 homem) e vai para o estado de morte.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "sons": [
+    "B2",
+    "D9"
+   ],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 7.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -9.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 10.0
+    }
+   ]
+  },
+  {
+   "estado": "12",
+   "rom": "0x0F286",
+   "nome": "anda para um ponto sorteado",
+   "descricao": "Cria a arma do malabarismo se falta e usa a rotina 0xE20A.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  }
+ ]
+}

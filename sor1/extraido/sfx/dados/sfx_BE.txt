@@ -1,0 +1,10 @@
+SFX BE  ROM 743BE  canal FM3  instrumentos em 743E0
+  743C4  f0 00                    instrumento 0
+  743C6  f1 13                    volume 19
+  743C8  f4 00 01 01 b4 00 c8     vibrato espera=1 periodo=1 passo=180 profundidade=200
+  743CF  f5 0a 00                 inicio de repeticao, 5x
+  743D2  06 53                    nota RE# oitava 5 por 6 quadros
+  743D4  06 38                    nota SOL# oitava 3 por 6 quadros
+  743D6  fb fd                    volume -3
+  743D8  f6 05 05 09 00           repete a partir de 743D2
+  743DD  00                       fim do som

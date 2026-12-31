@@ -1,0 +1,51 @@
+{
+ "cenas": [
+  {
+   "cena": "cena01",
+   "quadros": [
+    16,
+    200
+   ],
+   "quadro_exportado": 104,
+   "modo": "0x2",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 50
+  }
+ ],
+ "blocos_rom": [
+  {
+   "rom": "1CEC0",
+   "fim": "1D0D9",
+   "compressao": "Nemesis",
+   "bytes": 1568,
+   "chamado_por": [
+    "ART 02",
+    "ART 03"
+   ],
+   "tile_vram": [
+    "0x0",
+    "0x7c0"
+   ],
+   "desenhado_na_captura": false
+  },
+  {
+   "rom": "722A2",
+   "fim": "7267C",
+   "compressao": "Nemesis",
+   "bytes": 1632,
+   "chamado_por": [
+    "ART 01",
+    "ART 37"
+   ],
+   "tile_vram": [
+    "0x1"
+   ],
+   "desenhado_na_captura": true
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+SFX CC  ROM 74758  canal FM3  instrumentos em 7478A
+  7475E  f0 00                    instrumento 0
+  74760  f7 00 08 04 00           FM3 modo especial, desafinacao por operador [0, 8, 4, 0]
+  74765  f1 0c                    volume 12
+  74767  f2 00 00 00              desafinacao 0
+  7476B  f5 09 00                 inicio de repeticao, 6x
+  7476E  08 15                    nota FA oitava 1 por 8 quadros
+  74770  fd                       liga com a proxima nota
+  74771  fb 01                    volume +1
+  74773  f6 06 06 08 00           repete a partir de 7476E
+  74778  20 15                    nota FA oitava 1 por 32 quadros
+  7477A  fd                       liga com a proxima nota
+  7477B  f5 09 00                 inicio de repeticao, 14x
+  7477E  04 15                    nota FA oitava 1 por 4 quadros
+  74780  fd                       liga com a proxima nota
+  74781  fb ff                    volume -1
+  74783  f6 0e 0e 08 00           repete a partir de 7477E
+  74788  00                       fim do som

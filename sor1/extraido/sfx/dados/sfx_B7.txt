@@ -1,0 +1,11 @@
+SFX B7  ROM 74246  canal FM3  instrumentos em 74265
+  7424C  f0 00                    instrumento 0
+  7424E  f1 13                    volume 19
+  74250  f2 9c 00 00              desafinacao 156
+  74254  f5 09 00                 inicio de repeticao, 14x
+  74257  02 7b                    nota SI oitava 7 por 2 quadros
+  74259  fd                       liga com a proxima nota
+  7425A  fb ff                    volume -1
+  7425C  f6 0e 0e 08 00           repete a partir de 74257
+  74261  02 7b                    nota SI oitava 7 por 2 quadros
+  74263  00                       fim do som

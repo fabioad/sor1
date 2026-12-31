@@ -1,0 +1,169 @@
+{
+ "id": "C1",
+ "rom": "74484",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "7448A",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "744B2",
+   "DT_MUL_30": [
+    50,
+    114,
+    113,
+    65
+   ],
+   "TL_40": [
+    30,
+    20,
+    30,
+    16
+   ],
+   "RS_AR_50": [
+    31,
+    31,
+    31,
+    31
+   ],
+   "AM_DR_60": [
+    128,
+    128,
+    128,
+    128
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "SL_RR_80": [
+    3,
+    3,
+    3,
+    7
+   ],
+   "FB_ALG_B0": 58
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "7448A",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "7448C",
+   "bytes": "f7 fa 64 00 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [250, 100, 0, 0]"
+  },
+  {
+   "rom": "74491",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "74493",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 3x"
+  },
+  {
+   "rom": "74496",
+   "bytes": "01 20",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "DO",
+   "oitava": 2,
+   "texto": "nota DO oitava 2 por 1 quadros"
+  },
+  {
+   "rom": "74498",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "74499",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "7449B",
+   "bytes": "f6 03 03 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 74496"
+  },
+  {
+   "rom": "744A0",
+   "bytes": "01 20",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "DO",
+   "oitava": 2,
+   "texto": "nota DO oitava 2 por 1 quadros"
+  },
+  {
+   "rom": "744A2",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "744A4",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 16x"
+  },
+  {
+   "rom": "744A7",
+   "bytes": "02 2b",
+   "cmd": "nota",
+   "quadros": 2,
+   "nota": "SI",
+   "oitava": 2,
+   "texto": "nota SI oitava 2 por 2 quadros"
+  },
+  {
+   "rom": "744A9",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "744AA",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "744AC",
+   "bytes": "f6 10 10 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 744A7"
+  },
+  {
+   "rom": "744B1",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "06CFA",
+  "074C6",
+  "07D36"
+ ],
+ "medido": {
+  "ms": 678,
+  "pico": 5761,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "objeto do cenario quebra (barril, cavalete, duto)"
+}

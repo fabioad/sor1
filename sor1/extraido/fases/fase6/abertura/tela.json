@@ -1,0 +1,170 @@
+{
+ "cenas": [
+  {
+   "cena": "cena01",
+   "quadros": [
+    30,
+    900
+   ],
+   "quadro_exportado": 450,
+   "modo": "0x16",
+   "planos": {
+    "A": "0xc000",
+    "B": "0xe000",
+    "sprites": "0xf000"
+   },
+   "tamanho": "64x32",
+   "tiles_usados": 206
+  }
+ ],
+ "blocos_rom": [
+  {
+   "rom": "1CEC0",
+   "fim": "1D0D9",
+   "compressao": "Nemesis",
+   "bytes": 1568,
+   "chamado_por": [
+    "ART 02",
+    "ART 03"
+   ],
+   "tile_vram": [
+    "0x0",
+    "0x7c0"
+   ],
+   "desenhado_na_captura": false
+  },
+  {
+   "rom": "20172",
+   "fim": "21708",
+   "compressao": "Nemesis",
+   "bytes": 9440,
+   "chamado_por": [
+    "ART 06",
+    "PLC 01",
+    "PLC 02",
+    "PLC 03",
+    "PLC 04",
+    "PLC 0B",
+    "PLC 0C",
+    "PLC 0D"
+   ],
+   "tile_vram": [
+    "0x130",
+    "0x200",
+    "0x25c",
+    "0x388"
+   ],
+   "desenhado_na_captura": false
+  },
+  {
+   "rom": "21708",
+   "fim": "22947",
+   "compressao": "Nemesis",
+   "bytes": 8224,
+   "chamado_por": [
+    "ART 07",
+    "PLC 0E",
+    "PLC 0F",
+    "PLC 10"
+   ],
+   "tile_vram": [
+    "0x130",
+    "0x25c",
+    "0x32c",
+    "0x388"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "6DF0A",
+   "fim": "6E46A",
+   "compressao": "Nemesis",
+   "bytes": 2240,
+   "chamado_por": [
+    "ART 11"
+   ],
+   "tile_vram": [
+    "0xea"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "6EEC0",
+   "fim": "6F06D",
+   "compressao": "Nemesis",
+   "bytes": 832,
+   "chamado_por": [
+    "ART 34"
+   ],
+   "tile_vram": [
+    "0x6e0"
+   ],
+   "desenhado_na_captura": false
+  },
+  {
+   "rom": "6F0DC",
+   "fim": "6F2B0",
+   "compressao": "Nemesis",
+   "bytes": 480,
+   "chamado_por": [
+    "ART 36"
+   ],
+   "tile_vram": [
+    "0x4b6"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "6F2FC",
+   "fim": "6F371",
+   "compressao": "Nemesis",
+   "bytes": 128,
+   "chamado_por": [
+    "ART 21"
+   ],
+   "tile_vram": [
+    "0x6dc"
+   ],
+   "desenhado_na_captura": false
+  },
+  {
+   "rom": "6F3D4",
+   "fim": "6F51B",
+   "compressao": "Nemesis",
+   "bytes": 832,
+   "chamado_por": [
+    "ART 04"
+   ],
+   "tile_vram": [
+    "0x6bf"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "6F552",
+   "fim": "6FA05",
+   "compressao": "Nemesis",
+   "bytes": 2784,
+   "chamado_por": [
+    "ART 05"
+   ],
+   "tile_vram": [
+    "0x520"
+   ],
+   "desenhado_na_captura": true
+  },
+  {
+   "rom": "72146",
+   "fim": "7222B",
+   "compressao": "Nemesis",
+   "bytes": 256,
+   "chamado_por": [
+    "ART 39"
+   ],
+   "tile_vram": [
+    "0x578"
+   ],
+   "desenhado_na_captura": false
+  }
+ ]
+}

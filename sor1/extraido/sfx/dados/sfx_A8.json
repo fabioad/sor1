@@ -1,0 +1,165 @@
+{
+ "id": "A8",
+ "rom": "73E24",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "73E2A",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "73E56",
+   "DT_MUL_30": [
+    15,
+    10,
+    13,
+    1
+   ],
+   "TL_40": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "RS_AR_50": [
+    31,
+    31,
+    31,
+    31
+   ],
+   "AM_DR_60": [
+    128,
+    128,
+    128,
+    146
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "SL_RR_80": [
+    0,
+    0,
+    0,
+    167
+   ],
+   "FB_ALG_B0": 56
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "73E2A",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "73E2C",
+   "bytes": "fa 6e 00",
+   "cmd": "FA",
+   "texto": "YM2612 reg $6E = $00"
+  },
+  {
+   "rom": "73E2F",
+   "bytes": "fa 8e 0f",
+   "cmd": "FA",
+   "texto": "YM2612 reg $8E = $0F"
+  },
+  {
+   "rom": "73E32",
+   "bytes": "f4 00 01 01 d8 ff fa",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-40 profundidade=250"
+  },
+  {
+   "rom": "73E39",
+   "bytes": "f1 0f",
+   "cmd": "F1",
+   "texto": "volume 15"
+  },
+  {
+   "rom": "73E3B",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 2x"
+  },
+  {
+   "rom": "73E3E",
+   "bytes": "01 5b",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "SI",
+   "oitava": 5,
+   "texto": "nota SI oitava 5 por 1 quadros"
+  },
+  {
+   "rom": "73E40",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73E41",
+   "bytes": "fb 01",
+   "cmd": "FB",
+   "texto": "volume +1"
+  },
+  {
+   "rom": "73E43",
+   "bytes": "f6 02 02 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 73E3E"
+  },
+  {
+   "rom": "73E48",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 7x"
+  },
+  {
+   "rom": "73E4B",
+   "bytes": "01 5b",
+   "cmd": "nota",
+   "quadros": 1,
+   "nota": "SI",
+   "oitava": 5,
+   "texto": "nota SI oitava 5 por 1 quadros"
+  },
+  {
+   "rom": "73E4D",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73E4E",
+   "bytes": "fb fe",
+   "cmd": "FB",
+   "texto": "volume -2"
+  },
+  {
+   "rom": "73E50",
+   "bytes": "f6 07 07 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 73E4B"
+  },
+  {
+   "rom": "73E55",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "02228",
+  "0D934"
+ ],
+ "medido": {
+  "ms": 243,
+  "pico": 1874,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "arremesso de arma"
+}

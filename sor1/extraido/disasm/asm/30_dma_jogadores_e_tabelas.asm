@@ -1,0 +1,302 @@
+; 30_dma_jogadores_e_tabelas: DMA dos quadros e tabelas (caixas, ondas, paletas)
+; ROM 0x1A0B4 a 0x1C5FF
+; $xxxx.w >= $8000 = RAM $FFxxxx. a0 = objeto em execucao.
+
+
+jogadores_dma:
+  1A0B4  lea.l    jogador1.w, a1
+  1A0B8  move.l   #$70000082, d7
+  1A0BE  move.l   #$74000082, d6
+  1A0C4  bsr.b    sub_1A0D6
+  1A0C6  lea.l    jogador2.w, a1
+  1A0CA  move.l   #$78000082, d7
+  1A0D0  move.l   #$7c000082, d6
+
+sub_1A0D6:
+  1A0D6  tst.b    $51(a1)
+  1A0DA  beq.w    loc_1A164
+  1A0DE  move.b   #$0, $51(a1)
+  1A0E4  moveq    #$0, d0
+  1A0E6  move.b   $52(a1), d0
+  1A0EA  beq.b    loc_1A124
+  1A0EC  add.w    d0, d0
+  1A0EE  move.w   d0, d1
+  1A0F0  add.w    d0, d0
+  1A0F2  add.w    d1, d0
+  1A0F4  lea.l    tab_dma_segmento1.l, a5
+  1A0FA  move.w   #$100, $a11100.l
+  1A102  move.l   #$93209402, (a0)
+  1A108  move.l   (a5, d0.w), (a0)
+  1A10C  move.w   $4(a5, d0.w), (a0)
+  1A110  move.l   d7, $fc00.w
+  1A114  move.w   $fc00.w, (a0)
+  1A118  move.w   $fc02.w, (a0)
+  1A11C  move.w   #$0, $a11100.l
+loc_1A124:
+  1A124  moveq    #$0, d0
+  1A126  move.b   $53(a1), d0
+  1A12A  beq.b    loc_1A164
+  1A12C  add.w    d0, d0
+  1A12E  move.w   d0, d1
+  1A130  add.w    d0, d0
+  1A132  add.w    d1, d0
+  1A134  lea.l    tab_dma_segmento2.l, a5
+  1A13A  move.w   #$100, $a11100.l
+  1A142  move.l   #$93009402, (a0)
+  1A148  move.l   (a5, d0.w), (a0)
+  1A14C  move.w   $4(a5, d0.w), (a0)
+  1A150  move.l   d6, $fc00.w
+  1A154  move.w   $fc00.w, (a0)
+  1A158  move.w   $fc02.w, (a0)
+  1A15C  move.w   #$0, $a11100.l
+loc_1A164:
+  1A164  rts      
+  1A166  dc.b     95 00 96 00 97 02 95 00 96 01 97 02 95 F0 96 01
+  1A176  dc.b     97 02 95 E0 96 02 97 02 95 C0 96 03 97 02 95 80
+  1A186  dc.b     96 04 97 02 95 E0 96 05 97 02 95 80 96 07 97 02
+  1A196  dc.b     95 30 96 09 97 02 95 10 96 0B 97 02 95 10 96 0C
+  1A1A6  dc.b     97 02 95 F0 96 0C 97 02 95 C0 96 0D 97 02 95 40
+  1A1B6  dc.b     96 0F 97 02 95 00 96 11 97 02 95 20 96 12 97 02
+  1A1C6  dc.b     95 60 96 13 97 02 95 70 96 14 97 02 95 40 96 15
+  1A1D6  dc.b     97 02 95 00 96 16 97 02 95 A0 96 16 97 02 95 60
+  1A1E6  dc.b     96 17 97 02 95 10 96 18 97 02 95 D0 96 18 97 02
+  1A1F6  dc.b     95 A0 96 19 97 02 95 60 96 1A 97 02 95 E0 96 1A
+  1A206  dc.b     97 02 95 60 96 1B 97 02 95 50 96 1C 97 02 95 E0
+  1A216  dc.b     96 1D 97 02 95 60 96 1E 97 02 95 00 96 1F 97 02
+  1A226  dc.b     95 E0 96 1F 97 02 95 A0 96 20 97 02 95 60 96 21
+  1A236  dc.b     97 02 95 20 96 22 97 02 95 D0 96 22 97 02 95 B0
+  1A246  dc.b     96 25 97 02 95 E0 96 26 97 02 95 C0 96 28 97 02
+  1A256  dc.b     95 B0 96 29 97 02 95 50 96 2B 97 02 95 F0 96 2B
+  1A266  dc.b     97 02 95 20 96 2D 97 02 95 90 96 2D 97 02 95 A0
+  1A276  dc.b     96 2E 97 02 95 F0 96 2F 97 02 95 15 96 A5 97 02
+  1A286  dc.b     95 F5 96 A5 97 02 95 D5 96 A6 97 02 95 C5 96 A7
+  1A296  dc.b     97 02 95 95 96 A8 97 02 95 45 96 A9 97 02 95 E5
+  1A2A6  dc.b     96 AA 97 02 95 85 96 AC 97 02 95 05 96 AE 97 02
+  1A2B6  dc.b     95 45 96 AF 97 02 95 85 96 B0 97 02 95 15 96 B2
+  1A2C6  dc.b     97 02 95 05 96 B4 97 02 95 05 96 B6 97 02 95 C5
+  1A2D6  dc.b     96 B7 97 02 95 C5 96 B9 97 02 95 25 96 BB 97 02
+  1A2E6  dc.b     95 65 96 BC 97 02 95 25 96 BF 97 02 95 A5 96 C0
+  1A2F6  dc.b     97 02 95 35 96 C2 97 02 95 35 96 C3 97 02 95 E5
+  1A306  dc.b     96 C3 97 02 95 95 96 C4 97 02 95 35 96 C5 97 02
+  1A316  dc.b     95 F5 96 C5 97 02 95 C5 96 C6 97 02 95 75 96 C7
+  1A326  dc.b     97 02 95 55 96 C8 97 02 95 05 96 C9 97 02 95 C5
+  1A336  dc.b     96 C9 97 02 95 D5 96 CA 97 02 95 F5 96 CB 97 02
+  1A346  dc.b     95 B5 96 CD 97 02 95 05 96 CF 97 02 95 15 96 D0
+  1A356  dc.b     97 02 95 E5 96 D0 97 02 95 C5 96 D1 97 02 95 A5
+  1A366  dc.b     96 D3 97 02 95 45 96 D5 97 02 95 B5 96 D6 97 02
+  1A376  dc.b     95 E5 96 D7 97 02 95 45 96 D9 97 02 95 15 96 DC
+  1A386  dc.b     97 02 95 D5 96 DC 97 02 95 C5 96 DD 97 02 95 C5
+  1A396  dc.b     96 DE 97 02 95 D5 96 DF 97 02 95 B5 96 E0 97 02
+  1A3A6  dc.b     95 25 96 E2 97 02 95 DF 96 52 97 02 95 8F 96 53
+  1A3B6  dc.b     97 02 95 3F 96 54 97 02 95 EF 96 54 97 02 95 EF
+  1A3C6  dc.b     96 55 97 02 95 9F 96 56 97 02 95 1F 96 58 97 02
+  1A3D6  dc.b     95 9F 96 59 97 02 95 7F 96 5B 97 02 95 4F 96 5D
+  1A3E6  dc.b     97 02 95 3F 96 5F 97 02 95 1F 96 61 97 02 95 2F
+  1A3F6  dc.b     96 63 97 02 95 1F 96 65 97 02 95 CF 96 66 97 02
+  1A406  dc.b     95 CF 96 68 97 02 95 AF 96 6A 97 02 95 9F 96 6B
+  1A416  dc.b     97 02 95 5F 96 6C 97 02 95 0F 96 6D 97 02 95 9F
+  1A426  dc.b     96 6D 97 02 95 2F 96 6E 97 02 95 0F 96 70 97 02
+  1A436  dc.b     95 8F 96 70 97 02 95 5F 96 72 97 02 95 5F 96 74
+  1A446  dc.b     97 02 95 AF 96 75 97 02 95 CF 96 76 97 02 95 DF
+  1A456  dc.b     96 77 97 02 95 8F 96 79 97 02 95 CF 96 7A 97 02
+  1A466  dc.b     95 CF 96 7B 97 02 95 4F 96 7D 97 02 95 9F 96 7E
+  1A476  dc.b     97 02 95 5F 96 7F 97 02 95 1F 96 80 97 02 95 6F
+  1A486  dc.b     96 81 97 02 95 9F 96 82 97 02 95 2F 96 85 97 02
+  1A496  dc.b     95 9F 96 86 97 02 95 8F 96 88 97 02 95 7F 96 8A
+  1A4A6  dc.b     97 02 95 EF 96 8B 97 02 95 1F 96 8D 97 02 95 3F
+  1A4B6  dc.b     96 8E 97 02 95 5F 96 8F 97 02 95 BF 96 90 97 02
+  1A4C6  dc.b     95 5F 96 92 97 02 95 25 96 E4 97 02 95 55 96 E5
+  1A4D6  dc.b     97 02 95 B5 96 E6 97 02 95 75 96 F4 97 02 95 D0
+  1A4E6  dc.b     96 31 97 02 95 C0 96 32 97 02 95 B0 96 33 97 02
+  1A4F6  dc.b     95 DF 96 93 97 02 95 CF 96 94 97 02 95 BF 96 95
+  1A506  dc.b     97 02 95 D5 96 E7 97 02 95 D5 96 E8 97 02 95 D5
+  1A516  dc.b     96 E9 97 02 95 40 96 05 97 02 95 7F 96 57 97 02
+  1A526  dc.b     95 25 96 AA 97 02 95 C5 96 BD 97 02 95 20 96 24
+  1A536  dc.b     97 02 95 DF 96 83 97 02
+tab_dma_segmento2:
+  1A53E  dc.b     95 B5 96 DA 97 02 95 00 96 35 97 02 95 00 96 36
+  1A54E  dc.b     97 02 95 20 96 37 97 02 95 00 96 38 97 02 95 30
+  1A55E  dc.b     96 39 97 02 95 00 96 00 97 00 95 00 96 00 97 00
+  1A56E  dc.b     95 10 96 3A 97 02 95 70 96 3B 97 02 95 00 96 00
+  1A57E  dc.b     97 00 95 00 96 00 97 00 95 40 96 3D 97 02 95 50
+  1A58E  dc.b     96 3E 97 02 95 20 96 3F 97 02 95 30 96 40 97 02
+  1A59E  dc.b     95 30 96 41 97 02 95 50 96 42 97 02 95 70 96 43
+  1A5AE  dc.b     97 02 95 30 96 44 97 02 95 C0 96 44 97 02 95 00
+  1A5BE  dc.b     96 00 97 00 95 B0 96 45 97 02 95 50 96 46 97 02
+  1A5CE  dc.b     95 10 96 47 97 02 95 C0 96 47 97 02 95 C0 96 48
+  1A5DE  dc.b     97 02 95 50 96 49 97 02 95 F0 96 49 97 02 95 90
+  1A5EE  dc.b     96 4A 97 02 95 00 96 00 97 00 95 B0 96 4A 97 02
+  1A5FE  dc.b     95 00 96 00 97 00 95 E0 96 4B
+
+sub_1A608:
+  1A608  subx.b   d2, d3
+  1A60A  sub.w    d2, -(a0)
+  1A60C  sub.w    a4, d3
+  1A60E  subx.b   d2, d3
+  1A610  sub.b    d2, -(a0)
+  1A612  sub.w    a5, d3
+  1A614  subx.b   d2, d3
+  1A616  sub.w    d2, -$15(a5, a1.w)
+  1A61A  subx.b   d2, d3
+  1A61C  subx.l   d5, d2
+  1A61E  suba.w   -$68fe(a4), a3
+  1A622  sub.w    d2, -$13(a5, a1.w)
+  1A626  subx.b   d2, d3
+  1A628  suba.l   -$13(a5, a1.w), a2
+  1A62C  subx.b   d2, d3
+  1A62E  sub.w    d2, -(a5)
+  1A630  suba.w   -$68fe(a7), a3
+  1A634  sub.w    d2, -(a5)
+  1A636  suba.w   ([a0, a1.w * 8], $95b5), a3
+  1A63C  suba.w   ([a1, a1.w * 8], $95b5), a3
+  1A642  suba.w   ([a2, a1.w * 8], $9595), a3
+  1A648  suba.w   ([a3, a1.w * 8], $9535), a3
+  1A64E  suba.w   ([a4, a1.w * 8], $952f), a3
+  1A654  sub.l    (a7), d3
+  1A656  subx.b   d2, d3
+  1A658  sub.b    d2, (a7)+
+  1A65A  sub.l    (a0)+, d3
+  1A65C  subx.b   d2, d3
+  1A65E  subx.w   -(a7), -(a2)
+  1A660  sub.l    (a1)+, d3
+  1A662  subx.b   d2, d3
+  1A664  suba.l   -$6967(a7), a2
+  1A668  subx.b   d2, d3
+  1A66A  dc.b     95 BF 96 9B 97 02 95 0F 96 9D 97 02 95 8F 96 9D
+  1A67A  dc.b     97 02 95 8F 96 9E 97 02 95 1F 96 9B 97 02 95 E5
+  1A68A  dc.b     96 EE 97 02
+tab_caixas_colisao:
+  1A68E  ; 1280 bytes de dados (ate 1AB8D)
+tab_faixas_profundidade:
+  1AB8E  ; 1192 bytes de dados (ate 1B035)
+tab_posicoes_inimigos:
+  1B036  ; 3640 bytes de dados (ate 1BE6D)
+
+sub_1BE6E:
+  1BE6E  suba.w   d5, a5
+  1BE70  dc.b     E7 CE 08 70 8D 66 B1 79 BF 44 3E 08 5C AC FB AB
+  1BE80  dc.b     22 E2 7B 22 AC 8C C4 F6 46 EC 8C 44 F6 47 69 F0
+  1BE90  dc.b     9C 22 82 7D 10 E1 14 83 FA 21 C2 2A D7 9E C8 70
+  1BEA0  dc.b     8A B2 1F 44 3E 08 A6 AF 64 38 46 EC 8C 44 E1 1C
+  1BEB0  dc.b     AF 9F 85 CE AB 95 56 43 E8 87 C1 14 D0 00 00 1C
+  1BEC0  dc.b     80 03 00 14 0A 25 1A 36 3C 47 7B 58 F9 81 03 03
+  1BED0  dc.b     82 03 02 15 1B 83 05 18 84 04 08 85 04 09 86 05
+  1BEE0  dc.b     19 87 08 F8 88 03 01 89 06 3A 16 3B 8A 04 0B 8B
+  1BEF0  dc.b     06 38 8C 06 39 8D 07 7A 8E 08 FA FF D3 4E A3 AA
+  1BF00  dc.b     C1 81 BA 9E 6B A3 9F 25 CF CF 5A 89 0B CC 99 08
+  1BF10  dc.b     11 1C 53 08 28 2D 73 52 37 CC 85 E4 08 36 AA 4D
+  1BF20  dc.b     64 49 F1 64 88 E2 AC 41 A6 13 22 3A A4 43 A9 09
+  1BF30  dc.b     91 8E 2A 0F 9D D3 84 C8 9F 55 04 34 C8 C7 35 9D
+  1BF40  dc.b     5A 22 3A 0B 24 3E FD CC 4F CF A2 84 48 C0 CD 7D
+  1BF50  dc.b     0C 98 9F 9C 99 0B 51 C0 7F 8F 10 77 58 E0 3E 0E
+  1BF60  dc.b     4A 82 E3 80 F0 55 EB F2 92 18 CD 58 C8 89 D2 A2
+  1BF70  dc.b     10 58 2F 1D 07 03 05 32 23 E8 30 60 73 3A 55 C9
+  1BF80  dc.b     5E EE 0B 8E 83 E0 C6 98 50 5C 72 1E 08 7A 6A 0B
+  1BF90  dc.b     44 3C 1F 3B A7 73 93 51 FA 1D 7A C9 62 7F 43 4D
+  1BFA0  dc.b     41 13 C0 68 86 A0 B5 E8 34 6B BF 7F A2 A7 C0 5F
+  1BFB0  dc.b     01 15 80 E7 A0 A4 64 2F 82 E6 C7 E4 4E 7C 97 3F
+  1BFC0  dc.b     27 51 3A 74 42 11 23 1E 70 30 50 21 7D 04 44 ED
+  1BFD0  dc.b     91 24 2C 18 36 88 C5 84 C6 0E BF 29 21 79 C9 C9
+  1BFE0  dc.b     E6 74 EB 27 27 64 2F A0 B8 12 36 43 E0 28 19 3C
+  1BFF0  dc.b     C8 5E 72 51 A6 14 11 8E 03 9F 68 28 23 16 1A A7
+  1C000  dc.b     5D D3 BF CA 9A 28 3D 7A 92 C7 48 3A 6A 08 9B 0F
+  1C010  dc.b     26 94 11 1E 83 C9 0F BF 78 73 F3 9D 44 EB AA 65
+  1C020  dc.b     05 15 3D 07 C9 C5 A8 0D 7D 04 C6 4E B1 13 A7 59
+  1C030  dc.b     19 2A 0B CF 01 E0 CA B8 2F 16 16 0D 73 3A 75 F0
+  1C040  dc.b     17 98 73 F3 C6 94 11 92 1F 25 74 A0 8C 70 1E 02
+  1C050  dc.b     17 F0 5E 2C 3C 91 8A 90 A0 88 F4 1A F6 82 82 31
+  1C060  dc.b     C8 73 4E BB A7 78 05 D2 87 AE 01 61 A8 74 D4 11
+  1C070  dc.b     9B 0E 74 A0 8F 8F 41 AA 7D FB FC A4 E9 D7 C0 43
+  1C080  dc.b     99 D3 D1 92 A5 89 E4 2F C7 98 E9 4F E8 7D 07 E8
+  1C090  dc.b     E4 AC 90 EC 3E 86 56 9C 4E A6 91 C9 52 D6 08 44
+  1C0A0  dc.b     47 5A FC A4 EB AA FA 28 C4 E9 54 8C 95 25 4F 41
+  1C0B0  dc.b     41 CD AC 91 3E 87 E4 4A 1C CE 95 70 51 A8 0A 48
+  1C0C0  dc.b     5C 07 9F 79 0A 4B C7 21 A2 1D 77 4E E7 E0 D7 E8
+  1C0D0  dc.b     9E BD 7C 16 31 B7 4D 49 59 E0 34 69 49 73 F4 1E
+  1C0E0  dc.b     69 F7 EF F2 92 31 E7 D0 C9 89 F9 C9 C9 89 18 F1
+  1C0F0  dc.b     14 56 48 F8 E8 2F 81 80 BE 2A 7D 04 CC BD 43 9F
+  1C100  dc.b     9E 35 CC E9 D1 19 2B 24 3E 02 C1 C9 52 57 C7 01
+  1C110  dc.b     31 B8 9D 3A 21 1F 15 91 8B 0B 22 4D 20 A4 88 B1
+  1C120  dc.b     B3 E1 0A 7A 5F 1C 05 8F 7D D2 CC FE 62 AD E1 EA
+  1C130  dc.b     7F 30 C7 0F 19 D2 92 31 63 77 4A 0B C7 21 E3 5B
+  1C140  dc.b     22 3D 05 9D 26 43 E0 2C EB BF 6F F2 7F 2A 29 CF
+  1C150  dc.b     C9 FF 03 90 FC E7 5F BF A8 1B 22 2C 6C FB 7B 22
+  1C160  dc.b     2C 6C 87 5D D2 1B 22 2C 6C FB 7B 22 2C 6C 87 5D
+  1C170  dc.b     E9 EC 88 B1 B3 ED EC 88 B1 B2 1D 77 58 3B BC 45
+  1C180  dc.b     8D 90 F7 62 2C 2C 74 1D A2 22 C2 C6 B6 44 58 DD
+  1C190  dc.b     87 B2 22 C2 83 5B 22 2C 6E E9 32 22 C2 93 5B 38
+  1C1A0  dc.b     8B 0A 08 7B 38 8B 0A 75 DD 6C 88 B0 A0 D6 C8 8B
+  1C1B0  dc.b     1B BA 4C 88 B0 A4 D6 CE 22 C2 00 00 00 01 03 00
+  1C1C0  dc.b     FF FF 13 00
+tab_ondas:
+  1C1C4  dc.b     00 10 00 3E 00 6C 00 9A 00 C8 01 06 01 44 01 76
+  1C1D4  dc.b     00 0A 00 16 00 1C 00 22 00 28 00 FF 68 00 00 00
+  1C1E4  dc.b     00 01 02 00 00 03 00 01 02 00 00 03 00 01 03 00
+  1C1F4  dc.b     00 06 00 01 04 00 10 00 00 00 00 00 00 00 00 0A
+  1C204  dc.b     00 16 00 1C 00 22 00 28 00 FF 68 00 00 00 00 01
+  1C214  dc.b     02 00 00 03 01 04 00 00 10 00 01 03 00 00 00 06
+  1C224  dc.b     01 03 05 00 10 06 01 00 00 00 00 00 00 0A 00 16
+  1C234  dc.b     00 1C 00 22 00 28 00 FF 68 00 00 00 01 03 00 00
+  1C244  dc.b     01 06 01 04 05 00 11 00 02 03 04 00 13 06 01 04
+  1C254  dc.b     05 00 11 00 01 00 00 00 00 00 00 0A 00 16 00 1C
+  1C264  dc.b     00 22 00 28 00 FF 68 00 00 00 01 02 04 00 21 04
+  1C274  dc.b     01 02 00 00 01 04 03 02 04 00 27 03 01 02 00 00
+  1C284  dc.b     01 04 01 00 00 00 00 01 00 0E 00 1A 00 20 00 26
+  1C294  dc.b     00 2C 00 32 00 38 00 FF 68 00 00 00 01 02 00 00
+  1C2A4  dc.b     00 01 01 03 00 00 01 07 02 04 00 00 23 00 01 03
+  1C2B4  dc.b     00 00 01 06 03 05 00 00 26 00 01 02 00 00 01 04
+  1C2C4  dc.b     00 00 00 00 00 00 00 0E 00 1A 00 20 00 26 00 2C
+  1C2D4  dc.b     00 32 00 38 00 FF 68 00 00 00 01 02 00 00 02 04
+  1C2E4  dc.b     01 02 00 00 02 04 01 03 00 00 02 07 01 02 04 00
+  1C2F4  dc.b     22 04 03 04 05 00 27 02 02 03 05 00 24 07 01 00
+  1C304  dc.b     00 00 00 00 00 0E 00 0E 00 1A 00 20 00 26 00 2C
+  1C314  dc.b     00 2C 00 FF 68 00 00 00 01 03 00 00 01 06 01 03
+  1C324  dc.b     00 00 01 06 03 02 00 00 07 03 03 02 04 00 27 04
+  1C334  dc.b     03 02 04 00 17 03 00 0E 00 1A 00 20 00 26 00 2C
+  1C344  dc.b     00 32 00 38 00 FF 68 00 00 04 01 02 04 00 10 03
+  1C354  dc.b     01 02 05 00 11 04 01 02 05 00 22 04 02 05 00 00
+  1C364  dc.b     24 05 03 04 00 00 27 08 03 04 05 00 38 05 00 01
+  1C374  dc.b     00 05 00 02 00 02 F4 A2 1C 00 00 02 F4 4E 1B 00
+  1C384  dc.b     00 03 51 3C 08 00 00 02 F4 DE 1D 00 00 02 F5 32
+  1C394  dc.b     1D 00 00 02 F4 4E 1B 00 00 03 51 3C 08 00 00 03
+  1C3A4  dc.b     51 72 05 00
+tab_paletas_inimigos:
+  1C3A8  dc.b     55 1B 00 01 C3 CC 56 1C 00 01 C3 D8 57 1D 00 01
+  1C3B8  dc.b     C3 E0 58 1E 00 01 C3 EC 30 08 00 01 C3 F4 35 05
+  1C3C8  dc.b     00 03 51 72 00 02 F4 4E 00 02 F4 6A 00 02 F4 86
+  1C3D8  dc.b     00 02 F4 A2 00 02 F4 C0 00 02 F4 DE 00 02 F4 FA
+  1C3E8  dc.b     00 02 F5 16 00 02 F5 32 00 02 F5 46 00 03 51 3C
+  1C3F8  dc.b     00 03 51 4E 00 03 51 60
+tab_ciclos_paleta:
+  1C400  dc.b     00 10 00 14 00 16 00 1A 00 1E 00 26 00 2E 00 32
+  1C410  dc.b     00 26 FF FF FF FF 00 E6 FF FF 01 4A FF FF 01 5C
+  1C420  dc.b     01 7A 01 88 FF FF 01 8E 01 B0 01 CC FF FF 01 DC
+  1C430  dc.b     FF FF 01 EC FF FF 00 04 00 18 00 04 AF 8E B3 E2
+  1C440  dc.b     D1 AE E1 44 AF 8E B3 E2 D1 AE E1 44 A3 E2 BF 8E
+  1C450  dc.b     D1 44 E1 AE A3 E2 BF 8E D1 44 E1 AE AF 8E B3 E2
+  1C460  dc.b     D1 AE E1 44 AF 8E B3 E2 D1 44 E1 AE AF 8E B3 E2
+  1C470  dc.b     D1 AE E1 44 AF 8E B3 E2 D1 44 E1 AE AF 8E B3 E2
+  1C480  dc.b     D1 AE E1 44 AF 8E B3 E2 D1 44 E1 AE AB 6A B3 A2
+  1C490  dc.b     D1 AE E1 44 A7 46 B3 62 D1 44 E1 AE A5 24 B3 42
+  1C4A0  dc.b     D1 AE E1 44 A7 46 B3 62 D1 44 E1 AE AB 6A B3 A2
+  1C4B0  dc.b     D1 AE E1 44 AF 8E B3 E2 D1 44 E1 AE AF C0 B1 4E
+  1C4C0  dc.b     D1 80 E7 E6 AF C0 B1 4E D1 80 E7 E6 A1 4E BF C0
+  1C4D0  dc.b     D7 E6 E1 80 A1 4E BF C0 D7 E6 E1 80 AF C0 B1 4E
+  1C4E0  dc.b     D1 80 E7 E6 A1 4E BF C0 D7 E6 E1 80 AF C0 B1 4E
+  1C4F0  dc.b     D1 80 E7 E6 A1 4E BF C0 D7 E6 E1 81 00 02 00 31
+  1C500  dc.b     00 01 A1 FE A1 BC A1 3C AB F0 AF 54 A1 FE A1 FE
+  1C510  dc.b     A1 FE A1 FE A1 FE A1 FE A1 FE A1 FE A1 FE A1 FE
+  1C520  dc.b     A1 FE A1 FE A1 FE A1 FE A1 FE A1 FE A1 FE A1 FE
+  1C530  dc.b     A1 FE A1 FE A1 FE A1 FE A1 FE A1 FE A1 FE A1 FE
+  1C540  dc.b     A1 FE A1 FE A1 FE A1 FE A1 FE A1 FE A1 FE A1 FE
+  1C550  dc.b     A1 FE A1 FE A1 FE A1 FE A1 FE A1 FE A1 FE A1 FE
+  1C560  dc.b     A1 FE A1 FF 00 05 00 08 00 01 F1 00 F1 02 F1 04
+  1C570  dc.b     F1 06 F3 08 F5 0A F7 2C F7 4F 00 05 00 0C 00 01
+  1C580  dc.b     F1 00 F1 02 F1 04 F1 06 F1 08 F1 0A F1 0C F1 0A
+  1C590  dc.b     F1 08 F1 06 F1 04 F1 03 00 08 00 04 00 01 C1 10
+  1C5A0  dc.b     C5 50 C7 74 C9 95 00 0A 00 04 00 01 D1 10 D1 10
+  1C5B0  dc.b     D3 30 D5 51 00 05 00 0E 00 01 C1 10 C1 12 C1 14
+  1C5C0  dc.b     C1 16 C1 18 C1 1A C1 1C C1 1E C1 1C C1 1A C1 18
+  1C5D0  dc.b     C1 16 C1 14 C1 13 00 02 00 0B 00 01 F1 0A F3 22
+  1C5E0  dc.b     F1 0A F3 22 F1 0A F3 22 F3 22 F3 22 F3 22 F3 22
+  1C5F0  dc.b     F3 23 00 04 00 03 00 03 D3 54 E5 76 F1 32 D1 32

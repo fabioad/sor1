@@ -1,0 +1,37 @@
+MODULOS DO CODIGO
+
+arquivo                             faixa             conteudo
+
+00_vetores_e_reset                  00000-003A1       Vetores, cabecalho, inicializacao
+01_loop_principal_e_ondas           003A2-00FE7       Laco principal (tabela de modos) e interpretador das ondas de inimigos
+02_menu_opcoes_selecao              00FE8-01C43       Menu, opcoes, codigo secreto e selecao de personagem
+03_jogador                          01C44-040A5       Jogadores: estados, comandos, combo, agarrao, fisica
+04_jogador_hud_especial             040A6-066FF       Ataque especial, energia, HUD, morte
+05_objetos_armas_itens_cenario      06700-07F17       Armas, itens, objetos quebraveis e perigos do cenario
+06_video_e_descompressores          07F18-087C5       VRAM, mapas, controles, Nemesis, Enigma, Kosinski, fila PLC
+07_final_ruim                       087C6-08EAB       Final ruim
+08_modos_das_telas                  08EAC-092AB       Entrada e laco de cada modo de tela
+09_ia_comum                         092AC-0A59B       Estados comuns dos inimigos: atingido, derrubado, agarrado, morto
+10_colisao_e_suporte                0A59C-0AD8D       Artes, mapas, colisao de golpes e do cenario
+11_objetos_sprites_animacao         0AD8E-0B42D       Interpretador de objetos, montagem de sprites e animacao
+12_cenas_intro_staff                0B42E-0D605       Interpretador de cenas, objetos da introducao, titulo e staff
+13_ia_galsia                        0D606-0E4D1       IA: Galsia (20 a 23)
+14_ia_signal                        0E4D2-0E8EF       IA: Signal (24)
+15_ia_haku_oh                       0E8F0-0F037       IA: Haku-Oh (25)
+16_ia_nora_jack_trio                0F038-101C7       IA: Nora (26), Jack (27/28), trio Haku-Oh (2A)
+17_paleta_fase_hud                  101C8-11B11       Sorteio, paletas, fades, inicio de fase, laco do jogo, tempo, pontos
+18_dialogo_mr_x                     11B12-1260D       Dialogo e escolha do Mr. X
+19_ranking_e_suporte_chefes         1260E-12B5B       Ranking e rotinas comuns de Abadede e Mr. X
+20_ia_mr_x                          12B5C-143CF       Mr. X sentado (33) e em combate (35)
+21_ia_abadede                       143D0-15847       Abadede (30/31)
+22_ia_onihime_yasha                 15848-15E6F       Onihime e Yasha (58)
+23_ia_souther                       15E70-16293       Souther (55)
+24_ia_chefes_comum_1                16294-16CE3       Queda, arremesso e morte dos chefes 55 a 58
+25_ia_antonio                       16CE4-174DF       Antonio (56) e bumerangue (96)
+26_ia_bongo                         174E0-1791F       Bongo (57) e fogo (97)
+27_ia_chefes_comum_2                17920-181E9       Movimento, contato e dano dos chefes
+28_round_clear                      181EA-18AF7       Tela de fim de fase
+29_camera_e_mapa                    18AF8-1A0B3       Camera, rolagem, montagem do mapa, carga da fase, VBlank
+30_dma_jogadores_e_tabelas          1A0B4-1C5FF       DMA dos quadros e tabelas (caixas, ondas, paletas)
+31_tabelas_de_cenas                 3F000-3FFFF       Tabelas das cenas, paletas e nametables
+32_som_driver_68000                 72824-73CFF       Driver de som, lado 68000

@@ -1,0 +1,26 @@
+SFX AB  ROM 73EEE  canal FM3  instrumentos em 73D34
+  73EF4  f0 00                    instrumento 0
+  73EF6  f7 8c 0a 00 00           FM3 modo especial, desafinacao por operador [140, 10, 0, 0]
+  73EFB  f4 00 01 01 b0 ff 8c     vibrato espera=1 periodo=1 passo=-80 profundidade=140
+  73F02  f1 13                    volume 19
+  73F04  f1 13                    volume 19
+  73F06  fa 4e 00                 YM2612 reg $4E = $00
+  73F09  f8 03                    panorama os dois lados
+  73F0B  06 06                    nota FA# oitava 0 por 6 quadros
+  73F0D  0a 2a                    nota LA# oitava 2 por 10 quadros
+  73F0F  fb ff                    volume -1
+  73F11  0a 1b                    nota SI oitava 1 por 10 quadros
+  73F13  fb ff                    volume -1
+  73F15  0a 16                    nota FA# oitava 1 por 10 quadros
+  73F17  fb ff                    volume -1
+  73F19  0a 16                    nota FA# oitava 1 por 10 quadros
+  73F1B  fb ff                    volume -1
+  73F1D  0a 16                    nota FA# oitava 1 por 10 quadros
+  73F1F  fb ff                    volume -1
+  73F21  f8 01                    panorama esquerda
+  73F23  f5 08 00                 inicio de repeticao, 3x
+  73F26  0a 16                    nota FA# oitava 1 por 10 quadros
+  73F28  fb fe                    volume -2
+  73F2A  f6 03 03 07 00           repete a partir de 73F26
+  73F2F  f8 03                    panorama os dois lados
+  73F31  00                       fim do som

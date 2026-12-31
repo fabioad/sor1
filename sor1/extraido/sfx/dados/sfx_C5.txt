@@ -1,0 +1,19 @@
+SFX C5  ROM 7455E  canal FM3  instrumentos em 7458D
+  74564  f0 00                    instrumento 0
+  74566  f1 1a                    volume 26
+  74568  f4 00 01 01 e8 fe c8     vibrato espera=1 periodo=1 passo=-280 profundidade=200
+  7456F  f5 09 00                 inicio de repeticao, 3x
+  74572  02 27                    nota SOL oitava 2 por 2 quadros
+  74574  fd                       liga com a proxima nota
+  74575  fb fc                    volume -4
+  74577  f6 03 03 08 00           repete a partir de 74572
+  7457C  02 27                    nota SOL oitava 2 por 2 quadros
+  7457E  f1 0c                    volume 12
+  74580  02 27                    nota SOL oitava 2 por 2 quadros
+  74582  fd                       liga com a proxima nota
+  74583  fb fc                    volume -4
+  74585  02 27                    nota SOL oitava 2 por 2 quadros
+  74587  fd                       liga com a proxima nota
+  74588  fb fd                    volume -3
+  7458A  02 27                    nota SOL oitava 2 por 2 quadros
+  7458C  00                       fim do som

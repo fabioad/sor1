@@ -1,0 +1,114 @@
+{
+ "nome": "Letreiro BARE (sprites)",
+ "mapping_rom": "0x3a300",
+ "nota": "objetos 80 e 88; a palavra KNUCKLE e plano (mapas 11 e 12 da tabela 0x3F5B6)",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x6",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x4d9",
+   "quadros": [
+    {
+     "quadro": "3a4ed",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": 8,
+       "y": -24,
+       "larg": 4,
+       "alt": 3,
+       "tile": "0x0"
+      },
+      {
+       "x": -48,
+       "y": -32,
+       "larg": 4,
+       "alt": 4,
+       "tile": "0xc"
+      },
+      {
+       "x": -16,
+       "y": -32,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x1c"
+      },
+      {
+       "x": 0,
+       "y": -32,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x1d"
+      },
+      {
+       "x": -16,
+       "y": -24,
+       "larg": 3,
+       "alt": 3,
+       "tile": "0x1e"
+      },
+      {
+       "x": -56,
+       "y": -32,
+       "larg": 1,
+       "alt": 2,
+       "tile": "0x27"
+      },
+      {
+       "x": -56,
+       "y": -8,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x29"
+      }
+     ]
+    },
+    {
+     "quadro": "3a515",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -52,
+       "y": -24,
+       "larg": 4,
+       "alt": 2,
+       "tile": "0x2a"
+      },
+      {
+       "x": -20,
+       "y": -24,
+       "larg": 3,
+       "alt": 2,
+       "tile": "0x32"
+      },
+      {
+       "x": 4,
+       "y": -24,
+       "larg": 3,
+       "alt": 3,
+       "tile": "0x38"
+      },
+      {
+       "x": 28,
+       "y": -16,
+       "larg": 3,
+       "alt": 2,
+       "tile": "0x41"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x3a52e"
+}

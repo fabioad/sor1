@@ -1,0 +1,345 @@
+{
+ "id": "20",
+ "nome": "Galsia com faca",
+ "rotina": "0x0D606",
+ "tabela": "0x0D60E",
+ "estados": [
+  {
+   "estado": "00",
+   "rom": "0x0937A",
+   "nome": "inicio",
+   "descricao": "Espera aparecer na tela (0xA59C). Le vida, dano e pontos nas tabelas pela cor ($49), ajusta pela dificuldade, define o mapping e escolhe o primeiro estado.",
+   "quadros_vistos": 5839,
+   "transicoes_vistas": {
+    "01": 15
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "00"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "01",
+   "rom": "0x0D6AC",
+   "nome": "escolhe acao",
+   "descricao": "Escolhe o alvo mais proximo (0x96EC) e o proximo estado por $40 & 15.",
+   "quadros_vistos": 600,
+   "transicoes_vistas": {
+    "0D": 251,
+    "0C": 49
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "1C",
+    "1E",
+    "28",
+    "2C",
+    "38",
+    "3A",
+    "00",
+    "2E"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "02",
+   "rom": "0x09B36",
+   "nome": "atingido",
+   "descricao": "Levou golpe: toca B2, tira a vida (dano em $34 do atacante) e recua 2 pixels. Fica 24 quadros parado e volta ao estado 01; se a vida acaba ou o golpe derruba, vai para 03. $4A escolhe a variante (soco, golpe que levanta, queda no ar).",
+   "quadros_vistos": 298,
+   "transicoes_vistas": {
+    "03": 9,
+    "01": 5
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "08",
+    "0A",
+    "1E",
+    "38",
+    "2C",
+    "1C",
+    "3A"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "03",
+   "rom": "0x0D948",
+   "nome": "derrubado, larga a arma",
+   "descricao": "Se estava armado solta a arma no chao, vira o tipo sem arma (ID 22, comportamento 0) e segue pela queda comum (0x991A).",
+   "quadros_vistos": 28,
+   "transicoes_vistas": {
+    "0B": 13
+   },
+   "transicoes_no_codigo": [
+    "0B",
+    "03"
+   ],
+   "animacoes_vistas": [
+    "0A",
+    "1C",
+    "04",
+    "08",
+    "12",
+    "10",
+    "1E"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "04",
+   "rom": "0x0A43E",
+   "nome": "atordoado / congelado",
+   "descricao": "160 quadros atordoado pelo pimenteiro (animacao 0C). A mesma rotina segura o inimigo durante o ataque especial do carro ($FA1A) e quando nao ha jogador vivo.",
+   "quadros_vistos": 0,
+   "transicoes_vistas": {},
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "animacoes_vistas": [],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "05",
+   "rom": "0x0A04A",
+   "nome": "nas maos do jogador",
+   "descricao": "Agarrado: posicao e animacao comandadas pelo jogador por $7D (joelhadas, suplex, arremesso, salto por cima). Sai para 03 (derrubado) ou 01 (solto).",
+   "quadros_vistos": 128,
+   "transicoes_vistas": {
+    "03": 3,
+    "01": 2
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "12",
+    "04",
+    "10",
+    "38",
+    "1E",
+    "1C"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "06",
+   "rom": "0x0D62A",
+   "nome": "morto, larga a arma",
+   "descricao": "Avisa a arma ($51=2) e segue pela morte comum (0x9D16).",
+   "quadros_vistos": 962,
+   "transicoes_vistas": {
+    "00": 1
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "06",
+    "04"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "07",
+   "rom": "0x0DBCC",
+   "nome": "afasta e reposiciona",
+   "descricao": "Recuo: anda para longe do alvo e para cima ou para baixo ate Y 0x18 ou 0x58; depois passeia por tempo e velocidade sorteados (tabelas 0x1033A e 0xDD68) ate ficar longe. Se e chamado varias vezes seguidas ($6E) o passo vertical acelera.",
+   "quadros_vistos": 20268,
+   "transicoes_vistas": {
+    "01": 162,
+    "02": 5,
+    "05": 3
+   },
+   "transicoes_no_codigo": [
+    "01",
+    "07",
+    "06",
+    "0C",
+    "0D"
+   ],
+   "animacoes_vistas": [
+    "1C",
+    "1E",
+    "3A",
+    "38"
+   ],
+   "sons": [],
+   "velocidades": [
+    {
+     "eixo": "Z",
+     "px_por_quadro": 16.0
+    }
+   ]
+  },
+  {
+   "estado": "08",
+   "rom": "0x0D7BE",
+   "nome": "mede e decide (faca)",
+   "descricao": "Para 24 quadros. Se esta alinhado em profundidade: perto (< 0x60) da facada (09), longe arremessa (0A); desalinhado recua (07).",
+   "quadros_vistos": 12630,
+   "transicoes_vistas": {
+    "07": 140,
+    "0A": 61,
+    "09": 42,
+    "01": 20,
+    "03": 1
+   },
+   "transicoes_no_codigo": [
+    "0A",
+    "09",
+    "07",
+    "01"
+   ],
+   "animacoes_vistas": [
+    "1C",
+    "1E",
+    "3A",
+    "38"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "09",
+   "rom": "0x0D856",
+   "nome": "facada",
+   "descricao": "Anda ate o alcance, toca A5 e da a estocada; repete enquanto o alvo esta perto.",
+   "quadros_vistos": 1608,
+   "transicoes_vistas": {
+    "01": 35,
+    "02": 4,
+    "07": 3
+   },
+   "transicoes_no_codigo": [
+    "01",
+    "07"
+   ],
+   "animacoes_vistas": [
+    "1C",
+    "2C",
+    "1E",
+    "2E"
+   ],
+   "sons": [
+    "A5"
+   ],
+   "velocidades": []
+  },
+  {
+   "estado": "0A",
+   "rom": "0x0D8EC",
+   "nome": "arremessa a faca",
+   "descricao": "No quadro 1 solta a faca com o som A8 e volta a escolher.",
+   "quadros_vistos": 1342,
+   "transicoes_vistas": {
+    "01": 61
+   },
+   "transicoes_no_codigo": [
+    "01"
+   ],
+   "animacoes_vistas": [
+    "28",
+    "1C",
+    "2A",
+    "1E"
+   ],
+   "sons": [
+    "A8"
+   ],
+   "velocidades": []
+  },
+  {
+   "estado": "0B",
+   "rom": "0x0991A",
+   "nome": "derrubado",
+   "descricao": "Voa para tras (X 7, Z -9; X 10 quando morre), quica no chao com o som A3, espera um tempo sorteado e levanta. Com a vida negativa toca o grito de morte (D5 mulher; D8 ou D9 homem) e vai para o estado de morte.",
+   "quadros_vistos": 575,
+   "transicoes_vistas": {
+    "06": 13
+   },
+   "transicoes_no_codigo": [],
+   "animacoes_vistas": [
+    "06",
+    "04",
+    "10"
+   ],
+   "sons": [
+    "B2",
+    "D9"
+   ],
+   "velocidades": [
+    {
+     "eixo": "X",
+     "px_por_quadro": 7.0
+    },
+    {
+     "eixo": "Z",
+     "px_por_quadro": -9.0
+    },
+    {
+     "eixo": "X",
+     "px_por_quadro": 10.0
+    }
+   ]
+  },
+  {
+   "estado": "0C",
+   "rom": "0x0D6C0",
+   "nome": "avanca com a arma (corrida)",
+   "descricao": "Corre no alvo a 5 px/quadro com a faca a frente, dano por contato; passa por ele e freia.",
+   "quadros_vistos": 1822,
+   "transicoes_vistas": {
+    "07": 24,
+    "08": 20,
+    "02": 3,
+    "05": 2
+   },
+   "transicoes_no_codigo": [
+    "08"
+   ],
+   "animacoes_vistas": [
+    "38",
+    "3A",
+    "00",
+    "10",
+    "08"
+   ],
+   "sons": [],
+   "velocidades": []
+  },
+  {
+   "estado": "0D",
+   "rom": "0x0D76A",
+   "nome": "aproxima armado",
+   "descricao": "Cria a faca se ainda nao tem e anda ate o ponto ao lado do alvo a 2,25 px/quadro.",
+   "quadros_vistos": 5422,
+   "transicoes_vistas": {
+    "08": 244,
+    "07": 4,
+    "02": 2,
+    "03": 1
+   },
+   "transicoes_no_codigo": [
+    "08"
+   ],
+   "animacoes_vistas": [
+    "1C",
+    "1E",
+    "28",
+    "2C",
+    "00",
+    "2E",
+    "08",
+    "2A"
+   ],
+   "sons": [],
+   "velocidades": []
+  }
+ ]
+}

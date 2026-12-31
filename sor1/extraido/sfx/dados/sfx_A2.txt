@@ -1,0 +1,20 @@
+SFX A2  ROM 73C9C  canal FM3  instrumentos em 73CCE
+  73CA2  f0 00                    instrumento 0
+  73CA4  f1 13                    volume 19
+  73CA6  f7 64 f3 00 00           FM3 modo especial, desafinacao por operador [100, 243, 0, 0]
+  73CAB  f1 13                    volume 19
+  73CAD  01 07                    nota SOL oitava 0 por 1 quadros
+  73CAF  fd                       liga com a proxima nota
+  73CB0  01 47                    nota SOL oitava 4 por 1 quadros
+  73CB2  fd                       liga com a proxima nota
+  73CB3  01 37                    nota SOL oitava 3 por 1 quadros
+  73CB5  fd                       liga com a proxima nota
+  73CB6  01 27                    nota SOL oitava 2 por 1 quadros
+  73CB8  fd                       liga com a proxima nota
+  73CB9  f4 00 01 01 0a 00 50     vibrato espera=1 periodo=1 passo=10 profundidade=80
+  73CC0  f5 09 00                 inicio de repeticao, 7x
+  73CC3  03 17                    nota SOL oitava 1 por 3 quadros
+  73CC5  fd                       liga com a proxima nota
+  73CC6  fb fe                    volume -2
+  73CC8  f6 07 07 08 00           repete a partir de 73CC3
+  73CCD  00                       fim do som

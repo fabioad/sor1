@@ -1,0 +1,332 @@
+{
+ "id": "AC",
+ "rom": "73F34",
+ "canal": "FM3",
+ "transposicao": 5,
+ "trilha": "73F3A",
+ "instrumentos": [
+  {
+   "n": 0,
+   "rom": "73FA3",
+   "DT_MUL_30": [
+    114,
+    50,
+    114,
+    50
+   ],
+   "TL_40": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "RS_AR_50": [
+    31,
+    31,
+    17,
+    17
+   ],
+   "AM_DR_60": [
+    128,
+    128,
+    128,
+    128
+   ],
+   "SR_70": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "SL_RR_80": [
+    7,
+    7,
+    23,
+    23
+   ],
+   "FB_ALG_B0": 7
+  },
+  {
+   "n": 1,
+   "rom": "73FBC",
+   "DT_MUL_30": [
+    106,
+    96,
+    105,
+    97
+   ],
+   "TL_40": [
+    33,
+    7,
+    34,
+    0
+   ],
+   "RS_AR_50": [
+    223,
+    31,
+    31,
+    223
+   ],
+   "AM_DR_60": [
+    128,
+    132,
+    133,
+    129
+   ],
+   "SR_70": [
+    0,
+    4,
+    4,
+    2
+   ],
+   "SL_RR_80": [
+    7,
+    23,
+    7,
+    172
+   ],
+   "FB_ALG_B0": 59
+  }
+ ],
+ "comandos": [
+  {
+   "rom": "73F3A",
+   "bytes": "f0 00",
+   "cmd": "F0",
+   "texto": "instrumento 0"
+  },
+  {
+   "rom": "73F3C",
+   "bytes": "f1 0c",
+   "cmd": "F1",
+   "texto": "volume 12"
+  },
+  {
+   "rom": "73F3E",
+   "bytes": "f7 00 00 28 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [0, 0, 40, 0]"
+  },
+  {
+   "rom": "73F43",
+   "bytes": "f4 00 0a 01 fb ff fa",
+   "cmd": "F4",
+   "texto": "vibrato espera=10 periodo=1 passo=-5 profundidade=250"
+  },
+  {
+   "rom": "73F4A",
+   "bytes": "f5 09 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 4x"
+  },
+  {
+   "rom": "73F4D",
+   "bytes": "18 6b",
+   "cmd": "nota",
+   "quadros": 24,
+   "nota": "SI",
+   "oitava": 6,
+   "texto": "nota SI oitava 6 por 24 quadros"
+  },
+  {
+   "rom": "73F4F",
+   "bytes": "fd",
+   "cmd": "FD",
+   "texto": "liga com a proxima nota"
+  },
+  {
+   "rom": "73F50",
+   "bytes": "fb 01",
+   "cmd": "FB",
+   "texto": "volume +1"
+  },
+  {
+   "rom": "73F52",
+   "bytes": "f6 04 04 08 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 73F4D"
+  },
+  {
+   "rom": "73F57",
+   "bytes": "9c",
+   "cmd": "pausa",
+   "quadros": 28,
+   "texto": "pausa por 28 quadros"
+  },
+  {
+   "rom": "73F58",
+   "bytes": "f0 01",
+   "cmd": "F0",
+   "texto": "instrumento 1"
+  },
+  {
+   "rom": "73F5A",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "73F5C",
+   "bytes": "f7 b4 f6 00 00",
+   "cmd": "F7",
+   "texto": "FM3 modo especial, desafinacao por operador [180, 246, 0, 0]"
+  },
+  {
+   "rom": "73F61",
+   "bytes": "f4 00 01 01 20 fe 8c",
+   "cmd": "F4",
+   "texto": "vibrato espera=1 periodo=1 passo=-480 profundidade=140"
+  },
+  {
+   "rom": "73F68",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "73F6A",
+   "bytes": "f1 05",
+   "cmd": "F1",
+   "texto": "volume 5"
+  },
+  {
+   "rom": "73F6C",
+   "bytes": "f3 01",
+   "cmd": "F3",
+   "texto": "corta nota faltando 1 quadros"
+  },
+  {
+   "rom": "73F6E",
+   "bytes": "f5 0c 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 7x"
+  },
+  {
+   "rom": "73F71",
+   "bytes": "06 13",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "RE#",
+   "oitava": 1,
+   "texto": "nota RE# oitava 1 por 6 quadros"
+  },
+  {
+   "rom": "73F73",
+   "bytes": "fb 02",
+   "cmd": "FB",
+   "texto": "volume +2"
+  },
+  {
+   "rom": "73F75",
+   "bytes": "f2 32 00 2b",
+   "cmd": "F2",
+   "texto": "desafinacao 50 (soma)"
+  },
+  {
+   "rom": "73F79",
+   "bytes": "f6 07 07 0b 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 73F71"
+  },
+  {
+   "rom": "73F7E",
+   "bytes": "f1 13",
+   "cmd": "F1",
+   "texto": "volume 19"
+  },
+  {
+   "rom": "73F80",
+   "bytes": "f5 0c 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 16x"
+  },
+  {
+   "rom": "73F83",
+   "bytes": "06 13",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "RE#",
+   "oitava": 1,
+   "texto": "nota RE# oitava 1 por 6 quadros"
+  },
+  {
+   "rom": "73F85",
+   "bytes": "06 13",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "RE#",
+   "oitava": 1,
+   "texto": "nota RE# oitava 1 por 6 quadros"
+  },
+  {
+   "rom": "73F87",
+   "bytes": "f2 64 00 2b",
+   "cmd": "F2",
+   "texto": "desafinacao 100 (soma)"
+  },
+  {
+   "rom": "73F8B",
+   "bytes": "f6 10 10 0b 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 73F83"
+  },
+  {
+   "rom": "73F90",
+   "bytes": "f5 0e 00",
+   "cmd": "F5",
+   "texto": "inicio de repeticao, 15x"
+  },
+  {
+   "rom": "73F93",
+   "bytes": "06 13",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "RE#",
+   "oitava": 1,
+   "texto": "nota RE# oitava 1 por 6 quadros"
+  },
+  {
+   "rom": "73F95",
+   "bytes": "06 13",
+   "cmd": "nota",
+   "quadros": 6,
+   "nota": "RE#",
+   "oitava": 1,
+   "texto": "nota RE# oitava 1 por 6 quadros"
+  },
+  {
+   "rom": "73F97",
+   "bytes": "f2 9c ff 2b",
+   "cmd": "F2",
+   "texto": "desafinacao -100 (soma)"
+  },
+  {
+   "rom": "73F9B",
+   "bytes": "fb ff",
+   "cmd": "FB",
+   "texto": "volume -1"
+  },
+  {
+   "rom": "73F9D",
+   "bytes": "f6 01 0f 0d 00",
+   "cmd": "F6",
+   "texto": "repete a partir de 73F93"
+  },
+  {
+   "rom": "73FA2",
+   "bytes": "00",
+   "cmd": "fim",
+   "texto": "fim do som"
+  }
+ ],
+ "tocado_em": [
+  "0642E"
+ ],
+ "medido": {
+  "ms": 9043,
+  "pico": 6665,
+  "cortado": false,
+  "modo": "0x12"
+ },
+ "uso": "ataque especial: fogo (objeto 0D), 9 segundos"
+}

@@ -1,0 +1,132 @@
+{
+ "nome": "Mesa com toalha",
+ "mapping_rom": "0x6ed72",
+ "nota": "IDs de objeto 45; visto em ['fase 8']; tile word 0000",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x0",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6ed80",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 241,
+     "caixa_corpo": 241,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -24,
+       "y": -40,
+       "larg": 3,
+       "alt": 4,
+       "tile": "0x106"
+      },
+      {
+       "x": 0,
+       "y": -40,
+       "larg": 3,
+       "alt": 4,
+       "tile": "0x906"
+      },
+      {
+       "x": -24,
+       "y": -8,
+       "larg": 3,
+       "alt": 1,
+       "tile": "0x112"
+      },
+      {
+       "x": 0,
+       "y": -8,
+       "larg": 3,
+       "alt": 1,
+       "tile": "0x912"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "indice": 1,
+   "d0": "0x2",
+   "codigo_duracao": 1,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6ed99",
+     "espelhado": false,
+     "duracao": 1,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -16,
+       "y": -40,
+       "larg": 2,
+       "alt": 3,
+       "tile": "0x115"
+      },
+      {
+       "x": 0,
+       "y": -40,
+       "larg": 2,
+       "alt": 3,
+       "tile": "0x915"
+      },
+      {
+       "x": -24,
+       "y": -32,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x11b"
+      },
+      {
+       "x": 16,
+       "y": -32,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x91b"
+      },
+      {
+       "x": -24,
+       "y": -16,
+       "larg": 3,
+       "alt": 2,
+       "tile": "0x11c"
+      },
+      {
+       "x": 0,
+       "y": -16,
+       "larg": 3,
+       "alt": 2,
+       "tile": "0x91c"
+      }
+     ]
+    },
+    {
+     "quadro": "6eddd",
+     "espelhado": false,
+     "duracao": 1,
+     "caixa_ataque": 0,
+     "caixa_corpo": 242,
+     "dma": null,
+     "sprites": [
+      {
+       "x": 0,
+       "y": 0,
+       "larg": 1,
+       "alt": 1,
+       "tile": "0x0"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x6ede7"
+}

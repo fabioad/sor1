@@ -1,0 +1,11 @@
+SFX C2  ROM 744CC  canal FM3  instrumentos em 73CCE
+  744D2  f0 00                    instrumento 0
+  744D4  f7 00 64 c8 00           FM3 modo especial, desafinacao por operador [0, 100, 200, 0]
+  744D9  f1 13                    volume 19
+  744DB  f4 00 01 01 6a ff fa     vibrato espera=1 periodo=1 passo=-150 profundidade=250
+  744E2  fa 4a 2d                 YM2612 reg $4A = $2D
+  744E5  f5 08 00                 inicio de repeticao, 4x
+  744E8  06 30                    nota DO oitava 3 por 6 quadros
+  744EA  fb fc                    volume -4
+  744EC  f6 04 04 07 00           repete a partir de 744E8
+  744F1  00                       fim do som

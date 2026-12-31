@@ -1,0 +1,65 @@
+{
+ "nome": "Coluna de cenario (fase 3)",
+ "mapping_rom": "0x6d672",
+ "nota": "IDs de objeto 4E; visto em ['fase 3']; tile word 0000",
+ "arte": [],
+ "animacoes": [
+  {
+   "indice": 0,
+   "d0": "0x0",
+   "codigo_duracao": 0,
+   "banco_tiles": "0x0",
+   "quadros": [
+    {
+     "quadro": "6d67a",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -8,
+       "y": -32,
+       "larg": 2,
+       "alt": 4,
+       "tile": "0x6122"
+      },
+      {
+       "x": -8,
+       "y": -64,
+       "larg": 2,
+       "alt": 4,
+       "tile": "0x6122"
+      }
+     ]
+    },
+    {
+     "quadro": "6d689",
+     "espelhado": false,
+     "duracao": 0,
+     "caixa_ataque": 0,
+     "caixa_corpo": 0,
+     "dma": null,
+     "sprites": [
+      {
+       "x": -8,
+       "y": -56,
+       "larg": 2,
+       "alt": 4,
+       "tile": "0x6122"
+      },
+      {
+       "x": -8,
+       "y": -32,
+       "larg": 2,
+       "alt": 4,
+       "tile": "0x6122"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mapping_fim": "0x6d698"
+}
