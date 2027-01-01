@@ -1,0 +1,10 @@
+; cartucho SA-1, 4 MB: arquivo em sequencia em $C0-$FF; $00:8000-FFFF = primeiros 32 KB
+.MEMORYMAP
+  SLOTSIZE $10000
+  DEFAULTSLOT 0
+  SLOT 0 $0000
+  SLOT 1 $0 $2000
+.ENDME
+.ROMBANKSIZE $10000
+.ROMBANKS 64
+.BASE $C0

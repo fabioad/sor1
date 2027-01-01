@@ -1,0 +1,114 @@
+"""Toca as 26 musicas de Streets of Rage 2 no Genesis Plus GX e le, quadro a quadro, as variaveis do driver mucom-MD na RAM.
+Uso: python3 -I extrai_quadros.py ROM NUCLEO.so PASTA_TRABALHO
+Grava ../dados/sor2_quadros.pkl (notas) e, na pasta de trabalho, o som de cada canal isolado (para fiel.py -m)."""
+import sys,os,pickle,ctypes as C,site
+sys.path.append(site.getusersitepackages())
+import numpy as np
+from multiprocessing import Pool
+AQ=os.path.dirname(os.path.abspath(__file__))
+ROM,NUCLEO,PASTA=sys.argv[1:4]
+# id: (quadros por tempo, inicio do laco, fim do laco, quadros a gravar); os compassos da ROM comecam no quadro 0
+TEMPOS={0:(28,896,6272,6332),1:(28,896,5376,5436),2:(28,0,6272,6332),3:(30,120,2280,2235),4:(36,144,2736,2670),5:(28,0,6272,6332),6:(36,0,4032,4092),7:(24,0,7680,7740),8:(34,136,6392,6317),9:(32,32,5152,5212),
+ 0xa:(36,1152,10368,10428),0xb:(28,None,None,529),0xd:(28,0,5376,5436),0xe:(24,0,3456,3516),0xf:(28,448,4032,4092),0x11:(28,896,3584,3644),0x12:(28,896,7168,7228),0x13:(28,896,2688,2748),0x14:(28,0,5376,5436),
+ 0x15:(24,0,4224,4284),0x16:(28,112,2800,2860),0x17:(28,112,2800,2860),0x18:(36,36,1188,2400),0x19:(32,None,None,1596),0x1a:(28,0,1792,1852),0x1b:(36,1152,3456,3516)}
+IDS=sorted(TEMPOS)
+TAB=0x429ce
+CAN={'FM1':0xa014,'FM2':0xa0b4,'FM3':0xa154,'PSG1':0xa1f4,'PSG2':0xa294,'PSG3':0xa334,'FM4':0xa3d4,'FM5':0xa474,'DAC':0xa514}
+VOL=[0x36,0x33,0x30,0x2d,0x2a,0x28,0x25,0x22,0x20,0x1d,0x1a,0x18,0x15,0x12,0x10,0x0d,0x0a,0x08,0x05,0x02]
+class Info(C.Structure): _fields_=[('path',C.c_char_p),('data',C.c_void_p),('size',C.c_size_t),('meta',C.c_char_p)]
+class Emu:
+    def __init__(s,rom,canal):
+        s.l=C.CDLL(NUCLEO); s.aud=[]; s.k=[]; s.d=C.c_char_p(PASTA.encode()); s.n=0
+        def env(cmd,d):
+            c=cmd&0xffff
+            if c in(9,31): C.cast(d,C.POINTER(C.c_char_p))[0]=s.d; return True
+            if c==10: return True
+            if c==15:
+                q=C.cast(d,C.POINTER(C.c_char_p)); k=(q[0] or b'').decode(); nome=None
+                if k.startswith('genesis_plus_gx_md_channel_'): nome=['FM1','FM2','FM3','FM4','FM5','DAC'][int(k[27])]
+                if k.startswith('genesis_plus_gx_psg_channel_'): nome=['PSG1','PSG2','PSG3','PSG3'][int(k[28])]
+                if not nome: return False
+                s.k.append(C.c_char_p(b'100' if canal in('mix',nome) else b'0')); q[1]=s.k[-1]; return True
+            if c==17: s.n+=1; C.cast(d,C.POINTER(C.c_bool))[0]=s.n in(1,2,30); return True
+            return False
+        def ab(d,n): s.aud.append(C.string_at(d,n*4)); return n
+        P=C.CFUNCTYPE(None); s.cb=[C.CFUNCTYPE(C.c_bool,C.c_uint,C.c_void_p)(env),C.CFUNCTYPE(None,C.c_void_p,C.c_uint,C.c_uint,C.c_size_t)(lambda *a:None),C.CFUNCTYPE(None,C.c_int16,C.c_int16)(lambda *a:None),C.CFUNCTYPE(C.c_size_t,C.c_void_p,C.c_size_t)(ab),P(lambda:None),C.CFUNCTYPE(C.c_int16,C.c_uint,C.c_uint,C.c_uint,C.c_uint)(lambda *a:0)]
+        for n,c in zip(('environment','video_refresh','audio_sample','audio_sample_batch','input_poll','input_state'),s.cb): getattr(s.l,'retro_set_'+n)(c)
+        s.l.retro_init(); b=open(rom,'rb').read(); s.buf=C.create_string_buffer(b,len(b)); i=Info(rom.encode(),C.cast(s.buf,C.c_void_p),len(b),None)
+        s.l.retro_load_game.argtypes=[C.c_void_p]; assert s.l.retro_load_game(C.byref(i)); s.l.retro_get_memory_data.restype=C.c_void_p
+        s.ram=(C.c_uint8*0x10000).from_address(s.l.retro_get_memory_data(2))
+    def run(s,n=1):
+        for _ in range(n): s.l.retro_run()
+    def r8(s,a): return s.ram[a^1]
+    def r16(s,a): return s.r8(a)<<8|s.r8(a+1)
+    def w16(s,a,v): s.ram[a^1]=v>>8; s.ram[(a+1)^1]=v&255
+def rom_de_som():
+    """a tela da SEGA vira um laco que so repassa pedidos de som"""
+    d=bytearray(open(ROM,'rb').read()); c=bytes.fromhex('70007200303900ffa9046712427900ffa904323900ffa9064eb9000400084e75'); d[0x574c:0x574c+len(c)]=c
+    s=sum(int.from_bytes(d[i:i+2],'big') for i in range(0x200,len(d),2))&0xffff; d[0x18e:0x190]=s.to_bytes(2,'big'); p=PASTA+'/rom_som.bin'; open(p,'wb').write(d); return p
+def fnum(v): b=v>>11&7; f=v&0x7ff; return 69+12*np.log2(f*7670453/(144*2**(21-b))/440) if f else None
+def mede(j):
+    i,canal,nq=j; e=Emu(PASTA+'/rom_som.bin',canal); e.run(300); e.w16(0xa906,0); e.w16(0xa904,0x100+i)
+    for k in range(20):
+        e.aud.clear(); e.run(1)
+        if any(e.r8(b+6) for b in CAN.values()): break
+    Q=[]
+    for t in range(nq):
+        if t: e.run(1)
+        if canal=='mix': Q.append({c:(e.r8(b),e.r8(b+1),e.r8(b+6),e.r8(b+7),e.r16(b+8),e.r8(b+0x14),e.r8(b+0x15),e.r8(b+0x16),e.r8(b+0x17),e.r8(b+0x1a)|e.r8(b+0x1b),e.r8(b+0x74),e.r8(b+0x73),e.r8(b+0x77),e.r16(b+4)) for c,b in CAN.items()})
+    a=np.frombuffer(b''.join(e.aud),'<i2').reshape(-1,2)
+    if canal=='mix': np.save(f'{PASTA}/{i:02x}_mix.npy',a); return i,Q,len(a)/nq
+    np.save(f'{PASTA}/{i:02x}_{canal}.npy',a.astype(float).mean(1).astype('<i2')); return i,canal,int(np.abs(a).max())
+def notas(i,Q):
+    """transforma as variaveis do driver em notas: inicio, altura e atenuacao por quadro, instrumento, panorama"""
+    Q=Q[1:]; R=[]
+    for c in CAN:
+        N=[]; cur=None; ant=None; eco=False
+        for t,q in enumerate(Q):
+            f0,f1,dur,gate,fn,ins,tl,vol,pan,ruido,f74,rev,nota,_=q[c]
+            if f0&0x10 and not (c[0]=='P' and False): cur=None; ant=q[c]; continue
+            novo=ant is None or ant[2]==1 or t==0
+            on=bool(f0&4); lig=ant is not None and bool(ant[0]&2)
+            if c=='DAC':
+                if novo and on and not f0&2: N.append(dict(t=t,alt=[None],db=[0],pc=ins,ins=ins,pan=(pan&3)<<6))
+                elif N and on: N[-1]['alt'].append(None); N[-1]['db'].append(0)
+                ant=q[c]; continue
+            tem=novo and bool(nota!=0xff) and not f0&8 and dur>0
+            if c[0]=='F':
+                a=fnum(fn) if fn not in(0,0xffff) else None
+                if tem and not(lig and cur): cur=dict(t=t,alt=[],db=[],pc=None,ins=ins,pan=(pan&3)<<6 or 0xc0,eco=0); N.append(cur); solta=False
+                if cur is None: ant=q[c]; continue
+                if not on:
+                    if not f74&0x20 or (f0&8 and f74&0x10): cur=None; ant=q[c]; continue
+                    cur['eco']+=1; d=54-VOL[min(19,(vol+rev&255)>>1)]; d=VOL[min(19,(vol+rev&255)>>1)]
+                else: d=tl
+                cur['alt'].append(a if a is not None else (cur['alt'][-1] if cur['alt'] else None)); cur['db'].append(d*.75)
+            else:
+                if tem and not(lig and cur and ant[12]==nota): cur=dict(t=t,alt=[],db=[],pc=42 if ruido else None,ins=ins|(ruido&3)<<4 if ruido else ins,pan=0xc0,eco=0,vol=vol); N.append(cur); mudo=0
+                if cur is None: ant=q[c]; continue
+                if tl>=15 and cur['alt'] and len(cur['alt'])>1: cur=None; ant=q[c]; continue
+                fz=fn if 0<fn<0x400 else None; cur['alt'].append(69+12*np.log2(3579545/32/fz/440) if fz else (cur['alt'][-1] if cur['alt'] else None)); cur['db'].append((15-min(15,cur['vol']))*2)
+            ant=q[c]
+        for n in N:
+            z=next((x for x in n['alt'] if x is not None),None); n['alt']=[z if x is None else round(float(x),2) for x in n['alt']] if n['pc'] is None else [None]*len(n['alt'])
+        if N: R.append((c,[n for n in N if n['alt']]))
+    return R
+def monta_dados(RAM):
+    r=open(ROM,'rb').read(); O={}
+    for i in IDS:
+        B,a,b,n=TEMPOS[i]; R=notas(i,RAM[i][0]); h=TAB+int.from_bytes(r[TAB+4*i:TAB+4*i+4],'big'); ins=h+5+(r[h+5]|r[h+6]<<8)
+        if a is None: f=max(max(k for k,v in enumerate(q['alt']))+q['t'] for c,N in R for q in N[-1:])+1; f=min(f,n-1); br=None
+        else:
+            f=b; br=(a,b); L=b-a
+            if b>n-1:   # o fim do laco passa da gravacao: repete as notas do comeco
+                c0=n-1-60
+                for c,N in R: N[:]=[q for q in N if q['t']<c0]; N+=[dict(q,t=q['t']+L) for q in N if c0<=q['t']+L<b]
+        R=[(c,[q for q in N if q['t']<f]) for c,N in R]; R=[(c,N) for c,N in R if N]
+        O[i]=dict(R=R,f=f,br=br,B=B,patch={k:bytes(r[ins+25*k:ins+25*k+25]) for k in {q['ins'] for c,N in R if c[0]=='F' for q in N}})
+    pickle.dump(O,open(AQ+'/../dados/sor2_quadros.pkl','wb')); return O
+if __name__=='__main__':
+    os.makedirs(PASTA,exist_ok=True); rom_de_som(); T={i:t[3] for i,t in TEMPOS.items()}
+    with Pool(os.cpu_count(),maxtasksperchild=1) as p:
+        A=p.map(mede,[(i,'mix',T[i]) for i in IDS],1); pickle.dump({i:(q,s) for i,q,s in A},open(PASTA+'/ram.pkl','wb'))
+        p.map(mede,[(i,c,T[i]) for i in IDS for c in CAN],1)
+    monta_dados({a[0]:(a[1],a[2]) for a in A})

@@ -1,0 +1,17 @@
+# ROMs
+*.sfc
+*.smc
+/sor3/game/*.md
+
+# Python
+__pycache__/
+*.pyc
+
+# saida da montagem
+/sor2_snes/obj/
+
+# cache de 183 MB (acima do limite do GitHub); refaz com sor2_snes/musica/musica.py -a
+/sor2_snes/musica/dados/opcoes.pkl
+
+# temporarios
+/_tmp_medicoes_audio/
