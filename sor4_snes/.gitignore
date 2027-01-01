@@ -1,0 +1,18 @@
+# saida da montagem (make)
+*.obj
+*.sym
+*.symfull
+*.ps
+*.asp
+/hdr.asm
+/linkfile
+/soundbank.*
+/src/bancos.h
+/src/cena.asm
+/src/jogo.asm
+/src/luta.asm
+/src/main.asm
+/src/som.asm
+/src/telas.asm
+# calculos intermediarios (refazem com make dados)
+/previas/_*

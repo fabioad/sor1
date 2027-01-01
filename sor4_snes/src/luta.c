@@ -1,0 +1,522 @@
+// Atores: controle do jogador, golpes, agarroes, queda, objetos e inimigos.
+// um() copia o ator para "eu", roda um quadro e devolve. Posicao em 1/16 de pixel; altura e vz em 1/32.
+#include "jogo.h"
+Ator at[NA], eu; Obj ob[NO];
+u16 g_i, g_acao, g_bot, g_cmd, g_cond, g_ev, g_evt, g_evu, g_gi, g_tempo;
+s16 g_evv, c_x1, c_x2, c_y1, c_y2, gp_hx, gp_vz, gp_jx, gp_jz;
+u16 gp_dano, gp_cong, gp_ator, gp_fl, gp_prof, gp_parede, gp_queda, gp_corpo;
+u16 lo_ob[NO], n_lo, sb_x[NA], sb_y[NA], n_sb, d_tot;
+s16 ax[NA], ay[NA], az[NA], av[NA]; u16 ae[NA], aai[NA];          // copias em pixels, para testes rapidos
+u16 parado, parado_i, pousou, natk, maxatk, mostra, mostrat, combo, combot, pontos, vidas, estrelas, gasto, lado_agarra, t_agarra;
+u16 pad, aperta, bY, bB, bA, bX, segura, carga, ff, ffd, ultdir, tdir, sem;
+const u16 bit[16] = {1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768};
+#define NADA 0xFFFF
+const s16 v_andx[11] = {21, 22, 21, 19, 21, 12, 13, 10, 15, 16, 13};
+const s16 v_andy[11] = {12, 13, 12, 13, 12, 8, 9, 7, 10, 10, 9};
+const s16 v_pulox[5] = {35, 37, 37, 37, 32};
+const s16 v_puloz[5] = {166, 166, 176, 142, 166};
+const s16 v_vida[11] = {100, 100, 100, 100, 100, 30, 54, 50, 60, 74, 420};
+const u16 v_pts[11] = {0, 0, 0, 0, 0, 50, 80, 70, 90, 110, 1000};
+const u16 v_espera[11] = {0, 0, 0, 0, 0, 90, 90, 80, 90, 90, 60};
+u16 rnd(void) { sem = (sem << 2) + sem + 0x3619; return (sem >> 7) & 0x1ff; }
+void muda(u16 ac)
+{
+    g_acao = ac; poe_acao();
+    if (eu.custo && g_i == 0) { eu.vida -= eu.custo; eu.rec += eu.custo; if (eu.vida < 1) { eu.rec += eu.vida - 1; eu.vida = 1; } }
+}
+u16 cria(u16 tipo, u16 est, s16 x, s16 y, s16 z)
+{
+    u16 i;
+    for (i = 0; i < NO; i++) if (ob[i].tipo == O_VAGO) break;
+    if (i == NO) { if (tipo == O_FX) return NO; for (i = 0; i < NO; i++) if (ob[i].tipo == O_FX) break; if (i == NO) return NO; }
+    ob[i].tipo = tipo; ob[i].est = est; ob[i].x = x; ob[i].y = y; ob[i].z = z; ob[i].vx = 0; ob[i].vz = 0; ob[i].t = 0; ob[i].vida = 1; ob[i].dir = 0; ob[i].dono = 0; ob[i].item = 0;
+    return i;
+}
+void larga(u16 joga)
+{
+    u16 k;
+    if (!eu.arma) return;
+    k = cria(joga ? O_VOA : O_ITEM, eu.arma == 1 ? IT_CANO : IT_FACA, (eu.x >> 4), (eu.y >> 4), (eu.z >> 5) + 40);
+    if (k < NO) {
+        ob[k].dir = eu.dir; ob[k].dono = g_i; ob[k].vida = eu.usos; ob[k].vz = joga ? 0 : 60;
+        if (joga) { ob[k].vx = eu.dir ? -6 : 6; toca(S_CANO); }
+        if (g_i) ob[k].vida = 4;
+        if (!joga && eu.usos == 0) ob[k].tipo = O_VAGO;
+    }
+    eu.arma = 0;
+}
+void eventos(void)
+{
+    if (!eu.ev) return;
+    g_ev = eu.ev; eu.ev = 0;
+    while (1) {
+        le_evento();
+        switch (g_evt) {
+        case 1: eu.vx = eu.dir ? -g_evv : g_evv; break;
+        case 2: if (eu.dir) eu.vx -= g_evv; else eu.vx += g_evv; break;
+        case 3: eu.vz = g_evv; if (g_evv > 0 && eu.z <= 0) eu.z = 1; break;
+        case 4: if (eu.vz > g_evv) eu.vz = g_evv; break;
+        case 5: eu.vy = g_evv; break;
+        case 6: eu.inv = g_evv; eu.pisca = 0; break;
+        case 7: if (g_i) toca_i(g_evv); else toca(g_evv); break;
+        case 8: eu.dir = !eu.dir; break;
+        case 9: arremessa(); break;
+        case 10: eu.grav = g_evv; break;
+        case 11: eu.atr = g_evv; break;
+        case 12: if (eu.arma) { if (g_evv || (g_i == 0 && eu.acao == J_JOGA) || (eu.tipo == T_KOOBO && eu.acao == 21)) larga(1); else if (g_i == 0) larga(0); } break;
+        case 13: eu.perseg = g_evv; break;
+        case 14: parado = g_evv; parado_i = g_i; break;
+        case 15: tremor = g_evv; break;
+        case 19: eu.nograb = g_evv; break;
+        case 20: eu.sarm = g_evv; break;
+        }
+        if (g_evu) return;
+        g_ev++;
+    }
+}
+// g_gi = golpe; vitima = eu.alvo. Chamado pelo evento de arremesso
+void arremessa(void)
+{
+    Ator *v;
+    if (eu.alvo == NADA) return;
+    g_gi = eu.h0 + g_evv; le_golpe();
+    v = &at[eu.alvo];
+    if (v->est != PRESO) return;
+    v->est = VOO; v->pede = AC_GIRO; v->quique = 0; v->queda = gp_queda ? gp_queda : gp_dano; v->corpo = gp_corpo ? gp_corpo : 8; v->parede = gp_parede;
+    v->vx = eu.dir ? -gp_hx : gp_hx; v->vz = gp_vz > 60 ? gp_vz : 60; v->vy = 0; if (v->z < 1) v->z = 1;
+    v->dir = gp_hx < 0 ? eu.dir : !eu.dir; v->dono = g_i;
+    if (g_i == 0) { mostra = eu.alvo; mostrat = 180; conta_combo(); }
+    eu.alvo = NADA;
+}
+void conta_combo(void) { combo++; combot = 130; if (combo > 99) combo = 99; }
+void faisca(s16 x, s16 y, s16 z, u16 forte) { u16 k; k = cria(O_FX, forte ? 3 : 0, x, y + 2, z); if (k < NO) ob[k].t = 0; }
+void solta_presa(u16 j) { if (j != NADA && at[j].est == PRESO) { at[j].est = at[j].z > 0 ? VOO : DOR; at[j].tempo = 14; at[j].vx = 0; at[j].vz = 0; at[j].quique = 1; at[j].queda = 0; at[j].corpo = 0; at[j].pede = AC_DORMEIO; at[j].nograb = 40; } }
+void acerta(u16 j)
+{
+    Ator *v; u16 d, ar; s16 hx, vz;
+    v = &at[j];
+    eu.hitm |= bit[j];
+    if (v->est == GOLPE || v->est == AGARRA) { if (v->flags & 2) return; if ((v->flags & 4) && !v->acertou) return; }
+    eu.acertou = 1;
+    d = gp_dano;
+    if (j == 0) { if (nivel == 0) d -= d >> 2; if (nivel == 2) d += d >> 2; v->rec = 0; }
+    else {
+        if (eu.rec && (gp_fl & 16)) { hx = d; if (hx > eu.rec) hx = eu.rec; eu.vida += hx; eu.rec -= hx; }
+        pontos += d; mostra = j; mostrat = 180; conta_combo();
+    }
+    v->vida -= d;
+    eu.cong = gp_cong; v->cong = gp_cong;
+    hx = (eu.dir ? c_x1 - c_x2 : c_x2 - c_x1) >> 1; hx = (ax[g_i] + ax[j]) >> 1;
+    vz = (az[g_i] + ((c_y1 + c_y2) >> 1)); if (vz < az[j] + 6) vz = az[j] + 6; if (vz > az[j] + 64) vz = az[j] + 64;
+    faisca(hx, ay[j] > ay[g_i] ? ay[j] : ay[g_i], vz, d >= 12);
+    if (eu.arma && (eu.acao == J_CANO || eu.acao == J_FACA || g_i)) { toca(eu.arma == 1 ? S_HITF : S_FACA); if (g_i == 0 && eu.usos) { eu.usos--; if (!eu.usos) { eu.arma = 0; toca(S_QUEBRA); } } }
+    else toca(d >= 12 ? S_HITF : S_HIT);
+    if (v->vida > 0 && (v->sarm || (v->est == GOLPE && (v->flags & 8)))) return;
+    if (v->est == PRESO && v->dono == g_i && v->vida > 0 && gp_vz <= 0) return;
+    if (v->est == PRESO) { if (v->dono == g_i) eu.alvo = NADA; }
+    if (v->est == AGARRA) { solta_presa(v->alvo); v->alvo = NADA; }
+    ar = v->z > 0;
+    if (ar) { hx = gp_jx; vz = gp_jz; } else { hx = gp_hx; vz = gp_vz; }
+    if (!ar && vz <= 0 && v->vida <= 0) { hx = 34; vz = 120; }
+    if (v->tipo == T_KOOBO && v->vida > 0) { if (vz > 0) { vz = (vz >> 1) + (vz >> 3); } if (!ar && d < 12) vz = 0; }
+    v->vx = eu.dir ? -hx : hx; v->vy = 0; v->perseg = 0;
+    if (v->est != GOLPE || !ar) v->dir = ax[g_i] < ax[j];
+    if (vz > 0 || ar) {
+        v->est = VOO; v->vz = vz; if (v->z < 1) v->z = 1; v->quique = 0; v->corpo = gp_corpo; v->queda = gp_queda; v->parede = gp_parede; v->dono = g_i; v->pede = (gp_fl & 3) == 2 ? AC_GIRO : AC_VOO;
+        if (j == 0 && v->vida <= 0) toca(S_MORTE);
+        if (j == 0) combot = 0;
+    } else { v->est = DOR; v->tempo = gp_ator; v->pede = (gp_fl & 3) ? AC_DORMEIO : AC_DORALTA; }
+}
+void quebra(u16 k)
+{
+    u16 i; Obj *o;
+    o = &ob[k];
+    if (o->vida > 1) { o->vida--; o->t = 8; return; }
+    toca(S_QUEBRA); pontos += 20;
+    i = cria(O_FX, 8, o->x, o->y + 1, 6); i = cria(O_FX, 3, o->x, o->y + 1, 26);
+    if (o->item) { o->tipo = O_ITEM; o->est = o->item; o->z = 24; o->vz = 90; o->vida = o->item == IT_CANO ? 10 : 14; o->t = 0; } else o->tipo = O_VAGO;
+}
+void golpeia(void)
+{
+    u16 j, f, lido; s16 dx, dy, dz;
+    if (g_i == 0) { j = 1; f = NA; } else { j = 0; f = 1; }
+    lido = 0;
+    for (; j < f; j++) {
+        if (ae[j] == VAGO || ae[j] >= CHAO) { if (ae[j] != AGARRA && ae[j] != PRESO && ae[j] != PEGA && ae[j] != ESPERA && ae[j] != ENTRA) continue; }
+        if (eu.hitm & bit[j]) continue;
+        if (at[j].inv) continue;
+        dy = ay[j] - ay[g_i]; if (dy < 0) dy = -dy;
+        if (dy > 20) continue;
+        if (!lido) { le_caixa(); le_golpe(); lido = 1; }
+        if (dy > gp_prof) continue;
+        dx = ax[j] - ax[g_i]; if (eu.dir) dx = -dx;
+        if (dx + 10 < c_x1 || dx - 10 > c_x2) continue;
+        dz = az[j] - az[g_i];
+        if (dz + 66 < c_y1 || dz > c_y2) continue;
+        acerta(j);
+    }
+    if (g_i) return;
+    for (j = 0; j < NO; j++) {
+        if (ob[j].tipo != O_DEST) continue;
+        if (eu.hitm & bit[5 + j]) continue;
+        dy = ob[j].y - ay[0]; if (dy < 0) dy = -dy;
+        if (dy > 20) continue;
+        if (!lido) { le_caixa(); le_golpe(); lido = 1; }
+        dx = ob[j].x - ax[0]; if (eu.dir) dx = -dx;
+        if (dx + 14 < c_x1 || dx - 14 > c_x2) continue;
+        if (az[0] + c_y1 > 48) continue;
+        eu.hitm |= bit[5 + j]; eu.acertou = 1; eu.cong = 5;
+        faisca(ob[j].x, ob[j].y, 30, 0); toca(S_HITF); quebra(j);
+    }
+}
+void bate_parede(void)
+{
+    if (eu.z < 1) { eu.vx = 0; return; }
+    eu.vx = -(eu.vx >> 1); eu.dir = !eu.dir;
+    if (eu.parede) { eu.vida -= eu.parede; eu.parede = 0; eu.cong = 6; toca(S_QUEDA); faisca(eu.x >> 4, eu.y >> 4, (eu.z >> 5) + 30, 0); }
+}
+void freia(void)
+{
+    if (eu.vx > 2) eu.vx -= 2; else if (eu.vx < -2) eu.vx += 2; else eu.vx = 0;
+}
+void livre(void) { eu.est = LIVRE; eu.vx = 0; eu.vy = 0; eu.perseg = 0; eu.grav = 16; eu.alvo = NADA; eu.mov = 0; muda(AC_PARADO); }
+void tranca(u16 ac, u16 t) { eu.est = PEGA; eu.vx = 0; eu.vy = 0; eu.tempo = t; eu.grav = 16; muda(ac); }
+void golpe(u16 ac) { eu.est = eu.z > 0 || !(0) ? GOLPE : GOLPE; muda(ac); if (eu.flags & 16) { eu.est = AGARRA; } }
+// ---------------------------------------------------------------- jogador
+void condicoes(void)
+{
+    g_bot = 1 << 4; g_cmd = 1;
+    if (bY) g_bot |= 2; if (bA) g_bot |= 4; if (bB) g_bot |= 8;
+    if (pad & (KEY_LEFT | KEY_RIGHT)) {
+        if ((pad & KEY_LEFT ? 1 : 0) == eu.dir) { g_cmd |= 2; if (ff && ffd == eu.dir) g_cmd |= 8; } else { g_cmd |= 4; g_bot |= 64; }
+    }
+    if (pad & KEY_DOWN) g_cmd |= 16;
+}
+void gasta(void) { if (g_cond != 4 && g_cond != 5) { bY = 0; bA = 0; bB = 0; } }
+u16 pega_item(void)
+{
+    u16 k, n; s16 d;
+    for (k = 0; k < NO; k++) {
+        if (ob[k].tipo != O_ITEM || ob[k].z > 0) continue;
+        d = ob[k].x - ax[0]; if (d > 20 || d < -20) continue;
+        d = ob[k].y - ay[0]; if (d > 11 || d < -11) continue;
+        n = ob[k].est;
+        if (n == IT_CANO || n == IT_FACA) { if (eu.arma) larga(0); eu.arma = n == IT_CANO ? 1 : 2; eu.usos = ob[k].vida; toca(S_PEGA); }
+        else if (n == IT_MACA) { eu.vida += 30; pontos += 30; toca(S_PEGA); }
+        else if (n == IT_FRANGO) { eu.vida = 100; pontos += 100; toca(S_PEGA); }
+        else if (n == IT_DINHEIRO) { pontos += 20; toca(S_DINHEIRO); }
+        else if (n == IT_ESTRELA) { if (estrelas < 5) estrelas++; toca(S_DINHEIRO); }
+        if (eu.vida > 100) eu.vida = 100;
+        if (eu.vida + eu.rec > 100) eu.rec = 100 - eu.vida;
+        ob[k].tipo = O_VAGO;
+        tranca(AC_PEGA, 12); return 1;
+    }
+    return 0;
+}
+u16 tenta_agarrar(void)
+{
+    u16 j; s16 d;
+    for (j = 1; j < NA; j++) {
+        if (ae[j] != LIVRE && ae[j] != DOR) continue;
+        if (az[j] > 0 || at[j].nograb || at[j].tipo == T_KOOBO) continue;
+        d = ay[j] - ay[0]; if (d > 7 || d < -7) continue;
+        d = ax[j] - ax[0]; if (eu.dir) d = -d;
+        if (d < 4 || d > 22) continue;
+        if (t_agarra < 6) { t_agarra += 2; return 0; }
+        t_agarra = 0;
+        eu.est = AGARRA; eu.vx = 0; eu.vy = 0; eu.conta = 0; eu.tempo = 150; eu.alvo = j;
+        lado_agarra = at[j].dir == eu.dir;
+        muda(lado_agarra ? J_AGARRAC : J_AGARRAF);
+        at[j].est = PRESO; at[j].dono = 0; at[j].vx = 0; at[j].vy = 0; at[j].tempo = 0; at[j].pede = AC_PRESO;
+        return 1;
+    }
+    return 0;
+}
+void jogador_livre(void)
+{
+    s16 vx, vy;
+    vx = 0; vy = 0;
+    if (bY && (pad & KEY_B) || (bB && (pad & KEY_Y) && aperta)) { bY = 0; bB = 0; golpe(J_COSTAS); return; }
+    if (aperta & KEY_L) { golpe(J_COSTAS); return; }
+    if ((aperta & KEY_R) && estrelas) { estrelas--; golpe(J_ESTRELA); eu.vx = 0; eu.vy = 0; return; }
+    if (bA) { bA = 0; eu.vx = 0; eu.vy = 0; if (pad & KEY_LEFT) eu.dir = 1; if (pad & KEY_RIGHT) eu.dir = 0; golpe(pad & (KEY_LEFT | KEY_RIGHT) ? J_ESPECIALF : J_ESPECIAL); return; }
+    if (bB) { bB = 0; eu.est = PREPULO; eu.tempo = 5; eu.vx = 0; eu.vy = 0; muda(AC_PREPULO); return; }
+    if (bX) { bX = 0; if (pega_item()) return; if (eu.arma) { eu.vx = 0; eu.vy = 0; golpe(J_JOGA); return; } }
+    if (bY) {
+        eu.vx = 0; eu.vy = 0;
+        if (ff && ffd == eu.dir) { bY = 0; ff = 0; golpe(J_BLITZ); return; }
+        if (pega_item()) { bY = 0; return; }
+        bY = 0;
+        golpe(eu.arma == 1 ? J_CANO : eu.arma == 2 ? J_FACA : J_ATAQUE); return;
+    }
+    if (carga) { carga = 0; eu.vx = 0; eu.vy = 0; if (!eu.arma) { golpe(J_CARGA); return; } }
+    if (pad & KEY_RIGHT) { vx = v_andx[eu.tipo]; eu.dir = 0; } else if (pad & KEY_LEFT) { vx = -v_andx[eu.tipo]; eu.dir = 1; }
+    if (pad & KEY_DOWN) vy = v_andy[eu.tipo]; else if (pad & KEY_UP) vy = -v_andy[eu.tipo];
+    eu.vx = vx; eu.vy = vy;
+    if (vx) { if (tenta_agarrar()) return; } 
+    if (t_agarra) t_agarra--;
+    if (vx || vy) { if (eu.acao != AC_ANDA) muda(AC_ANDA); } else if (eu.acao != AC_PARADO) muda(AC_PARADO);
+}
+// ---------------------------------------------------------------- estados comuns
+void st_golpe(void)
+{
+    if (g_i == 0) {
+        condicoes();
+        acha_link();
+        if (g_acao != NADA) { gasta(); if (g_acao == 0) { livre(); return; } golpe(g_acao); return; }
+    }
+    if (eu.z <= 0) freia();
+    if (eu.perseg) { if (ay[0] > ay[g_i] + 1) eu.vy = eu.perseg; else if (ay[0] < ay[g_i] - 1) eu.vy = -eu.perseg; else eu.vy = 0; }
+    if (pousou) {
+        if (eu.tipo == T_KOOBO) { eu.vx = 0; eu.vy = 0; muda(20); return; }
+        if (eu.cair) { golpe(eu.cair); return; }
+        if (eu.flags & 2) return;
+        tranca(AC_POUSO, 6); return;
+    }
+    if (eu.fim) {
+        if (eu.z > 0 && !(eu.flags & 2)) return;
+        if (eu.z > 0) { eu.est = PULO; muda(AC_PULO); return; }
+        if (eu.prox) { golpe(eu.prox); return; }
+        if (eu.tipo == T_KOOBO && eu.acao == 22) { eu.arma = 1; eu.usos = 9; }
+        eu.espera = v_espera[eu.tipo];
+        livre(); eu.aitmp = 0;
+    }
+}
+void st_agarra(void)
+{
+    u16 tem;
+    tem = eu.alvo != NADA && at[eu.alvo].est == PRESO;
+    if (g_i == 0) {
+        condicoes(); if (tem) g_bot |= 32;
+        acha_link();
+        if (!tem && (eu.acao == J_AGARRAF || eu.acao == J_AGARRAC)) { livre(); return; }
+        if (g_acao != NADA) {
+            gasta();
+            if (g_acao == 0) { solta_presa(eu.alvo); livre(); return; }
+            if (g_cond == 1) eu.conta++;
+            muda(g_acao);
+            if (g_acao == J_AGARRAF || g_acao == J_AGARRAC) { if (eu.tempo < 60) eu.tempo = 60; }
+            if (!(eu.flags & 16)) { if (eu.acao < 32) solta_presa(eu.alvo); eu.alvo = NADA; eu.est = GOLPE; }
+            return;
+        }
+        if (eu.acao == J_AGARRAF || eu.acao == J_AGARRAC) { if (eu.tempo) eu.tempo--; else { solta_presa(eu.alvo); livre(); } return; }
+    }
+    if (eu.z <= 0) freia();
+    if (eu.fim && eu.z <= 0) { if (tem && g_i == 0) { muda(J_AGARRAF); } else { solta_presa(eu.alvo); eu.espera = 90; livre(); } }
+}
+void leva_presa(void)
+{
+    Ator *v; s16 x;
+    if (eu.alvo == NADA || !(eu.pf & 1)) return;
+    v = &at[eu.alvo];
+    if (v->est != PRESO) { eu.alvo = NADA; return; }
+    x = eu.gx << 4; if (eu.dir) x = -x;
+    v->x = eu.x + x; v->y = eu.y + 16; v->z = eu.z + (eu.gz << 5); if (v->z < 0) v->z = 0;
+    v->dir = (eu.pf & 2) ? eu.dir : !eu.dir; v->tempo = eu.rot; v->cong = eu.cong;
+}
+void st_voo(void)
+{
+    u16 j; s16 d;
+    if (eu.corpo && g_i) {                       // corpo arremessado derruba os outros
+        for (j = 1; j < NA; j++) {
+            if (j == g_i || (ae[j] != LIVRE && ae[j] != DOR && ae[j] != GOLPE && ae[j] != ESPERA)) continue;
+            if (at[j].tipo == T_KOOBO) continue;
+            d = ax[j] - ax[g_i]; if (d > 20 || d < -20) continue;
+            d = ay[j] - ay[g_i]; if (d > 12 || d < -12) continue;
+            if (az[g_i] > 60) continue;
+            at[j].vida -= eu.corpo; at[j].est = VOO; at[j].pede = AC_VOO; at[j].vz = 130; at[j].z = 1; at[j].vx = eu.vx; at[j].quique = 1; at[j].corpo = 0; at[j].queda = 0; at[j].parede = 0;
+            toca(S_HITF); faisca(ax[j], ay[j], 34, 1); conta_combo(); mostra = j;
+        }
+    }
+    if (!pousou) return;
+    toca(S_QUEDA); eu.vida -= eu.queda; eu.queda = 0; eu.corpo = 0;
+    if (!eu.quique) { eu.quique = 1; eu.z = 1; eu.vz = 70; eu.vx = eu.vx >> 1; muda(AC_QUIQUE); j = cria(O_FX, 8, ax[g_i], ay[g_i] + 1, 0); return; }
+    eu.est = CHAO; eu.vx = 0; eu.vz = 0; muda(AC_CHAO); eu.tempo = eu.tot + (g_i ? 10 : 0);
+    if (eu.vida <= 0) { eu.est = MORTE; eu.tempo = 70; toca(g_i ? S_MORTE : S_MORTE); if (g_i) { pontos += v_pts[eu.tipo]; if (eu.arma) { eu.usos = 8; larga(0); } } }
+}
+void renasce(void)
+{
+    eu.vida = 100; eu.rec = 0; eu.est = PULO; eu.z = 190 << 5; eu.vz = 0; eu.vx = 0; eu.vy = 0; eu.inv = 150; eu.pisca = 1; eu.arma = 0; if (estrelas == 0) estrelas = 1;
+    eu.x = (camx + 90) << 4; muda(AC_PULO);
+}
+void um(u16 i)
+{
+    if (ae[i] == VAGO) return;
+    g_i = i; pega_ator();
+    if (eu.pede != NADA) { g_acao = eu.pede; eu.pede = NADA; poe_acao(); }
+    if (parado && i != parado_i) { guarda_ator(); return; }
+    if (eu.cong) { eu.cong--; guarda_ator(); return; }
+    if (eu.inv) eu.inv--; else eu.pisca = 0;
+    if (eu.sarm) eu.sarm--; if (eu.nograb) eu.nograb--; if (eu.espera) eu.espera--;
+    if (eu.est != PRESO) move(); else pousou = 0;
+    switch (eu.est) {
+    case LIVRE: if (i == 0) jogador_livre(); else if ((g_tempo ^ i) & 1) ia(); break;      // a IA pensa um quadro sim, outro nao
+    case PREPULO:
+        if (eu.tempo) { eu.tempo--; break; }
+        eu.est = PULO; eu.vz = v_puloz[eu.tipo]; eu.z = 1; eu.vx = 0;
+        if (pad & KEY_RIGHT) { eu.vx = v_pulox[eu.tipo]; eu.dir = 0; } else if (pad & KEY_LEFT) { eu.vx = -v_pulox[eu.tipo]; eu.dir = 1; }
+        muda(AC_PULO); toca(S_PULO); break;
+    case PULO:
+        if (pousou) { eu.pisca = 0; if (eu.inv > 60) eu.inv = 60; tranca(AC_POUSO, 6); break; }
+        if (i) break;
+        if (pad & KEY_LEFT && !eu.vx) eu.dir = 1; if (pad & KEY_RIGHT && !eu.vx) eu.dir = 0;
+        if (bA) { bA = 0; golpe(J_ESPECIALA); eu.est = GOLPE; }
+        else if (bY && eu.z < 190 * 20) { bY = 0; golpe(pad & KEY_DOWN ? J_MERGULHO : eu.vx ? J_VOADORA : J_VOADORAN); eu.est = GOLPE; }
+        break;
+    case GOLPE: st_golpe(); break;
+    case DOR: freia(); if (eu.tempo) eu.tempo--; else { livre(); eu.aitmp = 0; } break;
+    case VOO: st_voo(); break;
+    case CHAO: if (eu.tempo) eu.tempo--; else { eu.est = LEVANTA; muda(AC_LEVANTA); } break;
+    case LEVANTA: if (eu.fim) { livre(); eu.inv = i ? 10 : 40; eu.nograb = 20; eu.aitmp = 0; } break;
+    case MORTE:
+        eu.pisca = 1; eu.inv = 9;
+        if (eu.tempo) { eu.tempo--; break; }
+        if (i) { eu.est = VAGO; break; }
+        if (vidas) { vidas--; renasce(); } else fim_de_jogo = 1;
+        break;
+    case AGARRA: st_agarra(); break;
+    case PRESO:
+        if (eu.dono == i || at[eu.dono].est != AGARRA) { eu.est = eu.z > 0 ? VOO : DOR; eu.tempo = 10; eu.quique = 1; eu.queda = 0; eu.corpo = 0; eu.vx = 0; eu.vz = 0; muda(AC_DORMEIO); break; }
+        if (eu.tempo && eu.tempo != 6) { g_acao = eu.tempo - 1; pose_giro(); goto fim; }
+        break;
+    case PEGA: if (eu.tempo) eu.tempo--; else { livre(); } break;
+    case ENTRA: entra(); break;
+    case ESPERA:
+        pousou = ax[0] - ax[i] + 110; if (pousou < 220) { livre(); eu.espera = 20 + (rnd() & 31); } break;
+    case VENCE: eu.vx = 0; eu.vy = 0; if (eu.acao != AC_VENCE && eu.z <= 0) muda(AC_VENCE); break;
+    }
+    if (eu.est == VAGO) goto fim;
+    anima(); eventos();
+    if (eu.est == AGARRA) leva_presa();
+    if (eu.cx) { ax[i] = eu.x >> 4; az[i] = eu.z >> 5; golpeia(); }
+fim:
+    fecha_ator();
+}
+// ---------------------------------------------------------------- inimigos
+void entra(void)
+{
+    s16 x;
+    if (pousou) { livre(); eu.espera = 30; return; }
+    if (eu.z > 0) return;
+    x = ax[g_i];
+    if (eu.acao != AC_ANDA) muda(AC_ANDA);
+    if (x < camx + 26) { eu.vx = 16; eu.dir = 0; } else if (x > camx + 230) { eu.vx = -16; eu.dir = 1; } else eu.vx = 0;
+    x = ay[g_i] - (s16)d_lim_wt[eu.x >> 7]; eu.vy = 0;
+    if (x < 4) eu.vy = 12; else if (ay[g_i] > camy + 184 || ay[g_i] > d_lim_wb[eu.x >> 7] - 2) eu.vy = -14;
+    if (!eu.vx && !eu.vy) { livre(); eu.espera = 10 + (rnd() & 31); eu.aitmp = 0; }
+}
+u16 escolhe(s16 dist)
+{
+    u16 r; r = rnd() & 7;
+    switch (eu.tipo) {
+    case T_GALSIA: if (eu.arma == 2 && r < 6) { eu.tx = 88; eu.ty = 60; return 17; } break;
+    case T_BT: if (r & 1) { eu.tx = 36; eu.ty = 14; return 17; } break;
+    case T_DONOVAN:
+        if (eu.arma == 1) { eu.tx = 56; eu.ty = 20; return 18; }
+        if (az[0] > 10 || r < 2) { eu.tx = 32; eu.ty = 8; return 17; } break;
+    case T_SIGNALY: if (r < 4) { eu.tx = 96; eu.ty = 44; return 17; } if (r < 6) { eu.tx = 26; eu.ty = 0; return 19; } break;
+    case T_SIGNALG: if (r < 5) { eu.tx = 120; eu.ty = 50; return 17; } if (r < 7) { eu.tx = 26; eu.ty = 0; return 19; } break;
+    case T_KOOBO:
+        if (!eu.arma) { eu.tx = 250; eu.ty = 0; return r < 5 ? 22 : 17; }
+        if (r < 4) { eu.tx = 54; eu.ty = 16; return 16; }
+        if (r < 6 || dist < 80) { eu.tx = 250; eu.ty = 40; return 17; }
+        eu.tx = 200; eu.ty = 70; return 21;
+    }
+    eu.tx = 36; eu.ty = 14; return 16;
+}
+const s16 cerca_x[NA] = {0, -58, 50, -86, 80};
+const s16 cerca_y[NA] = {0, -12, 14, 26, -26};
+// modos: 0 parado, 1 vai atacar (mov = golpe, tx/ty = distancia maxima/minima), 2 anda ate tx,ty
+void ia(void)
+{
+    s16 dx, dy, d, x, y; u16 r;
+    dx = ax[0] - ax[g_i]; dy = ay[0] - ay[g_i]; d = dx < 0 ? -dx : dx;
+    eu.vx = 0; eu.vy = 0;
+    eu.dir = dx < 0;
+    if (ax[g_i] < camx - 4 || ax[g_i] > camx + 260) { if (eu.ai != 9) { eu.est = ENTRA; return; } }
+    if (!eu.aitmp) {
+        r = rnd();
+        if (!eu.espera && natk < maxatk && ae[0] != MORTE && ae[0] != VENCE && !at[0].pisca && (r & 255) < ia_chance[nivel]) { eu.ai = 1; eu.aitmp = 140; natk++; eu.mov = escolhe(d); }
+        else {
+            r = rnd();
+            if (r < 130) { eu.ai = 0; eu.aitmp = 16 + (r & 31); }
+            else {
+                // cada um tem seu lado e sua faixa em volta do jogador, para cercar em vez de amontoar
+                eu.ai = 2; eu.aitmp = 50 + (r & 31); x = cerca_x[g_i] + (r & 15); d = ax[0] + x;
+                if (d < camx + 20 || d > camx + 236) x = -x;
+                eu.tx = ax[0] + x; y = cerca_y[g_i] + (rnd() & 15) - 8; eu.ty = ay[0] + y;
+                if (eu.tx < camx + 16) eu.tx = camx + 16; if (eu.tx > camx + 240) eu.tx = camx + 240;
+            }
+        }
+    } else if (eu.aitmp > 2) eu.aitmp -= 2; else eu.aitmp = 0;
+    if (eu.ai == 1) {
+        x = 0; y = 0;
+        if (dy > 3) y = v_andy[eu.tipo]; else if (dy < -3) y = -v_andy[eu.tipo];
+        if (d > eu.tx - 4) x = v_andx[eu.tipo]; else if (d < eu.ty) x = -v_andx[eu.tipo];
+        if (dx < 0) x = -x;
+        if (x == 0 && y == 0 || (eu.tipo == T_KOOBO && eu.mov != 16 && d < 250)) {
+            r = eu.mov; eu.ai = 0; eu.aitmp = 0;
+            if (r == 19 && eu.tipo != T_KOOBO) { if (ae[0] == LIVRE || ae[0] == DOR) { eu.est = AGARRA; eu.alvo = 0; muda(18); at[0].est = PRESO; at[0].dono = g_i; at[0].vx = 0; at[0].vy = 0; at[0].tempo = 0; at[0].pede = AC_PRESO; return; } r = 16; }
+            eu.est = GOLPE; muda(r);
+            if (eu.tipo == T_KOOBO && r == 17) { eu.espera = 0; }
+            return;
+        }
+        eu.vx = x; eu.vy = y;
+    } else if (eu.ai == 2) {
+        dx = eu.tx - ax[g_i]; dy = eu.ty - ay[g_i];
+        if (dx > 2) eu.vx = v_andx[eu.tipo]; else if (dx < -2) eu.vx = -v_andx[eu.tipo];
+        if (dy > 2) eu.vy = v_andy[eu.tipo]; else if (dy < -2) eu.vy = -v_andy[eu.tipo];
+        if (!eu.vx && !eu.vy) eu.ai = 0;
+    }
+    if (eu.vx || eu.vy) { if (eu.acao != AC_ANDA) muda(AC_ANDA); } else if (eu.acao != AC_PARADO) muda(AC_PARADO);
+}
+const u16 ia_chance[3] = {70, 110, 170};
+// o salto do Koobo mira o jogador quando sai do chao
+void koobo_mira(void)
+{
+    s16 d;
+    if (at[1].tipo != T_KOOBO && at[2].tipo != T_KOOBO && at[3].tipo != T_KOOBO && at[4].tipo != T_KOOBO) return;
+    for (g_i = 1; g_i < NA; g_i++) if (at[g_i].tipo == T_KOOBO && at[g_i].est == GOLPE && at[g_i].acao == 18 && at[g_i].quadro == 2) {
+        d = ax[0] - ax[g_i]; at[g_i].vx = (d >> 3) + (d >> 4); d = ay[0] - ay[g_i]; at[g_i].vy = (d >> 3) + (d >> 4);
+    }
+}
+u16 nasce(u16 tipo, u16 x, u16 y, u16 est, u16 arma)
+{
+    u16 i;
+    for (i = 1; i < NA; i++) if (at[i].est == VAGO) break;
+    if (i == NA) return 0;
+    g_i = i; pega_ator();
+    eu.tipo = tipo; eu.x = x << 4; eu.y = y << 4; eu.z = 0; eu.vx = 0; eu.vy = 0; eu.vz = 0; eu.est = est; eu.vida = v_vida[tipo]; eu.cong = 0; eu.inv = 0; eu.pisca = 0; eu.grav = 16; eu.arma = arma; eu.usos = 9;
+    eu.alvo = NADA; eu.dono = i; eu.ai = 0; eu.aitmp = 0; eu.espera = 0; eu.quique = 0; eu.sarm = 0; eu.nograb = 0; eu.posev = NADA; eu.pede = NADA; eu.rec = 0; eu.queda = 0; eu.corpo = 0; eu.perseg = 0; eu.parede = 0; eu.tempo = 0; eu.mov = 0; eu.conta = 0;
+    eu.dir = (s16)x > ax[0];
+    muda(AC_PARADO); guarda_ator(); ax[i] = x; ay[i] = y; az[i] = 0; ae[i] = est; av[i] = eu.vida; aai[i] = 0;
+    return i;
+}
+// ---------------------------------------------------------------- objetos
+void objetos(void)
+{
+    u16 k, j; s16 d; Obj *o;
+    objetos_rapido();
+    for (k = 0; k < n_lo; k++) {
+        o = (Obj *)((u8 *)ob + lo_ob[k]);
+        if (o->tipo == O_ITEM) {
+            if (o->z > 0 || o->vz > 0) { o->vz -= 11; o->z += o->vz >> 5; if (o->z <= 0) { o->z = 0; if (o->vz < -70) o->vz = 50; else o->vz = 0; } }
+            if ((s16)o->x < camx - 60) o->tipo = O_VAGO;
+            continue;
+        }
+        // arma voando
+        o->x += o->vx; o->t++;
+        if ((s16)o->x < camx - 20 || (s16)o->x > camx + 276) { o->tipo = O_VAGO; continue; }
+        if (o->dono == 0) { j = 1; } else j = 0;
+        for (; j < NA; j++) {
+            if (ae[j] == VAGO || ae[j] == CHAO || ae[j] == MORTE || ae[j] == LEVANTA || at[j].inv) { if (o->dono) break; continue; }
+            d = ax[j] - (s16)o->x; if (d > 14 || d < -14) { if (o->dono) break; continue; }
+            d = ay[j] - (s16)o->y; if (d > 12 || d < -12) { if (o->dono) break; continue; }
+            if (az[j] > 50) { if (o->dono) break; continue; }
+            at[j].vida -= o->est == IT_FACA ? 14 : 12; at[j].cong = 6; toca(o->est == IT_FACA ? S_FACA : S_HITF); faisca(ax[j], ay[j], 38, 1);
+            at[j].est = VOO; at[j].pede = AC_VOO; at[j].vx = o->vx > 0 ? 36 : -36; at[j].vz = 130; if (at[j].z < 1) at[j].z = 1; at[j].quique = 0; at[j].corpo = 0; at[j].queda = 0; at[j].parede = 0; at[j].dir = o->vx > 0;
+            if (j) { conta_combo(); mostra = j; mostrat = 180; pontos += 12; } else at[0].rec = 0;
+            o->tipo = o->vida > 2 ? O_ITEM : O_VAGO; o->vida -= 2; o->vz = 80; o->t = 0; break;
+        }
+    }
+}
