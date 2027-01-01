@@ -1,0 +1,1 @@
+for p in ${*:-00 02 11 21 31 41 46 50 53 56 61 64 72 73}; do echo ${p%?} ${p#?}; done | xargs -P 4 -L1 sh -c 'python3 igual.py /tmp/opencode/port3/antes_hle/sor3.sfc $0 $1 900 2>/dev/null | grep "^>"'

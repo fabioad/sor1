@@ -1,0 +1,1 @@
+for p in ${*:-00 01 02 10 11 12 20 21 22 30 31 32 40 41 42 43 44 45 46 47 50 51 52 53 54 55 56 57 61 62 63 64 71 72 73}; do echo ${p%?} ${p#?}; done | xargs -P 4 -L1 sh -c 'echo "$0 $1 $(python3 pronto.py $0 $1 600 2>/dev/null | grep passos)"' | sort
