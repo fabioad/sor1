@@ -56,6 +56,12 @@ FX=[  # (arquivo, titulo na tela, compassos usados, primeiro compasso, melodia, 
  ("1-01","MAIN THEME",40,0,"metal","orgao37","baixo"),("1-02","CHARACTER SELECT",32,0,"onda","orgao","baixo"),("1-04","THE STREETS",44,0,"quadrada","orgao37","baixo"),
  ("1-03","THEY'RE BACK",48,0,"metal","orgao","baixo"),("1-09","THE COMMISSIONER",40,0,"onda","orgao37","baixo"),("1-11","NORA",40,0,"quadrada","orgao","baixo"),
  ("1-16","BARBON",40,0,"metal","orgao37","baixo"),("1-19","SHIVA",44,0,"quadrada","orgao","baixo"),("1-26","25 YEARS AGO",48,0,"metal","orgao37","baixo"),("1-32","MR. Y",44,0,"onda","orgao","baixo")]
+# temas das outras fases: numeros 13 em diante (os mesmos de roteiros.M_)
+FX2=[("1-05","CHILL OR DON'T",32,0,"onda","orgao","baixo"),("1-07","CALL THE COPS",40,0,"quadrada","orgao37","baixo"),("1-10","THE STORM BOAT",40,0,"metal","orgao","baixo"),("1-12","GHOST FAIR",40,0,"onda","orgao37","baixo"),
+ ("1-13","ESTEL ROUND 1",36,0,"metal","orgao","baixo"),("1-14","THE UNDERGROUNDS",40,0,"quadrada","orgao","baixo"),("1-17","CHOW TIME",40,0,"onda","orgao37","baixo"),("1-20","APHEX TRAIN",40,0,"quadrada","orgao37","baixo"),
+ ("1-21","ESTEL ROUND 2",36,0,"metal","orgao","baixo"),("1-22","AN EXHIBITION",40,0,"onda","orgao","baixo"),("1-23","DOUBLE DIVAS",36,0,"metal","orgao37","baixo"),("1-24","RISING UP",40,0,"quadrada","orgao","baixo"),
+ ("1-25","MAXIMUM SCATTLE",36,0,"metal","orgao37","baixo"),("1-27","DJ K-WASHI",36,0,"quadrada","orgao37","baixo"),("1-29","LIFT THE GROUND",40,0,"metal","orgao","baixo"),("1-31","TI UN FOU",40,0,"onda","orgao37","baixo"),
+ ("1-30","MRS. Y",40,0,"quadrada","orgao","baixo"),("1-34","STAFF ROLL",48,0,"metal","orgao37","baixo")]
 def vota(N,nb,som_alt=True,corte=.5):
     "N = {compasso: {(linha,altura): (dur,vel)}}: agrupa compassos parecidos e deixa em cada um o que a maioria toca"
     R={};gr=[]
@@ -178,6 +184,10 @@ def main():
     so=[int(x) for x in sys.argv[1:]]
     for i,f in enumerate(FX):
         if not so or i+1 in so:faz(i+1,*f)
+    for i,f in enumerate(FX2):
+        if not so or i+13 in so:
+            try:faz(i+13,*f)
+            except Exception as e:print("ERRO",i+13,f[1],repr(e))
     k=len(FX)+1;N=[]
     for l,a in((0,64),(2,64),(4,64),(6,67),(10,65),(12,67),(16,72)):N.append((l,2,a,2,60))
     for l,ac in((0,(36,52,55)),(6,(36,52,55)),(10,(41,57,60)),(12,(43,59,62)),(16,(36,55,60))):N+=[(l,1,ac[0],1,62),(l,3,ac[1],3,54),(l,4,ac[2],4,54),(l,0,60,5,60)]

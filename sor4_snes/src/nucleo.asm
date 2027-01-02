@@ -49,8 +49,14 @@
 .SECTION ".nucleo" SUPERFREE
 
 tb_ofs: .dw 0, A_TAM, A_TAM*2, A_TAM*3, A_TAM*4
+; VRAM dos lutadores: 11 faixas de 8 celulas. A faixa 2 serve as poses largas do primeiro lugar e, com dois jogadores, tambem as do segundo (um de cada vez).
+; segunda linha de cada tabela (dofl = 10): dois Floyd, que quase sempre passam de 16 celulas: 3 faixas para cada e so dois inimigos
 tb_vram: .dw $4000, $4600, $4A00, $4E00, $5200
-tb_tile: .dw 0, $0060, $00A0, $00E0, $0120
+    .dw $4000, $4600, $4C00, $5000, $5000
+tb_tile: .dw $2000, $2460, $26A0, $28E0, $2B20      ; prioridade 2, paleta do lugar (0, 2 a 5) e primeiro tile
+    .dw $2000, $2460, $26C0, $2900, $2900
+tb_rd: .dw 0, rd0, rd1, rd2, rd3, rd4, rd5, rd6, rd7, rd8, rd9, rd10, rd11, rd12, rd13, rd14, rd15, rd16, rd17, rd18, rd19, rd20, rd21, rd22, rd23
+tb_re: .dw 0, re0, re1, re2, re3, re4, re5, re6, re7, re8, re9, re10, re11, re12, re13, re14, re15, re16, re17, re18, re19, re20, re21, re22, re23
 tb_bit: .dw 1,2,4,8,16,32,64,128,256,512,1024,2048,4096,8192,16384,32768
 
 ; ---- copia do ator g_i para o rascunho "a" e de volta
@@ -147,7 +153,7 @@ carrega:
 
 ; ---- endereco da ficha: r0h:r0 = tabela numero Y (0,2,4...) do tipo do ator
 ficha:
-    lda.w eu+A_TIPO
+    lda.w eu+A_FAM
     asl a
     asl a
     asl a
@@ -259,12 +265,13 @@ anima:
     rtl
 
 ; ---- pose do passo g_acao da acao fixa AIR360 (8): vitima girando no agarrao
-pose_giro:
+; ---- pose de quem esta preso: quadro numero g_acao da acao 13 (Grabbed tem 8 poses, escolhidas por quem agarra)
+pose_presa:
     ldy.w #0
     jsr ficha
     lda.b r0
     clc
-    adc.w #96
+    adc.w #156
     sta.b r0
     lda.b [r0]
     sta.b r0
@@ -513,6 +520,11 @@ fila:
 fila_poses:
     ldx.w #0
     jsr fila_uma
+    lda.w dois
+    beq +
+        ldx.w #2
+        jsr fila_uma
++
     lda.w g_tempo
     and.w #3
     sta.b r10
@@ -546,7 +558,7 @@ fila_uma:                         ; X = ator*2
         rts
 +   sta.b r3                      ; pose
     stx.b r3h
-    lda.w at+A_TIPO,x
+    lda.w at+A_FAM,x
     asl a
     asl a
     asl a
@@ -565,6 +577,27 @@ fila_uma:                         ; X = ator*2
     ldy.w #2
     lda.b [r0],y
     sta.b r4                      ; banco, n
+    lda.w dois                    ; dois jogadores: a faixa larga e' uma so; se o parceiro esta nela, espera
+    beq @cabe
+    lda.w dofl
+    bne @cabe
+    lda.b r9
+    cmp.w #4
+    bcs @cabe
+    lda.b r4+1
+    and.w #$00FF
+    cmp.w #17
+    bcc @cabe
+    lda.b r9
+    eor.w #2
+    tax
+    lda.w ae,x
+    beq @cabe
+    lda.w largo,x
+    beq @cabe
+        rts
+@cabe:
+    lda.b r4
     xba
     and.w #$00FF
     xba
@@ -580,9 +613,7 @@ fila_uma:                         ; X = ator*2
     sta.w g_orc
     lsr.b r5                      ; n*64 = metade de cima
     lda.b r4
-    and.w #$00FF
-    clc
-    adc.l d_chtab+18,x
+    and.w #$00FF                  ; endereco ja resolvido por liga.py
     ora.w #$8000                  ; VMAIN $80
     sta.b r1h
     ldx.b r3h
@@ -593,9 +624,29 @@ fila_uma:                         ; X = ator*2
     clc
     adc.b r5
     sta.b r4h                     ; origem de baixo
-    ldx.b r9
+    lda.b r9
+    clc
+    adc.w dofl
+    tax
     lda.l tb_vram,x
     sta.b r3                      ; destino
+    lda.w dois
+    beq @dest
+    lda.w dofl
+    bne @dest
+    ldx.b r9
+    cpx.w #4
+    bcs @dest
+    stz.w largo,x
+    lda.b r5                      ; n*64: mais de 16 celulas?
+    cmp.w #1025
+    bcc @dest
+    inc.w largo,x
+    cpx.w #2
+    bne @dest
+    lda.w #$4400
+    sta.b r3
+@dest:
     lda.b r5                      ; pose sem nenhum bloco: nada a copiar (tamanho 0 no DMA = 64 KB)
     bne @grupo
         rts
@@ -639,115 +690,125 @@ fila_uma:                         ; X = ator*2
 @fim:
     rts
 
-; ---- coluna g_col do cenario (linhas g_lt a g_lt+25)
+; ---- mapa: palavras de 16 bits (bits 0-12 = desenho no dicionario da cena, 13-15 = paleta). cn+16 = tabela dos ponteiros de coluna,
+; cn+32 = enderecos dos pedacos do dicionario (512 desenhos cada), cn+64 = bancos
+.define CN_COL 16
+.define CN_TE 32
+.define CN_TB 64
+; coluna g_col (linhas g_lt a g_lt+25): junta os desenhos em bcol (WRAM) por DMA e pede uma copia so
 coluna:
+    lda.w cn_bk
+    sta.b r0h
+    sta.b r1h
+    lda.w g_col
+    asl a
+    tay
+    asl a
+    tax
+    lda.l d_col,x                 ; primeiro tile da coluna na VRAM
+    sta.b r4
+    lda.l d_col+2,x               ; endereco no mapa
+    sta.b r4h
+    lda.w cn+CN_COL
+    sta.b r0
+    lda.b [r0],y
+    sta.b r1                      ; ponteiro da coluna (ja descontada a primeira linha)
     lda.w g_lt
     asl a
+    sta.b r2                      ; linha*2
     asl a
     tax
     lda.l d_linha,x
-    sta.b r5                      ; posicao da primeira linha no anel
-    lda.w g_col
-    asl a
-    asl a
-    asl a
-    tax
-    lda.l d_fase_col+2,x
-    ora.w #$8000
-    sta.b r1h
-    lda.l d_fase_col+4,x
-    sta.b r4                      ; primeiro tile da coluna
-    lda.l d_fase_col+6,x
-    sta.b r4h                     ; endereco no mapa
-    lda.w g_lt
+    sta.b r5                      ; lugar no anel
+    stx.b r3
+    lda.w #26
+    sta.b r3h
+    sep #$20
+    lda.b #$80
+    sta.l $004311
+    lda.b #0
+    sta.l $004310
+    sta.l $002183
+    rep #$20
+    lda.w #bcol
+    sta.b r9
+    lda.b r5
     asl a
     asl a
     asl a
     asl a
     asl a
     clc
-    adc.l d_fase_col,x
-    sta.b r1
-    lda.w #26
-    sec
-    sbc.b r5
+    adc.b r9
+    sta.l $002181
+@um:
+    ldy.b r2
+    lda.b [r1],y
+    sta.b r10
+    xba
+    and.w #$001E
+    tax
+    lda.b r10
+    and.w #$01FF
     asl a
     asl a
     asl a
     asl a
     asl a
-    sta.b r2
-    lda.b r4
+    clc
+    adc.w cn+CN_TE,x
+    sta.l $004312
+    lda.w #32
+    sta.l $004315
+    lda.w cn+CN_TB,x
+    sep #$20
+    sta.l $004314
+    lda.b #2
+    sta.l $00420B
+    rep #$20
+    ldx.b r3
+    lda.l d_linha+2,x
+    tax
+    lda.b r10
+    and.w #$E000
+    lsr a
+    lsr a
+    lsr a
+    clc
+    adc.w #$0800                  ; paletas 2 a 6
     clc
     adc.b r5
+    adc.b r4
+    sta.w mcol,x
+    inc.b r2
+    inc.b r2
+    lda.b r3
+    clc
+    adc.w #4
+    sta.b r3
+    lda.b r5
+    inc a
+    cmp.w #26
+    bcc +
+        lda.b r9
+        sta.l $002181
+        lda.w #0
++   sta.b r5
+    dec.b r3h
+    bne @um
+    lda.b r9
+    sta.b r1
+    lda.w #$807E
+    sta.b r1h
+    lda.w #832
+    sta.b r2
+    lda.b r4
     asl a
     asl a
     asl a
     asl a
     sta.b r2h
     FILA
-    lda.b r5
-    beq +
-        lda.b r1
-        clc
-        adc.b r2
-        sta.b r1
-        lda.b r5
-        asl a
-        asl a
-        asl a
-        asl a
-        asl a
-        sta.b r2
-        lda.b r4
-        asl a
-        asl a
-        asl a
-        asl a
-        sta.b r2h
-        FILA
-+   ; mapa: 26 entradas
-    lda.w g_col                   ; col*66 + g_lt
-    asl a
-    sta.b r0
-    asl a
-    asl a
-    asl a
-    asl a
-    asl a
-    clc
-    adc.b r0
-    adc.w g_lt
-    clc
-    adc.w #d_fase_atr
-    dec a                         ; le a palavra anterior: o atributo cai no byte alto
-    sta.b r0
-    lda.w #:d_fase_atr
-    sta.b r0h
-    lda.w g_lt
-    asl a
-    asl a
-    sta.b r3
-    lda.w #26
-    sta.b r3h
--   ldx.b r3
-    lda.l d_linha,x
-    clc
-    adc.b r4
-    sta.b r5
-    lda.l d_linha+2,x
-    tax
-    lda.b [r0]
-    and.w #$FF00
-    ora.b r5
-    sta.w mcol,x
-    inc.b r0
-    lda.b r3
-    clc
-    adc.w #4
-    sta.b r3
-    dec.b r3h
-    bne -
     lda.w #mcol
     sta.b r1
     lda.w #$817E
@@ -759,14 +820,18 @@ coluna:
     FILA
     rtl
 
-; ---- linha g_lin do cenario (colunas g_ce a g_ce+33): lista para a interrupcao copiar
+; ---- linha g_lin (colunas g_ce a g_ce+33): lista para a interrupcao copiar
 linha:
+    lda.w cn_bk
+    sta.b r0h
+    sta.b r1h
     lda.w g_lin
     asl a
+    sta.b r2                      ; linha*2
     asl a
     tax
     lda.l d_linha,x
-    sta.b r5                      ; posicao no anel
+    sta.b r5
     lda.l d_linha+2,x
     asl a
     asl a
@@ -774,49 +839,47 @@ linha:
     asl a
     clc
     adc.w #$3800
-    sta.b r4h                     ; endereco no mapa
-    lda.w g_lin
-    asl a
-    asl a
-    asl a
-    asl a
-    asl a
-    sta.b r4                      ; linha*32
-    lda.w g_ce                    ; atributos: col*66+linha
-    asl a
-    sta.b r0
-    asl a
-    asl a
-    asl a
-    asl a
-    asl a
-    clc
-    adc.b r0
-    adc.w g_lin
-    clc
-    adc.w #d_fase_atr
-    dec a
-    sta.b r0
-    lda.w #:d_fase_atr
-    sta.b r0h
+    sta.b r4h
     lda.w g_ce
     sta.b r3
-    ldy.w #0
--   lda.b r3
     asl a
+    clc
+    adc.w cn+CN_COL
+    sta.b r0                      ; ponteiro na tabela de colunas
+    ldy.w #0
+@um:
+    sty.b r3h
+    lda.b [r0]
+    sta.b r1
+    inc.b r0
+    inc.b r0
+    ldy.b r2
+    lda.b [r1],y
+    sta.b r10
+    ldy.b r3h
+    xba
+    and.w #$001E
+    tax
+    lda.b r10
+    and.w #$01FF
+    asl a
+    asl a
+    asl a
+    asl a
+    asl a
+    clc
+    adc.w cn+CN_TE,x
+    sta.w lt_src,y
+    lda.w cn+CN_TB,x
+    sta.w lt_bk,y
+    lda.b r3
     asl a
     asl a
     tax
-    lda.l d_fase_col,x
-    clc
-    adc.b r4
-    sta.w lt_src,y
-    lda.l d_fase_col+2,x
-    sta.w lt_bk,y
-    lda.l d_fase_col+4,x
+    lda.l d_col,x
     clc
     adc.b r5
-    sta.b r2
+    sta.b r9
     asl a
     asl a
     asl a
@@ -826,19 +889,20 @@ linha:
     and.w #63
     asl a
     tax
-    lda.b [r0]
-    and.w #$FF00
-    ora.b r2
-    sta.w mlin,x
-    lda.b r0
+    lda.b r10
+    and.w #$E000
+    lsr a
+    lsr a
+    lsr a
     clc
-    adc.w #66
-    sta.b r0
+    adc.w #$0800
+    ora.b r9
+    sta.w mlin,x
     inc.b r3
     iny
     iny
     cpy.w #68
-    bne -
+    bne @um
     sty.w lt_n
     lda.w #mlin
     sta.b r1
@@ -858,6 +922,630 @@ linha:
     FILA
     rtl
 
+; ---- abre um bloco comprimido (formato em ferramentas/c/lz.c): g_src, g_bk -> $7F:g_dst. Devolve em g_dst o fim do que escreveu
+abre_lz:
+    stz.b r0
+    lda.w g_bk
+    sta.b r0h
+    ldy.w g_src
+    ldx.w g_dst
+@t:
+    lda.b [r0],y
+    iny
+    and.w #$00FF
+    sta.b r1
+    lsr a
+    lsr a
+    lsr a
+    lsr a
+    sta.b r2
+    beq @copia
+    cmp.w #15
+    bne @lit
+-   lda.b [r0],y
+    iny
+    and.w #$00FF
+    sta.b r3
+    clc
+    adc.b r2
+    sta.b r2
+    lda.b r3
+    cmp.w #$00FF
+    beq -
+@lit:
+-   lda.b [r0],y
+    sta.l $7F0000,x
+    iny
+    iny
+    inx
+    inx
+    dec.b r2
+    bne -
+@copia:
+    lda.b r1
+    and.w #15
+    inc a
+    sta.b r2
+    cmp.w #16
+    bne +
+-   lda.b [r0],y
+    iny
+    and.w #$00FF
+    sta.b r3
+    clc
+    adc.b r2
+    sta.b r2
+    lda.b r3
+    cmp.w #$00FF
+    beq -
++   lda.b [r0],y
+    beq @fim
+    iny
+    iny
+    asl a
+    sta.b r3
+    sty.b r4
+    txa
+    tay
+    sec
+    sbc.b r3
+    tax
+    lda.b r2
+    asl a
+    dec a
+    phb
+    .DB $54,$7F,$7F                   ; mvn dentro do banco $7F, um byte de cada vez
+    plb
+    tyx
+    ldy.b r4
+    jmp @t
+@fim:
+    stx.w g_dst
+    rtl
+
+; ---- traz dados da ROM para a WRAM: g_src, g_bk (banco), g_tam, g_vr = destino em $7E
+traz:
+    lda.w g_tam
+    bne +
+        rtl
++   lda.w g_bk
+    cmp.w #$7F
+    bne +
+        ldx.w g_src                   ; da propria WRAM (cena aberta por abre_lz): o DMA nao serve
+        ldy.w g_vr
+        lda.w g_tam
+        dec a
+        phb
+        .DB $54,$7E,$7F               ; mvn: destino $7E, origem $7F
+        plb
+        rtl
++   lda.w g_tam
+   sta.l $004315
+    lda.w g_src
+    sta.l $004312
+    lda.w g_vr
+    sta.l $002181
+    lda.w #$8000
+    sta.l $004310
+    lda.w g_bk
+    sep #$20
+    sta.l $004314
+    lda.b #0
+    sta.l $002183
+    lda.b #2
+    sta.l $00420B
+    rep #$20
+    rtl
+
+; ---- celulas de uma pose inteira na tela, da ultima (Y) para a primeira; entra no lugar certo pelo endereco em r10
+vai_r10:
+    jmp (tcc__r10)
+rd23:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+94,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+92,x
+    dey
+    dey
+rd22:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+90,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+88,x
+    dey
+    dey
+rd21:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+86,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+84,x
+    dey
+    dey
+rd20:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+82,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+80,x
+    dey
+    dey
+rd19:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+78,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+76,x
+    dey
+    dey
+rd18:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+74,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+72,x
+    dey
+    dey
+rd17:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+70,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+68,x
+    dey
+    dey
+rd16:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+66,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+64,x
+    dey
+    dey
+rd15:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+62,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+60,x
+    dey
+    dey
+rd14:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+58,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+56,x
+    dey
+    dey
+rd13:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+54,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+52,x
+    dey
+    dey
+rd12:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+50,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+48,x
+    dey
+    dey
+rd11:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+46,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+44,x
+    dey
+    dey
+rd10:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+42,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+40,x
+    dey
+    dey
+rd9:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+38,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+36,x
+    dey
+    dey
+rd8:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+34,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+32,x
+    dey
+    dey
+rd7:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+30,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+28,x
+    dey
+    dey
+rd6:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+26,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+24,x
+    dey
+    dey
+rd5:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+22,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+20,x
+    dey
+    dey
+rd4:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+18,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+16,x
+    dey
+    dey
+rd3:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+14,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+12,x
+    dey
+    dey
+rd2:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+10,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+8,x
+    dey
+    dey
+rd1:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+6,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+4,x
+    dey
+    dey
+rd0:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+2,x
+    lda.b [r0],y
+    adc.b r5
+    sta.w oamMemory+0,x
+    dey
+    dey
+    rts
+re23:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+94,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+92,x
+    dey
+    dey
+re22:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+90,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+88,x
+    dey
+    dey
+re21:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+86,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+84,x
+    dey
+    dey
+re20:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+82,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+80,x
+    dey
+    dey
+re19:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+78,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+76,x
+    dey
+    dey
+re18:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+74,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+72,x
+    dey
+    dey
+re17:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+70,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+68,x
+    dey
+    dey
+re16:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+66,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+64,x
+    dey
+    dey
+re15:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+62,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+60,x
+    dey
+    dey
+re14:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+58,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+56,x
+    dey
+    dey
+re13:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+54,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+52,x
+    dey
+    dey
+re12:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+50,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+48,x
+    dey
+    dey
+re11:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+46,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+44,x
+    dey
+    dey
+re10:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+42,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+40,x
+    dey
+    dey
+re9:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+38,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+36,x
+    dey
+    dey
+re8:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+34,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+32,x
+    dey
+    dey
+re7:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+30,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+28,x
+    dey
+    dey
+re6:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+26,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+24,x
+    dey
+    dey
+re5:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+22,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+20,x
+    dey
+    dey
+re4:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+18,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+16,x
+    dey
+    dey
+re3:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+14,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+12,x
+    dey
+    dey
+re2:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+10,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+8,x
+    dey
+    dey
+re1:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+6,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+4,x
+    dey
+    dey
+re0:
+    lda.w celt,y
+    clc
+    adc.b r3
+    sta.w oamMemory+2,x
+    lda.b [r0],y
+    eor.w #$00FF
+    adc.b r5
+    sta.w oamMemory+0,x
+    dey
+    dey
+    rts
 ; ---- ordena os desenhos por d_k (maior primeiro = mais perto) e monta os sprites
 monta_oam:
     stz.w d_o
@@ -921,9 +1609,18 @@ monta_oam:
 @ator:
     phx
     asl a
+    sta.b r9+2
+    clc
+    adc.w dofl
     tax
     lda.l tb_tile,x
-    sta.b r3
+    ldx.b r9+2
+    cpx.w #2
+    bne +
+    ldy.w largo+2
+    beq +
+        lda.w #$2440              ; segundo jogador com pose larga: comeca na faixa 2
++   sta.b r3
     lda.l tb_ofs,x
     tax
     lda.w at+A_POSEV,x
@@ -932,19 +1629,10 @@ monta_oam:
         plx
         jmp @prox
 +   sta.b r5
-    lda.w at+A_TIPO,x
-    cmp.w #5
-    bcs +
-        lda.w #3                  ; jogador: paleta 0
-+   sec
-    sbc.w #3
-    xba
-    asl a
-    ora.w #$2000                  ; prioridade 2
+    lda.b r3
     ora.b r4h
-    ora.b r3
     sta.b r3
-    lda.w at+A_TIPO,x
+    lda.w at+A_FAM,x
     asl a
     asl a
     asl a
@@ -965,6 +1653,9 @@ monta_oam:
     xba
     and.w #$00FF
     sta.b r9+2                    ; numero de celulas
+    ldy.w #6
+    lda.b [r0],y
+    sta.b r5
     ldy.w #4
     lda.b [r0],y
     sta.b r0
@@ -980,86 +1671,69 @@ monta_oam:
     cmp.w #129
     bcc +
         jmp @prox
-+   ldy.w #0
-    lda.b r1                      ; inteiro dentro da tela? (celulas vao ate 112 pontos do centro)
-    cmp.w #72
-    bcs +
-@cortar:
-    jmp @corta
-+   cmp.w #184
++   lda.b r1                      ; inteiro dentro da tela? r5 = ate onde a pose vai para os lados
+    cmp.w #257
+    bcs @cortar                   ; centro fora da tela (negativo tambem)
+    cmp.b r5
+    bcc @cortar
+    clc
+    adc.b r5
+    cmp.w #257
     bcs @cortar
     lda.b r2
     cmp.w #$FF98                  ; y de 8 em diante: nao passa do topo (tela+16-128)
     bcs +
     cmp.w #104
-    bcs @cortar
+    bcc +
+@cortar:
+    ldy.w #0
+    jmp @corta
 +   lda.b r2
     sec
     sbc.w #16
     xba
     and.w #$FF00
     sta.b r5
+    lda.b r9+2
+    asl a
+    tay                           ; Y = 2*celulas; X = lugar no OAM
+    dey
+    dey
+    phx
+    tax
     lda.b r4h
     bne @rapesq
+    lda.l tb_rd,x
+    sta.b r10
+    plx
     lda.b r1
     sec
     sbc.w #128
     clc
     adc.b r5                      ; soma com empresta: o byte de cima compensa
     sta.b r5
-@rd:
-    lda.b [r0],y
-    clc
-    adc.b r5
-    sta.w oamMemory,x
-    lda.b r3
-    sta.w oamMemory+2,x
-    inc a
-    inc a
-    bit.w #$000F
-    bne +
-        clc
-        adc.w #16
-+   sta.b r3
-    iny
-    iny
-    inx
-    inx
-    inx
-    inx
-    dec.b r9+2
-    bne @rd
-    jmp @prox
+    jsr vai_r10
+    bra @posto
 @rapesq:
+    lda.l tb_re,x
+    sta.b r10
+    plx
     lda.b r1
     sec
     sbc.w #143                    ; x = centro+112-cx = (centro-143)+(255-cx)
     clc
     adc.b r5
     sta.b r5
-@re:
-    lda.b [r0],y
-    eor.w #$00FF
+    jsr vai_r10
+@posto:
+    txa
+    lsr a
+    lsr a
     clc
-    adc.b r5
-    sta.w oamMemory,x
-    lda.b r3
-    sta.w oamMemory+2,x
-    inc a
-    inc a
-    bit.w #$000F
-    bne +
-        clc
-        adc.w #16
-+   sta.b r3
-    iny
-    iny
-    inx
-    inx
-    inx
-    inx
-    dec.b r9+2
-    bne @re
+    adc.b r9+2
+    asl a
+    asl a
+    tax
     jmp @prox
 @corta:
     lda.b r4h
@@ -1197,9 +1871,9 @@ monta_oam:
         jmp @prox
 +   ldy.w #0
     lda.b r1
-    cmp.w #72
+    cmp.w #48
     bcc @fcorta
-    cmp.w #184
+    cmp.w #209
     bcs @fcorta
     lda.b r2
     cmp.w #$FF98
@@ -1359,6 +2033,9 @@ alto:                             ; sprite anterior a X passa da borda esquerda:
     iny
 .ENDM
 desenha:
+    lda.w sb_n
+    sta.w sb_ant
+    stz.w sb_n
     stz.w n_sb
     ldy.w #0
     sty.b r9
@@ -1472,7 +2149,16 @@ desenha:
     lda.b r10
     sta.b r0
 @sombra:
-    ldx.w n_sb
+    inc.w sb_n
+    lda.w sb_ant                  ; 4 ou mais na tela: metade das sombras em cada quadro (o SNES so mostra 34 pedacos de 8 pontos por linha)
+    cmp.w #4
+    bcc +
+        lda.b r9
+        lsr a
+        eor.w g_tempo
+        lsr a
+        bcs @prox
++   ldx.w n_sb
     lda.b r0
     sta.w sb_x,x
     lda.b r2
@@ -1577,7 +2263,16 @@ desenha:
         clc
         adc.b r3
         jmp @opoe
-@nv:                              ; faisca ou poeira
+@nv:
+    cmp.w #5
+    bne @nt
+    lda.w ob+O_DIR,x              ; tiro: O_ITEM = desenho, O_DIR = troca de paleta
+    sta.b r5
+    inc.b r1
+    lda.w ob+O_ITEM,x
+    ora.w #$0100
+    jmp @opoe
+@nt:                              ; faisca ou poeira
     lda.b r1
     clc
     adc.w #30
@@ -1643,6 +2338,8 @@ objetos_rapido:
     beq @prox
     cmp.w #4
     beq @fx
+    cmp.w #5
+    beq @lista
     cmp.w #3
     beq @lista
     cmp.w #2
@@ -1696,12 +2393,24 @@ objetos_rapido:
         dec.w \1
 +
 .ENDM
-le_controle:
+; troca as variaveis do jogador da vez com as do parceiro
+troca:
+.REPEAT 27 INDEX k
+    lda.w pad+k*2
+    ldx.w outro+k*2
+    sta.w outro+k*2
+    stx.w pad+k*2
+.ENDR
+    rtl
+le_controle:                      ; do jogador cj
+    lda.w cj
+    asl a
+    tax
     lda.w pad
     eor.w #$FFFF
-    and.w pad_keys
+    and.w pad_keys,x
     sta.w aperta
-    lda.w pad_keys
+    lda.w pad_keys,x
     sta.w pad
     CONTA bY
     CONTA bB
@@ -1790,9 +2499,9 @@ move:
     lsr a
     and.w #$FFFE
     tax
-    lda.l d_lim_wt+2,x
+    lda.w l_wt+2,x
     sec
-    sbc.l d_lim_wt,x
+    sbc.w l_wt,x
     beq @plano
     bmi @desce
     tax                           ; sobe ou desce d*t/8
@@ -1862,7 +2571,8 @@ move:
             bra @vert
 @pe:
     ldx.w g_i
-    beq +
+    cpx.w ne0
+    bcc +
     cmp.w #EST_GOLPE
     bne @vert
 +   lda.w camx
@@ -1902,9 +2612,9 @@ move:
     lda.w camy
     clc
     adc.w #188
-    cmp.l d_lim_wb,x
+    cmp.w l_wb,x
     bcc +
-        lda.l d_lim_wb,x
+        lda.w l_wb,x
 +   asl a
     asl a
     asl a
@@ -1912,7 +2622,7 @@ move:
     cmp.w eu+A_Y
     bcs +
         sta.w eu+A_Y
-+   lda.l d_lim_wt,x
++   lda.w l_wt,x
     asl a
     asl a
     asl a
@@ -2068,23 +2778,32 @@ copia_fila:
     cpx.w g_ltc
     bcc -
 @sem:
-    lda.w cg_tam                  ; cores
-    beq +
-    sta.b $05
-    stz.w cg_tam
+    lda.w cg_n                    ; cores: ate 12 pedidos (origem, banco, cor inicial, bytes)
+    beq @fimc
     lda.w #$2202
     sta.b $00
-    lda.w cg_src
+    ldx.w #0
+-   lda.w cg_f,x
     sta.b $02
+    lda.w cg_f+6,x
+    sta.b $05
     sep #$20
-    lda.w cg_bk
+    lda.w cg_f+2,x
     sta.b $04
-    lda.w cg_ad
+    lda.w cg_f+4,x
     sta.l $002121
     lda.b #1
     sta.l $00420B
     rep #$20
-+   rts
+    txa
+    clc
+    adc.w #8
+    tax
+    cpx.w cg_n
+    bcc -
+    stz.w cg_n
+@fimc:
+    rts
 
 ; ---- interrupcao vertical
 nmi_jogo:
@@ -2118,4 +2837,32 @@ nmi_jogo:
     sta.w ht_bg2+8
     pld
     rtl
+.ENDS
+
+; volta para a tela SEGA: devolve o SPC ao IPL (comando 7 do SNESMOD) e parte de novo pelo banco $00, que desvia para a abertura
+.SECTION ".nucleo_sega" SUPERFREE
+volta_sega:
+    sei
+    sep #$20
+    lda.b #0
+    pha
+    plb
+    stz.w $4200
+    stz.w $420C
+    lda.b #$8F
+    sta.w $2100
+    lda.w spc_v
+-   cmp.w $2141
+    bne -
+    lda.b #7
+    sta.w $2140
+    lda.w spc_v
+    eor.b #$80
+    ora.b #1
+    sta.w $2141
+    sec
+    xce
+    .DB $5C
+    .DW tcc__start
+    .DB $00
 .ENDS

@@ -23,12 +23,12 @@ def sombra():
 def main():
     # --- arte
     it=dict(maca=sprite_("pickups/sprapple",esc=.95),dinheiro=sprite_("pickups/sprmoneybag",esc=.8),frango=sprite_("pickups/sprchicken",esc=1.0),estrela=sprite_("pickups/sprstar",esc=.5))
-    de=[sprite_("destroyables/"+n,esc=e) for n,e in(("sprtrash",.86),("sprtrashclassic",.88),("sprbigcrate",.9),("sprbarrel_blue",.92),("sprtelephone",.88))]
+    de=[sprite_("destroyables/"+n,esc=e) for n,e in(("sprtrash",.86),("sprtrashclassic",.88),("sprbigcrate",.9),("sprbarrel_blue",.92),("sprtelephone",.88),("sprvase",.9),("sprbarrel_red",.92),("sprwaterdistrib",.8))]
     ca=[sprite_("weapons/sprsor4leadpipe","InHand",rot=r) for r in(0,1,2)];fa=[sprite_("weapons/sprknife","InHand",rot=r) for r in(0,1,2)]
     def fs(n,q,e=1.0):return sprite_("fx/"+n,q=q,esc=e,fx=True)
     todos=[*it.values(),*de,*ca,*fa];pr=[prepara(d) for d in todos]
     bra=[lab(np.array(c,float)) for c in((8,8,12),(255,255,255),(255,236,120),(255,160,30),(200,60,20))]
-    C=paleta(pr,pesos=[3,3,3,3]+[2]*5+[2]*6,extra=bra);ix=lambda c:int(((C-lab(np.array(c,float)))**2).sum(-1).argmin())+1
+    C=paleta(pr,pesos=[3,3,3,3]+[2]*5+[1]*3+[2]*6,extra=bra);ix=lambda c:int(((C-lab(np.array(c,float)))**2).sum(-1).argmin())+1
     open(RZ+"/dados/objetos.pal","wb").write(pal_bin([np.zeros(3)]+list(delab(C))))
     I={};z=iter([(limpa_solto(indexa(c,m,C)),x,y) for c,m,x,y in pr])
     for k in it:I[k]=next(z)
@@ -84,6 +84,13 @@ def main():
                 t=recorta(q,X0+16*x,Y0+16*y);n=len(G);G.append(t);lc=(1,n) if n<6 else (2,n-6) if n<12 else (3,n-12);L.append((X0+16*x+x0,Y0+16*y+y0,tile(*lc),ATR))
         px+=b"".join(grupo(G[i:i+6]) for i in range(0,len(G),6));meta("SP_DEST%d"%k,L)
     open(RZ+"/dados/dest.px","wb").write(px)
+    # granada: entra no lugar da estrela nas cenas com quem joga granada ou garrafa
+    g=np.zeros((16,16),np.uint8);ve_,cl,pr_=ix((70,110,60)),ix((150,190,110)),ix((8,8,12))
+    for y in range(16):
+        for x in range(16):
+            r=((x-7.5)/4.6)**2+((y-9.5)/5.6)**2
+            if r<1:g[y,x]=pr_ if r>.72 else cl if (x-6)**2+(y-7)**2<4 else ve_
+    g[1:4,6:10]=pr_;g[2,7:9]=ix((190,180,165));g[2:6,10]=pr_;open(RZ+"/dados/granada.px","wb").write(grupo([g]))
     fx=b""
     for l in range(5):fx+=grupo(FIX[l])
     open(RZ+"/dados/fixos.px","wb").write(fx)

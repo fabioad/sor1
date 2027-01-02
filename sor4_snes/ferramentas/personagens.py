@@ -57,6 +57,11 @@ def eventos(x,o):
 COND=dict(pressX=1,pressY=2,pressA=3,always=4,grabContinue=5,holdBack=6,aiTargetInDetector=7)
 CMD={"none":0,"HoldForward":1,"Backward":2,"ForwardForward":3,"HoldDown":4}
 ANIMHIT=dict(high=0,middle=1,airHit360=2,electrified=0)
+BRILHO=re.compile(r"^(void|elec|fx|special\d|bazooka|.*_fx)")
+def so_brilho(q):
+    "quadro em que o SoR4 ja nao desenha o corpo, so o efeito que sobra (ou nada)"
+    z=[json.dumps(c) for c in q.get("drawingCommandArray") or [] if not c.get("onlyDisplayInEditionWindow")]
+    return all(BRILHO.match(c.split('"data": "')[1].split('"')[0].split("/")[-1]) for c in z if '"data": "' in c)
 def golpe(h):
     g=lambda k,d=0:d if h.get(k) is None or abs(h.get(k))>1000 else h.get(k)
     wb=h.get("wallBounce") or {};tg=(h.get("touchGroundHit") or {}).get("damages") or 0;bh=(h.get("bodyHit") or {}).get("damages") or 0
@@ -68,41 +73,64 @@ class Pers:
     def __init__(s,ficha,sprite=None,maxc=16,nome=""):
         s.d=CH[ficha];s.nome=nome;s.A,s.tr,s.pal=anims(sprite or s.d["spriteDataRef"]);s.M={m["Name"]:m for m in s.d["moveArray"]};s.spr=sprite or s.d["spriteDataRef"]
         s.maxc=maxc;s.minimo=3;s.P=[];s.V={};s.acoes=[];s.hits=[];s.hitn={};s.caixas=[];s.evs=[];s.links=[];s.passos=b"";s.idx={}
-    def pose(s,cs):
+    def pose(s,cs,sobe=0):
         cs=[c for c in cs if not c.get("onlyDisplayInEditionWindow")]
-        z=json.dumps(cs,sort_keys=True,default=str)
+        z=json.dumps(cs,sort_keys=True,default=str)+str(sobe)
         if z in s.V:return s.V[z]
         d=desenho(cs,s.tr,s.pal)
         if d is None:s.V[z]=0xFFFF;return 0xFFFF
-        s.V[z]=len(s.P);s.P.append((d,cs));return s.V[z]
-    def acao(s,n,anim,move=None,loop=False,flags=0,prox=0,pula=0,cortar=None,vel=1,cair=0,esc=None):
+        s.V[z]=len(s.P);s.P.append((d,cs,sobe));return s.V[z]
+    def acao(s,n,anim,move=None,loop=False,flags=0,prox=0,pula=0,cortar=None,vel=1,cair=0,esc=None,cx=None,dano=None,tiro=None,sem=()):
         "n = nome da acao; anim = animacao do SoR4; move = golpe da ficha"
         if anim not in s.A:raise KeyError(s.nome+" sem animacao "+anim)
-        m=s.M.get(move) if move else None;F=s.A[anim]["runtimeFrameArray"][pula:cortar];H=[golpe(h) for h in (m or {}).get("hitArray") or []]
+        m=s.M.get(move) if move else None;F=s.A[anim]["runtimeFrameArray"][pula:cortar];H=[golpe(dict(h,damages=dano) if dano is not None else h) for h in (m or {}).get("hitArray") or []]
+        if cx and not H:H=[golpe(dict(damages=dano or 10,hitStun=30,hitFreezeDuration=5,horizontalForce=.1,verticalForce=.1,juggleHorizontalSpeed=.1,juggleVerticalSpeed=.1,touchGroundHit={"damages":2}))]
+        rabo=[]                                            # o corpo some antes do fim do golpe: corta ali (os eventos da sobra vao para o ultimo quadro)
+        if n!="GRABBED":
+            while len(F)>1 and so_brilho(F[-1]):rabo.insert(0,F[-1]);F=F[:-1]
+            if len(F)==1 and rabo and so_brilho(F[0]):F+=rabo;rabo=[]
+        else:F=(F+[F[-1]]*8)[:8]                           # nao e' animacao: quem agarra escolhe uma das 8 poses (angleFrame)
         h0=len(s.hits);s.hits+=H;B=[b for b in s.A[anim].get("boxArray") or [] if b["type"]=="hit"] if m and H else []
-        arma=(m or {}).get("weaponType") in("pipe","knife") and "Run" not in n
+        if cx:B=[dict(time=cx[4],duration=cx[5]-cx[4],box={"min":{"x":cx[0],"y":cx[2]},"max":{"x":cx[1],"y":cx[3]}})]
+        arma=not cx and (m or {}).get("weaponType") in("pipe","knife") and "Run" not in n
         if arma:B=[dict(b,box={"min":{"x":.2,"y":.3},"max":{"x":3.7 if m["weaponType"]=="pipe" else 2.8,"y":4.2}}) for b in B]
+        if s.nome=="cherry" and n.startswith("GrabBackPunch"):   # montada: a caixa sobe com ela
+            y=F[0]["grabDummyArray"][0]["offset"]["y"];B=[dict(b,box={r:dict(b["box"][r],y=(b["box"][r].get("y") or 0)-y) for r in("min","max")}) for b in B]
         bs={}
         for k,b in enumerate(B):
             q=b["box"];g=lambda r,z:(q.get(r) or {}).get(z,0) or 0
             s.caixas.append(struct.pack("<hhhhB",round(g("min","x")*PPU),round(g("max","x")*PPU),round(g("min","y")*PPU),round(g("max","y")*PPU),h0+min(k,len(H)-1)));bs[k]=len(s.caixas)
-        L=[];tot=0;des=[q.get("drawingCommandArray") or [] for q in F];mi=5 if move and "tarMove" in move else s.minimo;i=0
-        while i<len(des):                                  # desenhos que duram menos que o minimo seguram o anterior
+        ut=-99;L=[];tot=0;des=[q.get("drawingCommandArray") or [] for q in F];mi=5 if move and "tarMove" in move else s.minimo;i=0
+        while i<len(des) and n!="GRABBED":                                  # desenhos que duram menos que o minimo seguram o anterior
             j=i
             while j<len(des) and des[j]==des[i]:j+=1
             for k in range(j,min(i+mi,len(des))):des[k]=des[i]
             i=max(j,i+mi)
+        if rabo and any(b["time"]+b["duration"]>len(F)+pula for b in B):print("   ",s.nome,n,"caixa de golpe na sobra cortada",[(b["time"],b["duration"]) for b in B],len(F)+pula)
+        sobe=0
         for i,q in enumerate(F):
-            t=i+pula;e=[];eventos(q.get("function"),e);p=s.pose(des[i])
+            t=i+pula;e=[];eventos(q.get("function"),e)
+            if i==len(F)-1:
+                for z in rabo:eventos(z.get("function"),e)
+            if s.nome=="cherry" and (i==0 or des[i]!=des[i-1]):    # montada nos ombros: quem sobe e' ela, a vitima fica no chao
+                z=(q.get("grabDummyArray") or [None])[0];sobe=max(0,-round(z["offset"]["y"]*PPU)) if z else 0
+            p=s.pose(des[i],sobe)
+            if sem:e=[z for z in e if z[0] not in sem]
+            if tiro is not None:
+                if isinstance(tiro,tuple):e=[z for z in e if z[0]!="SPAWN"]+([("SPAWN",tiro[0])] if t in tiro[1:] else [])
+                else:
+                    z=any(k=="SPAWN" for k,_ in e);e=[z_ for z_ in e if z_[0]!="SPAWN"]
+                    if z and t-ut>=9:e.append(("SPAWN",tiro));ut=t
             cx=next((bs[k] for k,b in enumerate(B) if b["time"]<=t<b["time"]+b["duration"]),0)
             gd=(q.get("grabDummyArray") or [None])[0];wd=(q.get("weaponDummyArray") or [None])[0];gx=gz=rot=0;fl=0
-            if gd:gx,gz,rot=gd["offset"]["x"]*PPU,gd["offset"]["y"]*PPU,gd["angleFrame"] or 0;fl=1|(2 if gd.get("backFromSource") else 0)
+            if gd:gx,gz,rot=gd["offset"]["x"]*PPU,gd["offset"]["y"]*PPU,gd["angleFrame"] or 0;fl=1|(2 if gd.get("backFromSource") else 0)|(8 if gd.get("overSource") else 0);gz+=sobe
             elif wd:
                 gx,gz=wd["offset"]["x"]*PPU,wd["offset"]["y"]*PPU;rot=int(round(wd["rotation"]/(2*math.pi)*16))&15;fl=4
             dx=((q.get("displacement") or {}).get("x") or 0)*PPU*16
             k=(p,cx,s8(gx),s8(gz),rot,fl)
             if gd and L and not e and L[-1][0][0]==p and L[-1][0][1]==cx and L[-1][0][5]==fl and L[-1][0][4]==rot and L[-1][1]<3:k=L[-1][0]   # arredonda a posicao da vitima
-            if L and L[-1][0]==k and not e and L[-1][1]<250:L[-1][1]+=1;L[-1][2]+=dx
+            if n=="GRABBED":L.append([k,1,0,[]])
+            elif L and L[-1][0]==k and not e and L[-1][1]<250:L[-1][1]+=1;L[-1][2]+=dx
             else:L.append([k,1,dx,e])
         o=len(s.passos)
         for (p,cx,gx,gz,rot,fl),dur,dx,e in L:
@@ -134,18 +162,20 @@ class Pers:
                 a["links"].append((c,t,cmd,min(255,max(0,int(k.get("firstFrame") or 0))),min(255,int(k.get("lastFrame") or 255)),(1 if k.get("mustHitBefore") else 0)|(k.get("minGrabMoveCount") or 0)<<1))
     def fecha(s,pals=None,extra=()):
         import hashlib,os
-        ck="%s/previas/_%s.pk"%(RZ,s.nome);I=[];pr=[prepara(d) for d,_ in s.P];C=paleta(pr,extra=extra)
+        ck="%s/previas/_%s.pk"%(RZ,s.nome);I=[];vs=getattr(s,"vars",None)
+        if vs:pr=[junta(z[0],z[1],vs,s.pal) for z in s.P];Cs=paleta_junta(pr);C=Cs[0];ix=lambda c,m:indexa_junta(c,m,Cs)
+        else:pr=[prepara(z[0]) for z in s.P];C=paleta(pr,extra=extra);Cs=[C];ix=lambda c,m:indexa(c,m,C)
         for i,(c,m,x0,y0) in enumerate(pr):
-            q=limpa_solto(indexa(c,m,C));ce=celulas(q,0,0)
+            q=limpa_solto(ix(c,m));ce=celulas(q,0,0)
             if len(ce)>s.maxc:
                 for lim in(.45,.6,.75,.88,None):           # encolhe o brilho ate caber
                     d=desenho(s.P[i][1],s.tr,s.pal,fx=lim is not None,lim=lim or 0)
                     if not d:continue
-                    c,m,x0,y0=prepara(d);q=limpa_solto(indexa(c,m,C));ce=celulas(q,0,0)
+                    c,m,x0,y0=junta(d,s.P[i][1],vs,s.pal,fx=lim is not None,lim=lim or 0) if vs else prepara(d);q=limpa_solto(ix(c,m));ce=celulas(q,0,0)
                     if len(ce)<=s.maxc:break
                 if len(ce)>s.maxc:
                     ce.sort(key=lambda z:-(recorta(q,*z)>0).sum());print("   corta",s.nome,i,len(ce));ce=ce[:s.maxc]
-            I.append((q,x0,y0,ce))
+            I.append((q,x0,y0-s.P[i][2],ce))
         # poses iguais depois da reducao viram uma so
         vis={};troca={};J=[]
         for i,(q,x0,y0,ce) in enumerate(I):
@@ -185,7 +215,7 @@ class Pers:
         for z in range(len(bancos),40):
             if os.path.exists("%s/dados/%s_%d.px"%(RZ,s.nome,z)):os.remove("%s/dados/%s_%d.px"%(RZ,s.nome,z))
         nc=[len(z[3]) for z in I];print(s.nome,"acoes",len(s.acoes),"poses",len(I),"celulas med %.1f max %d"%(np.mean(nc),max(nc)),"meta",len(meta),"bancos",len(bancos),"KB",sum(nc)//8)
-        pickle.dump(dict(I=I,C=C,idx=s.idx,bancos=len(bancos),acoes=s.acoes),open(ck,"wb"))
+        pickle.dump(dict(I=I,C=C,Cs=Cs,idx=s.idx,bancos=len(bancos),acoes=s.acoes),open(ck,"wb"))
         return s
 def basicas(p,**k):
     "acoes 0 a 15; k troca o nome da animacao"
@@ -211,7 +241,7 @@ def blaze():
       ["PunchRecover","Punch2","PunchRecover2","BackFist","Kakato","AirKickJuggle","GrabFront_punch","GrabFront_knee","GrabFront_push","GrabFront_throw","GrabBack_throw","GrabVault","GrabVaultToFront"]);return p
 def cherry():
     p,m=jogador("cherry","characters/sor4_playables/chrsor4cherry",["Punch","AirKickForward","AirKickNeutral","AirKickDown","SpecialNeutral","SpecialForward","SpecialAir","FlyingKnee","BackAttack","GrabFront","GrabBack","WeaponSwing","WeaponKnife","WeaponThrow","Uppercut","Starmove"],
-      ["PunchRecover","Punch2","PunchRecover2","Punch3","Punch4","Punch5","AirKickForwardLinked","AirKickNeutralLinked","GrabPunch","GrabFrontThrow","GrabVault","GrabBackAnim","GrabBackPunch1","GrabBackPunch2","GrabBackFinishPunch","FlyingPunch","LandRecover"]);return p
+      ["PunchRecover","Punch2","PunchRecover2","Punch3","Punch4","Punch5","AirKickForwardLinked","AirKickNeutralLinked","GrabPunch","GrabFrontThrow","GrabVault","GrabBackAnim","GrabBackPunchFury1","GrabBackPunchFury2","GrabBackPunchFury3","FlyingPunch","LandRecover","GrabBackPunchFury4","GrabBackPunchFury5","VaultSlam","GrabPunchFast"]);return p
 def floyd():
     p,m=jogador("floyd","characters/sor4_playables/chrsor4floyd",["Jab","AirKick","AirKick","AirPunchDown","SpecialNeutral","SpecialForward","AirSpecialNeutral","Blitz","BackAttack","GrabStand","GrabStand","WeaponPipe","WeaponKnife","WeaponThrow","MassivePunch","StarMoveOneShot"],
       ["JabRecover","Hook","HookRecover","Circle","CircleRecover","Punch","GrabGutPunch","GrabPunch","GrabThrow","SpecialForwardEnd","AirSpecialLandNeutral","MassivePunchRecover"]);return p

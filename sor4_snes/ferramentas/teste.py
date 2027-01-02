@@ -9,8 +9,8 @@ ENV=C.CFUNCTYPE(C.c_bool,C.c_uint,C.c_void_p);VID=C.CFUNCTYPE(None,C.c_void_p,C.
 BT=dict(B=0,Y=1,SEL=2,START=3,UP=4,DOWN=5,LEFT=6,RIGHT=7,A=8,X=9,L=10,R=11)
 CAMPOS=re.findall(r'^  (?:u|s)16 (\w+);',open(RZ+"/src/ator.h").read(),re.M);SIN=set(re.findall(r'^  s16 (\w+);',open(RZ+"/src/ator.h").read(),re.M))
 class Jogo:
-    def __init__(s,rom=RZ+"/sor4_snes.sfc"):
-        s.l=C.CDLL(CORE);s.pad=0;s.q=None;s.fmt=0;s.som=bytearray();s.grava=False;s.dir=C.c_char_p(b"/tmp");s.n=0
+    def __init__(s,rom=RZ+"/sor4_snes.sfc",sim=True):
+        s.l=C.CDLL(CORE);s.pad=0;s.pad2=0;s.q=None;s.fmt=0;s.som=bytearray();s.grava=False;s.dir=C.c_char_p(b"/tmp");s.n=0
         def env(cmd,d):
             cmd&=0xffff
             if cmd in(9,31):C.cast(d,C.POINTER(C.c_char_p))[0]=s.dir;return True
@@ -21,17 +21,18 @@ class Jogo:
         def aub(p,n):
             if s.grava:s.som+=C.string_at(p,n*4)
             return n
-        s.cb=[ENV(env),VID(vid),AUD(lambda a,b:None),AUB(aub),POLL(lambda:None),INP(lambda p,d,i,k:(s.pad>>k)&1 if p==0 and d==1 and k<16 else 0)]
+        s.cb=[ENV(env),VID(vid),AUD(lambda a,b:None),AUB(aub),POLL(lambda:None),INP(lambda p,d,i,k:((s.pad2 if p else s.pad)>>k)&1 if p<2 and d==1 and k<16 else 0)]
         for n,c in zip("environment video_refresh audio_sample audio_sample_batch input_poll input_state".split(),s.cb):getattr(s.l,"retro_set_"+n)(c)
         s.l.retro_init();d=open(rom,"rb").read();s.b=C.create_string_buffer(d,len(d));g=GI(rom.encode(),C.cast(s.b,C.c_void_p),len(d),None);assert s.l.retro_load_game(C.byref(g))
         s.l.retro_get_memory_data.restype=C.c_void_p;s.l.retro_serialize_size.restype=C.c_size_t;r=s.l.retro_get_memory_data(2);s.ram=(C.c_uint8*0x20000).from_address(r) if r else None   # o nucleo bsnes nao mostra a memoria
         v=s.l.retro_get_memory_data(3);s.vram=(C.c_uint8*0x10000).from_address(v) if v else None
         s.S={}
-        for z in open(rom[:-4]+".sym"):
+        for z in open(rom[:-4]+".sym") if sim else []:
             m=re.match(r"00(7[ef])([0-9a-f]{4}) (\w+)$",z.strip())
             if m:s.S[m[3]]=(int(m[1],16)-0x7e)*65536+int(m[2],16)
     def roda(s,n=1,*b):
-        s.pad=sum(1<<BT[x] for x in b)
+        "botoes do segundo controle levam um 2 na frente: 2RIGHT"
+        s.pad=sum(1<<BT[x] for x in b if x[0]!="2");s.pad2=sum(1<<BT[x[1:]] for x in b if x[0]=="2")
         for _ in range(n):s.l.retro_run();s.n+=1
     def toque(s,*b,n=3,d=6):s.roda(n,*b);s.roda(d)
     def w(s,nome,i=0):a=s.S[nome]+2*i;return s.ram[a]|s.ram[a+1]<<8

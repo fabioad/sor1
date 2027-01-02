@@ -61,4 +61,14 @@ typedef struct {
   u16 corpo;
   s16 perseg;
   u16 parede;
+  u16 fam;
+  u16 andx;
+  u16 andy;
+  u16 vmax;
+  u16 chefe;
+  u16 iap;
+  u16 modo;
+  u16 orig;
+  u16 golpes;
+  u16 jog;
 } Ator;

@@ -60,4 +60,14 @@
 .define A_CORPO 116
 .define A_PERSEG 118
 .define A_PAREDE 120
-.define A_TAM 122
+.define A_FAM 122
+.define A_ANDX 124
+.define A_ANDY 126
+.define A_VMAX 128
+.define A_CHEFE 130
+.define A_IAP 132
+.define A_MODO 134
+.define A_ORIG 136
+.define A_GOLPES 138
+.define A_JOG 140
+.define A_TAM 142

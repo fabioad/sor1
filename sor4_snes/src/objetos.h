@@ -33,6 +33,9 @@
 #define SP_DEST2 31
 #define SP_DEST3 32
 #define SP_DEST4 33
+#define SP_DEST5 34
+#define SP_DEST6 35
+#define SP_DEST7 36
 #define TH_BARRA 64
 #define TH_PONTA 73
 #define TH_ESTRELA 75

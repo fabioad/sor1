@@ -46,6 +46,36 @@ def paleta(Ps,pesos=None,extra=(),k=15,sem=2):
     return arred(C[np.argsort(C[:,0])])
 def indexa(c,m,P):
     k=np.array([1,1.4,1.4]);D=(((c[:,:,None]-P[None,None])*k)**2).sum(-1);I=(D.argmin(-1)+1).astype(np.uint8);I[~m]=0;return I
+# ---- varias roupas no mesmo desenho: cada ponto leva a cor em todas as variantes, e as 15 cores saem do conjunto
+def junta(d,cs,trs,pal,**k):
+    "como prepara, mas com 3 canais por variante (NaN onde a variante nao tem o ponto)"
+    c,m,x0,y0=prepara(d);h,w=m.shape;E=[c]
+    for tr in trs:
+        V=np.full((h,w,3),np.nan,np.float32);e=desenho(cs,tr,pal,**k)
+        if e:
+            b,n,x1,y1=prepara(e);X0,Y0=max(x0,x1),max(y0,y1);X1,Y1=min(x0+w,x1+n.shape[1]),min(y0+h,y1+n.shape[0])
+            if X1>X0 and Y1>Y0:
+                t=b[Y0-y1:Y1-y1,X0-x1:X1-x1].copy();t[~n[Y0-y1:Y1-y1,X0-x1:X1-x1]]=np.nan;V[Y0-y0:Y1-y0,X0-x0:X1-x0]=t
+        E.append(V)
+    return np.concatenate(E,-1),m,x0,y0
+def paleta_junta(Ps,k=15,sem=2,base=1.3):
+    from quantiza import arred
+    r=np.random.default_rng(sem);X=[]
+    for c,m,*_ in Ps:
+        x=c[m];x=x[~np.isnan(x).any(1)]
+        X.append(x if len(x)<=700 else x[r.choice(len(x),700,replace=False)])
+    X=np.concatenate(X);n=X.shape[1]//3
+    if len(X)>40000:X=X[r.choice(len(X),40000,replace=False)]
+    w=1+6*np.stack([np.hypot(X[:,3*i+1],X[:,3*i+2]) for i in range(n)]).mean(0);z=np.tile([1,1.5,1.5],n);z[:3]*=base
+    melhor=None
+    for t in range(4):
+        C=kmedias((X*z).astype(np.float32),w,k,30,semente=sem+t);e=0
+        for i in range(0,len(X),8000):e+=(((X[i:i+8000]*z)[:,None]-C[None])**2).sum(-1).min(1).sum()
+        if melhor is None or e<melhor[0]:melhor=(e,C)
+    C=melhor[1]/z;C=C[np.argsort(C[:,0])];return [arred(C[:,3*i:3*i+3]) for i in range(n)]
+def indexa_junta(c,m,Cs,base=1.3):
+    P=np.concatenate(Cs,1);z=np.tile([1,1.4,1.4],len(Cs));z[:3]*=base;I=np.zeros(m.shape,np.uint8);x=c[m]
+    D=((x[:,None]-P[None])*z)**2;I[m]=np.nansum(D,-1).argmin(1)+1;return I
 def limpa_solto(I):
     "apaga pontos isolados"
     m=np.pad(I>0,1);v=sum(m[1+j:m.shape[0]-1+j,1+i:m.shape[1]-1+i].astype(int) for j,i in((0,1),(1,0),(0,-1),(-1,0),(1,1),(-1,-1),(1,-1),(-1,1)));I=I.copy();I[(v<=1)]=0;return I

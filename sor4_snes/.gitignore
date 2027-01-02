@@ -14,5 +14,11 @@
 /src/main.asm
 /src/som.asm
 /src/telas.asm
+/abertura/obj/
 # calculos intermediarios (refazem com make dados)
 /previas/_*
+dados/cache/
+/ferramentas/c/*.so
+# pacote MSU-1 da abertura (43 MB; refaz com make abertura)
+/sor4_snes.msu
+/sor4_snes-1.pcm

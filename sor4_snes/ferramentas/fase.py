@@ -2,7 +2,7 @@
 Cada onda tem uma arena (limites da camera) e linhas do tempo simultaneas; os gatilhos viram esperas no comeco da linha."""
 import struct
 X=lambda u:int(round((u+9.922)*18));Y=lambda u:int(round((11.3-u)*18))
-T=dict(galsia=5,bt=6,donovan=7,signaly=8,signalg=9,koobo=10);L=dict(right=0,rightUp=1,rightDown=2,left=3,leftUp=4,leftDown=5,down=6,downLeft=7,downRight=8);A={None:0,"cano":1,"faca":2}
+T=dict(galsia=5,bt=8,donovan=11,signaly=15,signalg=16,koobo=19);L=dict(right=0,rightUp=1,rightDown=2,left=3,leftUp=4,leftDown=5,down=6,downLeft=7,downRight=8);A={None:0,"cano":1,"faca":2}
 IT=dict(nada=0,maca=1,frango=2,dinheiro=3,estrela=4,faca=5,cano=6)
 def ref(t,lado,arma=None):return bytes([1,T[t],L[lado],A[arma]])          # reforco pela borda da tela
 def em(t,x,y,modo,arma=None):return bytes([2,T[t],modo,A[arma]])+struct.pack("<HH",X(x),Y(y))
@@ -48,7 +48,7 @@ ONDAS=[
   cam(160.17)+em("donovan",153.83,-14.93,BUEIRO_E)+s(.5)+ref("donovan","rightDown"),
   cam(160.17)+linhas(0,1,2)+vivos(0)+s(.3)+PROX]),
  (159.32,178.62,[
-  GO+cam(171)+em("donovan",175.0,-14.3,FRACO)+em("galsia",176.6,-15.9,FRACO,"faca")+em("signaly",173.7,-15.5,FRACO)+cam(177.62)+mus(3)+s(.5)+em("koobo",175.38,-15.02,CAI,"cano")+s(3)+vivos(0)+LIMPA]),
+  GO+cam(171)+em("donovan",175.0,-14.3,FRACO)+em("galsia",176.6,-15.9,FRACO,"faca")+em("signaly",173.7,-15.5,FRACO)+cam(177.62)+mus(3)+s(.5)+em("koobo",175.38,-15.02,CAI,"cano")+s(3)+vivos(0)+LIMPA+s(2.5)+bytes([17])]),
 ]
 LATA,LIXEIRA,CAIXA,BARRIL,FONE=0,1,2,3,4
 OBJ=[(4.56,-.14,LATA,0,"dinheiro"),(21.59,-.04,LATA,0,"maca"),(34.62,2.21,LIXEIRA,1,"nada"),(35.49,2.83,LIXEIRA,1,"nada"),(43.35,3.12,LATA,0,"dinheiro"),(68.28,3.3,FONE,0,"frango"),
@@ -64,6 +64,6 @@ def monta():
     c+=struct.pack("<HBB",0xFFFF,0,0)
     for i,(a,b,l) in enumerate(ONDAS):
         struct.pack_into("<H",c,6+2*i,len(c));o=len(c);c+=struct.pack("<HHH",max(0,X(a)),X(b),len(l))+bytes(2*len(l))
-        for k,t in enumerate(l):struct.pack_into("<H",c,o+6+2*k,len(c));c+=t+FIM
+        for k,t in enumerate(l):struct.pack_into("<H",c,o+6+2*k,len(c)|32768);c+=t+FIM
     return bytes(c)
 if __name__=="__main__":print(len(monta()),"bytes;",sum(t.count(b"") and 1 for *_,l in ONDAS for t in l),"linhas do tempo")

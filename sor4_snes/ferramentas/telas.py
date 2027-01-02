@@ -26,7 +26,9 @@ def realce(im,f=1.12):
 def sombreia(im,y0,y1,f):
     a=np.asarray(im).astype(np.float32);k=np.ones(224);k[y0:y1]=np.linspace(1,f,y1-y0);k[y1:]=f;return Image.fromarray((a*k[:,None,None]).astype(np.uint8))
 def titulo():
-    i=Image.open(EX+"/telas/title_screen/tiles/title_screen.png").convert("RGB").crop((345,0,345+1234,1080)).resize((256,224),Image.LANCZOS);tela("titulo",sombreia(realce(i),186,206,.16))
+    "a arte ocupa as linhas 0 a 187, com o logotipo inteiro (o 4 termina na 184); abaixo fica preto, para o menu (linhas 192 a 215)"
+    h=188;l=round(1030*256/h);i=Image.open(EX+"/telas/title_screen/tiles/title_screen.png").convert("RGB").crop((960-l//2,0,960-l//2+l,1030)).resize((256,h),Image.LANCZOS)
+    f=Image.new("RGB",(256,224));f.paste(realce(i),(0,0));tela("titulo",sombreia(f,185,189,0))
 def selecao(L=ELENCO):
     im=Image.new("RGB",(256,224));n=len(L);w=256//n;FC=dict(axel=(.30,.09,1.30),blaze=(.62,.0,1.15),cherry=(.66,.0,1.25),floyd=(.40,.0,1.05),adam=(.68,.0,1.15))
     a=np.zeros((224,256,3),np.uint8)
@@ -41,4 +43,27 @@ def selecao(L=ELENCO):
     im=sombreia(realce(im,1.15),150,192,.12);a=np.asarray(im).copy();a[:22]=0;a[22]=(200,40,30);tela("selecao",Image.fromarray(a))
 def fonte():
     f=open(RZ+"/../soundtest_sor2/graficos/fonte.til","rb").read();open(RZ+"/dados/fonte4.til","wb").write(b"".join(f[i*16:i*16+16]+bytes(16) for i in range(64)))
-if __name__=="__main__":fonte();titulo();selecao()
+FW,FH=26,15                          # ilustracoes do final, em tiles: 4 bits, 7 paletas
+def final(k):
+    "ilustracao k do final do SoR4 (telas/credits): dados/final_k.bin = tiles, mapa (FH linhas de FW) e 7 paletas"
+    im=realce(Image.open(EX+"/telas/credits/tiles/menus__ending__%02d.png"%k).convert("RGB").resize((FW*8,round(FW*8*9/16)),Image.LANCZOS),1.06);y=(im.height-FH*8)//2
+    im=im.crop((0,y,FW*8,y+FH*8)) if y>=0 else im.resize((FW*8,FH*8));a=np.asarray(im).astype(np.float32);PE=np.array([1,1.3,1.3],np.float32)
+    T=(lab(a)*PE).astype(np.float32).reshape(FH,8,FW,8,3).swapaxes(1,2).reshape(-1,64,3);n=len(T);de=np.concatenate([T.mean(1),T.std(1)*.5],1);NP=7
+    r=np.random.default_rng(k);c=de[r.choice(n,NP,replace=False)]
+    for _ in range(20):
+        q=((de[:,None]-c[None])**2).sum(-1).argmin(1)
+        for i in range(NP):c[i]=de[q==i].mean(0) if (q==i).any() else de[r.integers(n)]
+    for it in range(8):
+        P=[]
+        for i in range(NP):
+            X=T[q==i].reshape(-1,3) if (q==i).any() else T[r.integers(n)][:]
+            X=X[r.choice(len(X),min(len(X),5000),replace=False)];P.append(kmedias(X,np.ones(len(X),np.float32),15,10) if len(X)>15 else np.resize(X,(15,3)))
+        P=np.array(P,np.float32);E=np.stack([((T[:,:,None]-P[i][None,None])**2).sum(-1).min(2).sum(1) for i in range(NP)],1);q=E.argmin(1)
+    cor=np.round(delab(P/PE)*31/255)*255/31;P=(lab(cor)*PE).astype(np.float32);I=np.stack([((T[j][:,None]-P[q[j]][None])**2).sum(-1).argmin(1)+1 for j in range(n)]).astype(np.uint8)
+    b=tiles4(I.reshape(-1,8,8)).tobytes()+(np.arange(n)|((q+1)<<10)).astype("<u2").tobytes()+b"".join(pal_bin([np.zeros(3)]+list(c)) for c in cor);open(RZ+"/dados/final_%d.bin"%k,"wb").write(b)
+    return Image.fromarray(np.stack([cor[q[j]][I[j]-1] for j in range(n)]).reshape(FH,FW,8,8,3).swapaxes(1,2).reshape(FH*8,FW*8,3).astype(np.uint8)),len(b)
+def finais():
+    pv=Image.new("RGB",(FW*8*4,FH*16))
+    for k in range(8):i,n=final(k+1);pv.paste(i,((k%4)*FW*8,(k//4)*FH*8))
+    pv.save(RZ+"/previas/final.png");print("final: 8 x",n,"bytes")
+if __name__=="__main__":fonte();titulo();selecao();finais()
