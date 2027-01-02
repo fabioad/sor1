@@ -380,6 +380,7 @@ class Prog:
                 for r in o[1][1]: d |= Dl(r) if r < 8 else Al(r-8) | Ah(r-8)
                 u |= eu(o[0], False); a, b = ed(o[0]); d |= a; u |= b
             return u, d, False
+        if m in ('abcd', 'sbcd') and o[0][0] == 'd': return R_(o[0], 'b') | R_(o[1], 'b') | FX, R_(o[1], 'b') | FLAGS, False
         if m in ('abcd', 'sbcd'): return eu(o[0], False) | eu(o[1], True) | FX, ed(o[0])[0] | ed(o[1])[0] | FX | FC | FN | FV, False
         if re.fullmatch(CC, m): return CONDF[m[1:]], 0, False
         if m.startswith('db'): return Dw(o[0][1]), Dw(o[0][1]), False

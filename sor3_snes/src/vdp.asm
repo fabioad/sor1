@@ -1026,6 +1026,7 @@ rt_fila_poe:
     sbc.b CNT
     xba
     sta.w $F4E8
+    cmp #0                ; o xba so olha o byte de baixo: com 255 tiles por vir parecia ter acabado
     bne _fqf
     ldx #0                ; acabou: a fila anda
 -   lda.w $F496,x

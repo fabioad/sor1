@@ -71,6 +71,9 @@ Na pasta `sor3_snes`, com `../lib` e `../sor3` no lugar:
 - 37 cenas das 8 fases com comandos aleatórios, sem travar: uma rodada de 2,5 minutos por cena com 1 jogador e, na ROM final, uma de
   4 minutos com 2 jogadores. A versão anterior já tinha passado por 185 partidas.
 - Os mapas de fundo conferidos casa por casa contra a memória de vídeo do original, em 35 cenas (`_testes/mapas.py`).
+- Os desenhos (tiles) das 37 cenas comparados com os do original enquanto o jogador avança e os inimigos são apagados
+  (`_testes/varre.py`; imagens com `_testes/corre.py`). Foi assim que apareceu o erro da fila de arte: arquivos com mais de 255 tiles
+  carregados no meio da cena paravam no meio e estragavam inimigos, motos e cenário.
 - As 29 músicas de timbre novo conferidas por medição: mesmas notas, mesma afinação e mesmo andamento de antes.
 - Comparadas lado a lado com o original: abertura, título, menu, opções, seleção, terminal, cartas, fichas, placar, diálogos,
   as 14 histórias, os finais, os créditos, CONTINUE, GAME OVER e o modo BATTLE.
@@ -91,7 +94,7 @@ Os testes estão em `_testes/` (usam emuladores instalados neste computador).
 - O SNES desenha até 128 objetos por tela e 32 por linha: em cenas muito cheias (o feixe de luz da demonstração, por exemplo) somem pedaços, inclusive letras do "PRESS START BUTTON" quando os lutadores estão na mesma altura.
 - Velocidade do jogo: 99% do original em média. As quedas ficam em 3 cenas; a pior é a batalha final (89%), durante as falas.
 - Telas por segundo, medidas no Mesen2 (que simula a disputa de memória do SA-1; o snes9x não simula e dá números maiores):
-  58 a 60 na maioria das cenas. A danceteria da fase 2 fica em 55 (46 com dois jogadores) e as cenas 1-2, 4-3, 5-7 e 7-2, entre 52 e 59.
+  58 a 60 na maioria das cenas. A danceteria da fase 2 fica entre 44 e 55 (36 a 46 com dois jogadores) e as cenas 1-2, 4-3, 5-7 e 7-2, entre 52 e 59.
   Quando a cena não cabe em 60, a imagem trava em 30 regulares, em vez de oscilar, e volta a 60 quando há folga: é o caso de 6-3,
   6-4, 6-5, 7-5 e, em parte, 8-4. A velocidade do jogo não muda com isso.
 - O jogo para por cerca de 1 s ao trocar de música (envio das amostras ao chip de som).
