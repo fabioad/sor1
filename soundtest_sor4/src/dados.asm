@@ -50,3 +50,7 @@ disparos0: .incbin "graficos/disparos0.bin"
 .section ".dg_disp1" superfree
 disparos1: .incbin "graficos/disparos1.bin"
 .ends
+
+.section ".dg_disp2" superfree
+disparos2: .incbin "graficos/disparos2.bin"
+.ends

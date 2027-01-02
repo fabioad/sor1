@@ -7,7 +7,7 @@
 
 extern u8 palco_til, palco_til_fim, palco_map, palco_pal, fonte_til, fonte_til_fim, fonte_pal, fonte4_til;
 extern u8 painel_til, painel_til_fim, painel_pal, dancarinos_pal, titulo_0, titulo_1, titulo_pal;
-extern u8 dan_axel, dan_blaze, dan_cherry, dan_floyd, disparos0[], disparos1[];
+extern u8 dan_axel, dan_blaze, dan_cherry, dan_floyd, disparos0[], disparos1[], disparos2[];
 
 /* VRAM (enderecos em palavras), tela principal */
 #define V_BG2T 0x0000       /* palco do show: 837 tiles */
@@ -30,7 +30,7 @@ u16 mapa1[1024], mapa3[1024];
 u8 tabwin[16];
 u8 nivel[8], pico[8], espera[8];
 u16 aperta, cursor, faixa, tocando, repete;
-u16 pos, posant, linha, acum, passo, padrao, inicio, sub;
+u16 pos, ordem, ordant, junta, linha, acum, passo, padrao, inicio, sub;
 u16 batida, oitavo, quadro, pisca, brilho, tbrilho;
 u16 espera0;
 u16 sujo3, sujo1, sujopal, voltas, sumindo;
@@ -73,6 +73,13 @@ void dois(u16 v) {
     while (v > 9) { v -= 10; num[0]++; }
     num[1] = '0' + v;
 }
+void tres(u16 v) {
+    num[0] = '0';
+    while (v > 99) { v -= 100; num[0]++; }
+    num[1] = '0';
+    while (v > 9) { v -= 10; num[1]++; }
+    num[2] = '0' + v;
+}
 void item(u16 n) {
     u16 cor, y;
     if (n < topo || n >= topo + NLIN) return;
@@ -114,53 +121,71 @@ void modo(void) {
 }
 /* compasso atual / total */
 void compasso(void) {
-    dois(pos + 1); num[2] = '/';
-    escreve(26, 5, num, 3, 0);
-    dois((u16)fx_comp[faixa]);
-    escreve(29, 5, num, 2, CINZA);
+    tres(pos + 1); num[3] = '/';
+    escreve(25, 5, num, 4, 0);
+    tres((u16)fx_comp[faixa]);
+    escreve(29, 5, num, 3, CINZA);
 }
-const char papel[] = "BBCXPRBXSOACCDAR";   /* bumbo, caixa, pratos, baixo, solo, acordes, cordas, arpejo */
+const char papel[] = "BBCXPRBXMEA1A2A3";   /* bumbo, caixa, pratos, baixo, melodia, acordes (3 vozes) */
 void rotulos(void) {
     for (k = 0; k < 8; k++) escreve(16 + (k << 1), 14, papel + (k << 1), 2, (k & 1) ? CINZA : 0);
 }
 void acha_compasso(void) {
     padrao = fx_ordem[inicio + pos];
-    if (padrao < 2048) comp_ps = disparos0 + (padrao << 4); else comp_ps = disparos1 + ((padrao - 2048) << 4);
+    if (padrao < 2048) comp_ps = disparos0 + (padrao << 4);
+    else if (padrao < 4096) comp_ps = disparos1 + ((padrao - 2048) << 4);
+    else comp_ps = disparos2 + ((padrao - 4096) << 4);
 }
 /* carrega e toca; a transferencia para o SPC700 trava a CPU por um instante */
+/* o "stop" do SNESMOD as vezes deixa uma nota presa (liga e desliga o KOF depressa demais para o DSP ver):
+   zera o volume, deixa o driver aplicar e so entao para */
+void cala(void) {
+    u16 k;
+    if (tocando) {
+        spcSetModuleVolume(0);
+        for (k = 0; k < 4; k++) { spcProcess(); WaitForVBlank(); }
+    }
+    spcStop();
+}
 void toca(u16 n) {
     faixa = n;
-    spcStop();
+    cala();
     spcLoad(n);
     spcSetModuleVolume(255);
     spcPlay(0);
     tocando = 1; inicio = fx_ini[n]; passo = fx_passo[n];
-    espera0 = 1; pos = 0; posant = 0; linha = 0; acum = 0; voltas = 0; sumindo = 0;
+    espera0 = 1; pos = 0; ordant = 0; junta = fx_junta[n]; linha = 0; acum = 0; voltas = 0; sumindo = 0;
     acha_compasso(); sub = 0;
     oitavo = 0; batida = 0; pisca = 1;
 }
-void para(void) { spcStop(); tocando = 0; }
+void para(void) { cala(); tocando = 0; }
 
 /* acompanha a musica: ordem lida do driver + contagem das linhas no meio do padrao */
 void ritmo(void) {
     pisca = 0;
     if (!tocando) return;
-    pos = spcGetMusicPosition();
+    ordem = spcGetMusicPosition();
     if (espera0) {              /* a porta ainda guarda a ordem da faixa anterior */
-        if (pos) { pos = 0; return; }
+        if (ordem) return;
         espera0 = 0; pisca = 1;
     }
-    if (pos != posant) {
-        if (pos < posant) voltas++;
-        posant = pos; linha = 0; acum = 0; pisca = 1; sub = 0;
+    if (ordem != ordant) {      /* cada ordem tem 1, 2 ou 4 compassos */
+        if (ordem < ordant) voltas++;
+        ordant = ordem; pos = ordem << junta; linha = 0; acum = 0; pisca = 1; sub = 0;
         acha_compasso();
         oitavo = (pos & 7) << 3;    /* 8 colcheias por compasso */
     } else if (!pisca) {
         acum += passo;
-        if (acum < passo && linha < 15) {
-            linha++; pisca = 1;
+        if (acum < passo) {
+            if (linha < 15) {
+                linha++; pisca = 1;
+                if (!(linha & 1)) oitavo++;
+            } else if (((pos + 1) >> junta) == ordem && pos + 1 < fx_comp[faixa]) {
+                pos++; linha = 0; pisca = 1;
+                acha_compasso();
+                oitavo = (pos & 7) << 3;
+            }
             sub = linha & 3;
-            if (!(linha & 1)) oitavo++;
         }
     }
     if (pisca) {

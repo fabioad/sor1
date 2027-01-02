@@ -16,7 +16,7 @@ all: $(SOUNDBANK).asm src/bancos.h $(ROMNAME).sfc
 dados:
 	python3 -I ferramentas/turtles.py "../music/Teenage Mutant Ninja Turtles IV - Turtles in Time (USA) (Beta 2).sfc" amostras/turtles
 	python3 -I ferramentas/takahashi.py "../music/Takahashi Meijin no Daibouken-jima (Japan) (En).sfc" amostras/takahashi
-	python3 ferramentas/arranja.py
+	python3 ferramentas/fiel.py
 	python3 ferramentas/visual.py
 	python3 ferramentas/graficos.py
 src/dados.obj: $(wildcard graficos/*.bin graficos/*.til graficos/*.map graficos/*.pal)
